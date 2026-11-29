@@ -93,7 +93,7 @@
     "https://listen.style/p/reelpal/letter": {
       "status": "pending_transcript",
       "detail": "turns=0 chars=0",
-      "attempted_at": "2026-11-28T02:06:54.673364+00:00"
+      "attempted_at": "2026-11-29T00:47:04.010994+00:00"
     },
     "https://listen.style/p/reelpal/t61jdwhu": {
       "status": "pending_links",
@@ -133,7 +133,7 @@
     "https://listen.style/p/reelpal/hnobixj0": {
       "status": "pending_links",
       "detail": "No verified Spotify episode URL for the requested episode; refusing to publish a fallback link",
-      "attempted_at": "2026-11-28T02:06:54.673364+00:00"
+      "attempted_at": "2026-11-29T00:47:04.010994+00:00"
     }
   }
 }
