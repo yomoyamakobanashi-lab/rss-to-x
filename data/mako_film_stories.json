@@ -6893,7 +6893,7 @@
     "category": "映画心理学講義",
     "posts": [
       "ホラー好きは現実の危機に強い？ 新型コロナの流行中、そんな問いを調べた心理学研究がある。\n\n恐怖を娯楽にする意味を考える、意外な結果だ。\n#まこの映画小話",
-      "Scrivnerらは310人を対象に映画の好みとパンデミック時の心理的適応を調べた。ホラーなどのジャンルを好む人に、心理的な回復力の一部と関連する傾向が見られた。",
+      "Scrivnerらは310人に映画の好みと流行中の生活について尋ねた。ホラーを好む人は、心理的な苦痛を少なく報告する傾向があった。一方、つらい状況でも前向きな経験をする傾向に結びついたのは、怖いものへの好奇心だった。",
       "研究者は、フィクションが恐怖や危機を疑似的に経験する機会になる可能性を指摘する。ただし調査は相関研究であり、ホラー鑑賞が原因で適応力が高くなったとは証明できない。",
       "著者自身、一部の人では不安が増える可能性も挙げている。怖い映画は万能の処方箋ではない。自分がなぜ恐怖を楽しむのか、考えるための面白い研究だ。"
     ],
@@ -6938,7 +6938,17 @@
             "checked_on": "2026-11-27"
           }
         ]
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Eden, Janine and Jimの2021年の映画館写真。Flickr経由のCC BY 2.0を確認。調査会場とは別。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "著者論文294–301行で、ホラーを好むことと苦痛の少なさ、別の特性と肯定的適応の関連を区別。観察研究の限界を維持。"
     }
   },
   {
@@ -6980,7 +6990,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Movie_theater_with_an_audience.svg",
       "rights_basis": "個別ページ120–134行、Open Clipart原典でCC0を明示、商用利用可。個別ページの960×812 PNGプレビューを実表示確認。CIで媒体と容量を再確認。",
       "credit": "Merlin2525／Open Clipart／CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/（PNG変換）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Merlin2525の観客のイラスト。Open Clipart由来のCC0を確認し、PNGへの変換を表示。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "原著152–156行で壁座りの持続時間が疼痛の代理指標であることを確認。エンドルフィンを直接測定したとの誤解を避けた。"
     }
   },
   {
@@ -7037,7 +7057,17 @@
           "checked_on": "2026-11-27"
         }
       },
-      "credit": "Arthur Rackham／Typ 905.12.7265, Houghton Library, Harvard University"
+      "credit": "Arthur Rackham／Typ 905.12.7265, Houghton Library, Harvard University",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1906年刊のRackhamの挿絵。Houghton所蔵番号、公刊年と作者の記録を確認。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "病院の記録118・125行で1929年の寄贈と1988年の英国特則を照合。受領するロイヤルティーと世界各国の著作権を区別。"
     }
   },
   {
@@ -7087,7 +7117,17 @@
           "review_note": "Hans Bertle（1943年没）1923年表紙、原産国・米国PD表示あり。ただし画像メタデータに2011年書店撮影者の著作権主張があるため、現代の立体写真ではない所蔵機関スキャンを探索。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Czegkaによる肖像、1902年の刊本187頁と原産国PDの表示を確認。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "新訳者の取材46–49行で迫害という読解と、1935年の発禁・1939年のチューリヒ避難という出来事を区別。"
     }
   },
   {
@@ -7129,7 +7169,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Nick_Park_2005.jpg",
       "rights_basis": "個別ページ114–142行：2005年9月19日撮影、2009年12月12日Flickrライセンスレビュー確認、2014年明度補正履歴。CC BY-SA 2.0 Genericで商用共有可。人物の番組支持を示さない。237KBの原画像を実表示確認。",
       "credit": "Sam Felder／CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/ （元画像からの切り抜き・明度補正済み版）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Sam FelderのParkの肖像。CC BY-SA 2.0、元写真の切り抜きと明度補正の記録を確認。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "Aardman公式資料49–61行の企画から公開まで、アニメーター数、新キャラクター数、一日あたりの完成秒数をそれぞれ確認。"
     }
   },
   {
@@ -7141,7 +7191,7 @@
     "posts": [
       "ライトセーバーの音は未来の機械から生まれたわけではない。古い映写機とテレビが材料だった。\n\n『#スターウォーズ』の音響担当ベン・バート本人の回想。\n#まこの映画小話",
       "バートは映写技師の経験から、映写機のモーターの音が持つ音楽的な響きを覚えていた。さらにテレビの近くでマイクが拾った電気的な雑音も録音した。",
-      "二つの音を混ぜてライトセーバーの基本音を作った。本人によると、ベイダーの剣には雑音を多めに、オビ＝ワンの剣にはモーターの響きを多めにし、音で両者を区別したという。",
+      "二つの音を混ぜてライトセーバーの基本音を作った。本人によると、最初の対決では、ベイダーの剣には雑音を多めに、オビ＝ワンの剣にはモーターの響きを多めにし、音で両者を区別したという。",
       "映画館の古い機械の音が、今も未来の音として記憶されている。目立たない日常音をどう聞くかという、音響制作の面白さがここにある。"
     ],
     "sources": [
@@ -7171,7 +7221,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Projetor.jpg",
       "rights_basis": "撮影者Admiral Beckett自身の2024年写真。個別ページ123–133行にCC0 1.0、ブラジルの旧Cine Capri所蔵機器と明記。原画像192KB表示成功。",
       "credit": "フィルム映写機の参考写真／Admiral Beckett",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Admiral Beckett撮影の映写機の個別CC0を確認。バートが録音した現物ではない。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "バート本人の回想172–173行でモーターとテレビ背面の雑音、最初の対決で二人に違う配合を使ったという適用範囲を照合。"
     }
   },
   {
@@ -7183,7 +7243,7 @@
     "posts": [
       "同じ城のセットで、昼は英語版、夜はスペイン語版のドラキュラが撮影されていた。\n\n1931年、トーキー時代のハリウッドには奇妙な映画制作の方法があった。\n#まこの映画小話",
       "無声映画なら字幕を変えて海外に届けることができた。音声付き映画が広まると、別の言語で同じ作品を撮影する方法が採用された。",
-      "米国議会図書館の解説によると、英語版はトッド・ブラウニング、スペイン語版はジョージ・メルフォードが監督。セットや基本脚本は同じでも、出演者も上映時間も異なる二本の作品になった。",
+      "米国議会図書館の解説によると、英語版はトッド・ブラウニング、スペイン語版はジョージ・メルフォードが監督。セットや基本脚本は同じでも、俳優が替わり、スペイン語版は約30分も長い映画になった。",
       "吹き替えと字幕が当たり前になる前、翻訳することは映画をもう一度作ることでもあった。同じ題材から異なる映像が生まれた二本を比べてみたい。"
     ],
     "sources": [
@@ -7213,7 +7273,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:George_Melford_01.JPG",
       "rights_basis": "個別ページ121–134行、1914年刊行の映画人名鑑（2012年はデジタル登録日）、Film World Publishing、米国公表期間満了。1914年公表の匿名・出版社名義の写真で、日本の旧法写真の公表後期間・戦時加算を含め満了。米国以外でも原刊行から112年経過。81KB原画像表示確認。",
       "credit": "Film World Publishing／Who in the Film World (1914), p.60",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1914年の映画人名鑑60頁のMelfordの肖像。原誌と出版者、当時の公刊記録を確認。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "議会図書館掲載解説254行で、撮影時間帯、共用セット、二版の尺の違いを確認。"
     }
   },
   {
@@ -7225,7 +7295,7 @@
     "posts": [
       "『#ダンボ』は1941年12月に米国の雑誌TIMEの表紙を飾る予定だった。\n\nしかし世界の歴史を変える事件が起き、その計画は実現しなかった。\n#まこの映画小話",
       "ディズニー公式資料によると、ダンボは前年の高額な二作品に続いて比較的低予算で制作され、スタジオに利益をもたらした。1941年10月に公開された64分の作品だった。",
-      "その年の5月にはスタジオの美術部門の多くが待遇改善などを求めてストライキに参加していた。PBSの資料によると、スト中にもダンボなどの制作は一部で続いていた。",
+      "その年の5月にはスタジオの美術部門の半数近くが待遇改善などを求めてストライキに参加していた。PBSの資料によると、スト中にもダンボなどの制作は一部で続いていた。",
       "さらに12月の真珠湾攻撃を受け、TIMEの表紙の予定が変更されたとディズニーは説明している。小象の物語の外には、労働争議と戦時下のメディアの歴史がある。"
     ],
     "sources": [
@@ -7261,7 +7331,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Artists_on_strike_at_Disney_film_studios.jpg",
       "rights_basis": "個別ページ121–142行、1941年5月29日、新聞社の写真の権利はUCLAに譲渡、同館のCC BY 4.0 International。原典 https://digital.library.ucla.edu/catalog/ark:/21198/zz0002v3hk 。商用共有可。広い群衆と街頭が主題、プラカードの文字や小さな図柄は報道写真内の付随的要素でありキャラクターを抽出・拡大しない。960×764画像を実表示確認。",
       "credit": "Los Angeles Times Photographic Collection／UCLA Library, ark:/21198/zz0002v3hk／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/（縮小のみ）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "スト当日のLos Angeles Times写真。UCLA所蔵番号と個別画像CC BY 4.0を確認。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "ディズニーの表紙予定の回想と、PBSの労働史82–86行を照合。ストに加わったのは美術部門の半数近くと具体化。"
     }
   },
   {
@@ -7415,7 +7495,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Study_of_a_Ballet_Dancer_(recto)%3B_Two_Studies_of_Dancers_(verso)_MET_DP359012.jpg",
         "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Study_of_a_Ballet_Dancer_(recto)%3B_Two_Studies_of_Dancers_(verso)_MET_DP359012.jpg",
         "rights_basis": "The Met所蔵1975.1.611、Commons個別ページ164–171行に美術館提供CC0。Degas 1917年没。原画像1.95MB確認。"
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "ドガの踊り手の習作。The Metの個別Public Domain表示と館のOA規約を照合。劇中の衣装・場面とは別。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFI解説12行の童話・劇中バレエ・ヴィクトリアの人生の三層を確認。既存の撮影美術を論じる回と別の角度に限定。"
     }
   },
   {
@@ -7447,9 +7537,9 @@
     "review_status": "source_checked",
     "checked_on": "2026-11-27",
     "qa_review": {
-      "checked_on": "2026-11-27",
-      "status": "abstract_only",
-      "scope": "公開抄録で支持される主張だけに限定。出版社本文はアクセス不可。論文全文の評価は未完了。"
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "Trevorらの論文要旨26行で四条件、音響分析と感情評価、粗さについての限定的な結果を確認。"
     },
     "related_image": {
       "status": "rights_checked",
@@ -7462,7 +7552,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
       "rights_basis": "個別ページ144–164・191–213行。国立博物館所蔵1893年作品、作者1944年没。原産国・米国でPD、日でも旧法没後50年と戦時加算を考慮しても2018年までに満了。デジタル複製にCC BY 4.0明示。960px版を実表示確認、容量はCIで確認。",
       "credit": "Edvard Munch／National Museum of Art, Architecture and Design, NG.M.00939／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ （縮小のみ）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "国立博物館所蔵NG.M.00939。個別画像資料205–213行で複製のCC BY 4.0を確認。実験刺激とは別の絵画。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
     }
   },
   {
@@ -7804,7 +7899,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Mriya_tape_recorder.jpg",
       "rights_basis": "撮影者KVK2005自身の2025年写真。個別ページ125–135行にCC0 1.0、1967年製の機器と明記。原画像1.6MB表示成功。",
       "credit": "1967年の録音機の参考写真／KVK2005",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "KVK2005の1967年の録音機写真。個別CC0を確認。映画で使われた機材の特定とは区別。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "AFI62–63行でマーチの編集作業を確認。「作者の一人」はAFIが後年の資料から引いたコッポラの評価として扱う。"
     }
   },
   {
@@ -7816,7 +7921,7 @@
     "posts": [
       "三角形と丸が動くだけの無声アニメを見せると、人はそこに人間関係を読み取る。\n1944年、心理学者ハイダーとジンメルが行った実験だ。\n#まこの映画小話",
       "登場するのは二つの三角形と一つの円。部屋のような図形もある。人の顔も台詞もない。それでも最初の実験では34人中33人が、図形を生き物に見立てて説明した。",
-      "2020年の追試研究でも、様々な社会的状況を表す図形アニメーションを使い、参加者が自然に社会的な意味を読み取ることが報告された。図形の動きの関係が物語を作る手がかりになる。",
+      "2020年の関連研究でも、様々な社会的状況を表す図形アニメーションを使い、参加者が自然に社会的な意味を読み取ることが報告された。図形の動きの関係が物語を作る手がかりになる。",
       "アニメーションは顔を描かなくても物語を伝えられる。観客がただ動きを見ているのではなく、意図や感情を補っているからだ。映画を観ることは、意味を作ることでもある。"
     ],
     "sources": [
@@ -7831,14 +7936,20 @@
         "url": "https://www.open.edu/openlearn/society-politics-law/social-psychology-sense-making-crises/content-section-5.2",
         "supports": "168、180、210–212行：図形構成と33/34名の解釈。専門家の解説部分のみ参照",
         "access_scope": "大学公式教材本文"
+      },
+      {
+        "name": "Heider & Simmel (1944)｜An Experimental Study of Apparent Behavior",
+        "url": "https://doi.org/10.2307/1416950",
+        "supports": "原論文の第1実験と要約。自由記述で一人を除き生き物の行動として解釈した。",
+        "access_scope": "原論文PDF全文"
       }
     ],
     "review_status": "source_checked",
     "checked_on": "2026-11-27",
     "qa_review": {
-      "checked_on": "2026-11-27",
-      "status": "partial_fulltext",
-      "scope": "Open Universityの解説本文で原研究の33/34を照合。2020年研究の公開抄録・検索取得本文で追試結果を照合したが、PMC全文再取得は遮断。"
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "1944年の原著結果72行・要約241行で第1群の一人を除く全員が生物の行動として説明したと確認。2020年研究は関連研究として区別。"
     },
     "related_image": {
       "status": "rights_checked",
@@ -7851,7 +7962,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Heider-Simmel-animation.png",
       "rights_basis": "Commons 121–142行：自己制作の幾何学的模式図、CC BY-SA 4.0 International。単純な円・三角形・箱の図を全地域で商用共有可、無改変・出典・作者・ライセンス明記。原画像3KBを表示確認。",
       "credit": "Logeotalexandre／CC BY-SA 4.0（無改変） https://creativecommons.org/licenses/by-sa/4.0/",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Logeotalexandre作の2019年の模式図。CC BY-SA 4.0を確認。1944年のフィルムからの転載ではない。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
     }
   },
   {
