@@ -6260,7 +6260,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Walter_Crane%2C_illustration_from_Beauty_and_the_Beast%2C_1875.jpg",
       "rights_basis": "1875年制作、Walter Crane 1915年没。Commons個別ページ119–149行にUCLA図書館展覧会図録1997 p.40出典と忠実複製PDを明記。日本の戦時加算を含む期間も満了。原画像664KB取得。",
       "credit": "Walter Crane《Beauty and the Beast》（1875）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Craneの1875年版挿絵。作者名、公表時期と二次元作品の複製表示を照合。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "ミシガン大学図書館の比較18–20行で、年少読者向けの改作が夢と副筋を削り、忍耐などを強調したことを確認。"
     }
   },
   {
@@ -6308,7 +6318,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Pocahontas_by_Simon_van_de_Passe_1616.jpg",
       "rights_basis": "Simon van de Passe 1647年没、1616年版画。個別ページ119–169行にNational Portrait Gallery所蔵・原産国および米国PD・忠実な複製と記載。日本の期間も満了。原画像372KB取得。",
       "credit": "Simon van de Passe（1616）／National Portrait Gallery",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1616年のSimon van de Passeによるポカホンタスの版画。作品年代と所蔵元の記録を照合。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "国立公園局が比較した1608・1612・1624年の刊本を照合。刊行時期から救命逸話の真偽まで断定しない。"
     }
   },
   {
@@ -6319,7 +6339,7 @@
     "category": "映画の舞台裏",
     "posts": [
       "『#アポロ13』の無重量状態は、すべてが合成映像だったわけではない。\n\nNASAの研究用航空機が撮影に使われた。宇宙へ行かずに浮くことができる理由も面白い。\n#まこの映画小話",
-      "NASAは放物線状の飛行をする航空機で、20〜25秒程度の微小重力状態を作る研究を行っている。その先代のKC-135機が映画の無重量場面の撮影に使われた。",
+      "NASAによれば、航空機が放物線状に飛ぶと、約20〜25秒の微小重力状態を作れる。『アポロ13』でこの撮影に使われたのは、KC-135という研究用の機体だった。",
       "重力が消えたのではなく、飛行機とその内部の人や物がともに自由落下するため、重さを支える床からの力がほぼなくなる。軌道上で宇宙飛行士が浮く現象にも共通する考え方だ。",
       "映画のために宇宙を模造するのではなく、宇宙で起きる物理現象の一部を利用して撮る。映像の制作技術をたどると、理科の教科書の見え方まで変わってくる。"
     ],
@@ -6358,7 +6378,17 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Explosive_Evidence_-_GPN-2000-001119.jpg",
         "review_note": "NASAの原画像311KB取得済み。NASA公式メディア利用規約の営利宣伝に関する条件と番組誘導の併記の適合性を確認するまで保留。",
         "checked_on": "2026-11-27"
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Michael KR撮影の放物線飛行機内の実験準備。個別CC BY-SA 4.0を確認。映画の機体・出演者とは別。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "NASAの解説264–265行で放物線の20–25秒と映画に使われたKC-135を確認。現在の運航状況には踏み込まない。"
     }
   },
   {
@@ -6371,7 +6401,7 @@
       "モーションキャプチャーで有名になったゴラム。でも2003年の『#ロードオブザリング 王の帰還』では、その顔の表情は手作業でアニメーションされていた。\n#まこの映画小話",
       "当時の制作技術記事によれば、アンディ・サーキスの演技を土台に、動きの記録、実写映像に合わせたアニメーション、キーフレームによる手作業が組み合わされた。",
       "顔はアニメーターが動かし、身体の演技には俳優の記録を活用した。声もサーキスが担当した。CGのキャラクターの演技は、一人の俳優から自動的に生成されたものではない。",
-      "ゴラムの演技を褒めるとき、俳優とアニメーターのどちらの功績かと二択にする必要はない。複数の専門家が一つの身体を演じているという、映画ならではの表現だ。"
+      "台詞のないショットでは、ゴラムがその一コマで何を考えているかを書き出し、唇を動かさずにその内なる言葉を演じたという。俳優の声が途切れたあとにも、アニメーターの演技は続いている。"
     ],
     "sources": [
       {
@@ -6393,14 +6423,24 @@
       "status": "rights_checked",
       "asset_kind": "archival_photo",
       "asset_title": "顔にマーカーを装着したフェイシャル・モーションキャプチャの例（2006年）",
-      "relation": "顔の動きを記録する技術の例。ゴラム制作時の素材ではなく、顔が手作業でアニメーションされた本文と対比する参考資料。",
+      "relation": "顔の動きを記録する技術の例。ゴラム制作時の素材ではなく、顔が手作業でアニメーションされた本文と対比する参考資料。 この顔マーカー方式でゴラムの表情を記録したという意味ではない。",
       "source_url": "https://commons.wikimedia.org/wiki/File:Motion_capture_facial.jpg",
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Motion_capture_facial.jpg",
       "license": "CC-BY-SA",
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Motion_capture_facial.jpg",
       "rights_basis": "個別ページ121–143行、2006年本人制作、CC BY-SA 3.0 Unportedを選択。商用共有可。技術の解説用で人物の番組推奨を示さない。原画像47KBを実表示確認。",
       "credit": "Mounirzok／CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ （無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Mounirzokによる顔マーカーの例。CC BY-SA 3.0の選択を確認。本作で顔を自動収録したとの誤解を避ける説明を追加。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "制作当時の取材42・48・53行で、身体の記録、顔のキーフレーム、台詞がない場面でのアニメーターの作業を照合。"
     }
   },
   {
@@ -6436,7 +6476,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:144._Poodle.JPG",
       "rights_basis": "個別ページ124–131行、1859年英国刊行、原資料はThe Dog in Health and Disease、PDM。19世紀半ばの刊行図版として米国・日本（戦時加算を含む）・英国の保護期間は満了。原画像33KBの表示確認。",
       "credit": "The Dog in Health and Disease（1859年刊）／Wikimedia Commons",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1859年刊の犬種解説書のプードル。掲載年代と個別PD表示を確認。ベティの設定画の代替資料。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "議会図書館所蔵の設定画解説116行で初期の動物設定、人間化と規制の運用時期を照合。"
     }
   },
   {
@@ -6486,7 +6536,17 @@
           "review_note": "1941年の業界誌に掲載された録音機の写真。米国PD（著作権表示なし）だが、日本など米国外の作者・職務著作・保護期間を精査するまで保留。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "YellowFratelloの1930年代の映画館用ホーンの写真。CC BY-SA 4.0。特定のファンタサウンド設備とは区別。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "Hagleyの図面解説345行で4トラックとスクリーン裏の3基・客席の65個を区別。同館が紹介する構成に限定。"
     }
   },
   {
@@ -6498,7 +6558,7 @@
     "posts": [
       "粘土から作られた人造人間ゴーレム。プラハの伝説として有名だが、かつてはポーランドにも同じくらい有名な別の伝承があった。\n#まこの映画小話 #ゴーレム",
       "ベルリンのユダヤ博物館によれば、19世紀にはポーランドのヘウムのラビがゴーレムを作る物語も広く知られていた。1900年前後にプラハのラビ・レーヴを主人公とする版が主流になった。",
-      "パウル・ヴェゲナーが出演したゴーレム映画は三本あり、現存するのは1920年の第三作のみ。16世紀プラハを舞台にしたこの映画には、有機的な形の立体セットが用いられた。",
+      "ヴェゲナーがゴーレムを演じた映画は1915年、1917年、1920年の三本。第三作で、建築家ハンス・ペルツィヒは街の形を描き、彫刻家マルレーネ・メシュケは室内や小道具を設計した。ラビの家には、耳のように渦を巻く階段まである。",
       "昔から一つの場所で語り継がれてきたと思う伝承にも、競合する別の物語がある。映画が作った印象的な姿から、伝承の多様さにも目を向けたい。"
     ],
     "sources": [
@@ -6534,7 +6594,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Mikol%C3%A1%C5%A1_Ale%C5%A1_-_The_Maharal_of_Prague_and_the_Golem.jpg",
       "rights_basis": "個別ページ118–152行に1899年『Květy』掲載、作者1913年没、原産国・米国PDと忠実な複製を明記。日本の死後70年・戦時加算を考慮しても満了。193KBの直接画像表示を確認。",
       "credit": "Mikoláš Aleš（1899）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Alešの1899年の作品、1913年没、公刊誌と複製の権利表示を確認。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "ベルリン・ユダヤ博物館でヘウムの伝承とプラハ版の交替を照合。部分的なフィルム残存と混同しうる断定を、三作の制作年代と美術家の記録に差替え。"
     }
   },
   {
@@ -6582,7 +6652,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The-Turn-of-the-Screw-LaFarge.jpg",
       "rights_basis": "John La Farge（1910年没）の1898年1月27日米国Collier's Weekly掲載図。Yale Beinecke Library由来、Commons個別ページ112–130行に掲載日、作者、米国PD、3.48MB。米国で公表後95年満了、日本でも死後70年・米国戦時加算を含め満了。原画像を実際に表示確認。",
       "credit": "John La Farge／Collier's Weekly（1898）／Yale Beinecke Library",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1898年のCollier’s Weekly誌に掲載されたLa Fargeの図。Yale所蔵記録と作者の1910年没を照合。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFIによる音響編集者の解説映像の紹介で、二場面の制作と電子効果の使用を確認。記事からは分からない制作手順を加えずに記述。"
     }
   },
   {
@@ -6592,7 +6672,7 @@
     "topic_key": "donnie-brasco-fbi-history",
     "category": "銀幕陰謀論",
     "posts": [
-      "俳優ジョニー・デップが演じた架空の名前には、現実の持ち主がいた。\n\n『#フェイク』(Donnie Brasco)。FBIは六年に及んだ潜入捜査の歴史を公開している。\n#まこの映画小話",
+      "映画でジョニー・デップが名乗る「ドニー・ブラスコ」は、実際のFBI捜査官が使った偽名だった。\n\n1997年の『#フェイク』（Donnie Brasco）から、捜査を終えてその名を手放した日に目を向けたい。\n#まこの映画小話",
       "ジョー・ピストーネは1976年から1981年まで犯罪組織に潜入した。1981年7月、組織はドニー・ブラスコが実際にはFBI捜査官だったと知った。",
       "FBIの公式記録によると、この捜査から連邦裁判で100件を超える有罪判決につながった。組織の実態について、長期間にわたる調査が証拠を提供した。",
       "1997年の映画は潜入した人物と組織の人間関係をドラマ化する。実際の捜査の記録と映画の人物描写を区別すると、社会の中で役割を演じることについても考えたくなる。"
@@ -6630,7 +6710,17 @@
       "rights_evidence_url": "https://www.fbi.gov/privacy-policy",
       "rights_basis": "個別ページ122–142行、FBI職務撮影、米国PD。原典 https://www.fbi.gov/history/famous-cases/joe-pistone-undercover-agent 。FBI公式 https://www.fbi.gov/privacy-policy の34–37行は第三者権利表示のない情報の複製・配布を許可し、FBIの支持を装う利用を禁止。地域限定の文言なし。歴史記事の解説として使用し、番組のFBI公認を示さない。995KB原画像表示確認。",
       "credit": "Federal Bureau of Investigation／Wikimedia Commons",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "FBI公開の本人写真。個別資料の職務写真の表示とFBIの利用・非推奨表示の条件を照合。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "FBI史料で1981年7月の発覚と有罪判決100件超を照合。映画の人物名は本人の偽名として明確化。"
     }
   },
   {
@@ -6678,7 +6768,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:An_Enigma_machine.jpg",
       "rights_basis": "2018年撮影、Robert-brook自身の著作物としてCC0 1.0 Universalで世界的な商用再利用を許容（個別ページ121–140行）。旧式機器の写真。原画像968KB確認。",
       "credit": "暗号機の参考写真／Robert-brook",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Robert-brookによるエニグマ機の写真。投稿者自身のCC0を確認。映画の小道具とは別。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "科学博物館の暗号史30行で1939年7月にポーランドが英仏と共有した順序を確認。"
     }
   },
   {
@@ -6720,7 +6820,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Kabarett_der_Komiker-_Jacques_Tati,_Portrait_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._013575b.jpeg",
       "rights_basis": "個別ページ118–169行、1938年1月1日、撮影者Willy Pragher、州立公文書館の公式デジタル資料 https://www.landesarchiv-bw.de/plink/?f=5-738411-1 、同館のCC BY 4.0 International明示。商用共有可。原画像458KBを実表示確認。番組支持を示さない。",
       "credit": "Landesarchiv Baden-Württemberg, Staatsarchiv Freiburg W 134 Nr. 013575b / Fotograf: Willy Pragher／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/（無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Pragher撮影の1938年のタチ。州立文書館の資料番号・指定クレジットとCC BY 4.0を照合。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "Criterion論考の29・42–43行より、撮影隊の呼称と批評家による脚本第一稿の比喩を分けた。"
     }
   },
   {
@@ -6762,7 +6872,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Hirokazu_Kore-eda_-_The_Egyptian_Theatre.jpg",
       "rights_basis": "個別ページ121–151行、2025年5月10日、作者本人撮影、CC BY 4.0 International、商用共有可。2026年9月15日の明度補正と切り抜き履歴。914KBの原画像表示確認。番組支持・推奨を示さない。",
       "credit": "Kevin Paul／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/（作者による明度補正・切り抜き済み版）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Kevin Paul撮影の監督本人の肖像。CC BY 4.0と作者による画像補正・切り抜きの表示を確認。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "Criterionの44行で揚げ物の音、劇中の母と是枝の母が好んだ曲、題名の由来を照合。"
     }
   },
   {
