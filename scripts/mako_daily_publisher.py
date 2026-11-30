@@ -55,8 +55,14 @@ def day_slots(state, date):
 def reserve_and_send(state, date, slot, kind, key, texts, *, image_url=None):
     if slot not in ("story", "companion"):
         raise ValueError("Invalid slot")
-    if datetime.now(JST).date().isoformat() != date:
+    current = datetime.now(JST)
+    if current.date().isoformat() != date:
         raise RuntimeError("JST day changed; retry with current date")
+    prelaunch = (slot == "story" and os.getenv("REELPAL_PRELAUNCH_TEST") == "1"
+                 and date < state.get("start_jst", ""))
+    expected_hour = STORY_HOUR if slot == "story" else COMPANION_HOUR
+    if not prelaunch and current.hour != expected_hour:
+        raise RuntimeError("Publishing window closed before reservation")
     day = day_slots(state,date)
     if slot in day:
         raise RuntimeError("Slot already reserved: " + slot)
@@ -79,13 +85,13 @@ def reserve_and_send(state, date, slot, kind, key, texts, *, image_url=None):
     return post_id
 
 def due_story(now, state, rows):
-    if now.hour < STORY_HOUR or "story" in day_slots(state,now.date().isoformat()):
+    if now.hour != STORY_HOUR or "story" in day_slots(state,now.date().isoformat()):
         return None
     return stories.select(rows,now.weekday(),set(state["used_story_ids"]))
 
 def due_visual_story(now, state, rows):
     """Skip unlicensed or unavailable images before any durable reservation."""
-    if now.hour < STORY_HOUR or "story" in day_slots(state,now.date().isoformat()):
+    if now.hour != STORY_HOUR or "story" in day_slots(state,now.date().isoformat()):
         return None
     used = set(state["used_story_ids"])
     for item in rows:
@@ -122,7 +128,7 @@ def reserved_keys(state):
 
 def companion(now, state):
     date = now.date().isoformat()
-    if now.hour < COMPANION_HOUR or "companion" in day_slots(state, date):
+    if now.hour != COMPANION_HOUR or "companion" in day_slots(state, date):
         return
     parsed, entry, uid = newest_feed()
     age = (now.timestamp() - podcast.entry_timestamp(entry)) / 60
@@ -450,7 +456,7 @@ def main():
             if ready:
                 item, field, image_url=ready
                 reserve_and_send(state,date,"story","story",item["id"],stories.render(item,visual_field=field),image_url=image_url)
-            elif now.hour>=STORY_HOUR and "story" not in day_slots(state,date):
+            elif now.hour==STORY_HOUR and "story" not in day_slots(state,date):
                 raise RuntimeError("No unused story with a reachable rights-cleared visual; story slot held without reservation")
         except Exception as exc:
             errors.append(f"story: {exc}")

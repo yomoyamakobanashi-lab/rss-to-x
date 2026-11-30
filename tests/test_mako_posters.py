@@ -72,10 +72,12 @@ class MakoPosterTests(unittest.TestCase):
             self.assertEqual(create.call_args.args[0]["assets"],[])
 
     def test_image_still_uses_single_reserved_root(self):
-        date=datetime.now(ZoneInfo("Asia/Tokyo")).date().isoformat()
+        now=datetime(2026,12,1,21,tzinfo=ZoneInfo("Asia/Tokyo"))
+        date=now.date().isoformat()
         state={"days":{},"used_story_ids":[]}
         url=item()["poster"]["image_url"]
-        with patch.object(pub,"persist_reservation"),patch.object(pub,"write_ledger"),patch.object(pub,"post_thread",return_value="id") as send:
+        with patch.object(pub,"datetime") as clock, patch.object(pub,"persist_reservation"),patch.object(pub,"write_ledger"),patch.object(pub,"post_thread",return_value="id") as send:
+            clock.now.return_value = now
             pub.reserve_and_send(state,date,"story","story","test",["hook","reply"],image_url=url)
             send.assert_called_once()
             self.assertEqual(send.call_args.kwargs["image_url"],url)
