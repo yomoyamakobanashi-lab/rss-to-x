@@ -2810,7 +2810,7 @@
     "category": "映画心理学講義",
     "posts": [
       "感情の登場人物は五人。でも、心理学者はもっと多くの感情を登場させようと提案していた。\n\nピクサーの『#インサイドヘッド』には、科学と物語の折り合いが見える。\n#まこの映画小話",
-      "監督ピート・ドクターは心理学者ダッカー・ケルトナーとポール・エクマンに相談した。研究対象の感情をもっと取り入れる提案もあったが、物語で扱える登場人物数を考慮し、五つに絞られた。",
+      "監修に加わった心理学者はダッカー・ケルトナーとポール・エクマン。二人の回想によれば、一方が研究対象の感情をひと通り登場させようと提案した。監督ピート・ドクターの答えは、物語が扱えるのは五人か六人まで、というものだった。",
       "二人の研究者が評価したのは、むしろカナシミの役割だった。悲しみは喪失を認識する助けとなり、悲しみの表出は他者とのつながりや支援を促すこともある。",
       "主人公を喜びだけで動かそうとしてもうまくいかない。感情にはそれぞれ異なる役割があり、喜びが多ければ必ず健全というわけでもない。もちろん映画の五人は心の仕組みをそのまま再現したものではない。",
       "嫌な感情を消すことと、その感情を理解して扱えることは違う。カナシミの存在を排除しないという物語は、感情について考える良いきっかけになる。"
@@ -2848,7 +2848,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Paul_Ekman.jpg",
       "rights_basis": "個別ページ119–146行、権利者Paul Ekman Group, LLCからの許諾をVRT #2014100110013055で確認。CC BY-SA 3.0 Unportedで商用共有可。人物の番組支持を示さない。原画像1.67MBの実表示確認。",
       "credit": "Paul Ekman Group, LLC／CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/（無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "エクマンの広報写真。権利者の許諾を示すCommons VRT 2014100110013055とCC BY-SA 3.0の表示を照合し原画像を取得。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "監修者二人の寄稿93–96行を大学解説と照合。提案者は二人のうち一人と明確化し、監督の見積もりを具体化。"
     }
   },
   {
@@ -2891,7 +2901,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Gorilla_gorilla_-_San_Francisco_Zoo_-_San_Francisco%2C_CA_-_DSC03909.jpg",
       "rights_basis": "Daderot自身の2015年撮影、San Francisco Zoo。個別ページ120–130行にCC0 1.0を明記。原画像2.94MB表示成功。",
       "credit": "ゴリラの参考写真（実験映像ではない）／Daderot",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Daderot本人のサンフランシスコ動物園のゴリラ写真。個別ページ120–130行でCC0を確認し原画像を取得。実験映像とは区別。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "原著の公開要旨240–241行で変化盲と非注意性盲目の定義を照合。Open University教材336行の44％はゴリラに気づいた割合。"
     }
   },
   {
@@ -2941,6 +2961,11 @@
       "rights_basis": "BnF Est.SalieriA.001、Gallica btv1b84246888。個別ページ118–165行に1802年刊、原産国と米国PD。19世紀初頭の版画で日本の保護期間も満了と判断。2.38MB、直接画像表示確認。",
       "credit": "C. J. Riedel／Bibliothèque nationale de France（1802）",
       "checked_on": "2026-11-27"
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "Handel and Haydn Societyの映画と史実の解説、Guardianの71行で教育者としての弟子三人の名、76行でプーシキンの脚色を確認。"
     }
   },
   {
