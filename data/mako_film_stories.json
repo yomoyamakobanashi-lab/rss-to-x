@@ -5397,7 +5397,7 @@
     "topic_key": "pinocchio-serial-ending-editor",
     "category": "銀幕人文学",
     "posts": [
-      "ピノキオが人間の男の子になる結末は、最初から予定されていたわけではない。\n\n1881年の連載は、現在の第15章で主人公が命を落とすところで終わっていた。\n#まこの映画小話 #ピノキオ",
+      "ピノキオの物語が最初に幕を閉じたとき、あの人形は人間の男の子になれなかった。\n\n1881年の連載は、今の本でいう第15章、ピノキオが命を落とす場面で終わっていた。\n#まこの映画小話 #ピノキオ",
       "コッローディの物語はイタリアの子ども向け新聞に掲載された。シカゴ大学の公開教材によれば、編集者が人気のある物語の続編を求め、1882年から再開された。",
       "1940年のディズニー映画では原作で小さな役だったコオロギが重要な役になった。原作でピノキオ自身に潰される存在を、成長を助ける良心の象徴へ変えたわけだ。",
       "よく知られた児童文学も、作者一人の最初の構想だけで成立したとは限らない。編集者や読者、後の映画制作者も、物語がどんな形で残るかに関わってきた。"
@@ -5435,7 +5435,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Pinocchio_visto_da_Enrico_Mazzanti_(1883).jpg",
       "rights_basis": "Enrico Mazzanti 1910年没、1883年版の挿絵。Commons個別ページ114–140行に原産国・米国PD明記。日本の期間も満了。実画像250×334、87KB確認。出典は旧Wikipedia移管であり、画像解像度は低い。",
       "credit": "Enrico Mazzanti／1883年版挿絵",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1883年版挿絵。Mazzantiの1910年没と公表年、二次元作品複製の権利表示を照合。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "シカゴ大学教材71–72行で第15章・編集者の依頼・再開年を確認。原作者が抱いていた意図の断定を避け、連載の結末を起点にした。"
     }
   },
   {
@@ -5490,7 +5500,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Aladdin_01.jpg",
       "rights_basis": "1928年Penn Publishing Company刊、作者1931年没。個別ページ119–145行で原産国・米国PDと忠実な複製を確認。日本の死後70年と米国戦時加算を考慮しても満了。142KB、直接画像表示成功。",
       "credit": "Virginia Frances Sterrett（1928年版）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Sterrettの1928年版『Arabian Nights』挿絵。作者の1931年没と個別PD表示を確認。映画用美術とは区別。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "1709年の面会とガランの日記、後年知られたディヤーブ自身の旅行記を区別。1992年の映画は伝承の後の翻案として紹介。"
     }
   },
   {
@@ -5543,7 +5563,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Black_hole_-_Messier_87.jpg",
         "source_url": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg",
         "rights_basis": "ESO公式画像eso1907aと著作権規約6–17行、Commonsの個別CC BY 4.0表示および原画像2.39MBを確認。営利再利用可、正確なクレジット表示・ライセンスリンク・非推奨表示が条件。改変なし。"
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "ESO個別画像と利用規約でEHT Collaborationのクレジット表記を照合。観測像は映画のブラックホールとは別で、親投稿にも撮影主体を明示。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "制作チームによる論文の要旨22–26行で光線束とちらつき、重力レンズの知見、映画版の明るさと色の選択を確認。"
     }
   },
   {
@@ -5555,7 +5585,7 @@
     "posts": [
       "遠くの人を小さく見せる古典的な撮影トリックが、3D映画ではうまく使えなかった。\n\n『#ホビット 思いがけない冒険』の制作陣が直面した問題だ。\n#まこの映画小話",
       "俳優の距離を変える遠近法は、一つの視点から見ると身長差のように見える。しかし左右二つの視点を記録する立体撮影では、奥行きの違いが問題になる。",
-      "VFX担当者への取材によると、制作陣は二つのセットを用意した。ホビットたちは通常より30％大きなセットで演じ、ガンダルフ役らは別のセットで演じた。カメラの動きを同期させ、その場で映像を合成して確認した。",
+      "VFX担当者への取材によると、制作陣は二つのセットを用意した。ビルボとドワーフたちは通常より30％大きなセットで演じ、ガンダルフ役らは別のセットで演じた。カメラの動きを同期させ、その場で映像を合成して確認した。",
       "新しい技術は古い技術を単に便利にするだけではない。以前の方法が使えなくなり、別の発明が必要になる。映画の技術史には、そんな逆説がある。"
     ],
     "sources": [
@@ -5585,7 +5615,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:PSM_V14_D130_New_form_of_stereoscope.jpg",
       "rights_basis": "Popular Science Monthly vol.14 p.130、1878–79年刊、作者不詳、個別ページ124–131行のPD表示と書誌。米国公表から147年以上、日本の無名著作物期間も満了。原画像102KB表示成功。",
       "credit": "Popular Science Monthly（1878–79）掲載の立体視装置",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Popular Science Monthly第14巻の立体視装置図。19世紀の公刊頁とPD表示を確認。現場の撮影装置ではない。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "担当者取材84–86行で、立体撮影の制約、ビルボとドワーフ用の30％大きいセット、別セットのカメラ同期を確認。"
     }
   },
   {
@@ -5627,7 +5667,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Evans_City_Cemetery_Chapel,_Evans_City,_PA_-_February_2009.jpg",
       "rights_basis": "個別ページ120–148行、2009年2月15日、本人撮影、CC BY-SA 4.0 International、商用共有可。1968年以前の米国建築の外観。2.08MBの原画像実表示確認。",
       "credit": "Marty Aligata／CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/（無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "撮影地の墓地礼拝堂をAligataが撮影した写真。個別CC BY-SA 4.0を確認。映画本編の権利とは別に処理。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "米国著作権局が説明する旧題からの変更、タイトルカードの表示漏れと公開当時の米国内の扱いを照合。"
     }
   },
   {
@@ -5675,7 +5725,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Atari2600Joystick.jpg",
       "rights_basis": "EC-BIHの自己撮影、個別ページ121–137行でCC0 1.0、3.8MB、直接画像でジョイスティックと確認。ゲームパッケージ等の第三者著作物は写っていない。",
       "credit": "Atari 2600のコントローラー／EC-BIH",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "EC-BIHのAtari 2600用ジョイスティック写真。本人のCC0を確認。埋立地から出た個体ではない。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "発掘参加者の現場報告とNPR報道を照合。2014年に確認したカートリッジと埋設数量の伝聞を区別。"
     }
   },
   {
@@ -5747,7 +5807,17 @@
           }
         ],
         "checked_on": "2026-11-27"
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Rijksmuseum所蔵RP-P-1910-6921のカエサル版画。1550年の刊行、作者不詳、デジタル画像のCC0を照合。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "研究書の章の公開要旨で、ローマの著述家の記述を映画の着想源とする説明を照合。古代の側からの主張として扱う。"
     }
   },
   {
@@ -5803,7 +5873,17 @@
           "review_note": "1932年Film Dailyのスキャン広告。米国の更新なしPD表示は確認、日本等の広告作者・法人名義・権利を確認するまで保留。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "議会図書館由来の20世紀初頭のポルトープランスの市場。National Photo Company資料の番号と公表時期、個別PD表示を照合。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "Mandićの論考37–41行で旅行記への依拠、強制労働のモチーフと植民地主義的な視線を著者の分析として確認。"
     }
   },
   {
@@ -5851,7 +5931,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Benjamin_C._Bradlee.jpg",
       "rights_basis": "個別ページ113–136行、2010年11月1日の撮影、Flickr原典。2014年10月29日のライセンスレビューでCC BY-SA 2.0 Generic確認、商用共有可。4320×2880、3.75MBの原画像を実表示確認。人物の番組支持を示さない。",
       "credit": "Miguel Ariel Contreras Drake-McLaughlin／CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/（無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "編集主幹Bradleeの肖像。Flickrの撮影者名、CC BY-SA 2.0、レビュー記録を確認。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "公文書館24行の48箱・約7000頁・約34％の初公開を確認。漏洩年と全体公開年を区別。"
     }
   },
   {
@@ -5862,7 +5952,7 @@
     "category": "銀幕陰謀論",
     "posts": [
       "新聞配達の少年が見つけた硬貨が、数年後に冷戦のスパイ事件につながった。\n\n『#ブリッジオブスパイ』の背景には、FBIが公開しているこんな記録がある。\n#まこの映画小話",
-      "FBIによれば、少年が見つけた中身のある硬貨には暗号化されたメッセージが入っていた。捜査官は出所を突き止めるまで数年を費やした。",
+      "FBIによれば、少年が見つけた中空の5セント硬貨には暗号化されたメッセージが入っていた。捜査官は出所を突き止めるまで数年を費やした。",
       "1957年、捜査はソ連の諜報員ルドルフ・アベルとして知られる人物の逮捕につながる。彼は後に米国人パイロットのフランシス・ゲイリー・パワーズと交換された。2015年の映画はこの歴史をドラマ化した。",
       "一枚の硬貨だけでは真相はわからない。FBIの所蔵品と事件記録を読むと、映画で描かれる冷戦の歴史にも、証拠を積み重ねる地道な時間があったことが見えてくる。"
     ],
@@ -5901,7 +5991,17 @@
           "review_note": "FBI公式撮影、米国PD。個別資料に米国以外の再利用許可なし。FBI利用規約と適用地域を追加確認。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "グリーニッケ橋と境界標識の現地写真。Chris j woodによるCC BY-SA 4.0を確認。交換当日の写真ではない。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "FBIの所蔵品解説55–58行で新聞配達員の発見、暗号解読、逮捕・交換を確認。硬貨を中空の5セント硬貨と具体化。"
     }
   },
   {
@@ -5952,7 +6052,17 @@
           "review_note": "1965年頃の空港写真。撮影者HZの相続人Juloによる世界的PD宣言（個別ページ113–129行）、672KB原画像を実表示確認。ただしフランスの建築著作権（管制塔が主要被写体、商用FOP制約）を確認するまで保留。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "米国国立公文書館NAID 20002556のオルリー空港の旅客機。国務省系所管の制作主体と当時の記録写真としての年代、個別PD表示を照合。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "Criterionの解説で冒頭の写真小説という表記、写真の連鎖とまばたきの短い動画を照合。"
     }
   },
   {
@@ -5962,7 +6072,7 @@
     "topic_key": "battle-algiers-nonprofessional-cast",
     "category": "シネフィルの処方箋",
     "posts": [
-      "歴史の記録映像のように見えるのに、俳優を使って撮り直された映画がある。\n\n1966年の『#アルジェの戦い』は、なぜこれほど記録映像らしく見えるのだろう。\n#まこの映画小話",
+      "歴史の記録映像のように見えるのに、当事者も出演して歴史を再現した劇映画がある。\n\n1966年の『#アルジェの戦い』は、なぜこれほど記録映像らしく見えるのだろう。\n#まこの映画小話",
       "ジッロ・ポンテコルヴォ監督は、アルジェリア独立戦争の一局面を白黒のドキュメンタリー風の映像で再構成した。BFIは、出演者の多くが職業俳優ではなかった点を紹介する。",
       "独立運動に実際に関わったサアディ・ヤセフの回想が着想源となり、彼自身も映画に出演した。だが当事者が出演しているからといって、すべての場面が実際に記録された映像というわけではない。",
       "粗い白黒映像や自然な演技に、私たちは歴史的な真実らしさを感じる。映像のリアリティと史料としての性質は別だ。その違いまで意識すると、映画の表現力がよく見えてくる。"
@@ -5994,7 +6104,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Alger,_la_Kasbah,_rue_Kleber,_RP-F-F18507.jpg",
       "rights_basis": "個別ページ116–150行：1875–1900年のアルジェのコロタイプ印刷、Rijksmuseum所蔵、原資料PD、デジタル画像CC0。原資料 https://hdl.handle.net/10934/RM0001.COLLECT.262509 。19世紀公表の資料で日米・原産地の通常の保護期間満了。原画像1.51MBを実表示確認。",
       "credit": "Alexandre Leroux／Rijksmuseum, RP-F-F18507",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "アルジェのカスバの歴史写真。Rijksmuseum所蔵RP-F-F18507と個別画像のCC0表示を確認。劇中の街路との同一性は主張しない。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFI解説29行でヤセフの回想、出演、非職業俳優の起用を再確認。冒頭で再演と当時の記録映像を明確に区別。"
     }
   },
   {
@@ -6005,7 +6125,7 @@
     "category": "映画心理学講義",
     "posts": [
       "ネタバレは絶対に映画をつまらなくする？ 研究結果は、それほど単純ではない。\n\n小説の読者と映像の観客を調べた心理学研究を比べてみよう。\n#まこの映画小話",
-      "2013年の短編小説の研究では、結末を先に知らされた読者が途中でも楽しさを高く報告する条件があった。研究者は物語の理解しやすさがその効果に関係すると説明する。",
+      "2013年の短編小説の研究では、結末を先に知らされた読者が途中でも楽しさを高く報告する条件があった。研究者は物語の理解しやすさがその効果に関係すると説明する。もともと読みやすい作品では、同じ利点は見つからなかった。",
       "一方、2018年の映像研究では、作品のジャンルや関与の程度などによって影響が異なり、映画やテレビでの効果は小さく条件付きだと結論づけられた。",
       "結末を知れば伏線に気づけることもあれば、初見の驚きが失われることもある。研究は他人にネタバレしてよいという許可ではない。鑑賞の楽しみ方を選ぶ権利は観客にある。"
     ],
@@ -6036,7 +6156,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_man_and_a_woman_reading_a_book.jpg",
       "rights_basis": "個別ページ112–131行、イェール大学Beinecke Library所蔵の名刺判写真、書誌番号2015107。図書館のFlickr原典のCC BY-SA 2.0を2011年8月25日確認。商用共有可。写真の撮影年は不明（2010年はデジタル公開日）。54KB原画像を実表示確認。",
       "credit": "New York Gallery／Yale Collection of Western Americana, Beinecke Rare Book and Manuscript Library, WA Photos 357／CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/（無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "読書する二人の名刺判写真。Yale所蔵WA Photos 357のFlickr由来のCC BY-SA 2.0を確認。研究参加者とは別。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "短編小説研究の実験1で中間時点の快と処理のしやすさ、実験2で易しい作品での不再現を確認。映像研究は別の結果として紹介。"
     }
   },
   {
@@ -6072,7 +6202,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Ebisu_Bunraku_puppet_from_Japan%2C_mid-19th_century.JPG",
       "rights_basis": "19世紀中頃の日本の人形、撮影者Hiartの2019年写真、Commons個別ページ118–134行に本人によるCC0 1.0 Universal宣言。古い人形自体の著作権も満了。原画像1.35MB確認。",
       "credit": "19世紀の文楽人形の参考写真／Hiart",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "恵比寿の文楽人形を写したHiartの写真。19世紀の人形と撮影者のCC0を確認。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "森の原論考の英訳84–85行で文楽の人形を観る距離、手と目の動き、没入に関する考察を確認。本人の仮説として記述。"
     }
   },
   {
