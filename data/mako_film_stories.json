@@ -4606,7 +4606,17 @@
       "checked_on": "2026-11-27",
       "asset_kind": "archival_photo",
       "asset_title": "岡山県新見市のたたら製鉄実演（2015年）",
-      "relation": "映画に描かれる製鉄技術を理解するための現代の実演写真。歴史上の女性の役割を証明する資料ではない。"
+      "relation": "映画に描かれる製鉄技術を理解するための現代の実演写真。歴史上の女性の役割を証明する資料ではない。",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "岡山県新見市での実演。Toby Manzanares本人のCC BY-SA 4.0で、奥出雲のモデル候補地とは別。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "JNTOの奥出雲の説明と研究書118行で、製鉄技術の考証と社会構成に関する執筆者の解釈を区別。"
     }
   },
   {
@@ -4618,7 +4628,7 @@
     "posts": [
       "中国の皇帝を描くために、イタリアの監督が本物の紫禁城で撮影した。\n\n『#ラストエンペラー』は、映画の外側でも国境を越えた歴史的な出来事だった。\n#まこの映画小話",
       "1987年のベルナルド・ベルトルッチ監督作品は、清朝最後の皇帝・溥儀の人生を描く。映画研究者ステファノ・バスキエラは、紫禁城での撮影許可を得た初の外国長編映画として紹介している。",
-      "撮影には中国側との共同製作手続きが必要だった。製作者ジェレミー・トーマスは撮影地の許可や物資の輸入、配役をめぐる調整を回想している。映画の映像はこうした交渉の上に成立した。",
+      "中国で撮るには、事前の許可が必要だった。溥儀の弟・溥傑は制作に助言し、機材は撮影隊が自分たちで用意した。画面には映らないこの二つの仕事も、あの宮殿で映画を撮るための条件だった。",
       "本物の宮殿が映っていても、歴史がそのまま映っているわけではない。誰の視点から過去を物語るのか、という問題は残る。東西の共同製作という背景も含めて鑑賞したい。"
     ],
     "sources": [
@@ -4660,7 +4670,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Forbidden_City_2018-05_Beijing.jpg",
       "rights_basis": "Melenda Petermannの自己撮影、個別ページ124–141行で太和殿と乾清宮の間、2018年、CC0 1.0を確認。119KB、直接画像表示確認。古建築の写真。",
       "credit": "紫禁城／Melenda Petermann",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "紫禁城の2018年の外観写真。Melenda PetermannのCC0を個別ページで確認。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "バスキエラの章要旨で外国長編の撮影許可の範囲、製作資料で溥儀の弟の協力を確認。"
     }
   },
   {
@@ -4708,7 +4728,17 @@
       "rights_evidence_url": "https://www.metmuseum.org/policies/image-resources",
       "rights_basis": "個別ページにPublic Domain表示、作者没年1858年、江戸時代の木版画。日米・原産国で保護期間満了。MetのCC0方針は商用・非商用の無制限利用を認める。公式直配信の実画像表示確認。",
       "credit": "歌川広重（1797–1858）／The Metropolitan Museum of Art, JP2867",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "The Met所蔵JP2867の広重の版画。個別PDと館のOA規約を確認。雨の表現を比べる資料。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFIの技法史57行と場面別の解説39行を照合。複数カメラの制作事実と雨・泥がもたらす視覚効果を区別。"
     }
   },
   {
@@ -4720,7 +4750,7 @@
     "posts": [
       "戦後の街を再現するため、現代の駐車場で撮影した映画がある。\n\n『#ゴジラマイナスワン』の制作陣が技術学会で明かした、映像の作り方だ。\n#まこの映画小話",
       "SIGGRAPH Asia 2024の発表概要によると、VFXの作業負担を抑えながら実写らしさを維持するため、道路状況が当時に近い駐車場で多くの場面を撮影した。人物や物体が落とす実際の影も利用したという。",
-      "約610のVFXショットが上映時間の約3分の2を占め、制作の中心となるスタッフは約35人だったと発表資料は説明する。数字は全映画スタッフ数ではない。",
+      "610のVFXショットが上映時間の約3分の2を占め、制作の中心となるスタッフは約35人だったと発表資料は説明する。数字は全映画スタッフ数ではない。",
       "2024年には米国アカデミー賞の視覚効果賞を受賞した。CGですべてを作ることではなく、現場にある光や影をどこまで使えるかを考えることも、映像技術の重要な仕事なのだ。"
     ],
     "sources": [
@@ -4757,7 +4787,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Nakano,_Tokyo_-_U.S._Army_Map_Service,_1945-1946.jpg",
       "rights_basis": "個別ページ118–135行：米陸軍地図局1945–46年の地図、米国政府職務著作で米国PD、撮影・デジタル複製の権利はCC0。日本では旧法の団体名義の地図の期間と戦時加算を考慮しても満了。原画像4,907,152バイトの表示を確認、上限適合はCIで検証。",
       "credit": "U.S. Army Map Service／Daderot（デジタル画像）／CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "中野地区の米陸軍地図の年代・Daderotのデジタル画像のCC0を確認。劇中の駐車場の位置図ではない。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "SIGGRAPH発表者自身の39–41行で610ショット・上映時間の3分の2・中核約35人を区別。アカデミー賞の公式記録も照合。"
     }
   },
   {
@@ -4799,7 +4839,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Recording_a_radio_drama.jpg",
       "rights_basis": "個別ページ120–148行、Radio Khweziでの2005年10月30日録音、本人撮影、CC BY-SA 4.0 International。商用共有可。2816×2120、1.41MBの原画像を実表示確認。人物の支持・推奨を示さない。",
       "credit": "Marius140%／CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/（無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "南アフリカでのラジオドラマ収録。Marius140%のCC BY-SA 4.0。映画の録音現場とは区別。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "映画祭の岩田・佐々木の登壇記録109–113行で、先行録音、絵コンテの投影、声の高低やテンポに関する回想を照合。"
     }
   },
   {
@@ -4847,7 +4897,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Disney_1937_multiplane_camera.jpg",
       "rights_basis": "個別ページ119–149行、Flickr上のCC BY 2.0を2015年にレビュー済み。2016年Jankeによる補正履歴あり。工業製品の撮影装置が主対象。商用共有可。原画像5.24MBのため同ページ指定の960px縮小版の表示確認。縮小版の実容量はCIでも検査する。",
       "credit": "HarshLight／CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ （Jankeによるコントラスト・遠近補正済み版の縮小画像）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "HarshLight撮影の実機。FlickrのCC BY 2.0とJankeによる補正を確認。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "ディズニー家族博物館の短編・長編での使用と、AFIが紹介する1938年記事の層ごとの照明と移動を照合。"
     }
   },
   {
@@ -4860,7 +4920,7 @@
       "吸血鬼と恐れられた人々は、村の外から来た人だったのか？\n\n『#魔人ドラキュラ』から現実の吸血鬼伝承へ。ポーランドの墓地を調べた研究者は、歯にその答えを求めた。\n#まこの映画小話",
       "近世のドラスコの墓地では、死者の復活を防ぐ目的と解釈される特殊な埋葬が発見された。よそから来た人が共同体の不安を背負わされたのではないか、という仮説があった。",
       "2014年の研究では、歯のエナメル質のストロンチウム同位体比を比較した。調査できた特殊埋葬の5人はいずれも地域の値の範囲に入った。少なくとも非地元出身者だったという仮説は支持されなかった。",
-      "研究者は感染症の流行など別の可能性にも言及するが、なぜその人々が選ばれたのかは確定していない。吸血鬼の実在ではなく、人間が誰を恐れるのかを考える考古学だ。"
+      "ただ、この同位体比だけでは、地質のよく似た土地から来た人までは区別できない。研究者は疫病との関係も考えたが、コレラは骨に目印を残さない。埋葬の仕方は見えても、なぜこの人が選ばれたかには、まだ答えがない。"
     ],
     "sources": [
       {
@@ -4895,7 +4955,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Basic_Mass_Spectrometer.jpg",
       "rights_basis": "個別ページ120–137行、2023年12月19日、本人作成、CC0 1.0 Universalで商用利用明記。1162×591、87KB、原画像を実表示確認。",
       "credit": "SCB2024／CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "SCB2024自身の質量分析の模式図。CC0。発掘試料を実際に測った装置とは区別。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "PLOS ONE原論文で地元値の解像度と移住の検出限界を確認。感染症は別仮説であり死因を特定できなかったことを明示。"
     }
   },
   {
@@ -4943,7 +5013,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:North_from_Sedgwick_%26_Locust_Sts.jpg",
       "rights_basis": "個別ページ121–151行、2004年11月27日、Flickr原典、2015年6月16日ライセンスレビューでCC BY 2.0確認。商用共有可。1980年代以前の米国建築の外観が主題。954KBの直接画像を表示確認。",
       "credit": "David Wilson／CC BY 2.0 https://creativecommons.org/licenses/by/2.0/（無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "David Wilsonが撮影した実在の住宅地区。FlickrのCC BY 2.0の照合記録を確認。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFIの上映資料と批評で原作のリバプール、映画のシカゴ、鏡の怪談が子どもに広がったという評者の記述を区別。"
     }
   },
   {
@@ -4972,10 +5052,10 @@
         "access_scope": "公開記事本文"
       },
       {
-        "name": "Academy Awards Database｜Argo",
-        "url": "https://awardsdatabase.oscars.org/search/getresults?query=%7B%22FilmTitle%22%3A%22argo%22%2C%22Sort%22%3A%222-Film+Title-Alpha%22%2C%22AwardShowNumberFrom%22%3A0%2C%22Search%22%3A30%7D",
-        "supports": "60–65行：2012年作品。",
-        "access_scope": "公開記事本文"
+        "name": "米国映画芸術科学アカデミー｜第85回授賞式",
+        "url": "https://www.oscars.org/oscars/ceremonies/2013",
+        "supports": "2012年公開作品を対象とする式典の『アルゴ』の公式記録。",
+        "access_scope": "公式式典ページ"
       }
     ],
     "review_status": "source_checked",
@@ -4997,7 +5077,17 @@
       "checked_on": "2026-11-27",
       "asset_kind": "archival_photo",
       "asset_title": "実際の脱出者が示す架空の映画会社Studio 6の名刺（2012年）",
-      "relation": "映画『アルゴ』の題材となった作戦で用いた架空会社の名刺を示す写真。2012年映画のポスターではない。"
+      "relation": "映画『アルゴ』の題材となった作戦で用いた架空会社の名刺を示す写真。2012年映画のポスターではない。",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Robert AndersとStudio 6の名刺。US Mission Canadaの撮影資料とFlickrのCC BY 2.0を確認。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "CIAの収蔵品と救出の展示で企画資料と外交官6人を照合。映画の公開年を安定したアカデミー公式式典ページで確認。"
     }
   },
   {
@@ -5051,7 +5141,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Mark_Whitacre_(crop).jpg",
       "rights_basis": "個別ページ119–150行、撮影者名と本人サイトのメディア利用許諾文、CC BY-SA 3.0 Unportedを確認。商用共有可、番組支持や推奨を意味しない。1.73MB原画像の実表示確認。",
       "credit": "Jacob Willis (Bauman Photographers)／CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/（Nicoli Maegeによる切り抜き版）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Whitacre本人の広報用写真。撮影者Jacob Willis、CC BY-SA 3.0と切り抜き者の表示を確認。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "司法省のリシン事件の節81–82行で5社・6人、1992年6月から1995年6月、当初数カ月の約70％の値上がりを確認。"
     }
   },
   {
@@ -5099,7 +5199,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Moviola_Model_D_(MOMI).jpg",
       "rights_basis": "個別ページ119–140行、Museum of the Moving Image展示の工業製品、2020年本人撮影、CC BY-SA 4.0 International。商用共有可。原画像18.06MBのため960×1440版を実表示確認。CIで容量確認。",
       "credit": "HaeB／CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ （縮小のみ）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Moviola Model D編集機のHaeB撮影写真。CC BY-SA 4.0。本作の制作機材そのものとは記さない。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFIの回顧39行と批評27行を照合。ジャンプカットという観察と制作動機をめぐる逸話を分けた。"
     }
   },
   {
@@ -5110,7 +5220,7 @@
     "category": "シネフィルの処方箋",
     "posts": [
       "画面の人物が口笛を吹く。しかし、実際に吹いたのは俳優ではなく監督だった。\n\n1931年のフリッツ・ラング作品『#M』の音の仕掛け。\n#まこの映画小話",
-      "映画の人物を演じたピーター・ローレは口笛を吹けなかったため、監督ラングがグリーグの曲を吹いたとイェール大学の作品解説は紹介している。",
+      "映画の人物を演じたピーター・ローレは口笛を吹けなかったため、監督ラングがグリーグの「山の魔王の宮殿にて」を吹いたとイェール大学の作品解説は紹介している。",
       "同じ旋律が繰り返されることで、姿を見せずに人物の存在を感じさせる。音のモチーフは映像を補うだけでなく、画面の外にも物語の空間を作る。",
       "トーキーの黎明期には、声や音を付けるだけでも新しい挑戦だった。その段階で既に、音が何を見せないかを演出する映画があった。耳で映画を観る面白さが詰まっている。"
     ],
@@ -5147,7 +5257,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Fritz_Lang_und_Thea_von_Harbou,_1923_od._1924.jpg",
       "rights_basis": "個別ページ121–154行：1924年ドイツ雑誌Die Dame掲載（Ullstein-Bild番号00022210）、撮影者1937年没、原産国PD・米国PD表示。米国は1924年刊行、日本は旧法写真・没後50年の期間満了、ドイツの戦時加算なし。209KB原画像を実表示確認。",
       "credit": "Waldemar Titzenthaler（1869–1937）／Die Dame 11/1924／Enno Kaufhold, Berliner Interieurs p.9",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1924年雑誌掲載のラングとハルボウ。撮影者Titzenthalerの1937年没、来歴と原産国PDを照合。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "Yaleの上映解説34行がグリーグの曲名、ローレとラングの吹き替えを特定。BFIの音の効果の解説と照合。"
     }
   },
   {
@@ -5197,7 +5317,17 @@
           "review_note": "撮影者のCC BY-SA 4.0と原画像は確認したが、一時的な装飾造形物が主題に含まれるため、被写体の権利確認まで保留。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Spekking撮影のPolar A3。個別ページでCC BY-SA 4.0と指定クレジットを確認。研究での使用機種とは特定しない。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "論文要旨302–303行で110人の年齢幅、自己報告の逆U字と生理的指標を区別。映画一般への外挿を避けた。"
     }
   },
   {
@@ -5209,7 +5339,7 @@
     "posts": [
       "映画を観ると他人に優しくなれる？ その効果が一か月後まで続くかを調べた研究がある。\n\n医師と患者の関係を描いた映画『#ドクター』が実験に使われた。\n#まこの映画小話",
       "2019年の研究では医学生133人を、映画鑑賞、コミュニケーション研修、両方、対照の4群に分け、共感尺度の得点を比較した。",
-      "介入直後は三つの介入群で改善が見られた。しかし映画だけの群では一か月後、事前得点との差が有意ではなかった。研修のみと両方の群では改善が維持された。",
+      "論文によると、介入直後は三つの介入群すべてで、対照群に比べて共感得点が改善した。一か月後にも有意な改善が残ったのは、研修を受けた二群。映画だけを観た群では、その時点まで続く効果は確認できなかった。",
       "これは医学生の自己報告尺度の結果で、他者に親切にする行動を直接測ったわけではない。感動することを学びの終点にせず、対話や実践につなぐ意味を考えたくなる。"
     ],
     "sources": [
@@ -5247,7 +5377,17 @@
           "review_note": "原論文本文96行でCC BY 2.0確認。図表の内容・独立した素材URLおよび配信ホストの追加検証が必要。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "フィルズ作品に基づくサレスの版画。Wellcome資料番号とCC BY 4.0を照合。同名の映画の画像とは区別。 登録URLの取得は実CI run 46350298783（対象138件すべて取得）で確認。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "クラスター無作為化研究の106–110行で4群の割り付けと比較対象を照合。直後と1カ月後の結果について介入前との差という表現を修正。"
     }
   },
   {
