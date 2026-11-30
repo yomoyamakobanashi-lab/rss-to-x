@@ -1275,7 +1275,17 @@
       "rights_evidence_url": "https://www.metmuseum.org/policies/frequently-asked-questions-image-and-data-resources",
       "rights_basis": "The Met 2002.227、Hartmann Bros. & Reinhard、New York、ca.1890。個別ページにPublic Domain、公式OA規約で商用再利用可。画像リンクを開いて楽器全体を確認。CIで容量を再監査。",
       "credit": "コンサート・ツィターの参考写真／The Met",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "The Metの該当楽器ページにPublic Domain表示、同館FAQのCC0・商用利用条件を確認。カラスの愛器という誤認を避けるため参考写真と明示。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFIのロケ地記事16–17行で1999年の投票と6週間のウィーン撮影、音楽記事16–17行で監督がツィターの全面採用に転じた経緯を確認。"
     }
   },
   {
@@ -1318,7 +1328,7 @@
     "review_status": "source_checked",
     "checked_on": "2026-11-27",
     "related_image": {
-      "status": "rights_checked",
+      "status": "pending",
       "asset_kind": "historical_art",
       "asset_title": "『Safety Last!』の1923年3月31日付の映画業界誌広告",
       "relation": "映画公開当時の公式広告。時計にぶら下がる眼鏡姿のロイドを描いている。劇場用ポスターとは区別する。",
@@ -1328,7 +1338,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Safety_Last_-_Motion_Picture_News%2C_March_31%2C_1923.jpg",
       "rights_basis": "Motion Picture News 1923-03-31 p.1576付近、Pathécomedy名義の米国公表広告。個別ページ120–141行に原誌スキャン、制作名義、米国PD表示。日本の団体名義または無名著作物の公表後の保護期間に米国戦時加算を含めても満了と判断。603KB、直接画像表示成功。商標は歴史資料として表示し提携を示唆しない。",
       "credit": "Pathécomedy／Motion Picture News（1923年3月31日）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "pending",
+        "checked_on": "2026-11-30",
+        "note": "原誌スキャンの個別ページは米国限定のPD表示。配信先での作者・権利期間の根拠を補完、または許諾が明確な画像に交換する。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "Criterion 39行で1917年とレンズなしの眼鏡、本人の説明、米議会図書館256–257行で撮影の危険と1994年登録、Criterionの撮影記事20行でカメラ効果を確認。"
     }
   },
   {
@@ -1339,7 +1359,7 @@
     "category": "銀幕陰謀論",
     "episode_guid": "1228b723-6111-40f8-ab42-67fbfd7d9af5",
     "posts": [
-      "『#Vフォーヴェンデッタ』の仮面には、400年以上の歴史がある。\n\n実在した陰謀の参加者の顔が、なぜ権力への抵抗を表す記号になったのだろう。\n#まこの映画小話 #映画史",
+      "かつて悪役だった男の顔が、なぜ抗議する側の仮面になったのか。『#Vフォーヴェンデッタ』の仮面のモデル、ガイ・フォークスは、1605年に摘発された陰謀の参加者だった。\n#まこの映画小話",
       "1605年のイングランドで、国王と議会を狙った陰謀が発覚した。ガイ・フォークスはその参加者の一人。英国議会の解説は、当時の宗教的・政治的分断を事件の背景に挙げている。",
       "ロンドン博物館によれば、フォークスは長く悪役として表象されたが、1841年のウィリアム・ハリソン・エインズワースの歴史小説などを通じ、悲劇的な反英雄としても描かれるようになった。",
       "『Vフォー・ヴェンデッタ』の漫画と映画では、主人公Vがその顔を模した仮面を着用する。後には現実の抗議運動でも使われた。歴史上の本人と、後世に作られたイメージは同じではない。",
@@ -1384,7 +1404,17 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:The_Gunpowder_Plot_Conspirators%2C_1605_from_NPG.jpg",
         "review_note": "Crispijn van de Passeによる同時代版画、NPG由来、PD-Art表記、原画像2.14MB表示成功。NPGの商用画像利用条件と忠実複製の地域差を要確認。",
         "checked_on": "2026-11-27"
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "個別ページ122–124行で1840年版小説の洞窟場面と作者、149–152行で原産国と米国のPD表示を確認。映画用仮面とは別資料。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "英国議会の1605年の解説とLondon Museumの1841年の小説・現代の抗議運動を照合。400年という年数が現行デザインの歴史と読める冒頭を修正。"
     }
   },
   {
@@ -1432,7 +1462,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_anatomy_of_the_brain._Wellcome_L0019329.jpg",
       "rights_basis": "Wellcome Collection WMS1121、写真番号L0019329、Charles Bell（1774–1842）、1823年。個別ページ120–147行と167–168行にCC BY 4.0。原画像865KBの表示確認。改変なし・出典・ライセンスURLを明示。",
       "credit": "Charles Bell／Wellcome Collection（改変なし） https://creativecommons.org/licenses/by/4.0/",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "L0019329の個別ページ138–147・168行でCC BY 4.0、作者・所蔵館・図版内容を照合。改変なしの関連図として利用。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BrainFacts掲載のSpitzerの発言92行と2014年の記事を照合。脳の利用率についての断定と、自己啓発書など俗説の起源をめぐる仮説を区別。"
     }
   },
   {
@@ -1480,7 +1520,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Daigo_Fukuryu_Maru_Exhibition_Hall.jpg",
       "rights_basis": "Commons 123–143行：撮影者本人の2020年11月23日撮影、CC BY-SA 4.0 International。工業製品の船体が主被写体で背景展示は付随的。全地域で商用共有可、出典・作者・ライセンス明記、無改変。原画像1.63MBを表示確認。",
       "credit": "KQuhen／CC BY-SA 4.0（無改変） https://creativecommons.org/licenses/by-sa/4.0/",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "展示館の船体を写した写真。個別ページのCC BY-SA 4.0と著者表示を登録クレジットに照合。映画の撮影資料とは区別。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "展示館28・40–42・67行で船籍・日付・降下物・呼称の根拠、Criterion 28–30行で映画冒頭に対する批評家の解釈を確認。"
     }
   },
   {
@@ -1495,7 +1545,7 @@
       "初期の案ではピザ店はミニゴルフをテーマにしていた。ところがバズ・ライトイヤーが物語に加わると、店は宇宙をモチーフにした施設へと変更された。",
       "ピクサーの解説によると、このデザインなら、自分を本物の宇宙戦士だと思うバズが店を宇宙港と誤認することにも説得力が生まれる。背景美術が、登場人物の認識や行動の理由に関わっている。",
       "さらに店の配達用トラックは、後の複数のピクサー作品にもカメオ出演した。何気ない舞台設定から生まれた小道具が、作品をまたいで遊べる映画ファンの楽しみになったわけだ。",
-      "キャラクターの性格が美術を変え、美術が物語の進行を支える。世界初の長編フルCGアニメーションという技術史だけでなく、こうしたデザインの工夫にも注目したくなる。"
+      "もしも店がミニゴルフ場のままだったら、バズはそこで何を宇宙船と見間違えただろう。看板ひとつ、乗り物ひとつに、地球の子どもとバズが違うものを見る。ピザ・プラネットの美術には、同じ場所で二つの物語を進める仕掛けがある。"
     ],
     "sources": [
       {
@@ -1528,7 +1578,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Miniature_golf_course%2C_Great_Yarmouth_-_geograph.org.uk_-_772632.jpg",
       "rights_basis": "個別ページ127–169行、1991年8月15日、Geograph原典 https://www.geograph.org.uk/photo/772632 、CC BY-SA 2.0 Generic、商用共有可。屋外の一般的な景観、創作的造形物は主題でない。640×472、87KB、原画像実表示確認。",
       "credit": "Keith Edkins / Miniature golf course, Great Yarmouth / CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/（無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Geographの英国ミニゴルフ場写真。個別ページ127–169行で撮影者Keith EdkinsとCC BY-SA 2.0を確認。初期案を説明する参考写真。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "Pixar作品資料214行でミニゴルフ案、バズの登場、宇宙港との誤認、配達トラックの再登場を照合。冒頭と結末を店のデザインの変化に集中させた。"
     }
   },
   {
