@@ -1998,7 +1998,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Lotte_Reiniger_Prinz_Achmed_001.jpg",
       "rights_basis": "権利者Christel Strobel/Primrose Productions提供、VRT ticket #2018040610008781、個別ページ118–143行にCC BY-SA 4.0明示。原画像126KB取得。原画像を改変せず単独の資料として掲載、ライセンス・権利者を表示。",
       "credit": "Lotte Reiniger/Primrose Productions（改変なし） https://creativecommons.org/licenses/by-sa/4.0/",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "権利者の許諾を記録したVRT番号2018040610008781と作品スチルの名義、CC BY-SA 4.0の表示を照合。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFIの保存史で手切りの影絵、多層装置、1945年のネガ消失と英国に残った彩色プリントを照合。先行するアルゼンチン作品と現存最古を区別。"
     }
   },
   {
@@ -2048,7 +2058,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:VHS_cassette.png",
       "rights_basis": "撮影者Fluorinatedの自己撮影・背景除去、2020年。個別ページ120–130行で本人のCC0 1.0を確認。原画像リンク表示成功、359KB。商標による提携を示唆しない。",
       "credit": "VHSカセットの参考写真／Fluorinated",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "撮影者自身がVHSカセット写真に適用したCC0を個別ページ120–130行で確認。劇中の呪いのテープとは別の参考資料。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFIの怪談史の上映慣習と90–91行の7日間の設定、VHS論28–29行の物質性の解釈を照合。"
     }
   },
   {
@@ -2104,7 +2124,17 @@
       "rights_evidence_url": "https://www.metmuseum.org/policies/frequently-asked-questions-image-and-data-resources",
       "rights_basis": "The Met 53.600.3177の個別ページ22–33,53–61行で1786年の版画とPublic Domain表示を確認。公式OA規約に商用・非商用利用可と明記。実画像リンクを表示し内容を照合。GitHub runnerでの取得は再監査対象。",
       "credit": "レオナルド・ダ・ヴィンチ肖像版画（1786年）／The Met",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Met所蔵のレオナルド肖像版画。作品ページにPublic Domain表示、同ページで商用再利用可を確認。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "Sonyの作品紹介、Putnamの1950年代と1982年の記述、Ehrmanの原作批評を照合。秘密結社の系譜は作中の主張と明示。"
     }
   },
   {
@@ -2160,6 +2190,11 @@
       "rights_basis": "個別ページ120–146行、1925年撮影、1927年10月10日Daily Mail掲載、英国匿名作品PDと米国公表期間満了の表示。英国・米国および日本の匿名写真の旧法期間・戦時加算を考慮しても満了。現代書籍由来の高画質複製だが忠実な平面写真の複製である。105KB、原画像表示確認。",
       "credit": "撮影者不詳／Daily Mail 1927年10月10日掲載（Commons経由）",
       "checked_on": "2026-11-27"
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "監督の回想とBFIの現場解説40行を照合。画面外の壁と家具の移動、フィルム交換時の一部のつなぎを区別。"
     }
   },
   {
@@ -2215,6 +2250,11 @@
       "rights_basis": "個別ページ115–151行、Zimbardoの公式ギャラリー由来、VRT許諾記録#2021081910009661、CC BY-SA 4.0 International。研究史の解説として使用し支持・推奨を示さない。原画像271KBの表示確認。",
       "credit": "Philip Zimbardo／CC BY-SA 4.0（無改変） https://creativecommons.org/licenses/by-sa/4.0/",
       "checked_on": "2026-11-27"
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "映画資料とLe Texierの著書紹介93行、Scott-Bottomsのアーカイブ調査55–57行を照合。看守への教示と個人差を研究者ごとに帰属。"
     }
   },
   {
@@ -2270,7 +2310,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Taby_kyrka_Death_playing_chess.jpg",
       "rights_basis": "Albertus Pictor 1507年没の壁画。撮影者Håkan Svensson自身の2003年撮影、個別ページ190–207行でCC BY 2.5 Genericの選択可を明示。原画像2.27MB取得。改変なし、ライセンス・氏名表示。",
       "credit": "Håkan Svensson (Xauxa)（改変なし） https://creativecommons.org/licenses/by/2.5/",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "テービー教会の壁画写真の個別ページ190行でCC BY 2.5。中世の絵と現代の写真を区別しクレジットを照合。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "財団資料44行で舞台版の死神不在、監督の文章で教会の回想、作品解説でテービーの絵との関係を確認。"
     }
   },
   {
@@ -2280,24 +2330,22 @@
     "topic_key": "wizard-oz-ruby-slippers-color-mismatch",
     "category": "映画の舞台裏",
     "posts": [
-      "博物館にある映画『#オズの魔法使』の赤い靴。実は左右でサイズも違う。\n\nスミソニアンの所蔵品記録を読むと、映画美術と技術史が見えてくる。\n#まこの映画小話",
+      "映画『#オズの魔法使』でドロシーが履いた赤い靴。スミソニアンの収蔵庫にある一足をのぞくと、右には「1番」、左には「6番」と書いてある。二つはいつから一組だったのか。\n#まこの映画小話",
       "1939年の映画でドロシーが履く赤い靴は、ボームの原作小説では銀色だった。鮮やかな色彩を映せるテクニカラーを生かすため、映画では赤い靴に変更されたと考えられている。",
-      "映画で使われた靴は複数制作された。スミソニアン所蔵の一足は、右が5BC、左が5C。内側の記載もそれぞれ別の組番号を示している。",
+      "撮影用の靴は何組も作られた。博物館の一足はどちらもサイズ5だが、幅の表記は右が5BC、左が5C。内側に書かれた組番号も、かかとの作りも一致しない。",
       "同館によれば、一部の靴底には木製の撮影セットで足音を抑えるためのフェルトが貼られた。見た目のためだけでなく、録音のためにも衣装が工夫されている。",
-      "なお、左右がいつ取り違えられたのかは不明で、撮影中だったと断定できない。魔法の靴の現物には、映像に映らない映画制作と保存の歴史が刻まれている。"
+      "さらに後年、盗難から回収された別の一足を保存修復の担当者が調べた。博物館の靴と組み直すと、元の二組がそろう。映画では同じ赤い靴に見えたものを、見えないはずの内側の違いが結びつけた。"
     ],
     "sources": [
       {
-        "name": "Smithsonian｜Ruby slippers worn by Judy Garland",
-        "url": "https://www.si.edu/object/ruby-slippers-worn-judy-garland-dorothy-wizard-oz:nmah_670130",
-        "supports": "79–85行：原作との色の違い、複数組、左右のサイズと番号、フェルト、取り違え時期不明。",
-        "access_scope": "所蔵品解説本文"
+        "name": "国立アメリカ歴史博物館｜Dorothy’s Ruby Slippers",
+        "url": "https://americanhistory.si.edu/press/fact-sheets/dorothys-ruby-slippers",
+        "supports": "映画と原作の色、サイズと幅、組番号、フェルト、回収された別組との照合。"
       },
       {
-        "name": "米国議会図書館｜To See the Wizard",
-        "url": "https://www.loc.gov/exhibits/oz/ozsect2.html",
-        "supports": "123行：原作銀色・映画赤色、カラー撮影を活用したとされること、複数のデザイン。",
-        "access_scope": "展示解説本文"
+        "name": "国立アメリカ歴史博物館｜所蔵品記録",
+        "url": "https://www.americanhistory.si.edu/ne/collections/object/nmah_670130",
+        "supports": "左右の番号・幅表記・かかとの構造、セットで足音を抑えるフェルト。"
       }
     ],
     "poster": {
@@ -2319,7 +2367,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Dorothy_Gale_with_silver_shoes.jpg",
       "rights_basis": "個別ページ121–140行で1900年のW. W. Denslow（1915年没）の挿絵、原産国PDを確認。米国1900年刊のため米国期間も満了、日本の死後70年と戦時加算を考慮しても満了。米国PDタグ不足はこの公表年で補う。原画像349KBを表示確認。",
       "credit": "W. W. Denslow『The Wonderful Wizard of Oz』（1900）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1900年の原作挿絵。作者Denslowの1915年没と個別ファイルの来歴を確認。映画の靴の写真ではなく原作資料として使用。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "国立アメリカ歴史博物館の公式ファクトシート24–31行を所蔵品記録と照合。同じサイズ5で幅表記が異なることを明確化。保存修復担当者による別組との照合を結末に採用。"
     }
   },
   {
