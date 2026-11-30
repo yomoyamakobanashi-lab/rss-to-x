@@ -1641,7 +1641,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Luigi_Galvani_Experiment.jpeg",
       "rights_basis": "18世紀刊、Galvani 1798年没。Commons個別ページ198–205行に原産国・米国PD明記、日本の期間も満了。実画像2.82MB確認。",
       "credit": "ガルヴァーニの実験図（人体実験ではない）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "18世紀の動物実験図。1798年没、個別ページ199–202行の原産国・米国PD表示を照合。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "Science Museumの実験記録32行で開眼と筋肉の動き、1831年版序文の回想はNorthwesternの引用と照合。Netflixの監督取材54–55行で親子という読みを確認。"
     }
   },
   {
@@ -1656,7 +1666,7 @@
       "1965年9月、キューブリックは協力者ロジャー・カラスに、将来のコンピューターに詳しい専門家を探すようメモを送った。IBMから助言を得られないか尋ねている。",
       "翌年8月には、暴走するコンピューターが映画の主要テーマだとIBMが理解しているのか、相手を困らせないかと心配するメモも送った。これらは英国映画協会が紹介している。",
       "監督と原作者クラークはIBMをずらしたという説を否定した。一方、映画史研究者ネイサン・エイブラムズは2017年の論文で、監督の否定も含めて別の解釈を提示している。",
-      "企業名との類似は確かに存在する。しかし類似だけでは意図の証明にならない。実際の制作協力、本人の説明、研究者の解釈。それぞれ違う種類の証拠として楽しむのが面白い。"
+      "IBMに相談したという書簡は残っている。そこに書かれている監督の心配は、HALの名前が会社に似ていることより、協力を頼んだ相手が完成作を見て何を思うかだった。暗号を探して開いた資料から、別の制作秘話が顔を出す。"
     ],
     "sources": [
       {
@@ -1689,7 +1699,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:IBM_1130_system_TNMOC-CP.jpg",
       "rights_basis": "BadgersCP本人の2024年撮影、The National Museum of ComputingのIBM 1130。個別ページ120–130行でCC0 1.0確認、原画像3.72MB表示成功。企業の推奨・提携を示唆しない。",
       "credit": "IBM 1130の参考写真／BadgersCP",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "IBM 1130の資料写真。個別ページ129–130行でBadgersCPのCC0を照合。劇中のHALとは区別。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFIのカラス宛メモ2通とBangor掲載の論文要旨を照合。IBMとの協力を示す書簡と、HAL命名の意図に関する論文の解釈を区別。"
     }
   },
   {
@@ -1701,7 +1721,7 @@
     "posts": [
       "世界的な名作なのに、何十年も本来の姿では観られなかった映画がある。\n\n1927年の『#メトロポリス』。失われた映像が見つかったのは、ドイツから遠く離れたアルゼンチンだった。\n#まこの映画小話",
       "フリッツ・ラングが監督した未来都市の物語は、公開後に短縮・再編集された版が流通した。SF作家H・G・ウェルズもアメリカ版を観て批判していたが、その版は大幅に改変されていたという。",
-      "2008年、ブエノスアイレスで失われていた映像約27分が発見された。2010年にその映像を組み込んだ修復版が公開された。現在、BFIでは147分の版を紹介している。",
+      "2008年、ブエノスアイレスで失われていた映像約27分が発見された。2010年にその映像を組み込んだ修復版が公開された。",
       "ただし最初の公開版が完全に復元されたわけではない。長年観客が目にしてきたものと、作り手が当初意図したもの。その間に距離があることは忘れたくない。",
       "名作という評価さえ、どの版を観たかで変わりうる。映画を保存するという仕事は、過去の作品を未来の観客がもう一度評価できるようにする仕事でもある。"
     ],
@@ -1754,6 +1774,11 @@
         "review_note": "1927年Boris Bilinsky（1948年没）ポスター、原産国・米国PD表示、557KB。二次サイト由来。原産国・日本の戦時加算を含む権利と原典の機関照合まで保留。",
         "checked_on": "2026-11-27"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFIでウェルズが批判した米国短縮版とドイツ初公開版の相違、書籍紹介178行で発見年・場所と27分、修復版の公開を確認。配信版の分数は版や掲載時期で変わるため削除。"
     }
   },
   {
@@ -1794,7 +1819,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Flicker.png",
       "rights_basis": "個別ページ120–140行、2019年自己制作、CC BY-SA 4.0 International。商用共有可。原画像4.04MB、左右の植物画像の表示を確認。",
       "credit": "K1a2n3y4e5／CC BY-SA 4.0（無改変） https://creativecommons.org/licenses/by-sa/4.0/",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "個別ページのCC BY-SA 4.0を確認。原研究の刺激とは異なる植物の比較図。撮影者・無改変・許諾リンクを照合。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "LevinとSimonsの論文要旨97行で唯一の俳優をカットで入れ替えても見逃した観察者を確認。研究室の解説14行で自己評価とのずれを照合。"
     }
   },
   {
@@ -1848,7 +1883,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Midsommardans.jpg",
       "rights_basis": "Nationalmuseum NM1603、作者1920年没、個別ページ137–188、199–205行に1897年、館提供CC0、VRT #2014012310008984、原作品PD。日本の期間も満了。1.24MB、直接画像表示確認。",
       "credit": "Anders Zorn《Midsummer Dance》／Nationalmuseum",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Nationalmuseum提供の複製のCC0と原作のPDを個別ページ187–204行で照合。夏至祭を描いた絵画として使用。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "Skansen 110行で無言で摘む7または9種の花、Nordiska museetで柱の豊作との関連・同館史料の限界を確認。A24作品情報と実在の祭礼を区別。"
     }
   },
   {
@@ -1890,7 +1935,7 @@
     "review_status": "source_checked",
     "checked_on": "2026-11-27",
     "related_image": {
-      "status": "rights_checked",
+      "status": "pending",
       "source_url": "https://commons.wikimedia.org/wiki/File:BlackmailUSWindowCardOndra.jpg",
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/BlackmailUSWindowCardOndra.jpg",
       "license": "public_domain",
@@ -1900,7 +1945,13 @@
       "checked_on": "2026-11-27",
       "asset_kind": "historical_art",
       "asset_title": "『恐喝』1929年米国劇場用ウィンドウカード",
-      "relation": "主演女優を描き、The Powerful Talking Pictureとトーキーを宣伝した当時の劇場用広告。"
+      "relation": "主演女優を描き、The Powerful Talking Pictureとトーキーを宣伝した当時の劇場用広告。",
+      "review_note": "米国広告の公表年は確認。配給会社の表示だけではカードの作者・配信対象地域での権利まで確定しない。明示許諾のあるマイク等の関連資料を優先して差し替える。"
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFIの現場記事15–16行・初期トーキー特集47行でオンドラとバリーの同時吹替。Academyの上映資料で無声版・音声版の両プログラムを確認。"
     }
   },
   {
