@@ -11,8 +11,11 @@
       "story": {
         "kind": "story",
         "key": "mon-nosferatu-1922",
-        "status": "reserved",
-        "reserved_at": "2026-11-30T15:33:12.231688+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-11-30T15:33:12.231688+09:00",
+        "buffer_id": "6b0d18acfdca5b48943ddbcc",
+        "external_link": "https://twitter.com/_macobana/status/2127289845173166258",
+        "confirmed_at": "2026-11-30T15:33:19.393750+09:00"
       }
     }
   },
