@@ -63,7 +63,7 @@ def main():
     parser.add_argument("--output", type=Path, default=Path("mako-visual-audit.json"))
     parser.add_argument("--min-per-day", type=int, default=2)
     args = parser.parse_args()
-    rows = load_bank(require_full=True)
+    rows = load_bank()
     tasks = [(row["id"], field, url) for row in rows for field, url in visual_assets(row)]
     # No concurrent requests and no retries against a throttled host.
     # A blocked host is unverified, not an invalid copyright record.
