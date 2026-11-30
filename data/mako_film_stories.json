@@ -59,6 +59,11 @@
           "review_note": "British Library Board由来。9.9MB、PD-scanと原産国・米国PD表示。小さい別ファイルは現代の再製本・複製と確認したため使用せず。原版の縮小配信候補を探索。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "英国図書館由来の1897年版布装表紙。匿名公刊の文字デザイン、機械スキャンのPD根拠を確認。映画のポスターと区別。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
       }
     },
     "qa_review": {
@@ -110,7 +115,12 @@
       "rights_evidence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
       "rights_basis": "NASA撮影の政府制作画像。個別資料のPD-NASA表記およびNASA公式 https://www.nasa.gov/nasa-brand-center/images-and-media/ の情報・教育用途の利用条件を照合。ロゴ・人物なし、情報目的の文脈に限り、NASAの番組推奨や提携を示唆しない。原画像取得済み。",
       "credit": "1969年のアポロ11号月面足跡（LRO画像ではない）／NASA",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Apollo 11の足跡写真。政府制作の表示とNASA利用条件を確認。後年のLRO撮影と混同しない表示。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -169,6 +179,11 @@
           "review_note": "1953年撮影と日本・米国PDの記載は確認したが、原典が個人Geocitiesサイトで来歴が弱い。機関所蔵資料で照合するまで保留。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Shinkansen撮影の尾道全景。2006年本人撮影・GFDL移行のCC BY-SA 3.0を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
       }
     },
     "qa_review": {
@@ -220,7 +235,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_Asch_experiment.png",
       "rights_basis": "単純な直線、枠、A/B/Cの符号のみからなる幾何学図形。Commons個別資料は創作性を欠く単純図形としてPD-shapeと明記。図の内容を直接確認した。原画像取得済み。",
       "credit": "同調実験の線分比較の説明図／Helen",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Helen作の説明図は比較用線分と記号からなる。個別資料で単純図形のPD根拠を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -294,6 +314,11 @@
           "review_note": "米国議会図書館由来、作者1914年没、144KBの版。直接画像取得失敗のため保留。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "The Met 62.196《Witches’ Sabbath》のPD表示と美術館OA規約を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
       }
     },
     "qa_review": {
@@ -346,7 +371,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:DeLorean_DMC-12_-_2022.jpg",
       "rights_basis": "撮影者Kirchenfanが自身の著作物として2022年に公開し、CC0 1.0 Universalで世界的な権利放棄・商用利用を明示。通常の車両の写真であり映画の小道具の複製ではない。原画像取得済み。車名は関連資料の説明のみに使用し提携を示唆しない。",
       "credit": "同型車の参考写真（撮影車ではない）／Kirchenfan",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Kirchenfanが撮ったDMC-12の写真に本人のCC0。映画用改造車とは区別。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -395,6 +425,11 @@
           "review_note": "Mikelochotecoの2012年自己制作、CC BY-SA 3.0、原画像取得成功。ただし裸体・首吊りを描く図のため一般向けタイムラインには採用せず、別の説明図を探す。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1917年の出演作からの一コマ。監督Bauer・撮影Zavelevの名義、当時の公表とフレームのPD記録を照合。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
       }
     },
     "qa_review": {
@@ -465,6 +500,11 @@
           "review_note": "James Moores Collection、Willy Hameister（1938年没）、1920年、原産国・米国PD表示（120–149行）、437KB原画像の歪んだセットを確認。ただし本編共同著作者・スチル独立性の最終確認を残す。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1920年ベルリンの文字広告。無署名の公刊資料としての来歴とPD表示を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
       }
     },
     "qa_review": {
@@ -520,7 +560,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s_Trip_to_the_Moon_cannon_still.jpg",
       "rights_basis": "La Caixa Foundationの展示資料由来、Georges Méliès（1938年没）、1902年。個別ページ119–156行で原産国・米国PDを確認。日本の死後70年にフランスの戦時加算を考慮しても2026年までに満了。746KB、直接画像表示成功。",
       "credit": "Georges Méliès／La Caixa Foundation展示資料",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1902年作品の大砲の場面。Mélièsの制作名義、展示由来、原産国と米国のPD表示を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -573,7 +618,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Howard_Carter,_Lord_Carnarvon_and_Lady_Evelyn_Herbert_at_Tutankhamen%27s_tomb.jpg",
       "rights_basis": "Harry Burton撮影（1922年）、1940年没。Griffith Institute Archive由来。Commons個別資料は米国での1931年以前の公表および原産国での保護期間満了を明記。日本でも死後70年に連合国戦時加算約10年を加えても2026年までに満了する。原画像取得・内容を確認。",
       "credit": "発掘当時の写真／Harry Burton・Griffith Institute Archive",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1922年のBurtonの王墓の写真。アーカイブ由来、1940年没と1931年以前の公表を照合。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -625,7 +675,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:ProjectMKULTRA_Senate_Report.pdf",
       "rights_basis": "個別ページ117–124行、米上院公式刊行物、米政府職務著作として米国PD。画像にあるのは事実的な表題・機関名・日付・一般的な活字装飾のみで、第三者著作物や肖像を含まない。日本などでもこの表紙の事実的な情報と通常の活字組版に独自の創作性は認めにくい。本文全体の国外権利を判断したものではない。960px JPEG実表示確認。表紙記載の日付は8月3日（Commonsメタデータの8月8日と異なる）。",
       "credit": "U.S. Senate／U.S. Government Printing Office, 1977（表紙JPEG）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "上院の公聴会資料の表紙。タイトル・機関名・日付の組版であることと連邦議会の資料表示を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -682,7 +737,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Akutagawa_Ry%C5%ABnosuke.jpg",
       "rights_basis": "国立国会図書館の肖像資料、1927年以前、日本の旧著作権法23条及び1970年法附則2条に基づくPD、米国URAA非復活を個別ページ123–129行で確認。675KB、直接画像表示成功。",
       "credit": "国立国会図書館の肖像資料",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "国会図書館の芥川肖像。個別資料の旧法写真の日本での保護期間と米国の扱いを照合。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -734,7 +794,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Usine_d%27%C3%A9mail_d%27Oskar_Schindler.jpg",
       "rights_basis": "個別ページ120–141行。本人撮影、2012年3月2日、CC BY-SA 3.0 Unported。商用共有可。工業建築の外観写真、原画像576KBの実表示確認。実名入り1945年名簿も取得できたが、広報用根画像には犠牲者への配慮から建物を選定。",
       "credit": "Traveller008／CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ （無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Traveller008による旧工場の外観。個別CC BY-SA 3.0と撮影日を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -782,7 +847,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:FMIB_46036_White_Shark.jpeg",
       "rights_basis": "Jonathan Couch（1870年没）、1877年刊 History of the Fishes of the British Islands。University of Washington Freshwater and Marine Image Bank accession 46036。個別ページ117–157行に所蔵元のPD・許諾不要・出典表示要請。日本・米国・英国でも保護期間満了。原画像282KB表示確認。",
       "credit": "Jonathan Couch（1877）／Freshwater and Marine Image Bank, University of Washington",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Couchの1877年刊行の魚類図譜。ワシントン大学の所蔵番号・権利表示・クレジット要請を照合。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -833,7 +903,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:This_Is_Burkittsville.jpg",
       "rights_basis": "個別ページ120–150行、2019年4月28日撮影、Flickr原典、2019年10月21日にCC BY 2.0のレビュー済み。商用共有可。標識は地名、年号、星と一般的な形状・事実的な文言。1.7MB原画像を実表示確認。",
       "credit": "treybunn2／CC BY 2.0 https://creativecommons.org/licenses/by/2.0/（無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "treybunn2によるバーキッツヴィルの町名標識。Flickr原典のCC BY 2.0を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -892,6 +967,11 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Letter_of_Resignation_of_Richard_M._Nixon%2C_1974.jpg",
         "review_note": "NARA ARC 302035、米国政府職務著作・米国PD、原画像確認済み。日本を含む再利用の根拠をNARAで確認するまで保留。",
         "checked_on": "2026-11-27"
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Archwizard撮影のウォーターゲート外観。建物の建築時期と写真のCC BY-SA 3.0を照合。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
       }
     },
     "qa_review": {
@@ -957,6 +1037,11 @@
           "review_note": "1894年の自転車旅行広告、The MetのPD/OA表示と実画像確認。映画の戦後ローマの労働生活との関係が弱いため、1940年代イタリアの自転車・街路画像を優先して保留。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Dguendel撮影のローマの街路。2015年の写真に明記されたCC BY 3.0を選択。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
       }
     },
     "qa_review": {
@@ -1009,7 +1094,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Polaroid_inst_camera.jpg",
       "rights_basis": "撮影者ゴスロリ自身の2017年撮影。個別ページ120–137行でCC0 1.0、805KB。直接画像表示成功。商品名は資料説明に限定し、提携を示唆しない。",
       "credit": "インスタントカメラの参考写真／ゴスロリ",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "ゴスロリ撮影のインスタントカメラ。本人のCC0。参考機材として掲載。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -1061,7 +1151,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Oura_Cathedral_20180623.jpg",
       "rights_basis": "撮影者Houjyou-Minori自身の2018年撮影。個別ページ120–137行でCC0 1.0、1.58MBを確認。19世紀建築の外観、直接画像表示成功。",
       "credit": "大浦天主堂／Houjyou-Minori（2018）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "大浦天主堂の外観写真。Houjyou-Minori撮影、CC0と2018年の記録を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -1119,7 +1214,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:HR_Giger_2012.jpg",
       "rights_basis": "個別ページ118–151行。本人撮影、2012年7月1日。権利者の許諾はVRT #2014052310013916で確認され、CC BY-SA 3.0 Unportedを明示。商用共有可。444×600、152KBの原画像リンクを実表示確認。肖像の使用は映画史の紹介であり、番組への支持を示さない。",
       "credit": "Matthias Belz／CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/（無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "ギーガーの肖像。Belzの名義、Commons VRT 2014052310013916とCC BY-SA 3.0を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -1171,7 +1271,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:RCA_44-A_Velocity_Microphone.jpg",
       "rights_basis": "個別ページ125–136行、Flickr原典、2009年10月21日のライセンスレビューでCC BY-SA 2.0を確認（当初のCC BY表記は採用しない）。工業製品の写真、商用共有可。原画像205KBを実表示確認。",
       "credit": "Roadside Guitars／CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/ （無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "RCA 44-A写真。Flickr原典を確認したCC BY-SA 2.0の表示を採用。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -1224,7 +1329,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_War_of_the_Worlds_by_Henrique_Alvim_Corr%C3%AAa%2C_print_version_01.jpg",
       "rights_basis": "1906年ベルギー刊の原作挿絵。Henrique Alvim Corrêa（1910年没）。個別ページ118–151行に原産国及び米国PD、British Libraryの該当版への参照あり。日本でも保護期間満了。944KB、直接画像表示成功。",
       "credit": "Henrique Alvim Corrêa（1906年版）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "仏語版第一部の扉絵。Corrêaの1910年没と1906年の公表、原産国・米国のPD表示を照合。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -1758,6 +1868,11 @@
         "film_title": "Metropolis",
         "year": 1927,
         "review_note": "1927年版のポスターの作者・各地域での権利確認未了。"
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1927年フランス公開版。Bilinskyの作者表示と1948年没、平面スキャン・米国PDの根拠を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
       }
     },
     "review_status": "source_checked",
@@ -2193,7 +2308,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Alfred_Hitchcock_1925_Portrait.jpg",
       "rights_basis": "個別ページ120–146行、1925年撮影、1927年10月10日Daily Mail掲載、英国匿名作品PDと米国公表期間満了の表示。英国・米国および日本の匿名写真の旧法期間・戦時加算を考慮しても満了。現代書籍由来の高画質複製だが忠実な平面写真の複製である。105KB、原画像表示確認。",
       "credit": "撮影者不詳／Daily Mail 1927年10月10日掲載（Commons経由）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1925年の監督肖像。Daily Mailでの1927年の公表と英国の撮影者不詳作品の個別権利表示を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -2253,7 +2373,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:SPE1971_Jaffe,_Hanley_and_Zimbardo.jpg",
       "rights_basis": "個別ページ115–151行、Zimbardoの公式ギャラリー由来、VRT許諾記録#2021081910009661、CC BY-SA 4.0 International。研究史の解説として使用し支持・推奨を示さない。原画像271KBの表示確認。",
       "credit": "Philip Zimbardo／CC BY-SA 4.0（無改変） https://creativecommons.org/licenses/by-sa/4.0/",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "研究者の集合写真。Zimbardo側のVRT許諾2021081910009661、CC BY-SA 4.0を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -2430,7 +2555,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Entrance_to_Rick%E2%80%99s_Caf%C3%A9_in_Casablanca.jpg",
       "rights_basis": "個別ページ119–142行。本人撮影、2022年5月30日、CC BY 4.0 International。1930年代の建物外観・店名の文字看板を写す。商用共有可。原画像1.22MBの実表示確認。",
       "credit": "Quintin Soloviev／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ （無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Quintin Soloviev撮影の再現店舗。CC BY 4.0、1942年のロケ地ではない旨を照合。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -2549,6 +2679,11 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Washington_Irving%27s_Illustrations_of_the_Legend_of_Sleepy_Hollow%2C_Designed_and_Etched_by_F.O.C._Darley_for_the_Members_of_the_American_Art_Union%2C_1850_MET_MM89541.jpg",
         "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Washington_Irving's_Illustrations_of_the_Legend_of_Sleepy_Hollow%2C_Designed_and_Etched_by_F.O.C._Darley_for_the_Members_of_the_American_Art_Union%2C_1850_MET_MM89541.jpg",
         "rights_basis": "The Met所蔵44.40.2、個別ページ112,175–183行で1850年版の表紙と美術館提供CC0を確認。原画像1.87MB取得。"
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "The Met 44.40.2の複数図版を含む1849–50年の挿絵本。個別PD表示とOA規約を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
       }
     },
     "qa_review": {
@@ -2604,7 +2739,12 @@
       "checked_on": "2026-11-27",
       "asset_kind": "archival_photo",
       "asset_title": "ティンバーライン・ロッジ西棟の雪景色（2024年3月）",
-      "relation": "『シャイニング』のホテル外観の撮影地として知られる実在建物。映画の場面や陰謀論を裏付ける証拠ではない。"
+      "relation": "『シャイニング』のホテル外観の撮影地として知られる実在建物。映画の場面や陰謀論を裏付ける証拠ではない。",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Tim-desser撮影のTimberline Lodge西棟。2024年の自己撮影・CC0を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -2964,7 +3104,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Antonio_Salieri_-_C.J._Riedel_fec._Lips._1802_-_btv1b84246888.jpg",
       "rights_basis": "BnF Est.SalieriA.001、Gallica btv1b84246888。個別ページ118–165行に1802年刊、原産国と米国PD。19世紀初頭の版画で日本の保護期間も満了と判断。2.38MB、直接画像表示確認。",
       "credit": "C. J. Riedel／Bibliothèque nationale de France（1802）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "BnF由来のC. J. Riedelの肖像版画。1802年刊と原資料番号、権利表示を照合。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
@@ -7394,6 +7539,11 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/The_Witches'_Sabbath_MET_DP826750.jpg",
         "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_Witches'_Sabbath_MET_DP826750.jpg",
         "rights_basis": "Hans Baldung Grien（1545年没）、The Met所蔵41.1.201、object ID336235。個別ページ160–166行に美術館提供CC0。原画像3.67MB表示成功。歴史的な美術作品で、裸婦表現があるため投稿時のプラットフォーム適合性に留意。"
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "The Met 41.1.201。1510年のBaldungの版画について個別PDとOA規約を照合。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
       }
     }
   },
@@ -7447,7 +7597,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Cottingley_fairies_illustration.jpg",
       "rights_basis": "1914年Princess Mary's Gift Book p.104、Claude A. Shepperson 1921年没。Commons個別ページ123–138行に原産国・米国PDを明記、日本の戦時加算込みでも満了。実画像343KB確認。",
       "credit": "Claude A. Shepperson／Princess Mary's Gift Book (1914)",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1914年刊Princess Mary’s Gift BookのSheppersonの挿絵。作者没年と原産国・米国PDを確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     }
   },
   {
@@ -7604,7 +7759,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Whitby_Abbey_-_in_North_Yorkshire.jpg",
       "rights_basis": "Ronnievonjohnson自身の2018年撮影、個別ページ120–137行でCC0 1.0と4.52MBを確認、直接画像を表示して内容確認。",
       "credit": "ウィットビー修道院跡／Ronnievonjohnson",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "ウィットビー修道院跡の2018年写真。RonnievonjohnsonによるCC0を確認。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     }
   },
   {
@@ -7657,7 +7817,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Thing-O-Matic_3D_printer,_V%26A_Museum.jpg",
       "rights_basis": "個別ページ119–136行：2010年設計のMakerBot工業製品、2026年3月15日本人撮影、CC0 1.0で商用利用明記。商品ロゴ・注意書きは装置の紹介に付随する。1.83MB原画像を実表示確認。",
       "credit": "14GTR／Victoria and Albert Museum, CD.27-2018／CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "V&AのThing-O-Matic。14GTRによる装置の写真にCC0。制作チームが用いた実機とは区別。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     }
   },
   {
@@ -7698,7 +7863,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:DicksonFilm_Still.png",
       "rights_basis": "Edison Manufacturing Company制作、W.K.L. Dickson 1935年没、1894–95年映画。Commons個別ページ122–140行にPD-LOC、PD-US、NPS資料由来を記録。日本の期間も満了。現代の音声復元部分ではなく原画面の静止画90KB。",
       "credit": "Dickson Experimental Sound Film（1894–95）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1894–95年の実験映画の一コマ。Edison社による制作とNPS由来を確認。復元音源を含まない。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     }
   },
   {
@@ -7751,7 +7921,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Black_Maria.jpg",
       "rights_basis": "NPS出典、Commons個別ページ119–145行に1890年代、W.K.L. Dickson 1935年没、米国PDを記載。日本の死後70年＋米国/英国の戦時加算約10年でも満了。原画像1.82MB確認。",
       "credit": "ブラック・マリア撮影所／W. K. L. Dickson・NPS",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1890年代に撮影された撮影所の外観。Dicksonの作者名、公刊年代、NPS出典を照合。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     }
   },
   {
@@ -7798,7 +7973,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Boarding_interstate_buses_at_the_Greyhound_bus_terminal8d21917v.jpg",
       "rights_basis": "個別ページ127–209行、米議会図書館 https://hdl.loc.gov/loc.pnp/fsa.8d21917 、権利制限なし、米政府OWI職務写真、米国PD。1942年の公表・旧法写真の期間と日本の戦時加算を考慮して満了。227KB原画像実表示確認。",
       "credit": "Marjory Collins／Office of War Information／Library of Congress, LC-DIG-fsa-8d21917",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1942年のバス乗り場。OWIの職務写真、Marjory Collins名義と議会図書館の所蔵番号を照合。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     }
   },
   {
@@ -7851,7 +8031,12 @@
       "rights_evidence_url": "https://www.fbi.gov/privacy-policy",
       "rights_basis": "個別ページ118–138行、FBI職務資料、米国PD。FBI公式事件ページ https://www.fbi.gov/history/cases-and-criminals/abscam 49–50行にも同じ写真と説明。FBI公式 https://www.fbi.gov/privacy-policy 34–37行で第三者帰属のない情報の複製・配布可、地域限定なし。FBIの公認を示さない歴史解説に限る。720KB原画像実表示確認。",
       "credit": "Federal Bureau of Investigation／Wikimedia Commons",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "ABSCAMの1979年資料。FBIの職務写真の表示と利用・非推奨表示条件を照合。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     }
   },
   {
@@ -8020,7 +8205,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Frankenstein_1818_edition_title_page.jpg",
       "rights_basis": "1818年刊、Mary Shelley 1851年没。Commons個別ページ120–136行に著者・出版社・原産国および米国PDを明示。日本の死後70年と英国戦時加算を考慮しても満了。実画像は作者名のない標題紙、718KB。",
       "credit": "1818年初版標題紙／Mary Shelley",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1818年の匿名版標題紙。作者の1851年没、当時の出版者と米国・原産国のPD根拠を照合。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     }
   },
   {
@@ -8068,7 +8258,12 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Interior_of_a_revolving_space_station_(artwork).jpg",
       "rights_basis": "個別ページ118–139行、2009年本人制作、宇宙居住施設設計競技用のトーラス型施設の構想。CC BY-SA 4.0 International、商用共有可。原画像505KBを実表示確認。",
       "credit": "Mrazvan22／CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ （無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "回転施設の構想図。Mrazvan22自身の2009年作、CC BY-SA 4.0。本編のセット図面とは区別。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
+      }
     }
   }
 ]
