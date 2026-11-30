@@ -3,7 +3,15 @@ name: Mako film stories and daily companion
 on:
   schedule:
     - cron: '2,17,32,47 * * * *'
+  push:
+    branches: [main]
+    paths: [state_mako_test_request.json]
   workflow_dispatch:
+    inputs:
+      prelaunch_test:
+        description: 'Run the one-time prelaunch request'
+        type: boolean
+        default: false
 
 concurrency:
   group: reelpal-unified-publisher
@@ -38,6 +46,7 @@ jobs:
       - name: Publish only via unified ledger
         env:
           REELPAL_UNIFIED_PUBLISH: '1'
+          REELPAL_PRELAUNCH_TEST: ${{ (github.event_name == 'push' || inputs.prelaunch_test == true) && '1' || '0' }}
           TZ: UTC
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_ORGANIZATION_ID: ${{ secrets.BUFFER_ORGANIZATION_ID }}

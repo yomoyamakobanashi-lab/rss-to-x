@@ -337,6 +337,38 @@ def funny_companion(now,state):
 
     return True
 
+def prelaunch_story(now,state,rows):
+    """One explicitly requested preview, using the ordinary production ledger."""
+    request=json.loads((ROOT/"state_mako_test_request.json").read_text(encoding="utf-8"))
+    date=now.date().isoformat()
+    if date!=request["date"] or date>=state["start_jst"]:
+        print("[SKIP] prelaunch request expired")
+        return
+    day=day_slots(state,date)
+    if "story" in day:
+        print("[SKIP] test story already reserved")
+        return
+    if any(r.get("status") in ("reserved","accepted") for d in state["days"].values() for r in d.values()):
+        raise RuntimeError("Prior submission unresolved")
+    legacy=json.loads((ROOT/"state_daily_content.json").read_text(encoding="utf-8"))
+    slots=legacy["days"].get(date,{}).get("posted_slots",[])
+    if slots!=request["legacy_slots"] or len(slots)!=1:
+        raise RuntimeError("Unexpected legacy slots; refusing preview")
+    for old_state in (podcast.load_state(),note.load_state()):
+        if any(datetime.fromtimestamp(int(ts),JST).date()==now.date() for ts in old_state.values()):
+            raise RuntimeError("Additional legacy announcement today; refusing preview")
+    old=verify(request["legacy_buffer_id"],attempts=2,delay=5)
+    if "companion" not in day:
+        day["companion"]={"kind":"legacy","key":"legacy:"+request["legacy_buffer_id"],"status":"root_confirmed","buffer_id":request["legacy_buffer_id"],"external_link":old["externalLink"]}
+    item=next((r for r in rows if r["id"]==request["story_id"] and r["weekday"]==now.weekday() and r["id"] not in state["used_story_ids"]),None)
+    if item is None:
+        raise RuntimeError("Requested preview is not an unused weekday story")
+    visual=stories.reachable_visual(item)
+    if not visual:
+        raise RuntimeError("Preview image unavailable; no submission")
+    field,url=visual
+    reserve_and_send(state,date,"story","story",item["id"],stories.render(item,visual_field=field),image_url=url)
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--dry-run",action="store_true")
@@ -354,8 +386,15 @@ def main():
     if os.getenv("GITHUB_REF")!="refs/heads/main" or os.getenv("REELPAL_UNIFIED_PUBLISH")!="1":
         raise RuntimeError("Live posting allowed only in the unified main workflow")
     start = state.get("start_jst")
-    if not start or now.date().isoformat() < start:
+    if not start:
+        raise RuntimeError("Missing coordinated start date")
+    prelaunch=now.date().isoformat()<start
+    preview=os.getenv("REELPAL_PRELAUNCH_TEST")=="1"
+    if prelaunch and not preview and not any(r.get("status") in ("reserved","accepted") for d in state["days"].values() for r in d.values()):
         print("[SKIP] waiting for coordinated JST cutover")
+        return
+    if preview and not prelaunch:
+        print("[SKIP] prelaunch request expired")
         return
     stories.load_bank(require_full=True)
     # A free Buffer queue may support only one pending thread at a time.
@@ -392,6 +431,13 @@ def main():
                     except Exception as exc:
                         errors.append(f"publication unconfirmed {rec['buffer_id']}: {exc}")
     reconcile()
+    if prelaunch:
+        if preview and not pending():
+            prelaunch_story(now,state,rows)
+            reconcile()
+        if errors:
+            raise RuntimeError("; ".join(errors))
+        return
     if not pending():
         try:
             companion(now,state)

@@ -129,5 +129,20 @@ class CompanionTests(unittest.TestCase):
         with patch.object(pub.requests,"get",return_value=response):
             self.assertIsNone(pub.verified_news_url({"source":"映画.com","headline":"映画公開","news_url":"https://news.google.com/test"}))
 
+class PrelaunchTests(unittest.TestCase):
+    def test_expired_request_cannot_send(self):
+        now=datetime(2026,12,1,12,tzinfo=JST)
+        state={"days":{},"used_story_ids":[],"start_jst":"2026-12-01"}
+        with patch.object(pub,"reserve_and_send") as send:
+            pub.prelaunch_story(now,state,[])
+            send.assert_not_called()
+
+    def test_reserved_preview_cannot_send_twice(self):
+        now=datetime(2026,11,30,15,tzinfo=JST)
+        state={"days":{"2026-11-30":{"story":{"status":"reserved"}}},"used_story_ids":[],"start_jst":"2026-12-01"}
+        with patch.object(pub,"reserve_and_send") as send:
+            pub.prelaunch_story(now,state,[])
+            send.assert_not_called()
+
 if __name__=="__main__":
     unittest.main()
