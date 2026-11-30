@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: mako-visual-audit-${{ github.ref }}
@@ -47,3 +48,17 @@ jobs:
           path: mako-visual-audit.json
           if-no-files-found: ignore
           retention-days: 7
+      - name: Check legacy publishing runs before cutover
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for status in in_progress queued waiting pending requested; do
+            gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs?branch=main&status=$status&per_page=100" \
+              --jq '.workflow_runs[] | [.path,.id,.status] | @tsv'
+          done > "$RUNNER_TEMP/mako-active-runs"
+          if grep -E '/(audiogram_posts|daily_content_posts|discussion_posts|funny_clip_posts|post-note|post-podcast|quick_reply_posts|random_episode_share|receive-dispatch|rotate_survey|social_pack_posts|trend-episode-tiein|weekly_digest_thread)\.yml[[:space:]]' "$RUNNER_TEMP/mako-active-runs"; then
+            echo "A legacy publication workflow is active on main."
+            exit 1
+          fi

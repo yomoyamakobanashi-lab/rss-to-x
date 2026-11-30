@@ -7518,9 +7518,10 @@
       "review_note": "SNS転載許諾未確認"
     },
     "qa_review": {
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-11-30",
       "status": "rechecked",
-      "scope": "BFI本文16–20,30–33行：歴史と伝承の混在、講義形式、当時の精神医学への批評。本文の留保を維持。"
+      "scope": "BFI本文16–20,30–33行：歴史と伝承の混在、講義形式、当時の精神医学への批評。本文の留保を維持。",
+      "note": "BFIの20・30行を再読。講義用の指し棒と終幕の精神医学の描写を区別し、監督が当時示した見方として確認。"
     },
     "related_image": {
       "status": "rights_checked",
@@ -7582,9 +7583,10 @@
       "review_note": "SNS転載許諾未確認"
     },
     "qa_review": {
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-11-30",
       "status": "rechecked",
-      "scope": "博物館解説12–20,34–37,47–58行、所蔵資料43–46行。乾板の細工と被写体の仕掛けを区別。"
+      "scope": "博物館解説12–20,34–37,47–58行、所蔵資料43–46行。乾板の細工と被写体の仕掛けを区別。",
+      "note": "博物館資料15・36行で紙の被写体と帽子用ピン、後の撮影で渡された印付き乾板を照合。"
     },
     "related_image": {
       "status": "rights_checked",
@@ -7744,9 +7746,10 @@
       "review_note": "SNS転載許諾未確認"
     },
     "qa_review": {
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-11-30",
       "status": "rechecked",
-      "scope": "English Heritage本文226–230,243–255行：旧名、図書館訪問日、小説での船の到着日、形式。"
+      "scope": "English Heritage本文226–230,243–255行：旧名、図書館訪問日、小説での船の到着日、形式。",
+      "note": "English Heritageの記事242–254行で図書館の訪問日、1820年の本、小説の漂着日と書簡・航海日誌形式を再確認。"
     },
     "related_image": {
       "status": "rights_checked",
@@ -7802,9 +7805,10 @@
       "review_note": "SNS転載許諾未確認"
     },
     "qa_review": {
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-11-30",
       "status": "rechecked",
-      "scope": "MoPOP/LAIKA本文13–15,114–119行とFocus Features203–210行で照合。207,336は組み合わせ数で実物個数ではない。"
+      "scope": "MoPOP/LAIKA本文13–15,114–119行とFocus Features203–210行で照合。207,336は組み合わせ数で実物個数ではない。",
+      "note": "LAIKA展資料48–50・114–119行で主人公の人形28体と顔の可能な組み合わせ207,336通りを区別。"
     },
     "related_image": {
       "status": "rights_checked",
@@ -7848,9 +7852,10 @@
     "review_status": "source_checked",
     "checked_on": "2026-11-27",
     "qa_review": {
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-11-30",
       "status": "rechecked",
-      "scope": "BFI本文20–32行：1894年の試み、現代の再同期、音量の障壁、1927年の公開。"
+      "scope": "BFI本文20–32行：1894年の試み、現代の再同期、音量の障壁、1927年の公開。",
+      "note": "BFIによる初期音響史21–27行で上映時の生演奏、1894年の同期実験と現代の再構成を照合。"
     },
     "related_image": {
       "status": "rights_checked",
@@ -7906,9 +7911,10 @@
       "review_note": "SNS転載許諾未確認"
     },
     "qa_review": {
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-11-30",
       "status": "rechecked",
-      "scope": "NPSとNJ州政府で1892/1893年に相違あり。年を断定せず、共通して支持される回転・採光構造に絞った。"
+      "scope": "NPSとNJ州政府で1892/1893年に相違あり。年を断定せず、共通して支持される回転・採光構造に絞った。",
+      "note": "NPSの口述解説78行で開閉屋根と建物の円形軌道を確認。施設年表の違いから年代表記は1890年代初頭。"
     },
     "related_image": {
       "status": "rights_checked",
@@ -7958,9 +7964,10 @@
       "review_note": "SNS転載許諾未確認"
     },
     "qa_review": {
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-11-30",
       "status": "rechecked",
-      "scope": "BFI本文37–41行：1942年、追跡を疑う場面、バスの音、後世の技法。"
+      "scope": "BFI本文37–41行：1942年、追跡を疑う場面、バスの音、後世の技法。",
+      "note": "BFI作品解説40行で、追跡を疑う女性、近づくバス、効果の後年の呼称を確認。"
     },
     "related_image": {
       "status": "rights_checked",
@@ -8016,9 +8023,10 @@
       "review_note": "SNS転載許諾未確認"
     },
     "qa_review": {
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-11-30",
       "status": "rechecked",
-      "scope": "UVA法学図書館14–20行、レーガン図書館133–137行：1978年の発端、架空企業、録画、法的争点、映画との関係。"
+      "scope": "UVA法学図書館14–20行、レーガン図書館133–137行：1978年の発端、架空企業、録画、法的争点、映画との関係。",
+      "note": "大学法学図書館14–15行と大統領図書館134行を比較。盗品・証券と後の汚職捜査、会合の映像を区別。"
     },
     "related_image": {
       "status": "rights_checked",
@@ -8190,9 +8198,10 @@
       "review_note": "SNS転載許諾未確認"
     },
     "qa_review": {
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-11-30",
       "status": "rechecked",
-      "scope": "Oxford本文100–107行、British Library本文42–45,67–68行。匿名刊行と初期の受容を前面に。"
+      "scope": "Oxford本文100–107行、British Library本文42–45,67–68行。匿名刊行と初期の受容を前面に。",
+      "note": "Oxfordの初版解説100行で匿名刊行と初期の受容を確認。改訂版と初めて作者名が載った版を混同しない表現。"
     },
     "related_image": {
       "status": "rights_checked",
@@ -8243,9 +8252,10 @@
     },
     "episode_guid": "d5cf8b71-36a5-4b5c-aa42-da8b3ddf1100",
     "qa_review": {
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-11-30",
       "status": "rechecked",
-      "scope": "The 2001 Archive本文18–19行：38フィートの回転セット、固定家具、俳優の歩行、監督の映像による演出。"
+      "scope": "The 2001 Archive本文18–19行：38フィートの回転セット、固定家具、俳優の歩行、監督の映像による演出。",
+      "note": "制作資料19行で直径38フィート、固定された家具・俳優の立ち位置、別室の映像確認を照合。"
     },
     "related_image": {
       "status": "rights_checked",
