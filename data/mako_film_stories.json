@@ -1328,21 +1328,21 @@
     "review_status": "source_checked",
     "checked_on": "2026-11-27",
     "related_image": {
-      "status": "pending",
-      "asset_kind": "historical_art",
-      "asset_title": "『Safety Last!』の1923年3月31日付の映画業界誌広告",
-      "relation": "映画公開当時の公式広告。時計にぶら下がる眼鏡姿のロイドを描いている。劇場用ポスターとは区別する。",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Safety_Last_-_Motion_Picture_News%2C_March_31%2C_1923.jpg",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Safety_Last_-_Motion_Picture_News%2C_March_31%2C_1923.jpg",
-      "license": "public_domain",
-      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Safety_Last_-_Motion_Picture_News%2C_March_31%2C_1923.jpg",
-      "rights_basis": "Motion Picture News 1923-03-31 p.1576付近、Pathécomedy名義の米国公表広告。個別ページ120–141行に原誌スキャン、制作名義、米国PD表示。日本の団体名義または無名著作物の公表後の保護期間に米国戦時加算を含めても満了と判断。603KB、直接画像表示成功。商標は歴史資料として表示し提携を示唆しない。",
-      "credit": "Pathécomedy／Motion Picture News（1923年3月31日）",
-      "checked_on": "2026-11-27",
+      "status": "rights_checked",
+      "asset_kind": "archival_photo",
+      "asset_title": "ネブラスカ州バーチャードのハロルド・ロイドの生家",
+      "relation": "眼鏡の青年を演じたロイドの生家を2012年に北東側から撮影した写真。映画のセットとは別の建物。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harold_Lloyd_birthplace_from_NE_1.JPG",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Harold_Lloyd_birthplace_from_NE_1.JPG",
+      "license": "CC0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Harold_Lloyd_birthplace_from_NE_1.JPG",
+      "rights_basis": "Ammodramusが2012年3月13日に撮影した生家の外観。個別ページ120–130行で本人のCC0 1.0による商用利用を確認。原画像1654×964・573 KBを直接開いた。",
+      "credit": "Ammodramus／CC0 1.0",
+      "checked_on": "2026-11-30",
       "qa_review": {
-        "status": "pending",
+        "status": "rechecked",
         "checked_on": "2026-11-30",
-        "note": "原誌スキャンの個別ページは米国限定のPD表示。配信先での作者・権利期間の根拠を補完、または許諾が明確な画像に交換する。"
+        "note": "Ammodramusが2012年3月13日に撮影した生家の外観。個別ページ120–130行で本人のCC0 1.0による商用利用を確認。原画像1654×964・573 KBを直接開いた。"
       }
     },
     "qa_review": {
@@ -1935,18 +1935,22 @@
     "review_status": "source_checked",
     "checked_on": "2026-11-27",
     "related_image": {
-      "status": "pending",
-      "source_url": "https://commons.wikimedia.org/wiki/File:BlackmailUSWindowCardOndra.jpg",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/BlackmailUSWindowCardOndra.jpg",
-      "license": "public_domain",
-      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:BlackmailUSWindowCardOndra.jpg",
-      "rights_basis": "個別ページ113–129行：1929年米国公表の法人広告。米国では1929年公表の95年経過により満了、日本は法人名義の公表後50年と戦時加算を考慮しても2018年延長前に満了。文化庁 https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html 。ポスター集Hitchcock Poster Art pp.14–15参照が個別ページに記載。原画像134KBを実表示確認。",
-      "credit": "Sono Art-World Wide／WalterFilm経由／Wikimedia Commons",
-      "checked_on": "2026-11-27",
-      "asset_kind": "historical_art",
-      "asset_title": "『恐喝』1929年米国劇場用ウィンドウカード",
-      "relation": "主演女優を描き、The Powerful Talking Pictureとトーキーを宣伝した当時の劇場用広告。",
-      "review_note": "米国広告の公表年は確認。配給会社の表示だけではカードの作者・配信対象地域での権利まで確定しない。明示許諾のあるマイク等の関連資料を優先して差し替える。"
+      "status": "rights_checked",
+      "asset_kind": "related_object",
+      "asset_title": "1920年代のマルコーニ・ライス式マイク",
+      "relation": "画面外で声を収録した時代のマイクの参考例。『恐喝』で使われた機材の特定を意味しない。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Marconi_Reisz_microphone.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Marconi_Reisz_microphone.jpg",
+      "license": "CC-BY-SA",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Marconi_Reisz_microphone.jpg",
+      "rights_basis": "2014年にオロモウツの地域博物館で撮影。個別ページ125–146行でJan Kameníček本人の作品、CC BY-SA 4.0を確認。原画像1536×2304・1.68 MBを直接開いた。",
+      "credit": "Jan Kameníček／CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/（無改変）",
+      "checked_on": "2026-11-30",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "2014年にオロモウツの地域博物館で撮影。個別ページ125–146行でJan Kameníček本人の作品、CC BY-SA 4.0を確認。原画像1536×2304・1.68 MBを直接開いた。"
+      }
     },
     "qa_review": {
       "status": "rechecked",
