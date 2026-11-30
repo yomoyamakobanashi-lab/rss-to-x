@@ -3013,14 +3013,24 @@
       "status": "rights_checked",
       "asset_kind": "archival_photo",
       "asset_title": "パリのサン・マルタン運河の清掃時に見つかった自転車（2016年）",
-      "relation": "宮﨑駿が語った川の清掃体験と同種の現実の事例。映画の着想元となった日本の川ではない。",
+      "relation": "宮﨑駿が語った川の清掃体験と同種の現実の事例。映画の着想元となった日本の川ではない。 パリでの別の清掃事例で、宮﨑監督が清掃した川とは異なる。",
       "source_url": "https://commons.wikimedia.org/wiki/File:Velo_dans_le_canal.jpg",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Velo_dans_le_canal.jpg/960px-Velo_dans_le_canal.jpg",
       "license": "CC-BY-SA",
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Velo_dans_le_canal.jpg",
       "rights_basis": "個別ページ123–144行、2016年1月6日、本人撮影、CC BY-SA 4.0 International。商用共有可。原画像5.52MBのため960×640版を実表示確認。画像は泥に埋まった自転車を写す。CIで実配信容量も検査する。",
       "credit": "Yvesmaurin (Yves Maurin)／CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ （縮小のみ）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "パリの運河清掃で見つかった自転車。本人撮影・CC BY-SA 4.0を確認。映画の着想地と別の事例であることを画像説明に明記。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "監督の会見42行に川底から突き出た車輪。New Yorkerの取材と神道モチーフを扱う論文要旨を照合。"
     }
   },
   {
@@ -3063,7 +3073,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Elephant-Melbourne-Zoo-20070224-062.jpg",
       "rights_basis": "Gary Houstonの自己撮影、個別ページ120–137行でCC0 1.0、1.13MB。直接画像表示確認。",
       "credit": "子ゾウの参考写真／Gary Houston",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Gary Houstonのメルボルン動物園の子ゾウ、本人撮影のCC0。録音されたサンフランシスコの個体とは区別。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "NPRの取材と配信局の本文で子ゾウが一度だけ上げた声、低音のトラ、別の恐竜で使ったロバを区別。"
     }
   },
   {
@@ -3124,7 +3144,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Stained_Glass_Panel_with_a_Knight_and_His_Patron_Saint_MET_sf41-170-104abs1.jpg",
         "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Stained_Glass_Panel_with_a_Knight_and_His_Patron_Saint_MET_sf41-170-104abs1.jpg",
         "rights_basis": "Metropolitan Museum of Art所蔵41.170.104a-c、object ID467836。個別ページ144–150行とメタデータ183行に美術館提供CC0。原画像561KB表示成功。"
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "The Met所蔵41.170.104a-cの騎士と守護聖人。個別Public Domain表示とCC0方針を照合。劇中デザインとは別の参考作例。 配信URLは実CI #50の登録138件全件取得に含まれる。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "ILMの作品別記録でステンドグラスの騎士とT-1000のそれぞれの「初」の範囲を確認。"
     }
   },
   {
@@ -3134,7 +3164,7 @@
     "topic_key": "psycho-no-late-admission-campaign",
     "category": "映画トリビア研究所",
     "posts": [
-      "上映が始まった映画館には入れてもらえない。今では普通に思えるそのルールを、強烈に宣伝した映画がある。\n\n1960年の『#サイコ』だ。\n#まこの映画小話",
+      "途中から入って、見逃した冒頭を次の回で観る。そんな映画館の客に、ヒッチコックは最初からの鑑賞を求めた。\n\n1960年の『#サイコ』は、入口からもう始まっていた。\n#まこの映画小話",
       "かつては上映中に入館し、途中から映画を観ることも珍しくなかった。BFI掲載の映画研究者リンダ・ウィリアムズの論考によれば、ヒッチコックは観客に最初から最後まで鑑賞させることを重視した。",
       "監督は上映途中の入場を認めない方針を打ち出した。観客に物語の驚きを順番通り体験してもらうためだったとされる。予告編も、映画の秘密を極力明かさない作りだった。",
       "この作品の宣伝は、映画をどう観るべきかという観客の習慣にも関わった。もちろん現代の上映方式すべてを一作品が発明したわけではないが、映画館の観賞体験を変えた重要な一例だ。",
@@ -3175,7 +3205,17 @@
           "review_note": "1960年劇場向け遅刻入場禁止広告。個別ページ120–137行、Heritage Auctions由来、米国で更新なしPDとされるが他国の保護期間の注意書きあり。作者不詳、職務著作推定。日本・配信地域での権利を確認するまで保留。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Cla-Zel外観の撮影者w_lemayとFlickrで確認されたCC BY-SA 2.0。映画館の一例で、本作の上映館との主張はしない。 配信URLは実CI #50の登録138件全件取得に含まれる。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFI掲載論考が引く1960年の監督発言を照合。当時の途中入場の慣習と本作に限った措置を区別。"
     }
   },
   {
@@ -3224,7 +3264,17 @@
       "rights_evidence_url": "https://www.metmuseum.org/policies/image-resources",
       "rights_basis": "個別ページにPublic Domain表示。画像は1550年頃の胴丸本体（18世紀の兜は写っていない）。原作品は日米とも保護期間満了、博物館による写真はMet CC0方針で商用・非商用の再利用可。公式直配信の実画像表示確認。",
       "credit": "The Metropolitan Museum of Art, Gift of Bashford Dean, 1914, 14.100.120a–g",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "The Met所蔵14.100.120a–gの胴丸。Public Domainと公式CC0方針を確認。映画の衣装ではない。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "スター・ウォーズ公式記事のルーカスの回想と執筆者による画面・人物比較を分け、Criterionの作品紹介で農民の立場を確認。"
     }
   },
   {
@@ -3236,7 +3286,7 @@
     "posts": [
       "オペラ座の怪人は架空の人物。でも、劇場で起きた事故まで作り話だったわけではない。\n\n『#オペラ座の怪人』の恐怖には、パリの劇場が実際に経験した出来事が織り込まれている。\n#まこの映画小話",
       "パリ・オペラ座の公式解説は、1862年の踊り子の衣装の火災や1896年のシャンデリアにまつわる事故を、小説の着想となった実際の出来事として紹介する。地下の貯水空間や5番の桟敷席も物語のイメージと結びついた。",
-      "1925年の映画化では、実在の劇場の設計図を参照したセットが米国のスタジオに建設されたと、当時の製作発表に記録されている。衣装担当者は19世紀のオペラ公演で使われた衣装を探したという。",
+      "1925年の映画化で、スタジオはパリ・オペラ座の設計図をもとにセットを建てたと発表した。1924年の業界紙によると、衣装担当者が仏独で探したのは、1890年代にグノーのオペラ『ファウスト』の上演で使われた衣装だった。",
       "現実の建物の歴史から怪談が生まれ、その怪談のために遠く離れた場所で建物が再現された。幽霊の存在を確かめる話ではなく、現実の空間がフィクションを支える話だ。"
     ],
     "sources": [
@@ -3272,7 +3322,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Palais_Garnier_foyer%2C_Paris.jpg",
       "rights_basis": "Gerda Arendt自身の2023年撮影、個別ページ121–138行のCC0 1.0、19世紀の内装装飾。4.44MB、直接画像表示確認。",
       "credit": "ガルニエ宮／Gerda Arendt",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "ガルニエ宮大広間の自己撮影、Gerda ArendtのCC0を個別ページで確認。1925年の映画セットとは別の現地写真。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "オペラ座公式解説の事故とAFIが引く1924年の製作発表・業界紙を区別。セットの設計図と『ファウスト』の衣装探しを具体化。"
     }
   },
   {
@@ -3314,7 +3374,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Exorcist_Stairs.jpg",
       "rights_basis": "Dmitry K撮影、2007年、Flickr出典。個別ページ121–144行にCC BY 2.0と2009年のFlickreviewR確認。原画像516KB表示確認。無改変、作者・ライセンス・出典を明記。推奨を示唆しない。",
       "credit": "Dmitry K（改変なし） https://creativecommons.org/licenses/by/2.0/",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "ロケ地の階段そのもの。Dmitry KのFlickr由来、Commonsの2009年のライセンス確認とCC BY 2.0を照合。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "大学図書館の撮影地資料71–72行で74段、旧称、撮影時期、ブラッティが在学中に見た新聞報道を確認。"
     }
   },
   {
@@ -3327,7 +3397,7 @@
       "軍艦が瞬間移動したという都市伝説。実はその噂を解説した米国海軍の資料が公開されている。\n\n1984年の映画『#フィラデルフィアエクスペリメント』の元になった話をたどる。\n#まこの映画小話",
       "米海軍研究局の説明では、噂の発端は1955年のUFO本と、その著者に届いた手紙だった。手紙には1943年に軍艦が姿を消したという主張があったが、報道されたとされる新聞は特定されていない。",
       "海軍は船の磁気的な検知を抑える研究などが噂の背景になった可能性を挙げている。目に見えなくすることとは別の技術だ。実際に瞬間移動を実現したという説明ではない。",
-      "海軍研究局自身も1946年に設立された組織であり、透明化の研究は行っていないと説明している。映画では架空の実験が物語を動かすが、その冒頭の説明を史料として読んではいけない。"
+      "一方、映画に写った軍艦には確かな身元がある。AFIによると、エルドリッジ役を務めたのは駆逐艦ラフィー。撮影したのもフィラデルフィアではなく、サウスカロライナ州チャールストンだった。"
     ],
     "sources": [
       {
@@ -3362,7 +3432,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:USS_Eldridge_(DE-173)_underway,_circa_in_1944.jpg",
       "rights_basis": "個別ページ133–143行、1944年頃の米海軍職務写真、NavSource由来、PD-US Navyと全関連権利について既知の制限なしを示すPDM。日本についても1944年の旧法写真の保護期間は戦時加算を考慮して満了。米海軍の公式解説 https://www.history.navy.mil/content/history/nhhc/research/library/online-reading-room/title-list-alphabetically/p/philadelphia-experiment.html で艦名を照合。原画像729×398、92KBを表示確認。",
       "credit": "U.S. Navy／NavSource／Wikimedia Commons",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1944年頃のエルドリッジそのもの。米海軍の職務写真との個別表示、制作年代と出典NavSourceを照合。映画に出演したラフィーとは別。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "米海軍研究局の情報シート10–20行とAFI製作史56行を照合。軍の説明と映画に実際に登場する代役艦を区別。"
     }
   },
   {
@@ -3410,7 +3490,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:George_Bush_Center_for_Intelligence_CIA.JPG",
       "rights_basis": "個別ページ125–152行、2008年12月28日撮影者本人の写真、CC BY-SA 3.0 Unportedを選択。標識は事実的名称と標準的な文字・形状。商用共有可。590×649、197KB、原画像実表示確認。",
       "credit": "Fletcher6／CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/（Commons掲載の切り抜き版）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Fletcher6撮影の道路案内標識。個別ページの作者とCC BY-SA 3.0を照合。計画の施設を写した写真とは記さない。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "CIA公式解説54–58行で移管時期と独立評価の範囲を確認。映画は劇映画として扱う。"
     }
   },
   {
@@ -3452,7 +3542,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Debrie_Parvo_35mm_Movie_Camera.jpg",
       "rights_basis": "Commons 121–142行：2012年撮影者本人による明示的CC BY-SA 3.0。1927年製の工業製品を撮影した写真。全地域で商用共有可、出典・作者・ライセンスを明記し無改変で添付。原画像1.3MBを表示確認。",
       "credit": "Fletcher6／CC BY-SA 3.0（無改変） https://creativecommons.org/licenses/by-sa/3.0/",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1927年製撮影機のFletcher6による写真。CC BY-SA 3.0の表示を確認。撮影に使われた現物との主張はしない。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFI解説10–16行で三都市の合成、編集者・撮影者の名とモンタージュの共同作業を照合。"
     }
   },
   {
@@ -3464,7 +3564,7 @@
     "posts": [
       "バレエを撮るだけなら、客席にカメラを置けばいい。では、映画にしかできないバレエとは？\n\n1948年の『#赤い靴』はその問いに挑んだ名作だ。\n#まこの映画小話",
       "パウエルとプレスバーガーはアンデルセンの童話をもとに、踊りへの情熱と人生の葛藤を描いた。主演のモイラ・シアラーは実際のバレリーナ。音楽を表現の中心に据えた映画を二人は目指した。",
-      "劇中のバレエは一つの舞台を正面から記録したものではない。BFIの所蔵資料には、美術家ハイン・ヘクロートらが考案した場面の連なりが残る。映像は分けて撮影し、編集で一つの踊りに組み立てられた。",
+      "BFIの展示資料には、美術家ハイン・ヘクロートとスケッチ担当のアイヴァー・ベドウズが構想したバレエの場面が残る。客席からなら踊りは時間順に進む。映画では場面を順不同で撮り、編集室で踊りの時間を組み立てられる。",
       "映画は美術と音楽の両部門でアカデミー賞を受賞した。踊りを忠実に保存するのではなく、色彩、編集、音楽を組み合わせて別の芸術にする。この発想が魅力だ。"
     ],
     "sources": [
@@ -3506,7 +3606,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Dancer_Onstage_MET_DT1913.jpg",
         "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Dancer_Onstage_MET_DT1913.jpg",
         "rights_basis": "Metropolitan Museum of Art所蔵1974.356.30、Degas 1917年没。Commons個別ページ169–175行に美術館提供CC0。原画像3.32MB確認。"
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "The Metのドガ作品1974.356.30。作品ページのPublic Domain、館のCC0規約を照合。舞台上の踊り手を描いた参考作品。 配信URLは実CI #50の登録138件全件取得に含まれる。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFIの展示解説49行で美術家に加えスケッチ担当者を特定。映画の撮影順と編集を、バレエを舞台で続けて観る場合と比較。"
     }
   },
   {
@@ -3533,6 +3643,12 @@
         "url": "https://dictionary.apa.org/truman-show-delusion",
         "supports": "4–6行：用語の提案者と時期、定義、独立性をめぐる異論。",
         "access_scope": "心理学専門辞典本文"
+      },
+      {
+        "name": "Gold & Gold (2012)｜The “Truman Show” delusion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22640240/",
+        "supports": "著者による症例報告。妄想が取る具体的な題材と文化との関係。",
+        "access_scope": "査読論文の公開要旨"
       }
     ],
     "review_status": "source_checked",
@@ -3554,7 +3670,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:House_from_The_Truman_Show_film.jpg",
       "rights_basis": "個別ページ120–141行、2018年本人撮影、CC BY-SA 4.0 International。公道から見える米国建築の外観（17 USC 120(a)）、日本の建築著作物の写真利用は著作権法46条の範囲。商用共有可。原画像3.6MBの実表示確認。",
       "credit": "Jakesilb14／CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/（無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "撮影に使われた住宅の外観。Jakesilb14撮影、CC BY-SA 4.0を個別ページで確認。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "APA辞典の提案年と異論を兄弟自身の2012年症例論文要旨と照合。症例報告と独立した病名を区別。"
     }
   },
   {
@@ -3602,7 +3728,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_McGurk_Effect.webm",
       "rights_basis": "個別ページ121–150行、2024年YouTubeのCC BY 3.0表示。商用共有・翻案可。人物の番組支持を示さず、実演内容の紹介のみ。背景の絵画は付随的。個別ページの960×540 JPEGプレビューの実表示確認、CIで媒体と容量を再確認。",
       "credit": "The Plant Yourself Podcast／CC BY 3.0 https://creativecommons.org/licenses/by/3.0/（動画からの静止画）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "実演者が公開した動画の静止画。CommonsでThe Plant Yourself Podcastの名義とCC BY 3.0を確認。動画からの切り出しをクレジットに明示。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "原著の著者と刊年をPubMedで確認。ティッパナの論考74–78行で音声b・映像g・知覚dは融合反応の一例と確認。"
     }
   },
   {
@@ -3612,7 +3748,7 @@
     "topic_key": "elephant-man-merrick-autobiography",
     "category": "銀幕人文学",
     "posts": [
-      "映画『#エレファントマン』の主人公はジョン・メリック。実在した人物の名前はジョゼフ・ケアリー・メリックだった。\n\nさらに、本人の視点で書かれた小冊子も残っている。\n#まこの映画小話",
+      "映画『#エレファントマン』の主人公はジョン・メリック。実在した人物の名前はジョゼフ・ケアリー・メリックだった。\n\nさらに、彼の人生を一人称で語る小冊子も残っている。\n#まこの映画小話",
       "19世紀末のロンドンでは、身体に障害のあるメリックが見世物として紹介された。1980年のデヴィッド・リンチの映画は、医師との出会いをジョンという名前の人物を通して描いている。",
       "ロンドン博物館によると、1884年の自伝的小冊子は興行の場で販売され、メリックも利益の半分を受け取った。幼少期や仕事を得る難しさが一人称で語られている。",
       "ただし本人がどこまで執筆し、興行主がどこまで関与したかは不明だ。映画の語りだけで彼の人生を知ったつもりにならず、本人の視点を伝える限られた資料にも向き合う必要がある。"
@@ -3658,7 +3794,17 @@
         "review_note": "1890年BMJ掲載、撮影者不詳、英国・米国PD表記と原画像575KB確認。ただし身体を露出した医学写真で、人物の尊厳と記事の主題を考慮し、服を着た肖像や本人の文書を優先する。",
         "checked_on": "2026-11-27"
       },
-      "credit": "1889年頃の肖像／Royal London Hospital Archives RLHLH/P/3/24/2"
+      "credit": "1889年頃の肖像／Royal London Hospital Archives RLHLH/P/3/24/2",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1889年頃に配布された作者不詳の名刺判写真。アーカイブ番号と英国の匿名作品としての個別権利表示を確認。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "London Museumの152–157行で利益の配分と執筆者の不確実性、映画側の人物名をCriterionで照合。冒頭の「本人の視点」を「一人称」に修正。"
     }
   },
   {
@@ -3670,7 +3816,7 @@
     "posts": [
       "無言の身振りで世界を笑わせてきた喜劇王が、最後に長い言葉を観客へ届けた。\n\n1940年の『#チャップリンの独裁者』。その演説には映画史上の転換がある。\n#まこの映画小話",
       "チャップリン公式サイトの製作史によると、1938年秋、ミュンヘン会談の頃には脚本の初稿ができつつあった。英国は翌年ドイツと戦争状態に入り、映画は米国が参戦する前の1940年10月にニューヨークで公開された。",
-      "チャップリンは独裁者とユダヤ人の床屋を一人二役で演じる。それまで国籍や母語を限定しない身振りで愛された人物像とは異なり、最後には政治的な言葉を正面から語る。",
+      "チャップリンは独裁者とユダヤ人の床屋を一人二役で演じる。それまで国籍や母語を限定しない身振りで愛された人物像とは異なり、最後には床屋が壇上に立ち、政治的な言葉を正面から語る。",
       "笑いが言葉へ変わる瞬間は、喜劇の失敗なのか、それとも喜劇だけでは伝えられないことがあったのか。観客を笑わせる映画が、観客に判断を求める映画に変わるところが面白い。"
     ],
     "sources": [
@@ -3700,7 +3846,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_reads_Film_Fun%2C_1915.jpg",
       "rights_basis": "1915年米国Film Fun誌の無署名掲載写真。個別ページ121–137行に原誌スキャン、米国および無名著作物の公表後95年以下の国のPD表示。日本の無名著作物期間＋戦時加算を考慮しても満了。2.75MB、直接画像表示成功。",
       "credit": "Film Fun（1915）／Internet Archive",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1915年の米国Film Fun誌に無署名掲載。個別ページで原誌と匿名公表作品のPD根拠を確認。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "公式製作史でミュンヘン会談当時の初稿、1940年10月の公開と二役を照合。床屋が演説する役柄を明確化。"
     }
   },
   {
@@ -3748,7 +3904,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Richard_Williams_Animation_1985.jpg",
       "rights_basis": "Commons個別ページ109–154行、Alexander Williams自己制作・CC BY-SA 4.0 International。ファイル名・題名は1985年、デジタル画像の日付は2020年。古い建物外観と社名の文字看板が主題。原画像1.07MBを実表示確認。商用共有可。",
       "credit": "Alexander Williams／CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/（無改変）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "制作を担ったRichard Williams Animationのスタジオ外観。撮影者Alexander WilliamsのCC BY-SA 4.0を確認。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "ILM資料77–81行の隠し機構、収録現場で掛け合った声優、セルと実写の合成担当を照合。"
     }
   },
   {
@@ -3796,7 +3962,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Octopus_vulgaris_-_National_Museum_of_Nature_and_Science,_Tokyo_-_DSC07565.JPG",
       "rights_basis": "Daderotの2013年自己撮影、国立科学博物館展示。個別ページ119–129行に撮影制限なしとCC0 1.0 Universalを明記。標本（自然物）の写真、原画像3.22MB表示確認。",
       "credit": "タコの標本／Daderot（国立科学博物館、2013）",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "Daderot撮影のタコ標本。個別のCC0を確認。実物の腕の参考写真として区別。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "ILMのImocap開発記録23–25行と制作陣の証言125行で演技参照、触手の個別制御、表情を優先する設計を確認。"
     }
   },
   {
@@ -3807,7 +3983,7 @@
     "category": "映画トリビア研究所",
     "posts": [
       "映画の始まりには、列車が画面から飛び出すと思った観客が逃げたという伝説がある。\n\nリュミエール兄弟の『#ラシオタ駅への列車の到着』。この逸話、実は映画史家が疑っている。\n#まこの映画小話",
-      "映画史研究者マルティン・ロイペルディンガーの2004年の論考を紹介した国際ドキュメンタリー協会の記事によれば、当時の観客が本当にパニックに陥ったことを示す同時代の報告は見つかっていない。",
+      "映画史研究者マルティン・ロイペルディンガーは、当時の会場の出入口に注目した。混雑する狭い階段に観客が殺到したなら、警察や新聞に痕跡が残るはずだ。ところが、集団パニックを裏づける同時代の報告は見つかっていないという。",
       "作家ゴーリキーは列車が迫ってくるような映像体験を印象的に描いた。ところが、その感想と観客が物理的な危険を信じて逃げたという出来事は同じではない。後の映画史にもパニックの逸話が引き継がれた。",
       "新しいメディアの力を語るために、かつての観客を今よりも騙されやすい存在として描いてしまう。そんな映画史の語り方まで含め、この短い映画は面白い。"
     ],
@@ -3817,6 +3993,12 @@
         "url": "https://www.documentary.org/feature/lumiere-illuminated-moving-image-debunks-myths-surrounding-arrival-train",
         "supports": "56–63行：研究者の論考紹介、ゴーリキーの感想、同時代パニック報告の不在、逸話の流通。原論文の直接閲覧ではない。",
         "access_scope": "研究論文を紹介する公開記事本文"
+      },
+      {
+        "name": "Martin Loiperdinger｜Lumière’s Arrival of the Train: Cinema’s Founding Myth",
+        "url": "https://komparativna.ffzg.unizg.hr/wp-content/uploads/2012/10/doc-275-4.1loiperdinger.pdf",
+        "supports": "著者が会場の構造と同時代報道を検討し、集団パニックを確認できないと結論する。",
+        "access_scope": "原論文全文"
       }
     ],
     "review_status": "source_checked",
@@ -3846,7 +4028,17 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:L'Arriv%C3%A9e_d'un_train_en_gare_de_La_Ciotat.jpg",
         "review_note": "MoMA出典、原画像631KB表示成功、米国PDのみ。共同作者Auguste 1954年没、フランス・日本の戦時加算等の確認が必要。",
         "checked_on": "2026-11-27"
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "The Met所蔵1997.82の立体写真。作品ページとOA規約を照合。後年のリュミエール映画とは異なる鉄道の視覚資料。 配信URLは実CI #50の登録138件全件取得に含まれる。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "ロイペルディンガーの原論文で劇場の出入口、新聞・警察記録を用いた推論を確認し、二次資料経由だった記述を更新。"
     }
   },
   {
@@ -3859,7 +4051,7 @@
       "世界最初期の映画の一つは、映画フィルムではなく一枚の紙に残された画像から、著作権登録の正体が判明した。\n#まこの映画小話 #映画史",
       "米国で映画を著作権登録する専用の区分ができたのは1912年。それ以前、映画製作者はフィルムの各コマを印画紙に焼き付け、写真として登録する方法を使った。",
       "1893年の米国最初の映画著作権登録は作品名が曖昧だった。2022年、研究者クラウディ・オプ・デン・カンプが米国議会図書館で1893年11月14日付の手紙を発見した。",
-      "手紙には鍛冶屋の場面の小さな写真が18枚添えられていた。これにより登録作品が『鍛冶屋の場面』と特定された。フィルム自体は既に知られていたが、登録記録と結びつける証拠が欠けていたのだ。",
+      "手紙に添えられた一枚の紙には、小さな画像が二列、計18コマ焼き付けられていた。金床を囲む三人の姿が見える。これにより登録作品が『鍛冶屋の場面』と特定された。フィルム自体は既に知られていたが、登録記録と結びつける証拠が欠けていたのだ。",
       "映画を研究するには映像だけでなく手紙、帳簿、写真も必要になる。著作権を守るための事務手続きが、一世紀以上後に映画史の謎を解いた。"
     ],
     "sources": [
@@ -3903,7 +4095,17 @@
           "review_note": "個別ページとNPS出典・1893年の米国PDを再確認したが画像ファイル取得エラー。LOC公式記事にも実際の登録紙焼き画像あり、画像の直接URL・利用条件を別途確認する。",
           "checked_on": "2026-11-27"
         }
+      },
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "1893年の映画の連続コマ。個別ページで米国国立公園局の資料番号と公表時期を確認。照会状に添付された現物とは区別。 配信URLは実CI #50の登録138件全件取得に含まれる。"
       }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "議会図書館の発表で、翌月の照会状に添付された一枚の紙の上の二列18コマと確認。18枚の別々の写真との誤読を修正。"
     }
   },
   {
@@ -3951,7 +4153,17 @@
       "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Lafcadio_Hearn_portrait.jpg",
       "rights_basis": "富山大学附属図書館由来、Frederick Gutekunst（1917年没）、1889年。個別ページ127–158行で原産国および米国PD、著作者を確認。日本の戦時加算を含む保護期間も満了。73KB、直接画像表示成功。",
       "credit": "Frederick Gutekunst／富山大学附属図書館",
-      "checked_on": "2026-11-27"
+      "checked_on": "2026-11-27",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-11-30",
+        "note": "ハーンの肖像。富山大学由来の撮影者Gutekunstと1889年の制作年を個別ページで照合。 配信URLは実CI #50の登録138件全件取得に含まれる。"
+      }
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-11-30",
+      "note": "BFIと作品紹介でハーンの複数の著作、四話構成、手描きの空を確認。全話が1904年の一冊に由来するとは記さない。"
     }
   },
   {
