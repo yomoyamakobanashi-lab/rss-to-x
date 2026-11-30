@@ -52,12 +52,12 @@ class MakoStoriesTests(unittest.TestCase):
     def test_weekday_and_used_filter(self):
         rows=bank.load_bank()
         state={"days":{},"used_story_ids":[]}
-        date=datetime(2026,11,27,7,tzinfo=JST)
+        date=datetime(2026,11,27,21,tzinfo=JST)
         r=pub.due_story(date,state,rows)
         self.assertEqual(r["weekday"],4)
         state["days"][date.date().isoformat()]={"story":{"status":"reserved"}}
         self.assertIsNone(pub.due_story(date,state,rows))
-        self.assertIsNone(pub.due_story(date.replace(hour=6),{"days":{},"used_story_ids":[]},rows))
+        self.assertIsNone(pub.due_story(date.replace(hour=20),{"days":{},"used_story_ids":[]},rows))
 
     def test_reserve_before_write_and_no_duplicate(self):
         now=datetime.now(JST); date=now.date().isoformat()
@@ -89,6 +89,45 @@ class MakoStoriesTests(unittest.TestCase):
                 pub.reserve_and_send(state,date,"story","story","test",["test"])
             self.assertEqual(send.call_count,1)
             self.assertEqual(state["days"][date]["story"]["status"],"reserved")
+
+class CompanionTests(unittest.TestCase):
+    def setUp(self):
+        self.now=datetime(2026,12,3,12,tzinfo=JST)
+        self.state={"days":{},"used_story_ids":[]}
+
+    def test_weekday_rotation(self):
+        self.assertEqual(pub.WEEKDAY_COMPANION,("funny","archive","funny","survey","news","funny","archive"))
+
+    def test_before_noon_no_feed_or_send(self):
+        with patch.object(pub,"newest_feed") as feed, patch.object(pub,"reserve_and_send") as send:
+            pub.companion(self.now.replace(hour=11),self.state)
+            feed.assert_not_called()
+            send.assert_not_called()
+
+    def test_note_before_weekday(self):
+        with patch.object(pub,"newest_feed",return_value=(None,{},"pod")), patch.object(pub.podcast,"entry_timestamp",return_value=self.now.timestamp()-200000), patch.object(pub.podcast,"load_state",return_value={}), patch.object(pub,"note_candidate",return_value=("n",["note","link"])), patch.object(pub.note,"load_state",return_value={}), patch.object(pub.note,"save_state"), patch.object(pub,"reserve_and_send") as send, patch.object(pub,"survey_companion") as survey:
+            pub.companion(self.now,self.state)
+            send.assert_called_once_with(self.state,"2026-12-03","companion","note","note:n",["note","link"])
+            survey.assert_not_called()
+
+    def test_weekday_survey_and_fallback(self):
+        with patch.object(pub,"newest_feed",return_value=(None,{},"pod")), patch.object(pub.podcast,"entry_timestamp",return_value=self.now.timestamp()-200000), patch.object(pub.podcast,"load_state",return_value={}), patch.object(pub,"note_candidate",return_value=None), patch.object(pub,"survey_companion",return_value=False) as survey, patch.object(pub,"funny_companion",return_value=True) as funny, patch.object(pub,"archive_companion") as archive:
+            pub.companion(self.now,self.state)
+            survey.assert_called_once()
+            funny.assert_called_once()
+            archive.assert_not_called()
+
+    def test_already_reserved_companion_never_looks_up_feed(self):
+        self.state["days"]["2026-12-03"]={"companion":{"status":"reserved"}}
+        with patch.object(pub,"newest_feed") as feed:
+            pub.companion(self.now,self.state)
+            feed.assert_not_called()
+
+    def test_news_url_rejects_aggregator(self):
+        from unittest.mock import MagicMock
+        response=MagicMock(url="https://news.google.com/rss/articles/test",text="<title>映画公開</title>")
+        with patch.object(pub.requests,"get",return_value=response):
+            self.assertIsNone(pub.verified_news_url({"source":"映画.com","headline":"映画公開","news_url":"https://news.google.com/test"}))
 
 if __name__=="__main__":
     unittest.main()

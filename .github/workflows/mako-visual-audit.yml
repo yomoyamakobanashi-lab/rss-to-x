@@ -10,6 +10,9 @@ on:
       - 'state_mako_publish.json'
       - 'tests/test_mako_posters.py'
       - 'scripts/mako_daily_publisher.py'
+      - 'tests/test_mako_film_stories.py'
+      - '.github/workflows/mako-film-stories.yml'
+      - 'MAKO_FILM_STORIES.md'
   workflow_dispatch:
 
 permissions:

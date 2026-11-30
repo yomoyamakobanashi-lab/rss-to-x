@@ -99,7 +99,7 @@ class MakoPosterTests(unittest.TestCase):
             self.assertEqual(stories.reachable_visual(row),("related_image",row["related_image"]["image_url"]))
 
     def test_no_visual_holds_slot_without_reservation(self):
-        now=datetime(2026,11,27,7,tzinfo=ZoneInfo("Asia/Tokyo"))
+        now=datetime(2026,11,27,21,tzinfo=ZoneInfo("Asia/Tokyo"))
         state={"days":{},"used_story_ids":[]}
         row={"id":"missing","weekday":4}
         with patch.object(pub,"reserve_and_send") as send:
@@ -109,7 +109,7 @@ class MakoPosterTests(unittest.TestCase):
         self.assertEqual(state["used_story_ids"],[])
 
     def test_visual_selection_skips_unavailable_and_preserves_weekday(self):
-        now=datetime(2026,11,27,7,tzinfo=ZoneInfo("Asia/Tokyo"))
+        now=datetime(2026,11,27,21,tzinfo=ZoneInfo("Asia/Tokyo"))
         state={"days":{},"used_story_ids":[]}
         missing={"id":"missing","weekday":4}
         other={"id":"other","weekday":5}
