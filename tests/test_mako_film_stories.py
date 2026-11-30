@@ -60,29 +60,45 @@ class MakoStoriesTests(unittest.TestCase):
         self.assertIsNone(pub.due_story(date.replace(hour=20),{"days":{},"used_story_ids":[]},rows))
 
     def test_reserve_before_write_and_no_duplicate(self):
-        now=datetime.now(JST); date=now.date().isoformat()
+        now=datetime(2026,12,1,21,tzinfo=JST); date=now.date().isoformat()
         state={"days":{},"used_story_ids":[]}
         events=[]
-        with patch.object(pub,"persist_reservation",side_effect=lambda _:events.append("durable")), patch.object(pub,"write_ledger"), patch.object(pub,"post_thread",side_effect=lambda _:events.append("send") or "buffer-id"):
+        with patch.object(pub,"datetime") as clock, patch.object(pub,"persist_reservation",side_effect=lambda _:events.append("durable")), patch.object(pub,"write_ledger"), patch.object(pub,"post_thread",side_effect=lambda _:events.append("send") or "buffer-id"):
+            clock.now.return_value = now
             pub.reserve_and_send(state,date,"story","story","test-id",["test"])
+            clock.now.return_value = now.replace(hour=12)
             pub.reserve_and_send(state,date,"companion","funny","funny:1:test",["test"])
             self.assertEqual(events,["durable","send","durable","send"])
             with self.assertRaises(RuntimeError):
                 pub.reserve_and_send(state,date,"companion","podcast","test-other",["test"])
             self.assertEqual(len(events),4)
 
+    def test_closed_windows_never_reserve_or_send(self):
+        state={"days": {}, "used_story_ids": []}
+        with patch.object(pub, "datetime") as clock, patch.object(pub, "persist_reservation") as persist, patch.object(pub, "post_thread") as send:
+            for slot, hour in (("companion", 13), ("story", 22)):
+                clock.now.return_value=datetime(2026,12,1,hour,tzinfo=JST)
+                with self.assertRaisesRegex(RuntimeError, "window closed"):
+                    pub.reserve_and_send(state,"2026-12-01",slot,slot,"unused",["test"])
+            persist.assert_not_called()
+            send.assert_not_called()
+
     def test_failed_reservation_prevents_send(self):
         state={"days":{},"used_story_ids":[]}
-        date=datetime.now(JST).date().isoformat()
-        with patch.object(pub,"persist_reservation",side_effect=RuntimeError("push rejected")), patch.object(pub,"post_thread") as send:
+        now=datetime(2026,12,1,21,tzinfo=JST)
+        date=now.date().isoformat()
+        with patch.object(pub,"datetime") as clock, patch.object(pub,"persist_reservation",side_effect=RuntimeError("push rejected")), patch.object(pub,"post_thread") as send:
+            clock.now.return_value = now
             with self.assertRaises(RuntimeError):
                 pub.reserve_and_send(state,date,"story","story","test",["test"])
             send.assert_not_called()
 
     def test_ambiguous_submission_never_retried(self):
         state={"days":{},"used_story_ids":[]}
-        date=datetime.now(JST).date().isoformat()
-        with patch.object(pub,"persist_reservation"), patch.object(pub,"post_thread",side_effect=TimeoutError("unknown")) as send:
+        now=datetime(2026,12,1,21,tzinfo=JST)
+        date=now.date().isoformat()
+        with patch.object(pub,"datetime") as clock, patch.object(pub,"persist_reservation"), patch.object(pub,"post_thread",side_effect=TimeoutError("unknown")) as send:
+            clock.now.return_value = now
             with self.assertRaises(TimeoutError):
                 pub.reserve_and_send(state,date,"story","story","test",["test"])
             with self.assertRaises(RuntimeError):
