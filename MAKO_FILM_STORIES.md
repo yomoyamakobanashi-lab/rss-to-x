@@ -31,3 +31,6 @@ Every film story root must have one rights-cleared, reachable image. Prefer the 
 
 ## One-time prelaunch live preview (2026-11-30)
 At the user's explicit request, the unified workflow may process state_mako_test_request.json only on the exact date before start_jst, with the confirmed legacy survey consuming today's companion slot. The ordinary image preflight, reservation, duplicate prevention and Buffer confirmation apply; a push affecting only the request or explicit manual dispatch can invoke it. No preview after the coordinated start date. Normal 12/21 JST schedule remains unchanged. Never retry an ambiguous send.
+
+## Schedule recovery (2026-12-01)
+GitHub scheduled runs may be delayed or dropped. A push on main changing state_mako_recovery_request.json requests an ordinary unified workflow run (not a prelaunch test); it never overrides JST due hours, ledger reservations, daily cap, pending-send checks, rights checks or duplicate controls. Only request recovery after checking main's current ledger and active Actions runs. Do not rerun a submission with an unresolved reservation; reconcile first. Retain normal scheduled workflow and manual dispatch. The expired prelaunch request file no longer triggers a push run.

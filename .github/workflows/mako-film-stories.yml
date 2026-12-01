@@ -5,7 +5,7 @@ on:
     - cron: '2,17,32,47 * * * *'
   push:
     branches: [main]
-    paths: [state_mako_test_request.json]
+    paths: [state_mako_recovery_request.json]
   workflow_dispatch:
     inputs:
       prelaunch_test:
@@ -46,7 +46,7 @@ jobs:
       - name: Publish only via unified ledger
         env:
           REELPAL_UNIFIED_PUBLISH: '1'
-          REELPAL_PRELAUNCH_TEST: ${{ (github.event_name == 'push' || inputs.prelaunch_test == true) && '1' || '0' }}
+          REELPAL_PRELAUNCH_TEST: ${{ (github.event_name == 'workflow_dispatch' && inputs.prelaunch_test == true) && '1' || '0' }}
           TZ: UTC
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_ORGANIZATION_ID: ${{ secrets.BUFFER_ORGANIZATION_ID }}
