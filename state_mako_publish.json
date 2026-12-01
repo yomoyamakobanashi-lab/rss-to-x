@@ -27,11 +27,18 @@
         "buffer_id": "6b0e49810da1630b29c07b5b",
         "external_link": "https://twitter.com/_macobana/status/2127617153582960798",
         "confirmed_at": "2026-12-01T13:13:54.403933+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "tue-capricorn-one",
+        "status": "reserved",
+        "reserved_at": "2026-12-01T21:31:04.114165+09:00"
       }
     }
   },
   "used_story_ids": [
-    "mon-nosferatu-1922"
+    "mon-nosferatu-1922",
+    "tue-capricorn-one"
   ],
   "start_jst": "2026-12-01"
 }
