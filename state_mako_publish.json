@@ -31,8 +31,11 @@
       "story": {
         "kind": "story",
         "key": "tue-capricorn-one",
-        "status": "reserved",
-        "reserved_at": "2026-12-01T21:31:04.114165+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-01T21:31:04.114165+09:00",
+        "buffer_id": "6b0ebe0a2379d3e619cc9c5d",
+        "external_link": "https://twitter.com/_macobana/status/2127742288780472700",
+        "confirmed_at": "2026-12-01T21:31:10.650573+09:00"
       }
     }
   },
