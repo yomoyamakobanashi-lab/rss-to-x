@@ -1,6 +1,6 @@
 {
   "date_jst": "2026-12-01",
   "slot": "companion",
-  "reason": "No scheduled publishing run or reservation at 13:10 JST; recover normal due slot only",
-  "requested_at_jst": "2026-12-01T13:10:00+09:00"
+  "reason": "First recovery run exposed an exclusive-hour guard; retry after fixing due-hour and reservation guards with regression tests",
+  "attempt": 2
 }

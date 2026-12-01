@@ -73,15 +73,25 @@ class MakoStoriesTests(unittest.TestCase):
                 pub.reserve_and_send(state,date,"companion","podcast","test-other",["test"])
             self.assertEqual(len(events),4)
 
-    def test_closed_windows_never_reserve_or_send(self):
+    def test_early_windows_never_reserve_or_send(self):
         state={"days": {}, "used_story_ids": []}
         with patch.object(pub, "datetime") as clock, patch.object(pub, "persist_reservation") as persist, patch.object(pub, "post_thread") as send:
-            for slot, hour in (("companion", 13), ("story", 22)):
+            for slot, hour in (("companion", 11), ("story", 20)):
                 clock.now.return_value=datetime(2026,12,1,hour,tzinfo=JST)
-                with self.assertRaisesRegex(RuntimeError, "window closed"):
+                with self.assertRaisesRegex(RuntimeError, "window not yet open"):
                     pub.reserve_and_send(state,"2026-12-01",slot,slot,"unused",["test"])
             persist.assert_not_called()
             send.assert_not_called()
+
+    def test_delayed_run_can_reserve_due_slot_once(self):
+        state={"days":{}, "used_story_ids":[]}
+        with patch.object(pub,"datetime") as clock, patch.object(pub,"persist_reservation"), patch.object(pub,"write_ledger"), patch.object(pub,"post_thread",return_value="test-id") as send:
+            for slot,hour in (("companion",13),("story",22)):
+                clock.now.return_value=datetime(2026,12,1,hour,tzinfo=JST)
+                pub.reserve_and_send(state,"2026-12-01",slot,slot,"late-"+slot,["test"])
+                with self.assertRaisesRegex(RuntimeError,"Slot already reserved"):
+                    pub.reserve_and_send(state,"2026-12-01",slot,slot,"duplicate-"+slot,["test"])
+            self.assertEqual(send.call_count,2)
 
     def test_failed_reservation_prevents_send(self):
         state={"days":{},"used_story_ids":[]}
@@ -119,6 +129,12 @@ class CompanionTests(unittest.TestCase):
             pub.companion(self.now.replace(hour=11),self.state)
             feed.assert_not_called()
             send.assert_not_called()
+
+    def test_delayed_companion_is_still_due(self):
+        now=self.now.replace(hour=13)
+        with patch.object(pub,"newest_feed",return_value=(None,{},"pod")), patch.object(pub.podcast,"entry_timestamp",return_value=now.timestamp()-200000), patch.object(pub.podcast,"load_state",return_value={}), patch.object(pub,"note_candidate",return_value=None), patch.object(pub,"survey_companion",return_value=True) as survey:
+            pub.companion(now,self.state)
+            survey.assert_called_once()
 
     def test_note_before_weekday(self):
         with patch.object(pub,"newest_feed",return_value=(None,{},"pod")), patch.object(pub.podcast,"entry_timestamp",return_value=self.now.timestamp()-200000), patch.object(pub.podcast,"load_state",return_value={}), patch.object(pub,"note_candidate",return_value=("n",["note","link"])), patch.object(pub.note,"load_state",return_value={}), patch.object(pub.note,"save_state"), patch.object(pub,"reserve_and_send") as send, patch.object(pub,"survey_companion") as survey:

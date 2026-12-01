@@ -34,3 +34,5 @@ At the user's explicit request, the unified workflow may process state_mako_test
 
 ## Schedule recovery (2026-12-01)
 GitHub scheduled runs may be delayed or dropped. A push on main changing state_mako_recovery_request.json requests an ordinary unified workflow run (not a prelaunch test); it never overrides JST due hours, ledger reservations, daily cap, pending-send checks, rights checks or duplicate controls. Only request recovery after checking main's current ledger and active Actions runs. Do not rerun a submission with an unresolved reservation; reconcile first. Retain normal scheduled workflow and manual dispatch. The expired prelaunch request file no longer triggers a push run.
+
+Recovery timing: 12:00 and 21:00 JST are earliest due times, not hard closing times. An unreserved due slot may publish later on the same JST date when a scheduled run is delayed or missed. Never send early, exceed two roots, or backfill a prior date. Regression tests cover late and early reservations and duplicate prevention.
