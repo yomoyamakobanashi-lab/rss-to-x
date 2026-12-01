@@ -22,8 +22,11 @@
       "companion": {
         "kind": "archive",
         "key": "archive:58992dd9-6ede-4512-b08a-e5e1cbeaabc9",
-        "status": "reserved",
-        "reserved_at": "2026-12-01T13:13:51.228949+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-01T13:13:51.228949+09:00",
+        "buffer_id": "6b0e49810da1630b29c07b5b",
+        "external_link": "https://twitter.com/_macobana/status/2127617153582960798",
+        "confirmed_at": "2026-12-01T13:13:54.403933+09:00"
       }
     }
   },
