@@ -1,6 +1,6 @@
 {
   "date_jst": "2026-12-01",
-  "slot": "companion",
-  "reason": "First recovery run exposed an exclusive-hour guard; retry after fixing due-hour and reservation guards with regression tests",
-  "attempt": 2
+  "slot": "story",
+  "reason": "21:30 JST passed without a story reservation or a publishing run in the evening window.",
+  "requested_at_jst": "2026-12-01T21:30:39+09:00"
 }
