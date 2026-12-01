@@ -1,0 +1,34 @@
+{
+  "updated_jst": "2026-12-02",
+  "completed_today": 0,
+  "items": [
+    {
+      "topic_key": "alice-cheshire-cat-idiom",
+      "weekday": 4,
+      "status": "draft_not_publishable",
+      "draft": [
+        "『ふしぎの国のアリス』のチェシャ猫。実は、アリスが生まれる前から英語の世界では笑っていた。",
+        "#まこの映画小話",
+        "キャロルの原作以前から、チェシャ猫のように笑うという慣用表現が存在した。",
+        "原作では猫の身体が消え、笑いだけが残る。言葉の比喩を文字どおりの光景に変える発想が、映画でも印象的な場面になった。"
+      ],
+      "sources": [
+        {
+          "url": "https://bunkyo.repo.nii.ac.jp/record/4508/files/BKSE240004.pdf",
+          "supports": "冒頭27頁：慣用表現の先行、原稿から刊行版への追加"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Alice%27s_adventures_in_Wonderland_%28IA_alicesadventures00carr_10%29.pdf#page=114",
+          "supports": "84頁：身体が消え笑いが残る原作本文と挿絵"
+        }
+      ],
+      "image_candidate": {
+        "url": "https://www.victorianweb.org/art/illustration/tenniel/alice/8.4.html",
+        "status": "not_approved",
+        "note": "1865年Tenniel/Dalziel木口木版。掲載サイトの許諾は学術教育目的限定なので宣伝投稿に転用しない。Commonsの別のPDスキャンを探す。"
+      },
+      "episode_guid": null,
+      "next": "公開カタログにアリス表記なし。LISTENとRSSで該当回を探す。1788年Grose辞書原文、映画の公式資料、PD挿絵個別ページと画像実体、保護期間、レンダラーとCIを確認。草稿のタグは親投稿に統合する。"
+    }
+  ]
+}
