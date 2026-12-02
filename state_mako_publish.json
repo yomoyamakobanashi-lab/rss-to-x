@@ -47,12 +47,19 @@
         "buffer_id": "6b0f90e7a547c92df839af39",
         "external_link": "https://twitter.com/_macobana/status/2127968697079812246",
         "confirmed_at": "2026-12-02T12:30:48.974474+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "wed-tokyo-story",
+        "status": "reserved",
+        "reserved_at": "2026-12-02T21:57:38.045921+09:00"
       }
     }
   },
   "used_story_ids": [
     "mon-nosferatu-1922",
-    "tue-capricorn-one"
+    "tue-capricorn-one",
+    "wed-tokyo-story"
   ],
   "start_jst": "2026-12-01"
 }
