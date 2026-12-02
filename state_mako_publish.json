@@ -51,8 +51,11 @@
       "story": {
         "kind": "story",
         "key": "wed-tokyo-story",
-        "status": "reserved",
-        "reserved_at": "2026-12-02T21:57:38.045921+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-02T21:57:38.045921+09:00",
+        "buffer_id": "6b1015c405e4acf013c6bda3",
+        "external_link": "https://twitter.com/_macobana/status/2128111361099964597",
+        "confirmed_at": "2026-12-02T21:57:44.178204+09:00"
       }
     }
   },
