@@ -1,6 +1,6 @@
 {
-  "date_jst": "2026-12-01",
-  "slot": "story",
-  "reason": "21:30 JST passed without a story reservation or a publishing run in the evening window.",
-  "requested_at_jst": "2026-12-01T21:30:39+09:00"
+  "date_jst": "2026-12-02",
+  "slot": "companion",
+  "reason": "No noon reservation or active publishing run at the 12:30 JST recovery check.",
+  "requested_at_jst": "2026-12-02T12:30:16+09:00"
 }
