@@ -37,6 +37,14 @@
         "external_link": "https://twitter.com/_macobana/status/2127742288780472700",
         "confirmed_at": "2026-12-01T21:31:10.650573+09:00"
       }
+    },
+    "2026-12-02": {
+      "companion": {
+        "kind": "funny",
+        "key": "funny:1:all-episode-016",
+        "status": "reserved",
+        "reserved_at": "2026-12-02T12:30:44.974827+09:00"
+      }
     }
   },
   "used_story_ids": [
