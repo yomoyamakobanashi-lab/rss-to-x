@@ -1,17 +1,49 @@
 {
-  "updated_jst": "2026-12-04T05:34:00+09:00",
+  "updated_jst": "2026-12-04T06:34:27+09:00",
   "completed_today": 0,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
       "weekday": 4,
       "status": "draft_not_publishable",
-      "draft": [
-        "『ふしぎの国のアリス』のチェシャ猫。実は、アリスが生まれる前から英語の世界では笑っていた。",
-        "#まこの映画小話",
-        "キャロルの原作以前から、チェシャ猫のように笑うという慣用表現が存在した。",
-        "原作では猫の身体が消え、笑いだけが残る。言葉の比喩を文字どおりの光景に変える発想が、映画でも印象的な場面になった。"
-      ],
+      "draft": {
+        "id": "fri-alice-cheshire-cat-idiom",
+        "topic_key": "alice-cheshire-cat-idiom",
+        "weekday": 4,
+        "category": "銀幕人文学",
+        "title": "笑いだけが残る猫",
+        "posts": [
+          "『ふしぎの国のアリス』のチェシャ猫。実は、アリスが生まれる前から英語の世界では笑っていた。#まこの映画小話",
+          "キャロルの原作以前から、チェシャ猫のように笑うという慣用表現が存在した。つまり、作家がゼロから生み出した奇妙な猫ではなく、既存の言葉遊びを物語の登場人物にしたのだ。",
+          "原作では猫の身体が消え、笑いだけが残る。普通なら笑顔は身体の一部なのに、ここでは身体より長く存在する。言葉の比喩を文字どおりの光景へ変える、ナンセンス文学ならではの逆転だ。",
+          "ディズニーの映画でも印象的なこの場面。アニメーションは、現実には成立しない言葉の論理を、目に見える出来事として成立させる。チェシャ猫の笑顔は、文学と映像の接点としても面白い。"
+        ],
+        "sources": [
+          {
+            "url": "https://bunkyo.repo.nii.ac.jp/record/4508/files/BKSE240004.pdf",
+            "supports": "冒頭27頁：慣用表現の先行、原稿から刊行版への追加",
+            "name": "文教大学機関リポジトリ掲載論文"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Alice%27s_adventures_in_Wonderland_%28IA_alicesadventures00carr_10%29.pdf#page=114",
+            "supports": "84頁：身体が消え笑いが残る原作本文と挿絵",
+            "name": "Lewis Carroll, Alice’s Adventures in Wonderland"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-04",
+        "qa_review": {
+          "status": "pending",
+          "note": "画像権利・実レンダラー・CI未確認"
+        },
+        "related_image": {
+          "status": "rights_research_advanced_not_publishable",
+          "asset_title": "John Tenniel Cheshire Cat vanishing (detail)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cheshire_Cat_vanishing_%28detail%29.jpg",
+          "note": "2026-12-02: Commons個別ページ100–147, 191–204行を確認。1865年、Tenniel没1914年、own scan、PD-Art、米国PD、647×647 JPEG 198809 bytes（カタログ値）。実画像を開き、樹上の猫の顔が残る挿絵を目視確認。日本の戦時加算・木版彫師の権利と実CI取得は未検証。"
+        }
+      },
       "sources": [
         {
           "url": "https://bunkyo.repo.nii.ac.jp/record/4508/files/BKSE240004.pdf",
@@ -32,9 +64,9 @@
       "episode_guid": null,
       "next": "画像候補の追加調査済み。RSS直接アクセス失敗、LISTEN番組トップは取得、現行episode_platform_links.jsonにアリス表記なし。関連回を特定するか例外採用の判断。Grose辞書原文、映画公式資料、日本の戦時加算・木版彫師、実レンダラーとCIを確認。草稿タグを親投稿に統合。",
       "id": "fri-alice-cheshire-cat-idiom",
-      "stage": "researched",
-      "next_action": "原作と既存調査に基づく3〜4投稿の完成JSONを作成。番組回未特定なら番組トップ導線。画像権利の残項目とCIは次工程。",
-      "updated_at": "2026-12-04T05:34:00+09:00",
+      "stage": "drafted",
+      "next_action": "画像の彫師・日本の保護期間と取得確認を完了し、related_imageを正式仕様に整える。番組回未特定のため番組トップ導線。",
+      "updated_at": "2026-12-04T06:34:27+09:00",
       "blocker": null,
       "branch": "mako-research",
       "validation": null,
@@ -45,7 +77,13 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cheshire_Cat_vanishing_%28detail%29.jpg",
         "note": "2026-12-02: Commons個別ページ100–147, 191–204行を確認。1865年、Tenniel没1914年、own scan、PD-Art、米国PD、647×647 JPEG 198809 bytes（カタログ値）。実画像を開き、樹上の猫の顔が残る挿絵を目視確認。日本の戦時加算・木版彫師の権利と実CI取得は未検証。"
-      }
+      },
+      "previous_draft": [
+        "『ふしぎの国のアリス』のチェシャ猫。実は、アリスが生まれる前から英語の世界では笑っていた。",
+        "#まこの映画小話",
+        "キャロルの原作以前から、チェシャ猫のように笑うという慣用表現が存在した。",
+        "原作では猫の身体が消え、笑いだけが残る。言葉の比喩を文字どおりの光景に変える発想が、映画でも印象的な場面になった。"
+      ]
     }
   ],
   "schema_version": 2,
