@@ -71,8 +71,11 @@
       "story": {
         "kind": "story",
         "key": "thu-twelve-angry-men",
-        "status": "reserved",
-        "reserved_at": "2026-12-03T21:30:44.591749+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-03T21:30:44.591749+09:00",
+        "buffer_id": "6b1160f629e4b8cede48c870",
+        "external_link": "https://twitter.com/_macobana/status/2128466979413545349",
+        "confirmed_at": "2026-12-03T21:30:50.326128+09:00"
       }
     }
   },
