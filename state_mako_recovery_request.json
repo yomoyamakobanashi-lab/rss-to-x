@@ -1,6 +1,6 @@
 {
   "date_jst": "2026-12-03",
-  "slot": "companion",
-  "reason": "No noon reservation or active publishing run after 12:30 JST.",
-  "requested_at_jst": "2026-12-03T12:46:19+09:00"
+  "slot": "story",
+  "reason": "No evening reservation or active publishing run after 21:30 JST.",
+  "requested_at_jst": "2026-12-03T21:30:09+09:00"
 }
