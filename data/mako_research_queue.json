@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-04T06:34:27+09:00",
+  "updated_jst": "2026-12-04T07:32:00+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -37,11 +37,23 @@
           "note": "画像権利・実レンダラー・CI未確認"
         },
         "related_image": {
-          "status": "rights_research_advanced_not_publishable",
+          "status": "rights_checked",
           "asset_title": "John Tenniel Cheshire Cat vanishing (detail)",
           "source_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
           "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cheshire_Cat_vanishing_%28detail%29.jpg",
-          "note": "2026-12-02: Commons個別ページ100–147, 191–204行を確認。1865年、Tenniel没1914年、own scan、PD-Art、米国PD、647×647 JPEG 198809 bytes（カタログ値）。実画像を開き、樹上の猫の顔が残る挿絵を目視確認。日本の戦時加算・木版彫師の権利と実CI取得は未検証。"
+          "note": "2026-12-02: Commons個別ページ100–147, 191–204行を確認。1865年、Tenniel没1914年、own scan、PD-Art、米国PD、647×647 JPEG 198809 bytes（カタログ値）。実画像を開き、樹上の猫の顔が残る挿絵を目視確認。日本の戦時加算・木版彫師の権利と実CI取得は未検証。",
+          "asset_kind": "illustration",
+          "relation": "原作第6章のチェシャ猫が消える場面の挿絵部分。",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
+          "rights_basis": "1865年刊行、Tenniel没1914年。Dalziel兄弟による木版彫刻はBritish Museum資料 https://artsandculture.google.com/asset/sir-john-tenniel-alice-and-the-cheshire-cat-a-design-engraved-on-wood-by-the-dalziel-brothers/TgGNH8PLxMvKsQ および https://www.metmuseum.org/art/collection/search/347160 で確認。工房の彫師は https://thereallewiscarroll.com/Pages/JohnTenniel.html に記載の最晩年没1906年。日本の旧保護期間50年に英国戦時加算約10年を加えても満了済み。Commonsは忠実な平面スキャン、米国PD、JPEG 198809 bytesと記載。実画像は前回目視済み、CI取得は未実施。",
+          "credit": "John Tenniel／Dalziel Brothers（1865年原作挿絵、部分）",
+          "checked_on": "2026-12-04",
+          "qa_review": {
+            "status": "rechecked",
+            "checked_on": "2026-12-04",
+            "note": "彫師・保護期間・画像関連性確認。実CI取得待ち。"
+          }
         }
       },
       "sources": [
@@ -64,19 +76,31 @@
       "episode_guid": null,
       "next": "画像候補の追加調査済み。RSS直接アクセス失敗、LISTEN番組トップは取得、現行episode_platform_links.jsonにアリス表記なし。関連回を特定するか例外採用の判断。Grose辞書原文、映画公式資料、日本の戦時加算・木版彫師、実レンダラーとCIを確認。草稿タグを親投稿に統合。",
       "id": "fri-alice-cheshire-cat-idiom",
-      "stage": "drafted",
-      "next_action": "画像の彫師・日本の保護期間と取得確認を完了し、related_imageを正式仕様に整える。番組回未特定のため番組トップ導線。",
-      "updated_at": "2026-12-04T06:34:27+09:00",
+      "stage": "image_ready",
+      "next_action": "実レンダラーと画像取得CIを非本番で検証。仕様のasset_kindとqa_reviewを確認して必要なら修正。",
+      "updated_at": "2026-12-04T07:32:00+09:00",
       "blocker": null,
       "branch": "mako-research",
       "validation": null,
       "commit_sha": null,
       "image": {
-        "status": "rights_research_advanced_not_publishable",
+        "status": "rights_checked",
         "asset_title": "John Tenniel Cheshire Cat vanishing (detail)",
         "source_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cheshire_Cat_vanishing_%28detail%29.jpg",
-        "note": "2026-12-02: Commons個別ページ100–147, 191–204行を確認。1865年、Tenniel没1914年、own scan、PD-Art、米国PD、647×647 JPEG 198809 bytes（カタログ値）。実画像を開き、樹上の猫の顔が残る挿絵を目視確認。日本の戦時加算・木版彫師の権利と実CI取得は未検証。"
+        "note": "2026-12-02: Commons個別ページ100–147, 191–204行を確認。1865年、Tenniel没1914年、own scan、PD-Art、米国PD、647×647 JPEG 198809 bytes（カタログ値）。実画像を開き、樹上の猫の顔が残る挿絵を目視確認。日本の戦時加算・木版彫師の権利と実CI取得は未検証。",
+        "asset_kind": "illustration",
+        "relation": "原作第6章のチェシャ猫が消える場面の挿絵部分。",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
+        "rights_basis": "1865年刊行、Tenniel没1914年。Dalziel兄弟による木版彫刻はBritish Museum資料 https://artsandculture.google.com/asset/sir-john-tenniel-alice-and-the-cheshire-cat-a-design-engraved-on-wood-by-the-dalziel-brothers/TgGNH8PLxMvKsQ および https://www.metmuseum.org/art/collection/search/347160 で確認。工房の彫師は https://thereallewiscarroll.com/Pages/JohnTenniel.html に記載の最晩年没1906年。日本の旧保護期間50年に英国戦時加算約10年を加えても満了済み。Commonsは忠実な平面スキャン、米国PD、JPEG 198809 bytesと記載。実画像は前回目視済み、CI取得は未実施。",
+        "credit": "John Tenniel／Dalziel Brothers（1865年原作挿絵、部分）",
+        "checked_on": "2026-12-04",
+        "qa_review": {
+          "status": "rechecked",
+          "checked_on": "2026-12-04",
+          "note": "彫師・保護期間・画像関連性確認。実CI取得待ち。"
+        }
       },
       "previous_draft": [
         "『ふしぎの国のアリス』のチェシャ猫。実は、アリスが生まれる前から英語の世界では笑っていた。",
