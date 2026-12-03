@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-02T10:39:37+09:00",
+  "updated_jst": "2026-12-04T05:34:00+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -30,7 +30,27 @@
         "note": "2026-12-02: Commons個別ページ100–147, 191–204行を確認。1865年、Tenniel没1914年、own scan、PD-Art、米国PD、647×647 JPEG 198809 bytes（カタログ値）。実画像を開き、樹上の猫の顔が残る挿絵を目視確認。日本の戦時加算・木版彫師の権利と実CI取得は未検証。"
       },
       "episode_guid": null,
-      "next": "画像候補の追加調査済み。RSS直接アクセス失敗、LISTEN番組トップは取得、現行episode_platform_links.jsonにアリス表記なし。関連回を特定するか例外採用の判断。Grose辞書原文、映画公式資料、日本の戦時加算・木版彫師、実レンダラーとCIを確認。草稿タグを親投稿に統合。"
+      "next": "画像候補の追加調査済み。RSS直接アクセス失敗、LISTEN番組トップは取得、現行episode_platform_links.jsonにアリス表記なし。関連回を特定するか例外採用の判断。Grose辞書原文、映画公式資料、日本の戦時加算・木版彫師、実レンダラーとCIを確認。草稿タグを親投稿に統合。",
+      "id": "fri-alice-cheshire-cat-idiom",
+      "stage": "researched",
+      "next_action": "原作と既存調査に基づく3〜4投稿の完成JSONを作成。番組回未特定なら番組トップ導線。画像権利の残項目とCIは次工程。",
+      "updated_at": "2026-12-04T05:34:00+09:00",
+      "blocker": null,
+      "branch": "mako-research",
+      "validation": null,
+      "commit_sha": null,
+      "image": {
+        "status": "rights_research_advanced_not_publishable",
+        "asset_title": "John Tenniel Cheshire Cat vanishing (detail)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cheshire_Cat_vanishing_%28detail%29.jpg",
+        "note": "2026-12-02: Commons個別ページ100–147, 191–204行を確認。1865年、Tenniel没1914年、own scan、PD-Art、米国PD、647×647 JPEG 198809 bytes（カタログ値）。実画像を開き、樹上の猫の顔が残る挿絵を目視確認。日本の戦時加算・木版彫師の権利と実CI取得は未検証。"
+      }
     }
-  ]
+  ],
+  "schema_version": 2,
+  "daily": {
+    "date": "2026-12-04",
+    "ci_passed": 0
+  }
 }
