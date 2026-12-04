@@ -33,8 +33,9 @@
         "review_status": "source_checked",
         "checked_on": "2026-12-04",
         "qa_review": {
-          "status": "pending",
-          "note": "画像権利・実レンダラー・CI未確認"
+          "status": "rechecked",
+          "checked_on": "2026-12-04",
+          "note": "保存済み原典2件と画像権利記録を照合。実CI検証待ち。"
         },
         "related_image": {
           "status": "rights_checked",
@@ -42,7 +43,7 @@
           "source_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
           "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cheshire_Cat_vanishing_%28detail%29.jpg",
           "note": "2026-12-02: Commons個別ページ100–147, 191–204行を確認。1865年、Tenniel没1914年、own scan、PD-Art、米国PD、647×647 JPEG 198809 bytes（カタログ値）。実画像を開き、樹上の猫の顔が残る挿絵を目視確認。日本の戦時加算・木版彫師の権利と実CI取得は未検証。",
-          "asset_kind": "illustration",
+          "asset_kind": "artwork",
           "relation": "原作第6章のチェシャ猫が消える場面の挿絵部分。",
           "license": "public_domain",
           "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
@@ -54,6 +55,12 @@
             "checked_on": "2026-12-04",
             "note": "彫師・保護期間・画像関連性確認。実CI取得待ち。"
           }
+        },
+        "poster": {
+          "status": "pending",
+          "film_title": "Alice in Wonderland",
+          "year": 1951,
+          "review_note": "公式ポスターの転載許諾未確認。原作挿絵を使用。"
         }
       },
       "sources": [
@@ -77,12 +84,15 @@
       "next": "画像候補の追加調査済み。RSS直接アクセス失敗、LISTEN番組トップは取得、現行episode_platform_links.jsonにアリス表記なし。関連回を特定するか例外採用の判断。Grose辞書原文、映画公式資料、日本の戦時加算・木版彫師、実レンダラーとCIを確認。草稿タグを親投稿に統合。",
       "id": "fri-alice-cheshire-cat-idiom",
       "stage": "image_ready",
-      "next_action": "実レンダラーと画像取得CIを非本番で検証。仕様のasset_kindとqa_reviewを確認して必要なら修正。",
+      "next_action": "検証PRを開き、headのCIと画像取得結果を確認",
       "updated_at": "2026-12-04T07:32:00+09:00",
       "blocker": null,
-      "branch": "mako-research",
-      "validation": null,
-      "commit_sha": null,
+      "branch": "mako-validate-cheshire-20261204",
+      "validation": {
+        "status": "pending",
+        "head_sha": "795e855c2f00dcf9f69afc6ce102f7cdad4c9dff"
+      },
+      "commit_sha": "795e855c2f00dcf9f69afc6ce102f7cdad4c9dff",
       "image": {
         "status": "rights_checked",
         "asset_title": "John Tenniel Cheshire Cat vanishing (detail)",
