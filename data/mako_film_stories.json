@@ -8275,5 +8275,62 @@
         "note": "回転施設の構想図。Mrazvan22自身の2009年作、CC BY-SA 4.0。本編のセット図面とは区別。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
       }
     }
+  },
+  {
+    "id": "fri-alice-cheshire-cat-idiom",
+    "topic_key": "alice-cheshire-cat-idiom",
+    "weekday": 4,
+    "category": "銀幕人文学",
+    "title": "笑いだけが残る猫",
+    "posts": [
+      "『ふしぎの国のアリス』のチェシャ猫。実は、アリスが生まれる前から英語の世界では笑っていた。#まこの映画小話",
+      "キャロルの原作以前から、チェシャ猫のように笑うという慣用表現が存在した。つまり、作家がゼロから生み出した奇妙な猫ではなく、既存の言葉遊びを物語の登場人物にしたのだ。",
+      "原作では猫の身体が消え、笑いだけが残る。普通なら笑顔は身体の一部なのに、ここでは身体より長く存在する。言葉の比喩を文字どおりの光景へ変える、ナンセンス文学ならではの逆転だ。",
+      "ディズニーの映画でも印象的なこの場面。アニメーションは、現実には成立しない言葉の論理を、目に見える出来事として成立させる。チェシャ猫の笑顔は、文学と映像の接点としても面白い。"
+    ],
+    "sources": [
+      {
+        "url": "https://bunkyo.repo.nii.ac.jp/record/4508/files/BKSE240004.pdf",
+        "supports": "冒頭27頁：慣用表現の先行、原稿から刊行版への追加",
+        "name": "文教大学機関リポジトリ掲載論文"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Alice%27s_adventures_in_Wonderland_%28IA_alicesadventures00carr_10%29.pdf#page=114",
+        "supports": "84頁：身体が消え笑いが残る原作本文と挿絵",
+        "name": "Lewis Carroll, Alice’s Adventures in Wonderland"
+      }
+    ],
+    "review_status": "source_checked",
+    "checked_on": "2026-12-04",
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-12-04",
+      "note": "保存済み原典2件と画像権利記録を照合。実CI検証待ち。"
+    },
+    "related_image": {
+      "status": "rights_checked",
+      "asset_title": "John Tenniel Cheshire Cat vanishing (detail)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cheshire_Cat_vanishing_%28detail%29.jpg",
+      "note": "2026-12-02: Commons個別ページ100–147, 191–204行を確認。1865年、Tenniel没1914年、own scan、PD-Art、米国PD、647×647 JPEG 198809 bytes（カタログ値）。実画像を開き、樹上の猫の顔が残る挿絵を目視確認。日本の戦時加算・木版彫師の権利と実CI取得は未検証。",
+      "asset_kind": "artwork",
+      "relation": "原作第6章のチェシャ猫が消える場面の挿絵部分。",
+      "license": "public_domain",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
+      "rights_basis": "1865年刊行、Tenniel没1914年。Dalziel兄弟による木版彫刻はBritish Museum資料 https://artsandculture.google.com/asset/sir-john-tenniel-alice-and-the-cheshire-cat-a-design-engraved-on-wood-by-the-dalziel-brothers/TgGNH8PLxMvKsQ および https://www.metmuseum.org/art/collection/search/347160 で確認。工房の彫師は https://thereallewiscarroll.com/Pages/JohnTenniel.html に記載の最晩年没1906年。日本の旧保護期間50年に英国戦時加算約10年を加えても満了済み。Commonsは忠実な平面スキャン、米国PD、JPEG 198809 bytesと記載。実画像は前回目視済み、CI取得は未実施。",
+      "credit": "John Tenniel／Dalziel Brothers（1865年原作挿絵、部分）",
+      "checked_on": "2026-12-04",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-12-04",
+        "note": "彫師・保護期間・画像関連性確認。実CI取得待ち。"
+      }
+    },
+    "poster": {
+      "status": "pending",
+      "film_title": "Alice in Wonderland",
+      "year": 1951,
+      "review_note": "公式ポスターの転載許諾未確認。原作挿絵を使用。"
+    }
   }
 ]
