@@ -87,6 +87,12 @@
         "buffer_id": "6b123641a1170022f5b937bb",
         "external_link": "https://twitter.com/_macobana/status/2128695995265413375",
         "confirmed_at": "2026-12-04T12:40:50.270775+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "fri-schindler-lists",
+        "status": "reserved",
+        "reserved_at": "2026-12-04T21:37:58.512936+09:00"
       }
     }
   },
@@ -94,7 +100,8 @@
     "mon-nosferatu-1922",
     "tue-capricorn-one",
     "wed-tokyo-story",
-    "thu-twelve-angry-men"
+    "thu-twelve-angry-men",
+    "fri-schindler-lists"
   ],
   "start_jst": "2026-12-01"
 }
