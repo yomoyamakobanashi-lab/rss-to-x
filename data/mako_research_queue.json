@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-04T14:30:00+09:00",
+  "updated_jst": "2026-12-04T16:30:06+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -84,9 +84,9 @@
       "next": "画像候補の追加調査済み。RSS直接アクセス失敗、LISTEN番組トップは取得、現行episode_platform_links.jsonにアリス表記なし。関連回を特定するか例外採用の判断。Grose辞書原文、映画公式資料、日本の戦時加算・木版彫師、実レンダラーとCIを確認。草稿タグを親投稿に統合。",
       "id": "fri-alice-cheshire-cat-idiom",
       "stage": "image_ready",
-      "next_action": "同一headの失敗ジョブを再実行し、一時的なMet Museum HTTP 500の回復を確認。再失敗なら既存原稿を変更せず別の差分検証・在庫補充策を検討。",
-      "updated_at": "2026-12-04T14:30:00+09:00",
-      "blocker": "既存8件のMet Museum画像HTTP 500により全体曜日カバレッジ不足。新規原稿の編集検証・74回帰テスト成功。",
+      "next_action": "全件画像監査の既存障害を別管理する差分CIの設計を確認。PR189は全必須CI成功までマージしない。別原稿を選定しWIP2本以内で進める。",
+      "updated_at": "2026-12-04T16:30:06+09:00",
+      "blocker": "run 47266549839 は再照会でも completed/failure。既存Met画像HTTP 500による全件監査失敗。",
       "branch": "mako-validate-cheshire-20261204",
       "validation": {
         "status": "failed_global_image_coverage",
@@ -112,7 +112,10 @@
           19
         ],
         "new_story_not_in_failure_list": true,
-        "artifact_id": 15809731620
+        "artifact_id": 15809731620,
+        "rerun_result": "failure",
+        "last_checked_jst": "2026-12-04T16:30:06+09:00",
+        "base_sha": "a12a746c4dc4230b90f7d38e3d93586bc1f78475"
       },
       "commit_sha": "1a95f14d4d3e3e8b75f10332c900679eba6a703c",
       "image": {
@@ -145,6 +148,8 @@
   "schema_version": 2,
   "daily": {
     "date": "2026-12-04",
-    "ci_passed": 0
+    "ci_passed": 0,
+    "last_checked_pr": 189,
+    "main_runs": []
   }
 }
