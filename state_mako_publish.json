@@ -77,6 +77,14 @@
         "external_link": "https://twitter.com/_macobana/status/2128466979413545349",
         "confirmed_at": "2026-12-03T21:30:50.326128+09:00"
       }
+    },
+    "2026-12-04": {
+      "companion": {
+        "kind": "funny",
+        "key": "funny:1:extra-ep019-spongebob-banderas",
+        "status": "reserved",
+        "reserved_at": "2026-12-04T12:40:47.396615+09:00"
+      }
     }
   },
   "used_story_ids": [
