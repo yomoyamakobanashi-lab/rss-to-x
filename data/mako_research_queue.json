@@ -84,13 +84,14 @@
       "next": "画像候補の追加調査済み。RSS直接アクセス失敗、LISTEN番組トップは取得、現行episode_platform_links.jsonにアリス表記なし。関連回を特定するか例外採用の判断。Grose辞書原文、映画公式資料、日本の戦時加算・木版彫師、実レンダラーとCIを確認。草稿タグを親投稿に統合。",
       "id": "fri-alice-cheshire-cat-idiom",
       "stage": "image_ready",
-      "next_action": "検証PRを開き、headのCIと画像取得結果を確認",
+      "next_action": "PRのhead CIと画像取得を確認。成功後にmain競合確認とマージ。",
       "updated_at": "2026-12-04T07:32:00+09:00",
       "blocker": null,
       "branch": "mako-validate-cheshire-20261204",
       "validation": {
         "status": "pending",
-        "head_sha": "795e855c2f00dcf9f69afc6ce102f7cdad4c9dff"
+        "head_sha": "795e855c2f00dcf9f69afc6ce102f7cdad4c9dff",
+        "pr": 189
       },
       "commit_sha": "795e855c2f00dcf9f69afc6ce102f7cdad4c9dff",
       "image": {
