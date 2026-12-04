@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-04T13:25:42+09:00",
+  "updated_jst": "2026-12-04T14:30:00+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -84,19 +84,35 @@
       "next": "画像候補の追加調査済み。RSS直接アクセス失敗、LISTEN番組トップは取得、現行episode_platform_links.jsonにアリス表記なし。関連回を特定するか例外採用の判断。Grose辞書原文、映画公式資料、日本の戦時加算・木版彫師、実レンダラーとCIを確認。草稿タグを親投稿に統合。",
       "id": "fri-alice-cheshire-cat-idiom",
       "stage": "image_ready",
-      "next_action": "修正headのPR CIと画像取得結果を確認。成功後main競合確認。",
-      "updated_at": "2026-12-04T13:25:42+09:00",
-      "blocker": null,
+      "next_action": "同一headの失敗ジョブを再実行し、一時的なMet Museum HTTP 500の回復を確認。再失敗なら既存原稿を変更せず別の差分検証・在庫補充策を検討。",
+      "updated_at": "2026-12-04T14:30:00+09:00",
+      "blocker": "既存8件のMet Museum画像HTTP 500により全体曜日カバレッジ不足。新規原稿の編集検証・74回帰テスト成功。",
       "branch": "mako-validate-cheshire-20261204",
       "validation": {
-        "status": "pending",
+        "status": "failed_global_image_coverage",
         "pr": 189,
         "head_sha": "1a95f14d4d3e3e8b75f10332c900679eba6a703c",
         "previous_failure": {
           "run_id": 47259420490,
           "error": "Invalid related image kind: fri-alice-cheshire-cat-idiom",
           "fix": "historical_art"
-        }
+        },
+        "run_id": 47266549839,
+        "job_id": 144818454121,
+        "regression_tests_passed": 74,
+        "reachable_stories": 133,
+        "total_stories": 141,
+        "reachable_by_weekday": [
+          20,
+          19,
+          17,
+          20,
+          20,
+          18,
+          19
+        ],
+        "new_story_not_in_failure_list": true,
+        "artifact_id": 15809731620
       },
       "commit_sha": "1a95f14d4d3e3e8b75f10332c900679eba6a703c",
       "image": {
