@@ -91,8 +91,11 @@
       "story": {
         "kind": "story",
         "key": "fri-schindler-lists",
-        "status": "reserved",
-        "reserved_at": "2026-12-04T21:37:58.512936+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-04T21:37:58.512936+09:00",
+        "buffer_id": "6b12b42a08a75e62e9376022",
+        "external_link": "https://twitter.com/_macobana/status/2128831215121707300",
+        "confirmed_at": "2026-12-04T21:38:10.610992+09:00"
       }
     }
   },
