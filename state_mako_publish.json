@@ -82,8 +82,11 @@
       "companion": {
         "kind": "funny",
         "key": "funny:1:extra-ep019-spongebob-banderas",
-        "status": "reserved",
-        "reserved_at": "2026-12-04T12:40:47.396615+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-04T12:40:47.396615+09:00",
+        "buffer_id": "6b123641a1170022f5b937bb",
+        "external_link": "https://twitter.com/_macobana/status/2128695995265413375",
+        "confirmed_at": "2026-12-04T12:40:50.270775+09:00"
       }
     }
   },
