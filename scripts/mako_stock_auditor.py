@@ -4,7 +4,8 @@ import copy
 import hashlib
 import json
 from pathlib import Path
-from datetime import date
+from datetime import date, datetime, timezone
+from urllib.parse import urlsplit
 from scripts import mako_film_stories as bank
 from scripts.mako_image_enricher import enrich, approved_asset
 
@@ -18,14 +19,32 @@ def review_ok(record):
     except (KeyError, TypeError, ValueError, AttributeError):
         return False
 
+def check_structure(row):
+    day = row["weekday"]
+    if type(day) is not int or not 0 <= day <= 6 or row["category"] != bank.CATEGORIES[day]:
+        raise ValueError("Invalid category")
+    posts = row["posts"]
+    if not 3 <= len(posts) <= 6 or not all(isinstance(p, str) and p.strip() for p in posts):
+        raise ValueError("Invalid body")
+    if "#まこの映画小話" not in posts[0] or "http" in posts[0]:
+        raise ValueError("Invalid root")
+    if not row.get("sources"):
+        raise ValueError("Missing sources")
+    for s in row["sources"]:
+        u = urlsplit(s["url"])
+        if u.scheme != "https" or not u.hostname or u.username or u.password or not s.get("name") or not s.get("supports"):
+            raise ValueError("Invalid reference")
+    bank.render(row)
+
 def validate(row, existing, image):
     if any(x["id"] == row["id"] or x["topic_key"] == row["topic_key"] for x in existing):
         return "duplicate_or_published"
+    check_structure(row)
     if not review_ok(row.get("qa_review") or {}) or row.get("review_status") != "source_checked":
         return "editorial_review_required"
     if not approved_asset(row) or image.get("status") != "verified_existing_asset":
         return "image_review_or_download_required"
-    if not review_ok(row[image["field"]].get("qa_review") or {}):
+    if any(not review_ok(row[field].get("qa_review") or {}) for field, _ in bank.visual_assets(row)):
         return "image_review_required"
     # Validate against the production loader and renderer without writing to the bank.
     import tempfile
@@ -43,7 +62,11 @@ def validate(row, existing, image):
 def run(queue, previous, existing, limit=6):
     results = {}
     attempted = 0
-    for item in queue["items"]:
+    def priority(item):
+        row = item.get("draft") or {}
+        old = previous.get(row.get("id"), {})
+        return old.get("last_attempt", "") if old.get("digest") == fingerprint(row) else ""
+    for item in sorted(queue["items"], key=priority):
         row = item.get("draft")
         if not isinstance(row, dict) or not row.get("id"):
             continue
@@ -55,25 +78,26 @@ def run(queue, previous, existing, limit=6):
         old = previous.get(identity, {})
         # Keep unreviewed search results until the draft changes. Retry transient errors,
         # and verify already-cleared media again immediately before promotion.
-        if old.get("digest") == digest and old.get("image", {}).get("status") == "review_required" and old["image"].get("candidates"):
+        if old.get("digest") == digest and old.get("image", {}).get("status") == "review_required" :
             results[identity] = old
+            continue
+        if (item.get("validation") or {}).get("pr"):
+            results[identity] = {"digest": digest, "status": "existing_pr", "pr": item["validation"]["pr"]}
             continue
         if attempted >= limit:
             results[identity] = old if old.get("digest") == digest else {"digest": digest, "status": "queued"}
             continue
-        # No duplicate PRs for entries that already have an independently tracked PR.
-        if (item.get("validation") or {}).get("pr"):
-            results[identity] = {"digest": digest, "status": "existing_pr", "pr": item["validation"]["pr"]}
-            continue
         attempted += 1
+        now = datetime.now(timezone.utc).isoformat()
         try:
+            check_structure(row)
             image = enrich(row)
             status = validate(row, existing, image)
-            results[identity] = {"digest": digest, "status": status, "image": image}
+            results[identity] = {"digest": digest, "status": status, "image": image, "last_attempt": now}
             if status == "ready":
                 results[identity]["draft"] = copy.deepcopy(row)
         except Exception as exc:
-            results[identity] = {"digest": digest, "status": "hold", "reason": str(exc)[:300]}
+            results[identity] = {"digest": digest, "status": "hold", "reason": str(exc)[:300], "last_attempt": now}
     return results
 
 def main():

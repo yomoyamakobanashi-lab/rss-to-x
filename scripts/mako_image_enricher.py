@@ -7,12 +7,14 @@ from scripts import mako_film_stories as bank
 API = "https://commons.wikimedia.org/w/api.php"
 
 def approved_asset(row):
-    for field, url in bank.visual_assets(row):
+    assets = bank.visual_assets(row)
+    for field, url in assets:
         asset = row[field]
         qa = asset.get("qa_review") or {}
         if qa.get("status") == "rechecked" and qa.get("note") and qa.get("checked_on"):
-            return field, url
-    return None
+            continue
+        return None
+    return assets[0] if assets else None
 
 def discover(row):
     """Metadata only; Commons license labels are not independent legal clearance."""
