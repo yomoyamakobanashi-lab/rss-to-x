@@ -213,10 +213,14 @@
         "checked_on": "2026-12-05",
         "note": "個別ページ104、239–247行：JPEG、776×1000、242744 bytes（カタログ値）。直接画像を開いて目視確認済み。実CI取得は未実施。"
       },
-      "validation": null,
+      "validation": {
+        "pr": 190,
+        "head_sha": "6bdc7696b2b8cb9ff24d015ea71b1cde9a50cb60",
+        "status": "ci_pending"
+      },
       "branch": "mako-validate-cinderella-20261205",
       "commit_sha": "6bdc7696b2b8cb9ff24d015ea71b1cde9a50cb60",
-      "next_action": "Open validation PR and inspect actual CI; separate existing image outage from new image checks.",
+      "next_action": "Inspect PR head workflow runs and actual renderer/image results; do not merge until successful.",
       "updated_at": "2026-12-05T13:25:24+09:00",
       "blocker": null
     }
