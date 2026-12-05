@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-05T09:33:30+09:00",
+  "updated_jst": "2026-12-05T10:29:04+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -143,6 +143,28 @@
         "キャロルの原作以前から、チェシャ猫のように笑うという慣用表現が存在した。",
         "原作では猫の身体が消え、笑いだけが残る。言葉の比喩を文字どおりの光景に変える発想が、映画でも印象的な場面になった。"
       ]
+    },
+    {
+      "id": "wed-cinderella-1899-dore-dissolve",
+      "topic_key": "cinderella-1899-dore-dissolve",
+      "weekday": 2,
+      "stage": "researched",
+      "sources": [
+        {
+          "name": "American Film Institute Catalog",
+          "url": "https://catalog.afi.com/Film/30249-CINDERELLA",
+          "supports": "History: 1899年版はメリエス初の大きな国際的成功、ドレの木版画をセットの着想に使用、初期のディゾルブによる場面転換。開いた本文41–47行。"
+        }
+      ],
+      "episode_guid": null,
+      "draft": null,
+      "image": null,
+      "validation": null,
+      "branch": null,
+      "commit_sha": null,
+      "next_action": "ドレのシンデレラ挿絵の権利・直接画像を確認し、挿絵から映画空間への変換とディゾルブを軸に草稿作成。番組カタログ照合。",
+      "updated_at": "2026-12-05T10:29:04+09:00",
+      "blocker": null
     }
   ],
   "schema_version": 2,
