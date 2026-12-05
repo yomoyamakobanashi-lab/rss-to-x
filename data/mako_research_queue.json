@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-06T04:32:17+09:00",
+  "updated_jst": "2026-12-06T05:30:00+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -737,6 +737,102 @@
       "updated_at": "2026-12-06T04:32:17+09:00",
       "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
       "blocker": null
+    },
+    {
+      "id": "wed-reservoir-dogs-absent-heist",
+      "topic_key": "reservoir-dogs-absent-heist",
+      "weekday": 2,
+      "stage": "drafted",
+      "status": "pending_independent_audit",
+      "episode_guid": "b36bf3ef-92a2-4dd9-ab1d-3ede1513ca60",
+      "draft": {
+        "id": "wed-reservoir-dogs-absent-heist",
+        "topic_key": "reservoir-dogs-absent-heist",
+        "weekday": 2,
+        "category": "シネフィルの処方箋",
+        "title": "強盗映画から強盗を抜く",
+        "episode_guid": "b36bf3ef-92a2-4dd9-ab1d-3ede1513ca60",
+        "posts": [
+          "『レザボア・ドッグス』は強盗映画なのに、肝心の強盗そのものを見せない。映画は何を映さないかでも面白くなる。#まこの映画小話",
+          "英国映画協会の作品論も、この省略と時間軸の組み替えに注目している。事件の前後を描きながら、中心となる出来事を観客の想像に委ねるのだ。",
+          "もし強盗の全貌を最初に見せていたら、登場人物の説明を正解と照合できる。しかし、この映画では彼らの言葉そのものが疑いの対象になる。",
+          "映画の編集は、出来事を順番に並べる作業ではない。観客がいつ何を知るかを設計する仕事でもある。見せないことで生まれる緊張感に注目したい。"
+        ],
+        "sources": [
+          {
+            "name": "British Film Institute",
+            "url": "https://www.bfi.org.uk/features/reservoir-dogs-quentin-tarantino",
+            "supports": "強盗場面の省略と時間軸の構成。観客の認識については筆者の解釈。"
+          }
+        ],
+        "review_status": "pending"
+      },
+      "sources": [
+        {
+          "name": "British Film Institute",
+          "url": "https://www.bfi.org.uk/features/reservoir-dogs-quentin-tarantino",
+          "supports": "強盗場面の省略と時間軸の構成。観客の認識については筆者の解釈。"
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "note": "画像未選定・権利未確認"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-06T05:30:00+09:00",
+      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "blocker": null
+    },
+    {
+      "id": "fri-sacred-deer-revenge-justice",
+      "topic_key": "sacred-deer-revenge-justice",
+      "weekday": 4,
+      "stage": "drafted",
+      "status": "pending_independent_audit",
+      "episode_guid": "70daa985-e398-4efe-89b6-287d0a888680",
+      "draft": {
+        "id": "fri-sacred-deer-revenge-justice",
+        "topic_key": "sacred-deer-revenge-justice",
+        "weekday": 4,
+        "category": "銀幕人文学",
+        "title": "償いと復讐は同じなのか",
+        "episode_guid": "70daa985-e398-4efe-89b6-287d0a888680",
+        "posts": [
+          "『聖なる鹿殺し』は、過去の過ちを償うことと、誰かに苦痛を与えることが同じなのかを問いかける映画として読める。#まこの映画小話",
+          "A24の公式紹介では、外科医とその妻が、過去の致命的な過ちへの復讐を求める少年に脅かされる物語として説明されている。",
+          "責任を問うことには、被害の回復や再発防止という目的がありうる。しかし、苦痛を等しく配分したとしても、失われたものが戻るとは限らない。",
+          "この映画の不条理さは、正義を単純な貸し借りの計算として扱うことの危うさにも通じる。誰かが苦しむことで、本当に過去の罪は清算されるのだろうか。"
+        ],
+        "sources": [
+          {
+            "name": "A24 公式作品紹介",
+            "url": "https://a24films.com/films/the-killing-of-a-sacred-deer",
+            "supports": "外科医の過ちと少年の復讐という設定。倫理的論点は筆者の解釈。"
+          }
+        ],
+        "review_status": "pending"
+      },
+      "sources": [
+        {
+          "name": "A24 公式作品紹介",
+          "url": "https://a24films.com/films/the-killing-of-a-sacred-deer",
+          "supports": "外科医の過ちと少年の復讐という設定。倫理的論点は筆者の解釈。"
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "note": "画像未選定・権利未確認"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-06T05:30:00+09:00",
+      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "blocker": null
     }
   ],
   "schema_version": 2,
@@ -745,7 +841,7 @@
     "ci_passed": 0,
     "main_runs": [],
     "status": "unverified",
-    "stock_drafted": 8
+    "stock_drafted": 10
   },
   "daily_history": {
     "2026-12-04": {
