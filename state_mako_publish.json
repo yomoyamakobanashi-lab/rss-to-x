@@ -107,6 +107,12 @@
         "buffer_id": "6b139241a9e9f3efc0fec5dd",
         "external_link": "https://twitter.com/_macobana/status/2129069657835368623",
         "confirmed_at": "2026-12-05T13:25:38.315241+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "sat-back-to-the-future-casting",
+        "status": "reserved",
+        "reserved_at": "2026-12-05T22:13:21.770437+09:00"
       }
     }
   },
@@ -115,7 +121,8 @@
     "tue-capricorn-one",
     "wed-tokyo-story",
     "thu-twelve-angry-men",
-    "fri-schindler-lists"
+    "fri-schindler-lists",
+    "sat-back-to-the-future-casting"
   ],
   "start_jst": "2026-12-01"
 }
