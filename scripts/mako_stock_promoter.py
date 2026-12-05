@@ -7,7 +7,7 @@ from pathlib import Path
 import subprocess
 from scripts import mako_film_stories as bank
 from scripts.mako_stock_auditor import fingerprint, validate
-from scripts.mako_image_enricher import enrich
+from scripts.mako_image_enricher import enrich, materialize
 
 PREFIX = "mako-stock-auto/"
 BANK = "data/mako_film_stories.json"
@@ -72,7 +72,15 @@ def main():
         raise RuntimeError("More than one managed PR; refusing concurrent merges")
     cmd("git","fetch","origin","main")
     current = json.loads(cmd("git","show","origin/main:"+BANK))
-    queue = {x["draft"]["id"]:x["draft"] for x in json.loads(args.queue.read_text())["items"] if x.get("draft")}
+    queue = {}
+    for item in json.loads(args.queue.read_text())["items"]:
+        if not item.get("draft"):
+            continue
+        try:
+            row = materialize(item)
+            queue[row["id"]] = row
+        except (ValueError, KeyError, TypeError):
+            continue
     report = json.loads(args.report.read_text())
     if managed:
         pr = managed[0]
@@ -86,7 +94,8 @@ def main():
         cmd("git","fetch","origin",head)
         candidate = json.loads(cmd("git","show",sha+":"+BANK))
         if candidate[:len(current)] != current or len(candidate) <= len(current):
-            print("Hold: main bank changed; recreate from current main after review")
+            cmd("gh","pr","close",str(number),"--comment","Main bank changed; automation will recreate an append-only PR from current main.")
+            print("Closed stale managed PR; next run rebases from current main")
             return
         for row in candidate[len(current):]:
             if row != queue.get(row["id"]) or report.get(row["id"],{}).get("status") != "ready":
@@ -121,7 +130,7 @@ def main():
         print("No independently cleared new stories")
         return
     raw = cmd("git","show","origin/main:"+BANK)+"\n"
-    name = PREFIX+hashlib.sha256(json.dumps(rows,sort_keys=True).encode()).hexdigest()[:16]
+    name = PREFIX+hashlib.sha256((cmd("git","rev-parse","origin/main")+json.dumps(rows,sort_keys=True)).encode()).hexdigest()[:16]
     cmd("git","switch","-c",name,"origin/main")
     Path(BANK).write_text(append_rows(raw,rows),encoding="utf-8")
     bank.load_bank(require_full=True)

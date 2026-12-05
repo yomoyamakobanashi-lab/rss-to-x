@@ -2,6 +2,7 @@ import json
 import unittest
 from scripts.mako_stock_promoter import append_rows
 from scripts.mako_stock_auditor import review_ok, fingerprint, run
+from scripts.mako_image_enricher import materialize, collect
 from unittest.mock import patch
 
 class StockPipelineTest(unittest.TestCase):
@@ -28,3 +29,14 @@ class StockPipelineTest(unittest.TestCase):
         self.assertEqual(first["6"]["status"],"queued")
         self.assertEqual(second["6"]["status"],"hold")
         self.assertEqual(second["7"]["status"],"hold")
+
+    def test_candidate_not_attached(self):
+        self.assertEqual(materialize({"draft":{"id":"x"},"image":{"status":"candidate_only"}}),{"id":"x"})
+
+    def test_image_stage_independent(self):
+        q = {"items":[{"draft":{"id":str(i),"topic_key":str(i)}} for i in range(8)]}
+        with patch("scripts.mako_image_enricher.enrich",return_value={"status":"review_required","candidates":[]}):
+            first = collect(q,{},[],6)
+            second = collect(q,first,[],6)
+        self.assertEqual(len(first),6)
+        self.assertEqual(len(second),8)

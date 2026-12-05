@@ -3,6 +3,13 @@ on:
   schedule:
     - cron: '13 */6 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/mako-stock-pipeline.yml'
+      - 'scripts/mako_image_enricher.py'
+      - 'scripts/mako_stock_auditor.py'
+      - 'scripts/mako_stock_promoter.py'
   pull_request:
     paths:
       - 'scripts/mako_image_enricher.py'
@@ -52,13 +59,14 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git fetch origin mako-research
           git worktree add --detach "$RUNNER_TEMP/mako-research" origin/mako-research
-      - name: Discover images and check stock
-        run: |
-          python -m scripts.mako_stock_auditor "$RUNNER_TEMP/mako-research/data/mako_research_queue.json" "$RUNNER_TEMP/mako-research/data/mako_stock_report.json"
+      - name: Independently discover and verify image assets
+        run: python -m scripts.mako_image_enricher "$RUNNER_TEMP/mako-research/data/mako_research_queue.json" "$RUNNER_TEMP/mako-research/data/mako_stock_images.json"
+      - name: Independently audit stock structure and approved records
+        run: python -m scripts.mako_stock_auditor "$RUNNER_TEMP/mako-research/data/mako_research_queue.json" "$RUNNER_TEMP/mako-research/data/mako_stock_report.json" --images "$RUNNER_TEMP/mako-research/data/mako_stock_images.json"
       - name: Persist separate report without overwriting production drafts
         run: |
           cd "$RUNNER_TEMP/mako-research"
-          git add data/mako_stock_report.json
+          git add data/mako_stock_report.json data/mako_stock_images.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Record independent stock checks [skip ci]"
           git push origin HEAD:mako-research

@@ -7,7 +7,7 @@ from pathlib import Path
 from datetime import date, datetime, timezone
 from urllib.parse import urlsplit
 from scripts import mako_film_stories as bank
-from scripts.mako_image_enricher import enrich, approved_asset
+from scripts.mako_image_enricher import enrich, approved_asset, materialize
 
 def fingerprint(row):
     return hashlib.sha256(json.dumps(row, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
@@ -59,7 +59,7 @@ def validate(row, existing, image):
             bank.BANK = original
     return "ready"
 
-def run(queue, previous, existing, limit=6):
+def run(queue, previous, existing, limit=6, image_results=None):
     results = {}
     attempted = 0
     def priority(item):
@@ -71,6 +71,11 @@ def run(queue, previous, existing, limit=6):
         if not isinstance(row, dict) or not row.get("id"):
             continue
         identity = row["id"]
+        try:
+            row = materialize(item)
+        except (ValueError, KeyError, TypeError) as exc:
+            results[identity] = {"status": "hold", "reason": str(exc)[:300]}
+            continue
         if any(x["id"] == identity or x["topic_key"] == row.get("topic_key") for x in existing):
             results[identity] = {"status": "duplicate_or_published"}
             continue
@@ -78,20 +83,22 @@ def run(queue, previous, existing, limit=6):
         old = previous.get(identity, {})
         # Keep unreviewed search results until the draft changes. Retry transient errors,
         # and verify already-cleared media again immediately before promotion.
-        if old.get("digest") == digest and old.get("image", {}).get("status") == "review_required" :
+        if image_results is None and old.get("digest") == digest and old.get("image", {}).get("status") == "review_required":
             results[identity] = old
             continue
         if (item.get("validation") or {}).get("pr"):
             results[identity] = {"digest": digest, "status": "existing_pr", "pr": item["validation"]["pr"]}
             continue
-        if attempted >= limit:
+        if image_results is None and attempted >= limit:
             results[identity] = old if old.get("digest") == digest else {"digest": digest, "status": "queued"}
             continue
         attempted += 1
         now = datetime.now(timezone.utc).isoformat()
         try:
             check_structure(row)
-            image = enrich(row)
+            image = enrich(row) if image_results is None else image_results.get(identity, {})
+            if image_results is not None and image.get("digest") != digest:
+                image = {"status": "queued"}
             status = validate(row, existing, image)
             results[identity] = {"digest": digest, "status": status, "image": image, "last_attempt": now}
             if status == "ready":
@@ -104,10 +111,12 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("queue", type=Path)
     p.add_argument("report", type=Path)
+    p.add_argument("--images", type=Path)
     args = p.parse_args()
     old = json.loads(args.report.read_text()) if args.report.exists() else {}
     queue = json.loads(args.queue.read_text())
-    result = run(queue, old, bank.load_bank(), 6)
+    images = json.loads(args.images.read_text()) if args.images else None
+    result = run(queue, old, bank.load_bank(), 6, images)
     args.report.write_text(json.dumps(result, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
     from collections import Counter
     print(dict(Counter(x["status"] for x in result.values())))
