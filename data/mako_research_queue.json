@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-06T02:28:05+09:00",
+  "updated_jst": "2026-12-06T03:33:46+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -525,6 +525,102 @@
       "updated_at": "2026-12-06T02:28:05+09:00",
       "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
       "blocker": null
+    },
+    {
+      "id": "fri-home-alone-cultural-preservation",
+      "topic_key": "home-alone-cultural-preservation",
+      "weekday": 4,
+      "stage": "drafted",
+      "status": "pending_independent_audit",
+      "episode_guid": "5361b355-47b2-4351-9ff3-78e4e4263e95",
+      "draft": {
+        "id": "fri-home-alone-cultural-preservation",
+        "topic_key": "home-alone-cultural-preservation",
+        "weekday": 4,
+        "category": "銀幕人文学",
+        "title": "留守番が文化遺産になるまで",
+        "posts": [
+          "『ホーム・アローン』は2023年、米国の国立フィルム登録簿に選ばれた。クリスマスの定番コメディが、保存すべき映画文化として認められたのだ。#まこの映画小話",
+          "米国議会図書館の紹介は、子どもの機転を描く喜劇としての魅力と、世代を越えて楽しめる演出に言及している。映画の文化的価値は、難解さだけで決まるものではない。",
+          "毎年同じ季節に同じ映画を観るという行為は、物語を楽しむだけでなく、家族や過去の記憶を呼び戻す儀式にもなりうる。",
+          "映画を保存することは、映像そのものを残すことだけではない。人々が何を笑い、どんな時間を共有してきたかを、後世に伝えることでもある。"
+        ],
+        "sources": [
+          {
+            "name": "Library of Congress",
+            "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/?loclr=blogcop",
+            "supports": "2023年登録、世代横断的な魅力。視聴習慣については筆者の考察。"
+          }
+        ],
+        "episode_guid": "5361b355-47b2-4351-9ff3-78e4e4263e95",
+        "review_status": "pending"
+      },
+      "sources": [
+        {
+          "name": "Library of Congress",
+          "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/?loclr=blogcop",
+          "supports": "2023年登録、世代横断的な魅力。視聴習慣については筆者の考察。"
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "note": "画像未選定・権利未確認"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-06T03:33:46+09:00",
+      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "blocker": null
+    },
+    {
+      "id": "wed-home-alone-musical-counterpoint",
+      "topic_key": "home-alone-musical-counterpoint",
+      "weekday": 2,
+      "stage": "drafted",
+      "status": "pending_independent_audit",
+      "episode_guid": "5361b355-47b2-4351-9ff3-78e4e4263e95",
+      "draft": {
+        "id": "wed-home-alone-musical-counterpoint",
+        "topic_key": "home-alone-musical-counterpoint",
+        "weekday": 2,
+        "category": "シネフィルの処方箋",
+        "title": "騒動の映画に流れる郷愁",
+        "posts": [
+          "『ホーム・アローン』はドタバタ喜劇なのに、音楽を聴くだけで妙に懐かしい気持ちになる。ジョン・ウィリアムズの音楽にも注目したい。#まこの映画小話",
+          "米国議会図書館の作品紹介でも、ウィリアムズの劇伴と楽曲『Somewhere in My Memory』が取り上げられている。",
+          "画面の騒々しさと、音楽が呼び起こす温かな家庭のイメージ。この二つの感情は必ずしも同じ方向を向いていない。だからこそ、笑いの背後に寂しさも感じられる。",
+          "映像と音楽が同じ感情を強調するだけでなく、異なる感情を重ねることで、喜劇にも奥行きが生まれる。次に観るときは、音楽が何を語っているか耳を傾けてみてほしい。"
+        ],
+        "sources": [
+          {
+            "name": "Library of Congress",
+            "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/?loclr=blogcop",
+            "supports": "作曲者と楽曲名。映像と音楽の関係は筆者の作品解釈。"
+          }
+        ],
+        "episode_guid": "5361b355-47b2-4351-9ff3-78e4e4263e95",
+        "review_status": "pending"
+      },
+      "sources": [
+        {
+          "name": "Library of Congress",
+          "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/?loclr=blogcop",
+          "supports": "作曲者と楽曲名。映像と音楽の関係は筆者の作品解釈。"
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "note": "画像未選定・権利未確認"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-06T03:33:46+09:00",
+      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "blocker": null
     }
   ],
   "schema_version": 2,
@@ -533,7 +629,7 @@
     "ci_passed": 0,
     "main_runs": [],
     "status": "unverified",
-    "stock_drafted": 4
+    "stock_drafted": 6
   },
   "daily_history": {
     "2026-12-04": {
