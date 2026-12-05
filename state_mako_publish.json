@@ -111,8 +111,11 @@
       "story": {
         "kind": "story",
         "key": "sat-back-to-the-future-casting",
-        "status": "reserved",
-        "reserved_at": "2026-12-05T22:13:21.770437+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-05T22:13:21.770437+09:00",
+        "buffer_id": "6b140df3d6128a66aca71e94",
+        "external_link": "https://twitter.com/_macobana/status/2129202482962202990",
+        "confirmed_at": "2026-12-05T22:13:28.173938+09:00"
       }
     }
   },
