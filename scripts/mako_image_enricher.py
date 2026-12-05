@@ -1,5 +1,11 @@
 """Free Commons discovery; never promote an unreviewed image."""
 import re
+import argparse
+import copy
+import hashlib
+import json
+from pathlib import Path
+from datetime import datetime, timezone
 import requests
 from urllib.parse import urlsplit
 from scripts import mako_film_stories as bank
@@ -60,3 +66,68 @@ def enrich(row):
             return {"status": "verified_existing_asset", "field": field, "url": url}
         return {"status": "hold", "reason": "Approved image currently unavailable"}
     return {"status": "review_required", "candidates": discover(row)}
+
+def fingerprint(row):
+    return hashlib.sha256(json.dumps(row, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+def materialize(item):
+    """Attach only a previously cleared separate asset record; never candidate metadata."""
+    row = copy.deepcopy(item["draft"])
+    image = item.get("image") or {}
+    qa = image.get("qa_review") or {}
+    if not bank.visual_assets(row) and image.get("status") == "rights_checked" and qa.get("status") == "rechecked" and qa.get("note") and qa.get("checked_on"):
+        field = "related_image" if image.get("asset_kind") else "poster"
+        row[field] = copy.deepcopy(image)
+        bank.visual_assets(row)
+    return row
+
+def collect(queue, old, existing, limit=6):
+    result, attempted = {}, 0
+    def priority(item):
+        row = item.get("draft") or {}
+        prior = old.get(row.get("id"), {})
+        return prior.get("last_attempt", "")
+    for item in sorted(queue["items"], key=priority):
+        if not isinstance(item.get("draft"), dict) or not item["draft"].get("id"):
+            continue
+        row = item["draft"]
+        identity = row["id"]
+        if any(x["id"] == identity or x["topic_key"] == row.get("topic_key") for x in existing):
+            continue
+        if (item.get("validation") or {}).get("pr"):
+            continue
+        try:
+            row = materialize(item)
+        except (ValueError, KeyError, TypeError) as exc:
+            result[identity] = {"status":"hold","reason":str(exc)[:300]}
+            continue
+        digest = fingerprint(row)
+        previous = old.get(identity, {})
+        if previous.get("digest") == digest and previous.get("status") == "review_required":
+            result[identity] = previous
+            continue
+        if attempted >= limit:
+            if previous.get("digest") == digest:
+                result[identity] = previous
+            continue
+        attempted += 1
+        try:
+            entry = enrich(row)
+        except Exception as exc:
+            entry = {"status":"hold","reason":str(exc)[:300]}
+        result[identity] = dict(entry,digest=digest,last_attempt=datetime.now(timezone.utc).isoformat())
+    return result
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("queue",type=Path)
+    parser.add_argument("report",type=Path)
+    args = parser.parse_args()
+    prior = json.loads(args.report.read_text()) if args.report.exists() else {}
+    results = collect(json.loads(args.queue.read_text()),prior,bank.load_bank())
+    args.report.write_text(json.dumps(results,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    from collections import Counter
+    print("Image stage:",dict(Counter(x["status"] for x in results.values())))
+
+if __name__ == "__main__":
+    main()
