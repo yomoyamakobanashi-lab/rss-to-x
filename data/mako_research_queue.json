@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-05T11:33:35+09:00",
+  "updated_jst": "2026-12-05T12:30:47+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -148,7 +148,7 @@
       "id": "wed-cinderella-1899-dore-dissolve",
       "topic_key": "cinderella-1899-dore-dissolve",
       "weekday": 2,
-      "stage": "drafted",
+      "stage": "image_ready",
       "sources": [
         {
           "name": "American Film Institute Catalog",
@@ -177,14 +177,47 @@
           }
         ],
         "review_status": "source_checked",
-        "checked_on": "2026-12-05"
+        "checked_on": "2026-12-05",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_title": "Cendrillon1.JPG",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Cendrillon1.JPG",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Cendrillon1.JPG",
+          "asset_kind": "historical_art",
+          "relation": "ドレによるペローのシンデレラ挿絵。魔法使いがカボチャをくり抜く場面。特定の映画セットとの一対一の対応は主張しない。",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Cendrillon1.JPG",
+          "rights_basis": "Commons個別ページ119–150行：1867年版の挿絵、ドレ没1883年、PD-Art、米国PD、PDM。",
+          "credit": "Gustave Doré（ペロー童話集の挿絵）／Wikimedia Commons",
+          "checked_on": "2026-12-05",
+          "note": "個別ページ104、239–247行：JPEG、776×1000、242744 bytes（カタログ値）。直接画像を開いて目視確認済み。実CI取得は未実施。"
+        },
+        "poster": {
+          "status": "pending",
+          "film_title": "Cinderella",
+          "year": 1899,
+          "review_note": "公式ポスター許諾未確認。原作挿絵を使用。"
+        }
       },
-      "image": null,
+      "image": {
+        "status": "rights_checked",
+        "asset_title": "Cendrillon1.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cendrillon1.JPG",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Cendrillon1.JPG",
+        "asset_kind": "historical_art",
+        "relation": "ドレによるペローのシンデレラ挿絵。魔法使いがカボチャをくり抜く場面。特定の映画セットとの一対一の対応は主張しない。",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Cendrillon1.JPG",
+        "rights_basis": "Commons個別ページ119–150行：1867年版の挿絵、ドレ没1883年、PD-Art、米国PD、PDM。",
+        "credit": "Gustave Doré（ペロー童話集の挿絵）／Wikimedia Commons",
+        "checked_on": "2026-12-05",
+        "note": "個別ページ104、239–247行：JPEG、776×1000、242744 bytes（カタログ値）。直接画像を開いて目視確認済み。実CI取得は未実施。"
+      },
       "validation": null,
       "branch": null,
       "commit_sha": null,
-      "next_action": "ドレのシンデレラ挿絵の個別権利ページと直接画像を確認。episode_platform_links.jsonのタイトルにシンデレラ/Cinderellaなし、個別GUIDは付けず番組トップ導線を使用。画像確定後に実レンダラーと差分CI。",
-      "updated_at": "2026-12-05T11:33:35+09:00",
+      "next_action": "実レンダラーと差分CIを検証。既存Met画像障害は独立監査として扱い、新規画像の実CI取得を確認。",
+      "updated_at": "2026-12-05T12:30:47+09:00",
       "blocker": null
     }
   ],
