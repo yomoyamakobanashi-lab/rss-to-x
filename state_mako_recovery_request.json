@@ -1,6 +1,6 @@
 {
   "date_jst": "2026-12-05",
-  "slot": "companion",
-  "reason": "No noon reservation after 12:30 JST, no unresolved send or active posting run.",
-  "requested_at_jst": "2026-12-05T13:25:05+09:00"
+  "slot": "story",
+  "reason": "Evening slot unreserved after 21:30 JST; no unresolved send or active posting run.",
+  "requested_at_jst": "2026-12-05T22:13:03+09:00"
 }
