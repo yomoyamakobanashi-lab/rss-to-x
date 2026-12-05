@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-06T01:32:02+09:00",
+  "updated_jst": "2026-12-06T02:28:05+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -429,6 +429,102 @@
       "updated_at": "2026-12-06T01:32:02+09:00",
       "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
       "blocker": null
+    },
+    {
+      "id": "wed-aladdin-throne-room-shapes",
+      "topic_key": "aladdin-throne-room-shapes",
+      "weekday": 2,
+      "stage": "drafted",
+      "status": "pending_independent_audit",
+      "episode_guid": "70c3bcbf-7f48-4490-b8ea-e8df93010868",
+      "draft": {
+        "id": "wed-aladdin-throne-room-shapes",
+        "topic_key": "aladdin-throne-room-shapes",
+        "weekday": 2,
+        "category": "シネフィルの処方箋",
+        "title": "王座の間にも性格がある",
+        "posts": [
+          "『アラジン』では、王座の間まで登場人物の性格に合わせて変化する。背景美術は、ただの豪華な飾りではない。#まこの映画小話",
+          "ディズニーのアーカイブ記事によれば、サルタンがいる王座の間では、丸みのある柱列や淡い青と金色が、彼自身の形や衣装と呼応している。",
+          "ジャファーが権力を手にすると、同じ部屋が強烈な赤と暗い金色を帯びる。人物の交代を、空間の色彩でも伝えているのだ。",
+          "次に観るときは人物だけでなく、その背後にも注目してみてほしい。台詞を聞かなくても、誰が世界を支配しているのか、背景が語っている。"
+        ],
+        "sources": [
+          {
+            "name": "Walt Disney Archives / D23",
+            "url": "https://d23.com/youll-always-be-a-prince-to-me-30-years-of-aladdin/",
+            "supports": "王座の間の形状・配色とサルタン、ジャファーの対比"
+          }
+        ],
+        "episode_guid": "70c3bcbf-7f48-4490-b8ea-e8df93010868",
+        "review_status": "pending"
+      },
+      "sources": [
+        {
+          "name": "Walt Disney Archives / D23",
+          "url": "https://d23.com/youll-always-be-a-prince-to-me-30-years-of-aladdin/",
+          "supports": "王座の間の形状・配色とサルタン、ジャファーの対比"
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "note": "画像未選定・権利未確認"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-06T02:28:05+09:00",
+      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "blocker": null
+    },
+    {
+      "id": "fri-mummy-curse-newspapers",
+      "topic_key": "mummy-curse-newspapers",
+      "weekday": 4,
+      "stage": "drafted",
+      "status": "pending_independent_audit",
+      "episode_guid": "14303dfa-c3a0-4c07-a28c-0e91371e25a6",
+      "draft": {
+        "id": "fri-mummy-curse-newspapers",
+        "topic_key": "mummy-curse-newspapers",
+        "weekday": 4,
+        "category": "銀幕人文学",
+        "title": "呪いを育てた新聞",
+        "posts": [
+          "『ハムナプトラ』のようなミイラ映画を支える呪いのイメージ。実は古代の墓だけでなく、近代の新聞文化にもそのルーツがある。#まこの映画小話",
+          "スコットランド国立博物館によると、ミイラの呪いという発想は19世紀の創作にも見られ、1922年のツタンカーメン王墓発見後の報道で広く浸透した。",
+          "発掘の支援者カーナーヴォン卿の死は、超自然的な報復という物語に結びつけられた。博物館は、独占取材から外れた新聞にも魅力的な話題だったと指摘する。",
+          "古代の呪いを描く映画を観ながら、近代の人々がどんな古代像を作り上げたのか考えてみるのも面白い。恐怖の歴史は、メディアの歴史でもある。"
+        ],
+        "sources": [
+          {
+            "name": "National Museums Scotland",
+            "url": "https://www.nms.ac.uk/discover-catalogue/ancient-egyptian-tomb-warnings-curses-and-ghosts",
+            "supports": "19世紀の創作、1922年以降の報道、独占取材とカーナーヴォン卿の死"
+          }
+        ],
+        "episode_guid": "14303dfa-c3a0-4c07-a28c-0e91371e25a6",
+        "review_status": "pending"
+      },
+      "sources": [
+        {
+          "name": "National Museums Scotland",
+          "url": "https://www.nms.ac.uk/discover-catalogue/ancient-egyptian-tomb-warnings-curses-and-ghosts",
+          "supports": "19世紀の創作、1922年以降の報道、独占取材とカーナーヴォン卿の死"
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "note": "画像未選定・権利未確認"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-06T02:28:05+09:00",
+      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "blocker": null
     }
   ],
   "schema_version": 2,
@@ -437,7 +533,7 @@
     "ci_passed": 0,
     "main_runs": [],
     "status": "unverified",
-    "stock_drafted": 2
+    "stock_drafted": 4
   },
   "daily_history": {
     "2026-12-04": {
