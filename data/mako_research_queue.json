@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-05T12:30:47+09:00",
+  "updated_jst": "2026-12-05T13:25:24+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -214,10 +214,10 @@
         "note": "個別ページ104、239–247行：JPEG、776×1000、242744 bytes（カタログ値）。直接画像を開いて目視確認済み。実CI取得は未実施。"
       },
       "validation": null,
-      "branch": null,
-      "commit_sha": null,
-      "next_action": "実レンダラーと差分CIを検証。既存Met画像障害は独立監査として扱い、新規画像の実CI取得を確認。",
-      "updated_at": "2026-12-05T12:30:47+09:00",
+      "branch": "mako-validate-cinderella-20261205",
+      "commit_sha": "6bdc7696b2b8cb9ff24d015ea71b1cde9a50cb60",
+      "next_action": "Open validation PR and inspect actual CI; separate existing image outage from new image checks.",
+      "updated_at": "2026-12-05T13:25:24+09:00",
       "blocker": null
     }
   ],
