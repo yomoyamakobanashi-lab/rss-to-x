@@ -1,0 +1,152 @@
+{
+  "thu-toy-story-object-identity": {
+    "status": "review_required",
+    "candidates": [],
+    "digest": "dd5e7e24d22c435122fe802556d29f8ea0b04b24b394d4af3a27d2c0e270ddf3",
+    "last_attempt": "2026-12-05T23:45:20.535236+00:00"
+  },
+  "fri-babe-language-boundaries": {
+    "status": "review_required",
+    "candidates": [],
+    "digest": "3984ed74aad2f2d9de1c7e597e8132f88bd43a1548d0ea1eb51fa3283af3e98e",
+    "last_attempt": "2026-12-05T23:45:21.088621+00:00"
+  },
+  "wed-james-peach-fifty-models": {
+    "status": "review_required",
+    "candidates": [],
+    "digest": "ae57d5582feebf98a8cbbf38d91cfc00a43b0f0c4f709c8049e13df21bf90a08",
+    "last_attempt": "2026-12-05T23:45:21.661435+00:00"
+  },
+  "thu-witch-uncertainty-faith": {
+    "status": "review_required",
+    "candidates": [],
+    "digest": "d4f784c308a5225a373f170ad0e7ebeff79b9b8eb41b7dc196d404151bebe58c",
+    "last_attempt": "2026-12-05T23:45:22.189917+00:00"
+  },
+  "wed-aladdin-throne-room-shapes": {
+    "status": "review_required",
+    "candidates": [
+      {
+        "status": "candidate_only",
+        "asset_title": "File:Natasha Kuchiki & Jamie Loper portraying the roles of \"Jasmine & Aladdin\".jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Natasha_Kuchiki_%26_Jamie_Loper_portraying_the_roles_of_%22Jasmine_%26_Aladdin%22.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Natasha_Kuchiki_%26_Jamie_Loper_portraying_the_roles_of_%22Jasmine_%26_Aladdin%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license_claim": "CC0",
+        "metadata": {
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Dstnjl&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Dstnjl (page does not exist)\">Dstnjl</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "CC0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Zero, Public Domain Dedication",
+            "source": "commons-desc-page"
+          },
+          "LicenseUrl": {
+            "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "commons-desc-page"
+          }
+        },
+        "relation": "Requires individual relevance and rights review"
+      }
+    ],
+    "digest": "fb69dad10bdcedc026dfcaf52c4147d5aa1ec6f01135ecea7ffcb3e85ffbf5dc",
+    "last_attempt": "2026-12-05T23:45:22.771798+00:00"
+  },
+  "fri-mummy-curse-newspapers": {
+    "status": "review_required",
+    "candidates": [
+      {
+        "status": "candidate_only",
+        "asset_title": "File:7.27.08BrendanFraser.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:7.27.08BrendanFraser.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/7.27.08BrendanFraser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license_claim": "Public domain",
+        "metadata": {
+          "Credit": {
+            "value": "This image has been <b>extracted</b> from another file",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Santacruzsurf&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Santacruzsurf (page does not exist)\">Santacruzsurf</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          }
+        },
+        "relation": "Requires individual relevance and rights review"
+      },
+      {
+        "status": "candidate_only",
+        "asset_title": "File:7.27.08VanVandegrift.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:7.27.08VanVandegrift.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/7.27.08VanVandegrift.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license_claim": "Public domain",
+        "metadata": {
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Santacruzsurf&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Santacruzsurf (page does not exist)\">User:Santacruzsurf</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          }
+        },
+        "relation": "Requires individual relevance and rights review"
+      },
+      {
+        "status": "candidate_only",
+        "asset_title": "File:Mississauga Transit Bus 0309.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mississauga_Transit_Bus_0309.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Mississauga_Transit_Bus_0309.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license_claim": "Public domain",
+        "metadata": {
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:GTD_Aquitaine&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:GTD Aquitaine (page does not exist)\">GTD Aquitaine</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          }
+        },
+        "relation": "Requires individual relevance and rights review"
+      }
+    ],
+    "digest": "9b34b48672cf107b9e957244fec3859704ec43ae7c1c5fa44fe9b2f771233f2b",
+    "last_attempt": "2026-12-05T23:45:23.144614+00:00"
+  }
+}
