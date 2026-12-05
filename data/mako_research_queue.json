@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-05T13:25:24+09:00",
+  "updated_jst": "2026-12-05T14:31:43+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -216,13 +216,27 @@
       "validation": {
         "pr": 190,
         "head_sha": "6bdc7696b2b8cb9ff24d015ea71b1cde9a50cb60",
-        "status": "ci_pending"
+        "status": "failed_editorial_gate",
+        "run_id": 47478598683,
+        "job_id": 145543865890,
+        "reachable_stories": 141,
+        "total_stories": 141,
+        "reachable_by_weekday": [
+          20,
+          20,
+          21,
+          20,
+          20,
+          20,
+          20
+        ],
+        "artifact_id": 15915187808
       },
       "branch": "mako-validate-cinderella-20261205",
       "commit_sha": "6bdc7696b2b8cb9ff24d015ea71b1cde9a50cb60",
-      "next_action": "Inspect PR head workflow runs and actual renderer/image results; do not merge until successful.",
-      "updated_at": "2026-12-05T13:25:24+09:00",
-      "blocker": null
+      "next_action": "Inspect load_bank editorial gate and independently recheck draft/source/image, add required qa_review metadata on PR190 branch, rerun CI. Existing image coverage passed 141/141.",
+      "updated_at": "2026-12-05T14:31:43+09:00",
+      "blocker": "Initial release gate: 1 stories lack completed editorial/source re-audit"
     }
   ],
   "schema_version": 2,
