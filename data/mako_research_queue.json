@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-06T07:25:07+09:00",
+  "updated_jst": "2026-12-06T08:32:17+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -1045,6 +1045,112 @@
       "updated_at": "2026-12-06T07:25:07+09:00",
       "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
       "blocker": null
+    },
+    {
+      "id": "sun-tora-san-television-revival",
+      "topic_key": "tora-san-television-revival",
+      "weekday": 6,
+      "stage": "drafted",
+      "status": "pending_independent_audit",
+      "episode_guid": "2c524fa0-0806-40ab-998f-77fd7e62e118",
+      "draft": {
+        "id": "sun-tora-san-television-revival",
+        "topic_key": "tora-san-television-revival",
+        "weekday": 6,
+        "category": "映画トリビア研究所",
+        "title": "一度死んだ寅さん",
+        "episode_guid": "2c524fa0-0806-40ab-998f-77fd7e62e118",
+        "posts": [
+          "国民的映画シリーズ『男はつらいよ』。実は寅さんは、映画の第1作が公開される前に一度死んでいる。#まこの映画小話",
+          "1968年に始まったテレビ版では、最終回で寅さんがハブに噛まれて命を落とす。松竹の作品資料によると、この結末に視聴者から抗議が殺到したという。",
+          "脚本を担当した山田洋次は映画化を企画。1969年8月に映画第1作が公開された。テレビで終わったはずの物語が、今度は映画館で始まったのだ。",
+          "物語の結末を決めるのは作り手だが、その物語が社会の中で生き続けるかどうかは受け手にも左右される。寅さんの誕生史には、観客と映画の関係が凝縮されている。"
+        ],
+        "sources": [
+          {
+            "name": "松竹作品データベース",
+            "url": "https://www.shochiku.co.jp/cinema/database/03834/",
+            "supports": "テレビ版の結末、視聴者の抗議、映画化と公開日"
+          },
+          {
+            "name": "山田洋次公式サイト",
+            "url": "https://movies.shochiku.co.jp/yamadayoji/otokohatsuraiyo01/",
+            "supports": "テレビ版から映画化への経緯"
+          }
+        ],
+        "review_status": "pending"
+      },
+      "sources": [
+        {
+          "name": "松竹作品データベース",
+          "url": "https://www.shochiku.co.jp/cinema/database/03834/",
+          "supports": "テレビ版の結末、視聴者の抗議、映画化と公開日"
+        },
+        {
+          "name": "山田洋次公式サイト",
+          "url": "https://movies.shochiku.co.jp/yamadayoji/otokohatsuraiyo01/",
+          "supports": "テレビ版から映画化への経緯"
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "note": "画像未選定・権利未確認。独自図版または関連資料候補。"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-06T08:32:17+09:00",
+      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "blocker": null
+    },
+    {
+      "id": "fri-call-me-by-your-name-scholarship",
+      "topic_key": "call-me-by-your-name-scholarship",
+      "weekday": 4,
+      "stage": "drafted",
+      "status": "pending_independent_audit",
+      "episode_guid": "943a77db-0c75-419a-85c3-6d194f19edb0",
+      "draft": {
+        "id": "fri-call-me-by-your-name-scholarship",
+        "topic_key": "call-me-by-your-name-scholarship",
+        "weekday": 4,
+        "category": "銀幕人文学",
+        "title": "知識では解けない夏",
+        "episode_guid": "943a77db-0c75-419a-85c3-6d194f19edb0",
+        "posts": [
+          "『君の名前で僕を呼んで』の舞台には、古典音楽や学問があふれている。だが、知識が豊かなことと、自分の感情を理解できることは同じではない。#まこの映画小話",
+          "舞台は1983年の北イタリア。エリオは音楽や読書に親しみ、父は古代ギリシャ・ローマ文化を研究する教授。そこに研究助手としてオリヴァーが訪れる。",
+          "この環境を背景にすると、作品には一つの対照が見えてくる。過去の文化を読み解く知性があっても、目の前の人間との関係をどう築くかには、唯一の正解がない。",
+          "学問は世界を理解するための手段になる。しかし、理解することと経験することは別だ。この映画の夏は、知識だけでは代替できない経験の時間としても読むことができる。"
+        ],
+        "sources": [
+          {
+            "name": "Sony Pictures Classics公式作品紹介",
+            "url": "https://www.sonyclassics.com/film/callmebyyourname",
+            "supports": "時代、舞台、音楽、父の専門分野、研究助手の設定"
+          }
+        ],
+        "review_status": "pending"
+      },
+      "sources": [
+        {
+          "name": "Sony Pictures Classics公式作品紹介",
+          "url": "https://www.sonyclassics.com/film/callmebyyourname",
+          "supports": "時代、舞台、音楽、父の専門分野、研究助手の設定"
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "note": "画像未選定・権利未確認。独自図版または関連資料候補。"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-06T08:32:17+09:00",
+      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "blocker": null
     }
   ],
   "schema_version": 2,
@@ -1053,7 +1159,7 @@
     "ci_passed": 0,
     "main_runs": [],
     "status": "unverified",
-    "stock_drafted": 14
+    "stock_drafted": 16
   },
   "daily_history": {
     "2026-12-04": {
