@@ -148,7 +148,7 @@
       "id": "wed-cinderella-1899-dore-dissolve",
       "topic_key": "cinderella-1899-dore-dissolve",
       "weekday": 2,
-      "stage": "image_ready",
+      "stage": "ci_pending",
       "sources": [
         {
           "name": "American Film Institute Catalog",
@@ -164,7 +164,7 @@
         "category": "シネフィルの処方箋",
         "title": "絵本のページをめくる映画",
         "posts": [
-          "1899年の映画『シンデレラ』。ジョルジュ・メリエスが舞台美術の手本にしたのは、映画ではなくギュスターヴ・ドレの木版画だった。#まこの映画小話",
+          "1899年の映画『シンデレラ』。ジョルジュ・メリエスはセットの着想をギュスターヴ・ドレの木版画から得ていた。#まこの映画小話",
           "アメリカ映画協会の資料によれば、メリエスはドレの挿絵をセットの着想源にした。紙の上に描かれたおとぎ話の空間を、俳優が動き回れる舞台へと変換したわけだ。",
           "さらにこの映画では、前の映像が薄れながら次の映像が現れるディゾルブによって場面を切り替えている。挿絵を立体化するだけでなく、場面と場面を映像そのものの変化でつないだ。",
           "絵本では読者がページをめくる。舞台では幕が場面を隔てる。映画では、ひとつの世界が別の世界へ溶けていく。おとぎ話の魔法は、物語の中だけでなく、映画という表現形式にも宿っていたのだ。"
@@ -190,13 +190,23 @@
           "rights_basis": "Commons個別ページ119–150行：1867年版の挿絵、ドレ没1883年、PD-Art、米国PD、PDM。",
           "credit": "Gustave Doré（ペロー童話集の挿絵）／Wikimedia Commons",
           "checked_on": "2026-12-05",
-          "note": "個別ページ104、239–247行：JPEG、776×1000、242744 bytes（カタログ値）。直接画像を開いて目視確認済み。実CI取得は未実施。"
+          "note": "個別ページ104、239–247行：JPEG、776×1000、242744 bytes（カタログ値）。直接画像を開いて目視確認済み。実CI取得は未実施。",
+          "qa_review": {
+            "status": "rechecked",
+            "checked_on": "2026-12-06",
+            "note": "Commons個別ページ104、119–150行でペロー童話のドレ挿絵、1867年版、作者没1883年、忠実な平面複製およびPD-Artの権利根拠を確認。保護期間は日本の戦時加算を含めても満了。特定セットの直接の原画とは断定しない。既存CI 47478598683で画像取得成功、変更後のCIを待つ。"
+          }
         },
         "poster": {
           "status": "pending",
           "film_title": "Cinderella",
           "year": 1899,
           "review_note": "公式ポスター許諾未確認。原作挿絵を使用。"
+        },
+        "qa_review": {
+          "status": "rechecked",
+          "checked_on": "2026-12-06",
+          "note": "AFI Catalog History本文41–47行でドレの木版画をセットの着想に用いたこと、ディゾルブによる場面転換を独立確認。断定の強すぎた親投稿を修正し、最終投稿は筆者の解釈と判別可能。1899年作品と番組内の別版を混同しないため番組トップへ誘導。"
         }
       },
       "image": {
@@ -211,12 +221,17 @@
         "rights_basis": "Commons個別ページ119–150行：1867年版の挿絵、ドレ没1883年、PD-Art、米国PD、PDM。",
         "credit": "Gustave Doré（ペロー童話集の挿絵）／Wikimedia Commons",
         "checked_on": "2026-12-05",
-        "note": "個別ページ104、239–247行：JPEG、776×1000、242744 bytes（カタログ値）。直接画像を開いて目視確認済み。実CI取得は未実施。"
+        "note": "個別ページ104、239–247行：JPEG、776×1000、242744 bytes（カタログ値）。直接画像を開いて目視確認済み。実CI取得は未実施。",
+        "qa_review": {
+          "status": "rechecked",
+          "checked_on": "2026-12-06",
+          "note": "Commons個別ページ104、119–150行でペロー童話のドレ挿絵、1867年版、作者没1883年、忠実な平面複製およびPD-Artの権利根拠を確認。保護期間は日本の戦時加算を含めても満了。特定セットの直接の原画とは断定しない。既存CI 47478598683で画像取得成功、変更後のCIを待つ。"
+        }
       },
       "validation": {
         "pr": 190,
-        "head_sha": "6bdc7696b2b8cb9ff24d015ea71b1cde9a50cb60",
-        "status": "failed_editorial_gate",
+        "head_sha": "1b5e36e39d6cc0c877fd0b9d15a352d70006519f",
+        "status": "ci_pending",
         "run_id": 47478598683,
         "job_id": 145543865890,
         "reachable_stories": 141,
@@ -230,13 +245,14 @@
           20,
           20
         ],
-        "artifact_id": 15915187808
+        "artifact_id": 15915187808,
+        "previous_run_id": 47478598683
       },
       "branch": "mako-validate-cinderella-20261205",
       "commit_sha": "6bdc7696b2b8cb9ff24d015ea71b1cde9a50cb60",
-      "next_action": "Inspect load_bank editorial gate and independently recheck draft/source/image, add required qa_review metadata on PR190 branch, rerun CI. Existing image coverage passed 141/141.",
+      "next_action": "Check new exact-head CI; merge only after success",
       "updated_at": "2026-12-05T14:31:43+09:00",
-      "blocker": "Initial release gate: 1 stories lack completed editorial/source re-audit"
+      "blocker": "CI pending"
     },
     {
       "id": "thu-toy-story-object-identity",
