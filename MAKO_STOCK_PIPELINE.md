@@ -1,0 +1,6 @@
+# Independent stock pipeline
+No paid AI/API, no Buffer or X credentials, no changes to the publishing scheduler.
+Runs on public repositories using standard GitHub-hosted Linux runners only; private repositories skip all jobs. Four scheduled runs per day.
+The research queue remains producer-owned; machine results live in data/mako_stock_report.json on mako-research. Non-fast-forward pushes fail closed; the next run reads the current queue.
+Image discovery uses Wikimedia Commons metadata and does not grant rights or semantic approval. A reviewer must record the actual editorial/source check (draft.review_status=source_checked, checked_on and qa_review.status=rechecked, checked_on, note) and approved asset with rights evidence and its own qa_review. Unreviewed quotation claims are not automatically cleared. Existing tracked PRs are not duplicated.
+The auditor validates actual approved image bytes, existing renderer and bank validation. The promoter batches up to four ready rows, opens a bank-only append PR and explicitly dispatches the existing mako-visual-audit workflow. Later runs merge only the matching successful CI head with unchanged main bank and current approved draft. Main CI is dispatched after merge. GitHub settings must permit Actions to create pull requests; no PAT is installed by this change. If the permission or CI fails, no merge occurs.

@@ -1,0 +1,66 @@
+name: Mako independent stock pipeline
+on:
+  schedule:
+    - cron: '13 */6 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/mako_image_enricher.py'
+      - 'scripts/mako_stock_auditor.py'
+      - 'scripts/mako_stock_promoter.py'
+      - 'tests/test_mako_stock_pipeline.py'
+      - '.github/workflows/mako-stock-pipeline.yml'
+permissions:
+  contents: read
+concurrency:
+  group: mako-stock-pipeline-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  validate:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -p test_mako_stock_pipeline.py -v
+  process:
+    if: github.event.repository.private == false && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Read stock without modifying the production ledger
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git fetch origin mako-research
+          git worktree add --detach "$RUNNER_TEMP/mako-research" origin/mako-research
+      - name: Discover images and check stock
+        run: |
+          python -m scripts.mako_stock_auditor "$RUNNER_TEMP/mako-research/data/mako_research_queue.json" "$RUNNER_TEMP/mako-research/data/mako_stock_report.json"
+      - name: Persist separate report without overwriting production drafts
+        run: |
+          cd "$RUNNER_TEMP/mako-research"
+          git add data/mako_stock_report.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Record independent stock checks [skip ci]"
+          git push origin HEAD:mako-research
+      - name: Promote only independently approved stock
+        run: python -m scripts.mako_stock_promoter "$RUNNER_TEMP/mako-research/data/mako_research_queue.json" "$RUNNER_TEMP/mako-research/data/mako_stock_report.json" --apply
