@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-06T05:30:00+09:00",
+  "updated_jst": "2026-12-06T06:30:00+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -833,6 +833,112 @@
       "updated_at": "2026-12-06T05:30:00+09:00",
       "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
       "blocker": null
+    },
+    {
+      "id": "fri-matrix-mediated-reality",
+      "topic_key": "matrix-mediated-reality",
+      "weekday": 4,
+      "stage": "drafted",
+      "status": "pending_independent_audit",
+      "episode_guid": "2f0cc584-52e9-4c90-b43f-5086b28b065f",
+      "draft": {
+        "id": "fri-matrix-mediated-reality",
+        "topic_key": "matrix-mediated-reality",
+        "weekday": 4,
+        "category": "銀幕人文学",
+        "title": "現実を疑うための眼鏡",
+        "episode_guid": "2f0cc584-52e9-4c90-b43f-5086b28b065f",
+        "posts": [
+          "『マトリックス』の恐ろしさは、偽物の世界が本物そっくりなことより、そこで暮らす人には偽物だと判断する基準がないことにある。#まこの映画小話",
+          "英国映画協会は、この映画がボードリヤールへの言及を含み、媒介された現実認識への不安を捉えていると指摘する。派手なアクションの背後には、認識をめぐる問題がある。",
+          "私たちは世界のすべてを直接経験しているわけではない。地図やニュース、他人の証言を通して、見たことのない場所や出来事を理解している。",
+          "だからこそ、現実を疑うことと、あらゆる情報を否定することは違う。何を根拠に信じるのか。その問いこそ、映画の外でも生き続けている。"
+        ],
+        "sources": [
+          {
+            "name": "BFI 作品解説",
+            "url": "https://www.bfi.org.uk/film/cc7edbb1-17e5-509b-935b-725045d722aa/the-matrix",
+            "supports": "ボードリヤールへの言及と媒介された現実認識。その他は筆者の解釈。"
+          }
+        ],
+        "review_status": "pending"
+      },
+      "sources": [
+        {
+          "name": "BFI 作品解説",
+          "url": "https://www.bfi.org.uk/film/cc7edbb1-17e5-509b-935b-725045d722aa/the-matrix",
+          "supports": "ボードリヤールへの言及と媒介された現実認識。その他は筆者の解釈。"
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "note": "画像未選定・権利未確認。独自図版候補も可。"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-06T06:30:00+09:00",
+      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "blocker": null
+    },
+    {
+      "id": "sun-bttf-archive-reels",
+      "topic_key": "bttf-archive-reels",
+      "weekday": 6,
+      "stage": "drafted",
+      "status": "pending_independent_audit",
+      "episode_guid": "73938f1f-b8be-4b52-abed-24269a0d31b6",
+      "draft": {
+        "id": "sun-bttf-archive-reels",
+        "topic_key": "bttf-archive-reels",
+        "weekday": 6,
+        "category": "映画トリビア研究所",
+        "title": "タイムマシンを保存する図書館",
+        "episode_guid": "73938f1f-b8be-4b52-abed-24269a0d31b6",
+        "posts": [
+          "『バック・トゥ・ザ・フューチャー』には、映画の外にも時間旅行を支える場所がある。米国議会図書館だ。#まこの映画小話",
+          "同館の目録には1985年の本作について、35mmフィルム14巻、約10,350フィートという参照用プリントの記録がある。長さにすると約3.15kmだ。",
+          "さらに2007年には米国の国立フィルム登録簿に選ばれた。映画の保存とは、作品のタイトルを記録するだけでなく、未来の観客が作品に触れられるようにする営みでもある。",
+          "過去を変える物語を、未来へ残す。マーティの冒険を何十年後も楽しめるようにするには、現実の世界では地道な保存活動が欠かせない。"
+        ],
+        "sources": [
+          {
+            "name": "米国議会図書館 作品目録",
+            "url": "https://www.loc.gov/item/90713275/",
+            "supports": "35mm、14巻、約10350フィート。メートル換算は筆者計算。"
+          },
+          {
+            "name": "米国議会図書館 National Film Registry",
+            "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/",
+            "supports": "1985年作品、2007年登録。"
+          }
+        ],
+        "review_status": "pending"
+      },
+      "sources": [
+        {
+          "name": "米国議会図書館 作品目録",
+          "url": "https://www.loc.gov/item/90713275/",
+          "supports": "35mm、14巻、約10350フィート。メートル換算は筆者計算。"
+        },
+        {
+          "name": "米国議会図書館 National Film Registry",
+          "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/",
+          "supports": "1985年作品、2007年登録。"
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "note": "画像未選定・権利未確認。独自図版候補も可。"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-06T06:30:00+09:00",
+      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "blocker": null
     }
   ],
   "schema_version": 2,
@@ -841,7 +947,7 @@
     "ci_passed": 0,
     "main_runs": [],
     "status": "unverified",
-    "stock_drafted": 10
+    "stock_drafted": 12
   },
   "daily_history": {
     "2026-12-04": {
