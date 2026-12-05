@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-05T14:31:43+09:00",
+  "updated_jst": "2026-12-05T21:29:01+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -237,6 +237,102 @@
       "next_action": "Inspect load_bank editorial gate and independently recheck draft/source/image, add required qa_review metadata on PR190 branch, rerun CI. Existing image coverage passed 141/141.",
       "updated_at": "2026-12-05T14:31:43+09:00",
       "blocker": "Initial release gate: 1 stories lack completed editorial/source re-audit"
+    },
+    {
+      "id": "thu-toy-story-object-identity",
+      "topic_key": "toy-story-object-identity",
+      "weekday": 3,
+      "stage": "drafted",
+      "status": "pending_independent_audit",
+      "episode_guid": "47ad36cd-b281-45fa-9fce-02ea355c105f",
+      "draft": {
+        "id": "thu-toy-story-object-identity",
+        "weekday": 3,
+        "category": "映画心理学講義",
+        "title": "玩具にとっての失業",
+        "topic_key": "toy-story-object-identity",
+        "posts": [
+          "『トイ・ストーリー』のウッディは、なぜバズにあれほど嫉妬するのか。単なる人気争いではなく、自分の存在意義を失う恐怖として見ると面白い。#まこの映画小話",
+          "ウッディはアンディのお気に入りであることに誇りを持つ。新入りのバズがその座を奪うと、彼は仲間としての価値まで失ったかのように振る舞う。",
+          "一方のバズは自分を本物の宇宙飛行士だと信じている。二人とも、自分が何者であるかという物語が崩れる危機に直面するのだ。",
+          "二人の友情は、役割や肩書だけでは自分の価値を決められないという読み方を可能にする。子どもの玩具を描いた映画なのに、大人の職業的アイデンティティにも通じる。"
+        ],
+        "sources": [
+          {
+            "name": "Pixar Toy Story 作品紹介（監査時確認）",
+            "url": "https://www.pixar.com/toy-story",
+            "supports": "登場人物と物語の基本設定。心理学的解釈は執筆者の読み。"
+          }
+        ],
+        "episode_guid": "47ad36cd-b281-45fa-9fce-02ea355c105f",
+        "review_status": "pending"
+      },
+      "sources": [
+        {
+          "name": "Pixar Toy Story 作品紹介（監査時確認）",
+          "url": "https://www.pixar.com/toy-story",
+          "supports": "登場人物と物語の基本設定。心理学的解釈は執筆者の読み。"
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "note": "関連画像未選定。監査担当で確認。"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-05T21:29:01+09:00",
+      "next_action": "独立監査担当による出典・GUID・画像・重複・投稿仕様確認",
+      "blocker": null
+    },
+    {
+      "id": "fri-babe-language-boundaries",
+      "topic_key": "babe-language-boundaries",
+      "weekday": 4,
+      "stage": "drafted",
+      "status": "pending_independent_audit",
+      "episode_guid": "299ff1af-e72a-4a7f-9b1f-853444ca3b51",
+      "draft": {
+        "id": "fri-babe-language-boundaries",
+        "weekday": 4,
+        "category": "銀幕人文学",
+        "title": "羊を動かす言葉",
+        "topic_key": "babe-language-boundaries",
+        "posts": [
+          "『ベイブ』は、豚が牧羊犬の仕事をする映画。でもその成功の鍵は、犬の真似をすることではなく、羊との話し方を変えることにある。#まこの映画小話",
+          "牧羊犬にとって羊は追い立てる対象だが、ベイブは羊に頼み、相手の言葉を聞く。種族ごとに固定された役割を、対話によって横断していく。",
+          "面白いのは、ベイブが犬より強い犬になる必要がないことだ。既存の仕事の方法そのものを問い直すことで、豚のまま仕事を成し遂げる。",
+          "能力とは既存の規範に適応することだけなのか。『ベイブ』は、誰が何をできるかという社会の分類と、その分類を支える慣習を考える寓話としても読める。"
+        ],
+        "sources": [
+          {
+            "name": "Universal Pictures Babe 作品紹介（URL・本文未確認）",
+            "url": "https://www.universalpictures.com/movies/babe",
+            "supports": "作品設定の確認候補。場面と解釈は監査時に確認。"
+          }
+        ],
+        "episode_guid": "299ff1af-e72a-4a7f-9b1f-853444ca3b51",
+        "review_status": "pending"
+      },
+      "sources": [
+        {
+          "name": "Universal Pictures Babe 作品紹介（URL・本文未確認）",
+          "url": "https://www.universalpictures.com/movies/babe",
+          "supports": "作品設定の確認候補。場面と解釈は監査時に確認。"
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "note": "関連画像未選定。監査担当で確認。"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-05T21:29:01+09:00",
+      "next_action": "独立監査担当による出典・GUID・画像・重複・投稿仕様確認",
+      "blocker": null
     }
   ],
   "schema_version": 2,
@@ -244,7 +340,8 @@
     "date": "2026-12-05",
     "ci_passed": 0,
     "main_runs": [],
-    "status": "unverified"
+    "status": "unverified",
+    "stock_drafted": 2
   },
   "daily_history": {
     "2026-12-04": {
