@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-05T21:29:01+09:00",
+  "updated_jst": "2026-12-06T01:32:02+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -333,11 +333,107 @@
       "updated_at": "2026-12-05T21:29:01+09:00",
       "next_action": "独立監査担当による出典・GUID・画像・重複・投稿仕様確認",
       "blocker": null
+    },
+    {
+      "id": "wed-james-peach-fifty-models",
+      "topic_key": "james-peach-fifty-models",
+      "weekday": 2,
+      "stage": "drafted",
+      "status": "pending_independent_audit",
+      "episode_guid": "4e151320-13ad-4573-adcb-9da6c265349b",
+      "draft": {
+        "id": "wed-james-peach-fifty-models",
+        "weekday": 2,
+        "category": "シネフィルの処方箋",
+        "title": "桃は一個ではなかった",
+        "episode_guid": "4e151320-13ad-4573-adcb-9da6c265349b",
+        "posts": [
+          "『ジャイアント・ピーチ』の巨大な桃。実は撮影用に50個以上の桃が作られていた。ひとつの果物を映すために、なぜそんなに必要だったのか。#まこの映画小話",
+          "ディズニーの公式事典D23によると、撮影用の桃は約7.6cmのミニチュアから直径約6mの巨大なものまで用意された。画面では同じ桃でも、撮影する対象の大きさは一定ではない。",
+          "この映画は実写と人形アニメーションを組み合わせ、CGやデジタル効果も利用している。観客がひとつの世界として受け取る映像は、異なる素材や撮影技法の集合体なのだ。",
+          "映画のリアリティとは、必ずしも本物をそのまま撮ることではない。異なる大きさの模型をひとつの桃だと信じさせることにも、映画ならではの魔法がある。"
+        ],
+        "sources": [
+          {
+            "name": "Disney D23 公式事典",
+            "url": "https://d23.com/a-to-z/james-and-the-giant-peach-film/",
+            "supports": "50個超の桃、3インチから20フィート、実写・ストップモーション・CGの併用。"
+          }
+        ],
+        "topic_key": "james-peach-fifty-models",
+        "review_status": "pending"
+      },
+      "sources": [
+        {
+          "name": "Disney D23 公式事典",
+          "url": "https://d23.com/a-to-z/james-and-the-giant-peach-film/",
+          "supports": "50個超の桃、3インチから20フィート、実写・ストップモーション・CGの併用。"
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "note": "画像未選定・権利未確認"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-06T01:32:02+09:00",
+      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "blocker": null
+    },
+    {
+      "id": "thu-witch-uncertainty-faith",
+      "topic_key": "witch-uncertainty-faith",
+      "weekday": 3,
+      "stage": "drafted",
+      "status": "pending_independent_audit",
+      "episode_guid": "d6bad1a2-deae-4302-97b0-82c5473243bc",
+      "draft": {
+        "id": "thu-witch-uncertainty-faith",
+        "weekday": 3,
+        "category": "映画心理学講義",
+        "title": "疑いが確信に変わるとき",
+        "episode_guid": "d6bad1a2-deae-4302-97b0-82c5473243bc",
+        "posts": [
+          "ホラー映画『ウィッチ』の恐怖は、怪異そのものだけではない。何が起きているのか分からない人々が、互いを疑い始めることにもある。#まこの映画小話",
+          "人里離れた場所で暮らす一家に不可解な出来事が起き、信仰が試される。原因が分からない状況では、何かを説明できるという感覚そのものが魅力を持つ。",
+          "心理学には、自分の既存の信念に合う情報を重視しやすい確証バイアスという概念がある。この映画をその視点から読むと、疑念が新たな疑念を呼ぶ構造が見えてくる。",
+          "信仰を持つこと自体が問題なのではない。自分の説明が誤っている可能性を認められなくなったとき、身近な人さえ脅威に見えてしまう。怪異とは別の恐怖がそこにある。"
+        ],
+        "sources": [
+          {
+            "name": "A24 公式作品紹介",
+            "url": "https://a24films.com/films/the-witch",
+            "supports": "孤立した一家、不可解な出来事、疑念と信仰。心理学的接続は執筆者の解釈。"
+          }
+        ],
+        "topic_key": "witch-uncertainty-faith",
+        "review_status": "pending"
+      },
+      "sources": [
+        {
+          "name": "A24 公式作品紹介",
+          "url": "https://a24films.com/films/the-witch",
+          "supports": "孤立した一家、不可解な出来事、疑念と信仰。心理学的接続は執筆者の解釈。"
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "note": "画像未選定・権利未確認"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-06T01:32:02+09:00",
+      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "blocker": null
     }
   ],
   "schema_version": 2,
   "daily": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "ci_passed": 0,
     "main_runs": [],
     "status": "unverified",
@@ -349,6 +445,13 @@
       "ci_passed": 0,
       "last_checked_pr": 189,
       "main_runs": []
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "ci_passed": 0,
+      "main_runs": [],
+      "status": "unverified",
+      "stock_drafted": 2
     }
   }
 }
