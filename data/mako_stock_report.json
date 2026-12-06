@@ -5,57 +5,55 @@
     "pr": 189
   },
   "wed-cinderella-1899-dore-dissolve": {
-    "digest": "4543d9cddafa0cf817ae33d1b71e477f7520de3793b6ff628d194945bb0633c8",
-    "status": "existing_pr",
-    "pr": 190
+    "status": "duplicate_or_published"
   },
   "thu-toy-story-object-identity": {
     "digest": "dd5e7e24d22c435122fe802556d29f8ea0b04b24b394d4af3a27d2c0e270ddf3",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
       "status": "review_required",
       "candidates": [],
       "digest": "dd5e7e24d22c435122fe802556d29f8ea0b04b24b394d4af3a27d2c0e270ddf3",
       "last_attempt": "2026-12-05T23:45:20.535236+00:00"
     },
-    "last_attempt": "2026-12-05T23:45:23.286537+00:00"
+    "last_attempt": "2026-12-06T03:35:58.984880+00:00"
   },
   "fri-babe-language-boundaries": {
     "digest": "3984ed74aad2f2d9de1c7e597e8132f88bd43a1548d0ea1eb51fa3283af3e98e",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
       "status": "review_required",
       "candidates": [],
       "digest": "3984ed74aad2f2d9de1c7e597e8132f88bd43a1548d0ea1eb51fa3283af3e98e",
       "last_attempt": "2026-12-05T23:45:21.088621+00:00"
     },
-    "last_attempt": "2026-12-05T23:45:23.286768+00:00"
+    "last_attempt": "2026-12-06T03:35:58.985168+00:00"
   },
   "wed-james-peach-fifty-models": {
     "digest": "ae57d5582feebf98a8cbbf38d91cfc00a43b0f0c4f709c8049e13df21bf90a08",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
       "status": "review_required",
       "candidates": [],
       "digest": "ae57d5582feebf98a8cbbf38d91cfc00a43b0f0c4f709c8049e13df21bf90a08",
       "last_attempt": "2026-12-05T23:45:21.661435+00:00"
     },
-    "last_attempt": "2026-12-05T23:45:23.286892+00:00"
+    "last_attempt": "2026-12-06T03:35:58.985391+00:00"
   },
   "thu-witch-uncertainty-faith": {
     "digest": "d4f784c308a5225a373f170ad0e7ebeff79b9b8eb41b7dc196d404151bebe58c",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
       "status": "review_required",
       "candidates": [],
       "digest": "d4f784c308a5225a373f170ad0e7ebeff79b9b8eb41b7dc196d404151bebe58c",
       "last_attempt": "2026-12-05T23:45:22.189917+00:00"
     },
-    "last_attempt": "2026-12-05T23:45:23.287011+00:00"
+    "last_attempt": "2026-12-06T03:35:58.985611+00:00"
   },
   "wed-aladdin-throne-room-shapes": {
     "digest": "fb69dad10bdcedc026dfcaf52c4147d5aa1ec6f01135ecea7ffcb3e85ffbf5dc",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
       "status": "review_required",
       "candidates": [
@@ -94,11 +92,11 @@
       "digest": "fb69dad10bdcedc026dfcaf52c4147d5aa1ec6f01135ecea7ffcb3e85ffbf5dc",
       "last_attempt": "2026-12-05T23:45:22.771798+00:00"
     },
-    "last_attempt": "2026-12-05T23:45:23.287128+00:00"
+    "last_attempt": "2026-12-06T03:35:58.985824+00:00"
   },
   "fri-mummy-curse-newspapers": {
     "digest": "9b34b48672cf107b9e957244fec3859704ec43ae7c1c5fa44fe9b2f771233f2b",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
       "status": "review_required",
       "candidates": [
@@ -187,102 +185,341 @@
       "digest": "9b34b48672cf107b9e957244fec3859704ec43ae7c1c5fa44fe9b2f771233f2b",
       "last_attempt": "2026-12-05T23:45:23.144614+00:00"
     },
-    "last_attempt": "2026-12-05T23:45:23.287241+00:00"
+    "last_attempt": "2026-12-06T03:35:58.986056+00:00"
   },
   "fri-home-alone-cultural-preservation": {
     "digest": "a1239272b1f4ad23cde01ef8a2059c8add3999c79f137c37db8ee9d942e2e4c9",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
-      "status": "queued"
+      "status": "review_required",
+      "candidates": [
+        {
+          "status": "candidate_only",
+          "asset_title": "File:Kevin sam w domu 4 logo.png",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Kevin_sam_w_domu_4_logo.png",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kevin_sam_w_domu_4_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license_claim": "Public domain",
+          "metadata": {
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Pottero&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Pottero (page does not exist)\">Pottero</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            }
+          },
+          "relation": "Requires selection and rights confirmation by the writer"
+        }
+      ],
+      "digest": "a1239272b1f4ad23cde01ef8a2059c8add3999c79f137c37db8ee9d942e2e4c9",
+      "last_attempt": "2026-12-06T03:35:56.848797+00:00"
     },
-    "last_attempt": "2026-12-05T23:45:23.287359+00:00"
+    "last_attempt": "2026-12-06T03:35:58.986272+00:00"
   },
   "wed-home-alone-musical-counterpoint": {
     "digest": "47a669adf21f3ff48b0131c28edd64dec16ff77ab27885c326375daa9494fe02",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
-      "status": "queued"
+      "status": "review_required",
+      "candidates": [
+        {
+          "status": "candidate_only",
+          "asset_title": "File:Kevin sam w domu 4 logo.png",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Kevin_sam_w_domu_4_logo.png",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kevin_sam_w_domu_4_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license_claim": "Public domain",
+          "metadata": {
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Pottero&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Pottero (page does not exist)\">Pottero</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            }
+          },
+          "relation": "Requires selection and rights confirmation by the writer"
+        }
+      ],
+      "digest": "47a669adf21f3ff48b0131c28edd64dec16ff77ab27885c326375daa9494fe02",
+      "last_attempt": "2026-12-06T03:35:56.876213+00:00"
     },
-    "last_attempt": "2026-12-05T23:45:23.287473+00:00"
+    "last_attempt": "2026-12-06T03:35:58.986483+00:00"
   },
   "wed-thief-bagdad-many-directors": {
     "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
-      "status": "queued"
+      "status": "review_required",
+      "candidates": [
+        {
+          "status": "candidate_only",
+          "asset_title": "File:Fairbanks Thief of Bagdad 1924 Miner Co Poster.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Fairbanks_Thief_of_Bagdad_1924_Miner_Co_Poster.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Fairbanks_Thief_of_Bagdad_1924_Miner_Co_Poster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license_claim": "Public domain",
+          "metadata": {
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://web.archive.org/web/20230523022955/https://cdn11.bigcommerce.com/s-yzgoj/images/stencil/1280x1280/products/2880589/5951612/MOVCD3991__65079.1679596345.jpg?c=2\">https://web.archive.org/web/20230523022955/https://cdn11.bigcommerce.com/s-yzgoj/images/stencil/1280x1280/products/2880589/5951612/MOVCD3991__65079.1679596345.jpg?c=2</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "H. C. Miner Litho Co.",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            }
+          },
+          "relation": "Requires selection and rights confirmation by the writer"
+        },
+        {
+          "status": "candidate_only",
+          "asset_title": "File:The Thief of Bagdad (1940).jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Thief_of_Bagdad_(1940).jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_Thief_of_Bagdad_%281940%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license_claim": "Public domain",
+          "metadata": {
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://fanboydestroy.com/2014/11/07/random-film-of-the-week-the-thief-of-bagdad-1940/\">https://fanboydestroy.com/2014/11/07/random-film-of-the-week-the-thief-of-bagdad-1940/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "United Artists",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            }
+          },
+          "relation": "Requires selection and rights confirmation by the writer"
+        },
+        {
+          "status": "candidate_only",
+          "asset_title": "File:The Thief of Bagdad (1940) (cropped).jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Thief_of_Bagdad_(1940)_(cropped).jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/The_Thief_of_Bagdad_%281940%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license_claim": "Public domain",
+          "metadata": {
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://fanboydestroy.com/2014/11/07/random-film-of-the-week-the-thief-of-bagdad-1940/\">https://fanboydestroy.com/2014/11/07/random-film-of-the-week-the-thief-of-bagdad-1940/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "United Artists",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            }
+          },
+          "relation": "Requires selection and rights confirmation by the writer"
+        }
+      ],
+      "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
+      "last_attempt": "2026-12-06T03:35:57.389466+00:00"
     },
-    "last_attempt": "2026-12-05T23:45:23.287592+00:00"
+    "last_attempt": "2026-12-06T03:35:58.986689+00:00"
   },
   "fri-spy-kids-tuxedo-origin": {
     "digest": "bb42db99ebf0fbac84686fb6b1652020e83ab6f2b38db11b10f52a6351a6d0d3",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
-      "status": "queued"
+      "status": "review_required",
+      "candidates": [
+        {
+          "status": "candidate_only",
+          "asset_title": "File:Spy Kids - Mission Critical logo.png",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Spy_Kids_-_Mission_Critical_logo.png",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Spy_Kids_-_Mission_Critical_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license_claim": "Public domain",
+          "metadata": {
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.imdb.com/title/tt6714408\">https://www.imdb.com/title/tt6714408</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Troublemaker Studios",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            }
+          },
+          "relation": "Requires selection and rights confirmation by the writer"
+        },
+        {
+          "status": "candidate_only",
+          "asset_title": "File:Spy Kids logo.webp",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Spy_Kids_logo.webp",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Spy_Kids_logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license_claim": "Public domain",
+          "metadata": {
+            "Credit": {
+              "value": "Spy Kids (film)",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Troublemaker Studios",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            }
+          },
+          "relation": "Requires selection and rights confirmation by the writer"
+        }
+      ],
+      "digest": "bb42db99ebf0fbac84686fb6b1652020e83ab6f2b38db11b10f52a6351a6d0d3",
+      "last_attempt": "2026-12-06T03:35:57.889143+00:00"
     },
-    "last_attempt": "2026-12-05T23:45:23.287724+00:00"
+    "last_attempt": "2026-12-06T03:35:58.986949+00:00"
   },
   "wed-reservoir-dogs-absent-heist": {
     "digest": "d96a85cec5564a3b54c7c8fffe16deabdf388ecf811108e453e04480fa809001",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
-      "status": "queued"
+      "status": "review_required",
+      "candidates": [
+        {
+          "status": "candidate_only",
+          "asset_title": "File:Le iene logo.png",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Le_iene_logo.png",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Le_iene_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license_claim": "Public domain",
+          "metadata": {
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.netflix.com/it/title/902003\">https://www.netflix.com/it/title/902003</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Miramax",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            }
+          },
+          "relation": "Requires selection and rights confirmation by the writer"
+        }
+      ],
+      "digest": "d96a85cec5564a3b54c7c8fffe16deabdf388ecf811108e453e04480fa809001",
+      "last_attempt": "2026-12-06T03:35:58.300447+00:00"
     },
-    "last_attempt": "2026-12-05T23:45:23.287851+00:00"
+    "last_attempt": "2026-12-06T03:35:58.987187+00:00"
   },
   "fri-sacred-deer-revenge-justice": {
     "digest": "749de9d9243381b210aac310886474dd97f3595af37d23129b9d17abdfad4d40",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
-      "status": "queued"
+      "status": "review_required",
+      "candidates": [],
+      "digest": "749de9d9243381b210aac310886474dd97f3595af37d23129b9d17abdfad4d40",
+      "last_attempt": "2026-12-06T03:35:58.795065+00:00"
     },
-    "last_attempt": "2026-12-05T23:45:23.287962+00:00"
+    "last_attempt": "2026-12-06T03:35:58.987392+00:00"
   },
   "fri-matrix-mediated-reality": {
     "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
       "status": "queued"
     },
-    "last_attempt": "2026-12-05T23:45:23.288070+00:00"
+    "last_attempt": "2026-12-06T03:35:58.987601+00:00"
   },
   "sun-bttf-archive-reels": {
     "digest": "e5b5eb0ae2862886922d1f70b26291f0f6152e38267129b3a7f5095e5eae2554",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
       "status": "queued"
     },
-    "last_attempt": "2026-12-05T23:45:23.288185+00:00"
+    "last_attempt": "2026-12-06T03:35:58.987813+00:00"
   },
   "fri-alien-workplace-contract": {
     "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
       "status": "queued"
     },
-    "last_attempt": "2026-12-05T23:45:23.288313+00:00"
+    "last_attempt": "2026-12-06T03:35:58.988067+00:00"
   },
   "thu-prometheus-invitation-inference": {
     "digest": "4078694af5af7d7d684303ac3ac9010ffe2f61911ff7b0b77ebf239bc8930ddf",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
       "status": "queued"
     },
-    "last_attempt": "2026-12-05T23:45:23.288438+00:00"
+    "last_attempt": "2026-12-06T03:35:58.988298+00:00"
   },
   "sun-tora-san-television-revival": {
     "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
       "status": "queued"
     },
-    "last_attempt": "2026-12-05T23:45:23.288554+00:00"
+    "last_attempt": "2026-12-06T03:35:58.988521+00:00"
   },
   "fri-call-me-by-your-name-scholarship": {
     "digest": "bdef83f16ba0500f08d13cab069ca27368c6e91f10f7b9a16d07154925e040cb",
-    "status": "editorial_review_required",
+    "status": "source_confirmation_required",
     "image": {
       "status": "queued"
     },
-    "last_attempt": "2026-12-05T23:45:23.288685+00:00"
+    "last_attempt": "2026-12-06T03:35:58.988746+00:00"
   }
 }

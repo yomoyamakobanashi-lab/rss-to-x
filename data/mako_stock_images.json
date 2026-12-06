@@ -1,4 +1,261 @@
 {
+  "fri-home-alone-cultural-preservation": {
+    "status": "review_required",
+    "candidates": [
+      {
+        "status": "candidate_only",
+        "asset_title": "File:Kevin sam w domu 4 logo.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kevin_sam_w_domu_4_logo.png",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kevin_sam_w_domu_4_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license_claim": "Public domain",
+        "metadata": {
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Pottero&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Pottero (page does not exist)\">Pottero</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          }
+        },
+        "relation": "Requires selection and rights confirmation by the writer"
+      }
+    ],
+    "digest": "a1239272b1f4ad23cde01ef8a2059c8add3999c79f137c37db8ee9d942e2e4c9",
+    "last_attempt": "2026-12-06T03:35:56.848797+00:00"
+  },
+  "wed-home-alone-musical-counterpoint": {
+    "status": "review_required",
+    "candidates": [
+      {
+        "status": "candidate_only",
+        "asset_title": "File:Kevin sam w domu 4 logo.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kevin_sam_w_domu_4_logo.png",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kevin_sam_w_domu_4_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license_claim": "Public domain",
+        "metadata": {
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Pottero&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Pottero (page does not exist)\">Pottero</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          }
+        },
+        "relation": "Requires selection and rights confirmation by the writer"
+      }
+    ],
+    "digest": "47a669adf21f3ff48b0131c28edd64dec16ff77ab27885c326375daa9494fe02",
+    "last_attempt": "2026-12-06T03:35:56.876213+00:00"
+  },
+  "wed-thief-bagdad-many-directors": {
+    "status": "review_required",
+    "candidates": [
+      {
+        "status": "candidate_only",
+        "asset_title": "File:Fairbanks Thief of Bagdad 1924 Miner Co Poster.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fairbanks_Thief_of_Bagdad_1924_Miner_Co_Poster.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Fairbanks_Thief_of_Bagdad_1924_Miner_Co_Poster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license_claim": "Public domain",
+        "metadata": {
+          "Credit": {
+            "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://web.archive.org/web/20230523022955/https://cdn11.bigcommerce.com/s-yzgoj/images/stencil/1280x1280/products/2880589/5951612/MOVCD3991__65079.1679596345.jpg?c=2\">https://web.archive.org/web/20230523022955/https://cdn11.bigcommerce.com/s-yzgoj/images/stencil/1280x1280/products/2880589/5951612/MOVCD3991__65079.1679596345.jpg?c=2</a>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "H. C. Miner Litho Co.",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          }
+        },
+        "relation": "Requires selection and rights confirmation by the writer"
+      },
+      {
+        "status": "candidate_only",
+        "asset_title": "File:The Thief of Bagdad (1940).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Thief_of_Bagdad_(1940).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_Thief_of_Bagdad_%281940%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license_claim": "Public domain",
+        "metadata": {
+          "Credit": {
+            "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://fanboydestroy.com/2014/11/07/random-film-of-the-week-the-thief-of-bagdad-1940/\">https://fanboydestroy.com/2014/11/07/random-film-of-the-week-the-thief-of-bagdad-1940/</a>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "United Artists",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          }
+        },
+        "relation": "Requires selection and rights confirmation by the writer"
+      },
+      {
+        "status": "candidate_only",
+        "asset_title": "File:The Thief of Bagdad (1940) (cropped).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Thief_of_Bagdad_(1940)_(cropped).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/The_Thief_of_Bagdad_%281940%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license_claim": "Public domain",
+        "metadata": {
+          "Credit": {
+            "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://fanboydestroy.com/2014/11/07/random-film-of-the-week-the-thief-of-bagdad-1940/\">https://fanboydestroy.com/2014/11/07/random-film-of-the-week-the-thief-of-bagdad-1940/</a>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "United Artists",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          }
+        },
+        "relation": "Requires selection and rights confirmation by the writer"
+      }
+    ],
+    "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
+    "last_attempt": "2026-12-06T03:35:57.389466+00:00"
+  },
+  "fri-spy-kids-tuxedo-origin": {
+    "status": "review_required",
+    "candidates": [
+      {
+        "status": "candidate_only",
+        "asset_title": "File:Spy Kids - Mission Critical logo.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Spy_Kids_-_Mission_Critical_logo.png",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Spy_Kids_-_Mission_Critical_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license_claim": "Public domain",
+        "metadata": {
+          "Credit": {
+            "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.imdb.com/title/tt6714408\">https://www.imdb.com/title/tt6714408</a>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "Troublemaker Studios",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          }
+        },
+        "relation": "Requires selection and rights confirmation by the writer"
+      },
+      {
+        "status": "candidate_only",
+        "asset_title": "File:Spy Kids logo.webp",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Spy_Kids_logo.webp",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Spy_Kids_logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license_claim": "Public domain",
+        "metadata": {
+          "Credit": {
+            "value": "Spy Kids (film)",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "Troublemaker Studios",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          }
+        },
+        "relation": "Requires selection and rights confirmation by the writer"
+      }
+    ],
+    "digest": "bb42db99ebf0fbac84686fb6b1652020e83ab6f2b38db11b10f52a6351a6d0d3",
+    "last_attempt": "2026-12-06T03:35:57.889143+00:00"
+  },
+  "wed-reservoir-dogs-absent-heist": {
+    "status": "review_required",
+    "candidates": [
+      {
+        "status": "candidate_only",
+        "asset_title": "File:Le iene logo.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Le_iene_logo.png",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Le_iene_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license_claim": "Public domain",
+        "metadata": {
+          "Credit": {
+            "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.netflix.com/it/title/902003\">https://www.netflix.com/it/title/902003</a>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "Miramax",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          }
+        },
+        "relation": "Requires selection and rights confirmation by the writer"
+      }
+    ],
+    "digest": "d96a85cec5564a3b54c7c8fffe16deabdf388ecf811108e453e04480fa809001",
+    "last_attempt": "2026-12-06T03:35:58.300447+00:00"
+  },
+  "fri-sacred-deer-revenge-justice": {
+    "status": "review_required",
+    "candidates": [],
+    "digest": "749de9d9243381b210aac310886474dd97f3595af37d23129b9d17abdfad4d40",
+    "last_attempt": "2026-12-06T03:35:58.795065+00:00"
+  },
   "thu-toy-story-object-identity": {
     "status": "review_required",
     "candidates": [],
