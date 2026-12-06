@@ -98,8 +98,12 @@ def main():
             print("Closed stale managed PR; next run rebases from current main")
             return
         for row in candidate[len(current):]:
-            if row != queue.get(row["id"]) or report.get(row["id"],{}).get("status") != "ready":
-                print("Hold: review no longer matches candidate")
+            if row != queue.get(row["id"]):
+                cmd("gh","pr","close",str(number),"--comment","Writer updated the draft; rebuild from current queue.")
+                print("Closed outdated candidate; new version will be processed next run")
+                return
+            if report.get(row["id"],{}).get("status") != "ready":
+                print("Hold: current technical image check not ready", row["id"])
                 return
         runs = ci_runs(head,sha)
         if not runs:
@@ -122,8 +126,12 @@ def main():
         row = queue.get(identity)
         if result.get("status") != "ready" or row is None or fingerprint(row) != result.get("digest"):
             continue
-        if validate(row,current+rows,enrich(row)) == "ready":
-            rows.append(row)
+        try:
+            if validate(row,current+rows,enrich(row)) == "ready":
+                rows.append(row)
+        except Exception as exc:
+            print("Hold individual candidate",identity,str(exc)[:300])
+            continue
         if len(rows) >= 4:
             break
     if not rows:
@@ -136,7 +144,14 @@ def main():
     bank.load_bank(require_full=True)
     cmd("git","add",BANK)
     cmd("git","commit","-m","Append source-confirmed film stories")
-    cmd("git","push","origin",name)
+    # If PR creation previously failed after pushing, reuse only the identical remote bank.
+    remote = cmd("git","ls-remote","--heads","origin",name)
+    if remote:
+        cmd("git","fetch","origin",name)
+        if json.loads(cmd("git","show","FETCH_HEAD:"+BANK)) != current+rows:
+            raise RuntimeError("Existing candidate branch has unexpected bank")
+    else:
+        cmd("git","push","origin",name)
     print(cmd("gh","pr","create","--base","main","--head",name,"--title","Append source-confirmed film stories","--body","Append-only automated stock promotion. Existing visual audit required before merge."))
     cmd("gh","workflow","run",CI,"--ref",name)
 
