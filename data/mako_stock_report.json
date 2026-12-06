@@ -1,4 +1,7 @@
 {
+  "wed-cinderella-1899-dore-dissolve": {
+    "status": "duplicate_or_published"
+  },
   "fri-alice-cheshire-cat-idiom": {
     "digest": "8ba3152ddb43c62c514e7501540c9f3afd9ee65c8d6a060de603ac32ed9f7b65",
     "status": "ready",
@@ -7,9 +10,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cheshire_Cat_vanishing_%28detail%29.jpg",
       "digest": "8ba3152ddb43c62c514e7501540c9f3afd9ee65c8d6a060de603ac32ed9f7b65",
-      "last_attempt": "2026-12-06T12:09:03.289042+00:00"
+      "last_attempt": "2026-12-06T12:09:38.651065+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.659385+00:00",
+    "last_attempt": "2026-12-06T12:09:40.218121+00:00",
     "draft": {
       "id": "fri-alice-cheshire-cat-idiom",
       "topic_key": "alice-cheshire-cat-idiom",
@@ -68,9 +71,6 @@
       }
     }
   },
-  "wed-cinderella-1899-dore-dissolve": {
-    "status": "duplicate_or_published"
-  },
   "thu-toy-story-object-identity": {
     "digest": "5fd55db6e5458b20f740fc100546d644266e64340bbc69936242016125a4a913",
     "status": "ready",
@@ -79,9 +79,9 @@
       "field": "related_image",
       "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/8765/3057/main-image",
       "digest": "5fd55db6e5458b20f740fc100546d644266e64340bbc69936242016125a4a913",
-      "last_attempt": "2026-12-06T12:09:03.534271+00:00"
+      "last_attempt": "2026-12-06T12:09:38.976849+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.685842+00:00",
+    "last_attempt": "2026-12-06T12:09:40.249645+00:00",
     "draft": {
       "id": "thu-toy-story-object-identity",
       "weekday": 3,
@@ -127,9 +127,9 @@
       "field": "related_image",
       "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437428/2065868/main-image",
       "digest": "1dabb881f54644e099874b5cdd10b59d7b560a9fb59900846f6e4e89412b20aa",
-      "last_attempt": "2026-12-06T12:09:03.855984+00:00"
+      "last_attempt": "2026-12-06T12:09:39.054311+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.712539+00:00",
+    "last_attempt": "2026-12-06T12:09:40.281039+00:00",
     "draft": {
       "id": "wed-james-peach-fifty-models",
       "weekday": 2,
@@ -175,9 +175,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/The_Witch_MET_DP815535.jpg",
       "digest": "fbd1a3f208d9187370f41802c75dc9a31862592c80890e530cb0acd13ae46916",
-      "last_attempt": "2026-12-06T12:09:04.373209+00:00"
+      "last_attempt": "2026-12-06T12:09:39.286322+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.738742+00:00",
+    "last_attempt": "2026-12-06T12:09:40.318088+00:00",
     "draft": {
       "id": "thu-witch-uncertainty-faith",
       "weekday": 3,
@@ -228,9 +228,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Sacrifice_of_Iphigenia_MET_DP854832.jpg",
       "digest": "477439b4a03f2b1e3bd7db2ca74291480d2fe0c01585e8085ab4d4595d19c566",
-      "last_attempt": "2026-12-06T12:09:05.856673+00:00"
+      "last_attempt": "2026-12-06T12:09:39.547740+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.764812+00:00",
+    "last_attempt": "2026-12-06T12:09:40.349767+00:00",
     "draft": {
       "id": "fri-sacred-deer-revenge-justice",
       "topic_key": "sacred-deer-revenge-justice",
@@ -282,7 +282,7 @@
       "digest": "3984ed74aad2f2d9de1c7e597e8132f88bd43a1548d0ea1eb51fa3283af3e98e",
       "last_attempt": "2026-12-05T23:45:21.088621+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.791300+00:00"
+    "last_attempt": "2026-12-06T12:09:40.380397+00:00"
   },
   "wed-aladdin-throne-room-shapes": {
     "digest": "fb69dad10bdcedc026dfcaf52c4147d5aa1ec6f01135ecea7ffcb3e85ffbf5dc",
@@ -325,7 +325,7 @@
       "digest": "fb69dad10bdcedc026dfcaf52c4147d5aa1ec6f01135ecea7ffcb3e85ffbf5dc",
       "last_attempt": "2026-12-05T23:45:22.771798+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.791476+00:00"
+    "last_attempt": "2026-12-06T12:09:40.380589+00:00"
   },
   "fri-mummy-curse-newspapers": {
     "digest": "9b34b48672cf107b9e957244fec3859704ec43ae7c1c5fa44fe9b2f771233f2b",
@@ -418,7 +418,7 @@
       "digest": "9b34b48672cf107b9e957244fec3859704ec43ae7c1c5fa44fe9b2f771233f2b",
       "last_attempt": "2026-12-05T23:45:23.144614+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.791602+00:00"
+    "last_attempt": "2026-12-06T12:09:40.380744+00:00"
   },
   "fri-home-alone-cultural-preservation": {
     "digest": "a1239272b1f4ad23cde01ef8a2059c8add3999c79f137c37db8ee9d942e2e4c9",
@@ -457,7 +457,7 @@
       "digest": "a1239272b1f4ad23cde01ef8a2059c8add3999c79f137c37db8ee9d942e2e4c9",
       "last_attempt": "2026-12-06T03:35:56.848797+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.791727+00:00"
+    "last_attempt": "2026-12-06T12:09:40.380899+00:00"
   },
   "wed-home-alone-musical-counterpoint": {
     "digest": "47a669adf21f3ff48b0131c28edd64dec16ff77ab27885c326375daa9494fe02",
@@ -496,7 +496,7 @@
       "digest": "47a669adf21f3ff48b0131c28edd64dec16ff77ab27885c326375daa9494fe02",
       "last_attempt": "2026-12-06T03:35:56.876213+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.791850+00:00"
+    "last_attempt": "2026-12-06T12:09:40.381049+00:00"
   },
   "wed-thief-bagdad-many-directors": {
     "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
@@ -589,7 +589,7 @@
       "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
       "last_attempt": "2026-12-06T03:35:57.389466+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.791974+00:00"
+    "last_attempt": "2026-12-06T12:09:40.381194+00:00"
   },
   "fri-spy-kids-tuxedo-origin": {
     "digest": "bb42db99ebf0fbac84686fb6b1652020e83ab6f2b38db11b10f52a6351a6d0d3",
@@ -655,7 +655,7 @@
       "digest": "bb42db99ebf0fbac84686fb6b1652020e83ab6f2b38db11b10f52a6351a6d0d3",
       "last_attempt": "2026-12-06T03:35:57.889143+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.792114+00:00"
+    "last_attempt": "2026-12-06T12:09:40.381385+00:00"
   },
   "wed-reservoir-dogs-absent-heist": {
     "digest": "d96a85cec5564a3b54c7c8fffe16deabdf388ecf811108e453e04480fa809001",
@@ -694,7 +694,7 @@
       "digest": "d96a85cec5564a3b54c7c8fffe16deabdf388ecf811108e453e04480fa809001",
       "last_attempt": "2026-12-06T03:35:58.300447+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.792250+00:00"
+    "last_attempt": "2026-12-06T12:09:40.381562+00:00"
   },
   "fri-matrix-mediated-reality": {
     "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
@@ -764,15 +764,18 @@
       "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
       "last_attempt": "2026-12-06T12:09:06.519537+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.792370+00:00"
+    "last_attempt": "2026-12-06T12:09:40.381708+00:00"
   },
   "sun-bttf-archive-reels": {
     "digest": "e5b5eb0ae2862886922d1f70b26291f0f6152e38267129b3a7f5095e5eae2554",
     "status": "source_confirmation_required",
     "image": {
-      "status": "queued"
+      "status": "review_required",
+      "candidates": [],
+      "digest": "e5b5eb0ae2862886922d1f70b26291f0f6152e38267129b3a7f5095e5eae2554",
+      "last_attempt": "2026-12-06T12:09:40.061800+00:00"
     },
-    "last_attempt": "2026-12-06T12:09:06.792509+00:00"
+    "last_attempt": "2026-12-06T12:09:40.381856+00:00"
   },
   "fri-alien-workplace-contract": {
     "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
@@ -780,7 +783,7 @@
     "image": {
       "status": "queued"
     },
-    "last_attempt": "2026-12-06T12:09:06.792649+00:00"
+    "last_attempt": "2026-12-06T12:09:40.382021+00:00"
   },
   "thu-prometheus-invitation-inference": {
     "digest": "4078694af5af7d7d684303ac3ac9010ffe2f61911ff7b0b77ebf239bc8930ddf",
@@ -788,7 +791,7 @@
     "image": {
       "status": "queued"
     },
-    "last_attempt": "2026-12-06T12:09:06.792782+00:00"
+    "last_attempt": "2026-12-06T12:09:40.382181+00:00"
   },
   "sun-tora-san-television-revival": {
     "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
@@ -796,7 +799,7 @@
     "image": {
       "status": "queued"
     },
-    "last_attempt": "2026-12-06T12:09:06.792908+00:00"
+    "last_attempt": "2026-12-06T12:09:40.382331+00:00"
   },
   "fri-call-me-by-your-name-scholarship": {
     "digest": "bdef83f16ba0500f08d13cab069ca27368c6e91f10f7b9a16d07154925e040cb",
@@ -804,6 +807,6 @@
     "image": {
       "status": "queued"
     },
-    "last_attempt": "2026-12-06T12:09:06.793054+00:00"
+    "last_attempt": "2026-12-06T12:09:40.382502+00:00"
   }
 }
