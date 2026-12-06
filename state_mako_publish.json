@@ -127,6 +127,12 @@
         "buffer_id": "6b14e03f6f7991d6c50f50dd",
         "external_link": "https://twitter.com/_macobana/status/2129428280201576908",
         "confirmed_at": "2026-12-06T13:10:40.548544+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "sun-kuleshov",
+        "status": "reserved",
+        "reserved_at": "2026-12-06T21:44:42.515435+09:00"
       }
     }
   },
@@ -136,7 +142,8 @@
     "wed-tokyo-story",
     "thu-twelve-angry-men",
     "fri-schindler-lists",
-    "sat-back-to-the-future-casting"
+    "sat-back-to-the-future-casting",
+    "sun-kuleshov"
   ],
   "start_jst": "2026-12-01"
 }
