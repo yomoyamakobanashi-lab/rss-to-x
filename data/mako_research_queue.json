@@ -148,7 +148,7 @@
       "id": "wed-cinderella-1899-dore-dissolve",
       "topic_key": "cinderella-1899-dore-dissolve",
       "weekday": 2,
-      "stage": "ci_pending",
+      "stage": "merged",
       "sources": [
         {
           "name": "American Film Institute Catalog",
@@ -231,8 +231,8 @@
       "validation": {
         "pr": 190,
         "head_sha": "1b5e36e39d6cc0c877fd0b9d15a352d70006519f",
-        "status": "ci_pending",
-        "run_id": 47478598683,
+        "status": "merged",
+        "run_id": 47583848601,
         "job_id": 145543865890,
         "reachable_stories": 141,
         "total_stories": 141,
@@ -246,13 +246,15 @@
           20
         ],
         "artifact_id": 15915187808,
-        "previous_run_id": 47478598683
+        "previous_run_id": 47478598683,
+        "merge_sha": "02277ab16339a64464aef0f95c03037485ab4c87"
       },
       "branch": "mako-validate-cinderella-20261205",
       "commit_sha": "6bdc7696b2b8cb9ff24d015ea71b1cde9a50cb60",
-      "next_action": "Check new exact-head CI; merge only after success",
+      "next_action": "Ordinary scheduled publication only",
       "updated_at": "2026-12-05T14:31:43+09:00",
-      "blocker": "CI pending"
+      "blocker": null,
+      "status": "published_to_bank"
     },
     {
       "id": "thu-toy-story-object-identity",
