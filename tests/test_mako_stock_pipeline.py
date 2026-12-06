@@ -1,7 +1,8 @@
 import json
 import unittest
 from scripts.mako_stock_promoter import append_rows
-from scripts.mako_stock_auditor import review_ok, fingerprint, run
+from scripts.mako_stock_auditor import review_ok, fingerprint, run, validate
+from scripts.mako_image_enricher import approved_asset
 from scripts.mako_image_enricher import materialize, collect
 from unittest.mock import patch
 
@@ -40,3 +41,13 @@ class StockPipelineTest(unittest.TestCase):
             second = collect(q,first,[],6)
         self.assertEqual(len(first),6)
         self.assertEqual(len(second),8)
+
+    def test_source_and_rights_check_do_not_require_second_review(self):
+        from scripts import mako_film_stories as bank
+        row = {"id":"new","topic_key":"new","review_status":"source_checked","checked_on":"2026-12-06"}
+        with patch("scripts.mako_stock_auditor.check_structure"), patch("scripts.mako_stock_auditor.approved_asset",return_value=("poster","https://example.org/image.jpg")), patch.object(bank,"load_bank"), patch.object(bank,"render"):
+            self.assertEqual(validate(row,[],{"status":"verified_existing_asset","field":"poster"}),"ready")
+            self.assertEqual(validate(dict(row,review_status="pending"),[],{"status":"verified_existing_asset","field":"poster"}),"source_confirmation_required")
+            self.assertEqual(validate(row,[],{"status":"candidate_only"}),"image_review_or_download_required")
+        with patch("scripts.mako_image_enricher.bank.visual_assets",return_value=[("poster","https://example.org/image.jpg")]):
+            self.assertEqual(approved_asset({"poster":{}}),("poster","https://example.org/image.jpg"))

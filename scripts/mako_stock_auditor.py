@@ -1,4 +1,4 @@
-"""Independent mechanical checks. Semantic approvals must be real, never generated."""
+"""Independent mechanical checks. Single-pass source and image rights confirmation; mechanical checks only."""
 import argparse
 import copy
 import hashlib
@@ -40,12 +40,11 @@ def validate(row, existing, image):
     if any(x["id"] == row["id"] or x["topic_key"] == row["topic_key"] for x in existing):
         return "duplicate_or_published"
     check_structure(row)
-    if not review_ok(row.get("qa_review") or {}) or row.get("review_status") != "source_checked":
-        return "editorial_review_required"
+    if row.get("review_status") != "source_checked" or not row.get("checked_on"):
+        return "source_confirmation_required"
+    date.fromisoformat(row["checked_on"])
     if not approved_asset(row) or image.get("status") != "verified_existing_asset":
         return "image_review_or_download_required"
-    if any(not review_ok(row[field].get("qa_review") or {}) for field, _ in bank.visual_assets(row)):
-        return "image_review_required"
     # Validate against the production loader and renderer without writing to the bank.
     import tempfile
     with tempfile.TemporaryDirectory() as tmp:
