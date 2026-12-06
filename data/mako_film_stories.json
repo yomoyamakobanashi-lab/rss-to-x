@@ -8497,5 +8497,87 @@
       "checked_on": "2026-12-06"
     },
     "checked_on": "2026-12-06"
+  },
+  {
+    "id": "thu-prometheus-invitation-inference",
+    "topic_key": "prometheus-invitation-inference",
+    "weekday": 3,
+    "category": "映画心理学講義",
+    "title": "招待状は誰が書いたのか",
+    "episode_guid": "cfb0460e-7f9c-4472-a3ad-1ff1de0949fe",
+    "posts": [
+      "『プロメテウス』では、古代遺跡に共通する記号が宇宙への招待状と解釈される。だが、記号を発見することと、その送り手の意図を知ることは別問題だ。#まこの映画小話",
+      "科学者エリザベスは、異なる場所や時代の遺跡に共通するサインを手掛かりに、人類の起源を探る旅へ出る。公式の作品紹介でも、この招待状という解釈が出発点になっている。",
+      "同じ記号が繰り返されるという観察から、誰かが来訪を望んでいるという結論へ進むには、追加の仮定が必要だ。地図を残した者が、訪問者を歓迎するとは限らない。",
+      "この映画を認知の問題として読むなら、未知の存在への恐怖だけでなく、自分が期待する意味を未知の記号に読み込む危うさも見えてくる。発見と解釈の間には、深い溝がある。"
+    ],
+    "sources": [
+      {
+        "name": "20世紀スタジオ公式",
+        "url": "https://www.20thcenturystudios.jp/movies/prometheus",
+        "supports": "公式あらすじ25行：時代・場所の異なる古代遺跡の共通サインを知的生命体からの招待状と分析したエリザベス。記号と意図の区別は筆者の解釈。"
+      },
+      {
+        "name": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/321961",
+        "supports": "関連図版の名称・年代・材質・所蔵情報。映画の遺物ではない。"
+      }
+    ],
+    "review_status": "source_checked",
+    "checked_on": "2026-12-06",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "related_object",
+      "asset_title": "Cuneiform tablet: fragment of a list of ziqpu-stars",
+      "relation": "古代メソポタミアの星の記録。映画に登場する遺物ではなく、古代の天体記録とその解釈を考える関連資料。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/321961",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321961/692180/main-image",
+      "license": "CC0",
+      "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
+      "rights_basis": "紀元前1千年紀後半の粘土板、1886年収蔵。作品ページ29行でPublic Domain、Open Access方針23行でCC0無制限利用を明示。原作品の保護期間は日本を含め満了。直接画像を開いて確認済み。",
+      "credit": "The Metropolitan Museum of Art, 86.11.337",
+      "checked_on": "2026-12-06"
+    }
+  },
+  {
+    "id": "fri-sacred-deer-revenge-justice",
+    "topic_key": "sacred-deer-revenge-justice",
+    "weekday": 4,
+    "category": "銀幕人文学",
+    "title": "償いと復讐は同じなのか",
+    "episode_guid": "70daa985-e398-4efe-89b6-287d0a888680",
+    "posts": [
+      "『聖なる鹿殺し』を観ると、古代ギリシャの神話が別の角度から見えてくる。罪の代償を払うのは、罪を犯した本人でなければならないのか。#まこの映画小話",
+      "神話の一伝承では、王アガメムノンが女神の聖なる鹿を殺したため、娘イピゲネイアの犠牲を求められる。女神は最後に娘を救い、代わりに鹿を置く。",
+      "映画では、過去の致命的な過ちへの復讐を求める少年が外科医の一家を脅かす。神話と重ねて読むと、責任を負う者と代償を払う者が一致しないという問題が浮かぶ。",
+      "誰かに苦痛を与えることと、過去の過ちを償うことは同じなのか。正義を貸し借りの計算として扱う危うさを、この映画から考えてみたい。"
+    ],
+    "sources": [
+      {
+        "name": "A24 公式作品紹介",
+        "url": "https://a24films.com/films/the-killing-of-a-sacred-deer",
+        "supports": "外科医の過ちと少年の復讐という設定。倫理的論点は筆者の解釈。"
+      },
+      {
+        "name": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/361904",
+        "supports": "神話の聖なる鹿、娘の犠牲要求、鹿による代替という伝承。映画との比較は筆者の解釈。"
+      }
+    ],
+    "review_status": "source_checked",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "historical_art",
+      "asset_title": "The Sacrifice of Iphigenia",
+      "relation": "神話の犠牲と代償を描く17世紀版画。映画の場面写真ではない。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Sacrifice_of_Iphigenia_MET_DP854832.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Sacrifice_of_Iphigenia_MET_DP854832.jpg",
+      "license": "CC0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_Sacrifice_of_Iphigenia_MET_DP854832.jpg",
+      "rights_basis": "Met作品目録361904は作者没1650年、出版者没1691年、Public Domainを明示。日本を含め原作品の保護期間は満了。Commons個別ページ177–183行にMet提供の世界的CC0、103行にJPEG 4.21MB。直接画像の取得は機械処理待ち。",
+      "credit": "Pietro Testa／The Met（26.70.3(43)）",
+      "checked_on": "2026-12-06"
+    },
+    "checked_on": "2026-12-06"
   }
 ]
