@@ -14,6 +14,16 @@
   "thu-witch-uncertainty-faith": {
     "status": "duplicate_or_published"
   },
+  "fri-mummy-curse-newspapers": {
+    "status": "hold",
+    "reason": "Invalid related image kind: fri-mummy-curse-newspapers"
+  },
+  "fri-sacred-deer-revenge-justice": {
+    "status": "duplicate_or_published"
+  },
+  "thu-prometheus-invitation-inference": {
+    "status": "duplicate_or_published"
+  },
   "wed-aladdin-throne-room-shapes": {
     "digest": "78f9719dd824f58cce47a2c94e04078f545063406c157309c15c196e4ba14c52",
     "status": "ready",
@@ -22,9 +32,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Plan_of_the_Jama_mosque_by_Pascal_Coste.png",
       "digest": "78f9719dd824f58cce47a2c94e04078f545063406c157309c15c196e4ba14c52",
-      "last_attempt": "2026-12-06T17:30:49.917042+00:00"
+      "last_attempt": "2026-12-06T17:45:52.587397+00:00"
     },
-    "last_attempt": "2026-12-06T17:30:50.119740+00:00",
+    "last_attempt": "2026-12-06T17:45:52.778979+00:00",
     "draft": {
       "id": "wed-aladdin-throne-room-shapes",
       "topic_key": "aladdin-throne-room-shapes",
@@ -62,16 +72,6 @@
       "checked_on": "2026-12-07"
     }
   },
-  "fri-mummy-curse-newspapers": {
-    "status": "hold",
-    "reason": "Invalid related image kind: fri-mummy-curse-newspapers"
-  },
-  "thu-prometheus-invitation-inference": {
-    "status": "duplicate_or_published"
-  },
-  "fri-sacred-deer-revenge-justice": {
-    "status": "duplicate_or_published"
-  },
   "fri-babe-language-boundaries": {
     "digest": "3984ed74aad2f2d9de1c7e597e8132f88bd43a1548d0ea1eb51fa3283af3e98e",
     "status": "source_confirmation_required",
@@ -81,7 +81,7 @@
       "digest": "3984ed74aad2f2d9de1c7e597e8132f88bd43a1548d0ea1eb51fa3283af3e98e",
       "last_attempt": "2026-12-05T23:45:21.088621+00:00"
     },
-    "last_attempt": "2026-12-06T17:30:50.164379+00:00"
+    "last_attempt": "2026-12-06T17:45:52.821502+00:00"
   },
   "fri-home-alone-cultural-preservation": {
     "digest": "a1239272b1f4ad23cde01ef8a2059c8add3999c79f137c37db8ee9d942e2e4c9",
@@ -120,7 +120,7 @@
       "digest": "a1239272b1f4ad23cde01ef8a2059c8add3999c79f137c37db8ee9d942e2e4c9",
       "last_attempt": "2026-12-06T03:35:56.848797+00:00"
     },
-    "last_attempt": "2026-12-06T17:30:50.164637+00:00"
+    "last_attempt": "2026-12-06T17:45:52.821747+00:00"
   },
   "wed-home-alone-musical-counterpoint": {
     "digest": "47a669adf21f3ff48b0131c28edd64dec16ff77ab27885c326375daa9494fe02",
@@ -159,7 +159,7 @@
       "digest": "47a669adf21f3ff48b0131c28edd64dec16ff77ab27885c326375daa9494fe02",
       "last_attempt": "2026-12-06T03:35:56.876213+00:00"
     },
-    "last_attempt": "2026-12-06T17:30:50.164886+00:00"
+    "last_attempt": "2026-12-06T17:45:52.822010+00:00"
   },
   "wed-thief-bagdad-many-directors": {
     "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
@@ -252,7 +252,7 @@
       "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
       "last_attempt": "2026-12-06T03:35:57.389466+00:00"
     },
-    "last_attempt": "2026-12-06T17:30:50.165107+00:00"
+    "last_attempt": "2026-12-06T17:45:52.822224+00:00"
   },
   "fri-spy-kids-tuxedo-origin": {
     "digest": "bb42db99ebf0fbac84686fb6b1652020e83ab6f2b38db11b10f52a6351a6d0d3",
@@ -318,7 +318,7 @@
       "digest": "bb42db99ebf0fbac84686fb6b1652020e83ab6f2b38db11b10f52a6351a6d0d3",
       "last_attempt": "2026-12-06T03:35:57.889143+00:00"
     },
-    "last_attempt": "2026-12-06T17:30:50.165355+00:00"
+    "last_attempt": "2026-12-06T17:45:52.822468+00:00"
   },
   "wed-reservoir-dogs-absent-heist": {
     "digest": "d96a85cec5564a3b54c7c8fffe16deabdf388ecf811108e453e04480fa809001",
@@ -357,7 +357,7 @@
       "digest": "d96a85cec5564a3b54c7c8fffe16deabdf388ecf811108e453e04480fa809001",
       "last_attempt": "2026-12-06T03:35:58.300447+00:00"
     },
-    "last_attempt": "2026-12-06T17:30:50.165594+00:00"
+    "last_attempt": "2026-12-06T17:45:52.822747+00:00"
   },
   "fri-matrix-mediated-reality": {
     "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
@@ -427,7 +427,7 @@
       "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
       "last_attempt": "2026-12-06T12:09:06.519537+00:00"
     },
-    "last_attempt": "2026-12-06T17:30:50.165802+00:00"
+    "last_attempt": "2026-12-06T17:45:52.823009+00:00"
   },
   "sun-bttf-archive-reels": {
     "digest": "e5b5eb0ae2862886922d1f70b26291f0f6152e38267129b3a7f5095e5eae2554",
@@ -438,7 +438,7 @@
       "digest": "e5b5eb0ae2862886922d1f70b26291f0f6152e38267129b3a7f5095e5eae2554",
       "last_attempt": "2026-12-06T12:09:40.061800+00:00"
     },
-    "last_attempt": "2026-12-06T17:30:50.166047+00:00"
+    "last_attempt": "2026-12-06T17:45:52.823229+00:00"
   },
   "fri-alien-workplace-contract": {
     "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
@@ -449,7 +449,7 @@
       "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
       "last_attempt": "2026-12-06T12:46:09.729267+00:00"
     },
-    "last_attempt": "2026-12-06T17:30:50.166289+00:00"
+    "last_attempt": "2026-12-06T17:45:52.823467+00:00"
   },
   "sun-tora-san-television-revival": {
     "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
@@ -460,7 +460,7 @@
       "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
       "last_attempt": "2026-12-06T12:46:10.283143+00:00"
     },
-    "last_attempt": "2026-12-06T17:30:50.166566+00:00"
+    "last_attempt": "2026-12-06T17:45:52.823706+00:00"
   },
   "fri-call-me-by-your-name-scholarship": {
     "digest": "bdef83f16ba0500f08d13cab069ca27368c6e91f10f7b9a16d07154925e040cb",
@@ -471,6 +471,6 @@
       "digest": "bdef83f16ba0500f08d13cab069ca27368c6e91f10f7b9a16d07154925e040cb",
       "last_attempt": "2026-12-06T12:46:10.741629+00:00"
     },
-    "last_attempt": "2026-12-06T17:30:50.166804+00:00"
+    "last_attempt": "2026-12-06T17:45:52.823953+00:00"
   }
 }
