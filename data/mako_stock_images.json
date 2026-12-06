@@ -1,149 +1,20 @@
 {
-  "thu-prometheus-invitation-inference": {
+  "wed-aladdin-throne-room-shapes": {
     "status": "verified_existing_asset",
     "field": "related_image",
-    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321961/692180/main-image",
-    "digest": "e8db7cffa093741fb2d1c7b37fd7e36ad311c56bc39e6907397ed2bd8a84f897",
-    "last_attempt": "2026-12-06T13:38:44.654420+00:00"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Plan_of_the_Jama_mosque_by_Pascal_Coste.png",
+    "digest": "78f9719dd824f58cce47a2c94e04078f545063406c157309c15c196e4ba14c52",
+    "last_attempt": "2026-12-06T17:30:49.917042+00:00"
   },
-  "fri-sacred-deer-revenge-justice": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Sacrifice_of_Iphigenia_MET_DP854832.jpg",
-    "digest": "477439b4a03f2b1e3bd7db2ca74291480d2fe0c01585e8085ab4d4595d19c566",
-    "last_attempt": "2026-12-06T13:38:46.719592+00:00"
+  "fri-mummy-curse-newspapers": {
+    "status": "hold",
+    "reason": "Invalid related image kind: fri-mummy-curse-newspapers"
   },
   "fri-babe-language-boundaries": {
     "status": "review_required",
     "candidates": [],
     "digest": "3984ed74aad2f2d9de1c7e597e8132f88bd43a1548d0ea1eb51fa3283af3e98e",
     "last_attempt": "2026-12-05T23:45:21.088621+00:00"
-  },
-  "wed-aladdin-throne-room-shapes": {
-    "status": "review_required",
-    "candidates": [
-      {
-        "status": "candidate_only",
-        "asset_title": "File:Natasha Kuchiki & Jamie Loper portraying the roles of \"Jasmine & Aladdin\".jpg",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Natasha_Kuchiki_%26_Jamie_Loper_portraying_the_roles_of_%22Jasmine_%26_Aladdin%22.jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Natasha_Kuchiki_%26_Jamie_Loper_portraying_the_roles_of_%22Jasmine_%26_Aladdin%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license_claim": "CC0",
-        "metadata": {
-          "Credit": {
-            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
-            "source": "commons-desc-page"
-          },
-          "Artist": {
-            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Dstnjl&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Dstnjl (page does not exist)\">Dstnjl</a>",
-            "source": "commons-desc-page"
-          },
-          "LicenseShortName": {
-            "value": "CC0",
-            "source": "commons-desc-page",
-            "hidden": ""
-          },
-          "UsageTerms": {
-            "value": "Creative Commons Zero, Public Domain Dedication",
-            "source": "commons-desc-page"
-          },
-          "LicenseUrl": {
-            "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "commons-desc-page"
-          }
-        },
-        "relation": "Requires individual relevance and rights review"
-      }
-    ],
-    "digest": "fb69dad10bdcedc026dfcaf52c4147d5aa1ec6f01135ecea7ffcb3e85ffbf5dc",
-    "last_attempt": "2026-12-05T23:45:22.771798+00:00"
-  },
-  "fri-mummy-curse-newspapers": {
-    "status": "review_required",
-    "candidates": [
-      {
-        "status": "candidate_only",
-        "asset_title": "File:7.27.08BrendanFraser.jpg",
-        "source_url": "https://commons.wikimedia.org/wiki/File:7.27.08BrendanFraser.jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/7.27.08BrendanFraser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license_claim": "Public domain",
-        "metadata": {
-          "Credit": {
-            "value": "This image has been <b>extracted</b> from another file",
-            "source": "commons-desc-page"
-          },
-          "Artist": {
-            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Santacruzsurf&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Santacruzsurf (page does not exist)\">Santacruzsurf</a>",
-            "source": "commons-desc-page"
-          },
-          "LicenseShortName": {
-            "value": "Public domain",
-            "source": "commons-desc-page",
-            "hidden": ""
-          },
-          "UsageTerms": {
-            "value": "Public domain",
-            "source": "commons-desc-page"
-          }
-        },
-        "relation": "Requires individual relevance and rights review"
-      },
-      {
-        "status": "candidate_only",
-        "asset_title": "File:7.27.08VanVandegrift.jpg",
-        "source_url": "https://commons.wikimedia.org/wiki/File:7.27.08VanVandegrift.jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/7.27.08VanVandegrift.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license_claim": "Public domain",
-        "metadata": {
-          "Credit": {
-            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
-            "source": "commons-desc-page"
-          },
-          "Artist": {
-            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Santacruzsurf&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Santacruzsurf (page does not exist)\">User:Santacruzsurf</a>",
-            "source": "commons-desc-page"
-          },
-          "LicenseShortName": {
-            "value": "Public domain",
-            "source": "commons-desc-page",
-            "hidden": ""
-          },
-          "UsageTerms": {
-            "value": "Public domain",
-            "source": "commons-desc-page"
-          }
-        },
-        "relation": "Requires individual relevance and rights review"
-      },
-      {
-        "status": "candidate_only",
-        "asset_title": "File:Mississauga Transit Bus 0309.jpg",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Mississauga_Transit_Bus_0309.jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Mississauga_Transit_Bus_0309.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license_claim": "Public domain",
-        "metadata": {
-          "Credit": {
-            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
-            "source": "commons-desc-page"
-          },
-          "Artist": {
-            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:GTD_Aquitaine&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:GTD Aquitaine (page does not exist)\">GTD Aquitaine</a>",
-            "source": "commons-desc-page"
-          },
-          "LicenseShortName": {
-            "value": "Public domain",
-            "source": "commons-desc-page",
-            "hidden": ""
-          },
-          "UsageTerms": {
-            "value": "Public domain",
-            "source": "commons-desc-page"
-          }
-        },
-        "relation": "Requires individual relevance and rights review"
-      }
-    ],
-    "digest": "9b34b48672cf107b9e957244fec3859704ec43ae7c1c5fa44fe9b2f771233f2b",
-    "last_attempt": "2026-12-05T23:45:23.144614+00:00"
   },
   "fri-home-alone-cultural-preservation": {
     "status": "review_required",
