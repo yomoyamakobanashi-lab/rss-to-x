@@ -8327,5 +8327,175 @@
       "checked_on": "2026-12-06",
       "note": "AFI Catalog History本文41–47行でドレの木版画をセットの着想に用いたこと、ディゾルブによる場面転換を独立確認。断定の強すぎた親投稿を修正し、最終投稿は筆者の解釈と判別可能。1899年作品と番組内の別版を混同しないため番組トップへ誘導。"
     }
+  },
+  {
+    "id": "fri-alice-cheshire-cat-idiom",
+    "topic_key": "alice-cheshire-cat-idiom",
+    "weekday": 4,
+    "category": "銀幕人文学",
+    "title": "笑いだけが残る猫",
+    "posts": [
+      "『ふしぎの国のアリス』のチェシャ猫。実は、アリスが生まれる前から英語の世界では笑っていた。#まこの映画小話",
+      "キャロルの原作以前から、チェシャ猫のように笑うという慣用表現が存在した。つまり、作家がゼロから生み出した奇妙な猫ではなく、既存の言葉遊びを物語の登場人物にしたのだ。",
+      "原作では猫の身体が消え、笑いだけが残る。普通なら笑顔は身体の一部なのに、ここでは身体より長く存在する。言葉の比喩を文字どおりの光景へ変える、ナンセンス文学ならではの逆転だ。",
+      "ディズニーの映画でも印象的なこの場面。アニメーションは、現実には成立しない言葉の論理を、目に見える出来事として成立させる。チェシャ猫の笑顔は、文学と映像の接点としても面白い。"
+    ],
+    "sources": [
+      {
+        "url": "https://bunkyo.repo.nii.ac.jp/record/4508/files/BKSE240004.pdf",
+        "supports": "冒頭27頁：慣用表現の先行、原稿から刊行版への追加",
+        "name": "文教大学機関リポジトリ掲載論文"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Alice%27s_adventures_in_Wonderland_%28IA_alicesadventures00carr_10%29.pdf#page=114",
+        "supports": "84頁：身体が消え笑いが残る原作本文と挿絵",
+        "name": "Lewis Carroll, Alice’s Adventures in Wonderland"
+      }
+    ],
+    "review_status": "source_checked",
+    "checked_on": "2026-12-04",
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-12-04",
+      "note": "保存済み原典2件と画像権利記録を照合。実CI検証待ち。"
+    },
+    "related_image": {
+      "status": "rights_checked",
+      "asset_title": "John Tenniel Cheshire Cat vanishing (detail)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cheshire_Cat_vanishing_%28detail%29.jpg",
+      "note": "2026-12-02: Commons個別ページ100–147, 191–204行を確認。1865年、Tenniel没1914年、own scan、PD-Art、米国PD、647×647 JPEG 198809 bytes（カタログ値）。実画像を開き、樹上の猫の顔が残る挿絵を目視確認。日本の戦時加算・木版彫師の権利と実CI取得は未検証。",
+      "asset_kind": "historical_art",
+      "relation": "原作第6章のチェシャ猫が消える場面の挿絵部分。",
+      "license": "public_domain",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
+      "rights_basis": "1865年刊行、Tenniel没1914年。Dalziel兄弟による木版彫刻はBritish Museum資料 https://artsandculture.google.com/asset/sir-john-tenniel-alice-and-the-cheshire-cat-a-design-engraved-on-wood-by-the-dalziel-brothers/TgGNH8PLxMvKsQ および https://www.metmuseum.org/art/collection/search/347160 で確認。工房の彫師は https://thereallewiscarroll.com/Pages/JohnTenniel.html に記載の最晩年没1906年。日本の旧保護期間50年に英国戦時加算約10年を加えても満了済み。Commonsは忠実な平面スキャン、米国PD、JPEG 198809 bytesと記載。実画像は前回目視済み、CI取得は未実施。",
+      "credit": "John Tenniel／Dalziel Brothers（1865年原作挿絵、部分）",
+      "checked_on": "2026-12-04",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-12-04",
+        "note": "彫師・保護期間・画像関連性確認。実CI取得待ち。"
+      }
+    },
+    "poster": {
+      "status": "pending",
+      "film_title": "Alice in Wonderland",
+      "year": 1951,
+      "review_note": "公式ポスターの転載許諾未確認。原作挿絵を使用。"
+    }
+  },
+  {
+    "id": "thu-toy-story-object-identity",
+    "weekday": 3,
+    "category": "映画心理学講義",
+    "title": "玩具にとっての失業",
+    "topic_key": "toy-story-object-identity",
+    "posts": [
+      "『トイ・ストーリー』のウッディは、なぜバズにあれほど嫉妬するのか。単なる人気争いではなく、自分の存在意義を失う恐怖として見ると面白い。#まこの映画小話",
+      "ウッディはアンディのお気に入りであることに誇りを持つ。新入りのバズがその座を奪うと、彼は仲間としての価値まで失ったかのように振る舞う。",
+      "一方のバズは自分を本物の宇宙飛行士だと信じている。二人とも、自分が何者であるかという物語が崩れる危機に直面するのだ。",
+      "二人の友情は、役割や肩書だけでは自分の価値を決められないという読み方を可能にする。子どもの玩具を描いた映画なのに、大人の職業的アイデンティティにも通じる。"
+    ],
+    "sources": [
+      {
+        "name": "Pixar公式作品紹介",
+        "url": "https://www.pixar.com/toy-story",
+        "supports": "登場人物紹介と冒頭のあらすじ：ウッディのお気に入りの座への不安、バズの宇宙任務への信念、二人の協力。存在意義は筆者の解釈。"
+      }
+    ],
+    "episode_guid": "47ad36cd-b281-45fa-9fce-02ea355c105f",
+    "review_status": "source_checked",
+    "checked_on": "2026-12-06",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_title": "Toy Horse",
+      "asset_kind": "related_object",
+      "relation": "18世紀の玩具の馬。玩具に与えられる役割を考えるための歴史資料で、映画の小道具ではない。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/8765",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/8765/3057/main-image",
+      "license": "CC0",
+      "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
+      "rights_basis": "18世紀制作、1910年収蔵の歴史資料。作品ページでPublic Domain、MetのOpen Access方針でCC0による無制限利用を確認。",
+      "credit": "The Met, Toy Horse (1770–1800), 11.60.192",
+      "checked_on": "2026-12-06"
+    }
+  },
+  {
+    "id": "wed-james-peach-fifty-models",
+    "weekday": 2,
+    "category": "シネフィルの処方箋",
+    "title": "桃は一個ではなかった",
+    "episode_guid": "4e151320-13ad-4573-adcb-9da6c265349b",
+    "posts": [
+      "『ジャイアント・ピーチ』の巨大な桃。実は撮影用に50個以上の桃が作られていた。ひとつの果物を映すために、なぜそんなに必要だったのか。#まこの映画小話",
+      "ディズニーの公式事典D23によると、撮影用の桃は約7.6cmのミニチュアから直径約6mの巨大なものまで用意された。画面では同じ桃でも、撮影する対象の大きさは一定ではない。",
+      "この映画は実写と人形アニメーションを組み合わせ、CGやデジタル効果も利用している。観客がひとつの世界として受け取る映像は、異なる素材や撮影技法の集合体なのだ。",
+      "映画のリアリティとは、必ずしも本物をそのまま撮ることではない。異なる大きさの模型をひとつの桃だと信じさせることにも、映画ならではの魔法がある。"
+    ],
+    "sources": [
+      {
+        "name": "Disney D23 公式事典",
+        "url": "https://d23.com/a-to-z/james-and-the-giant-peach-film/",
+        "supports": "本文90–92行：実写、ストップモーションとCG・デジタル効果、50個超の桃、3インチから直径20フィート。"
+      }
+    ],
+    "topic_key": "james-peach-fifty-models",
+    "review_status": "source_checked",
+    "checked_on": "2026-12-06",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_title": "Still Life with Peaches and Grapes",
+      "asset_kind": "historical_art",
+      "relation": "桃を描いた歴史的絵画。桃という題材の視覚的参照で、映画の撮影模型ではない。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/437428",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437428/2065868/main-image",
+      "license": "CC0",
+      "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
+      "rights_basis": "1881年制作、作者1919年没。日本でも保護期間経過。作品ページPublic Domain、MetのOpen Access方針でCC0による無制限利用を確認。",
+      "credit": "Auguste Renoir, The Met, 56.218 (1881)",
+      "checked_on": "2026-12-06"
+    }
+  },
+  {
+    "id": "thu-witch-uncertainty-faith",
+    "weekday": 3,
+    "category": "映画心理学講義",
+    "title": "疑いが確信に変わるとき",
+    "episode_guid": "d6bad1a2-deae-4302-97b0-82c5473243bc",
+    "posts": [
+      "ホラー映画『ウィッチ』の恐怖は、怪異そのものだけではない。何が起きているのか分からない人々が、互いを疑い始めることにもある。#まこの映画小話",
+      "人里離れた場所で暮らす一家に不可解な出来事が起き、信仰が試される。原因が分からない状況では、何かを説明できるという感覚そのものが魅力を持つ。",
+      "心理学には、自分の既存の信念に合う情報を重視しやすい確証バイアスという概念がある。この映画をその視点から読むと、疑念が新たな疑念を呼ぶ構造が見えてくる。",
+      "信仰を持つこと自体が問題なのではない。自分の説明が誤っている可能性を認められなくなったとき、身近な人さえ脅威に見えてしまう。怪異とは別の恐怖がそこにある。"
+    ],
+    "sources": [
+      {
+        "name": "A24 公式作品紹介",
+        "url": "https://a24films.com/films/the-witch",
+        "supports": "孤立した一家、不可解な出来事、疑念と信仰。心理学的接続は執筆者の解釈。"
+      },
+      {
+        "name": "APA Dictionary of Psychology",
+        "url": "https://dictionary.apa.org/confirmation-bias",
+        "supports": "確証バイアスの定義。映画への適用は筆者の解釈。"
+      }
+    ],
+    "topic_key": "witch-uncertainty-faith",
+    "review_status": "source_checked",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "historical_art",
+      "asset_title": "The Witch",
+      "relation": "1500年頃の魔女を描く銅版画。映画の時代そのものの資料ではなく、魔女像の歴史的な関連図版。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Witch_MET_DP815535.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/The_Witch_MET_DP815535.jpg",
+      "license": "CC0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_Witch_MET_DP815535.jpg",
+      "rights_basis": "Met作品目録391138は作者没1528年、Public Domainを明示。原作品の保護期間は日本を含め満了。Commons個別ページ271–284行にMet提供の世界的CC0、104行にJPEG 2.75MB。直接画像の取得は機械処理待ち。",
+      "credit": "Albrecht Dürer／The Met（17.37.31）",
+      "checked_on": "2026-12-06"
+    },
+    "checked_on": "2026-12-06"
   }
 ]
