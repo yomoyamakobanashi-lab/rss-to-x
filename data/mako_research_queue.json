@@ -534,7 +534,7 @@
       "id": "wed-aladdin-throne-room-shapes",
       "topic_key": "aladdin-throne-room-shapes",
       "weekday": 2,
-      "stage": "drafted",
+      "stage": "image_ready",
       "status": "pending_independent_audit",
       "episode_guid": "70c3bcbf-7f48-4490-b8ea-e8df93010868",
       "draft": {
@@ -545,7 +545,7 @@
         "title": "王座の間にも性格がある",
         "posts": [
           "『アラジン』では、王座の間まで登場人物の性格に合わせて変化する。背景美術は、ただの豪華な飾りではない。#まこの映画小話",
-          "ディズニーのアーカイブ記事によれば、サルタンがいる王座の間では、丸みのある柱列や淡い青と金色が、彼自身の形や衣装と呼応している。",
+          "ディズニー公式アーカイブによれば、制作陣はイランのイスファハンの建築も参考にした。サルタンの王座の間では、丸みのある柱列や淡い青と金色が、彼の体形や衣装と呼応する。",
           "ジャファーが権力を手にすると、同じ部屋が強烈な赤と暗い金色を帯びる。人物の交代を、空間の色彩でも伝えているのだ。",
           "次に観るときは人物だけでなく、その背後にも注目してみてほしい。台詞を聞かなくても、誰が世界を支配しているのか、背景が語っている。"
         ],
@@ -553,11 +553,25 @@
           {
             "name": "Walt Disney Archives / D23",
             "url": "https://d23.com/youll-always-be-a-prince-to-me-30-years-of-aladdin/",
-            "supports": "王座の間の形状・配色とサルタン、ジャファーの対比"
+            "supports": "本文75–91行：イスファハンの建築写真、王座の間の形状・配色とサルタン、ジャファーの対比。最後は筆者の解釈。"
           }
         ],
         "episode_guid": "70c3bcbf-7f48-4490-b8ea-e8df93010868",
-        "review_status": "pending"
+        "review_status": "source_checked",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_art",
+          "asset_title": "Plan of the Jama mosque by Pascal Coste.png",
+          "relation": "制作の参考となったイスファハンの建築文化を示す1840年のモスク平面図。映画で使用された図面ではない。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Plan_of_the_Jama_mosque_by_Pascal_Coste.png",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Plan_of_the_Jama_mosque_by_Pascal_Coste.png",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Plan_of_the_Jama_mosque_by_Pascal_Coste.png",
+          "rights_basis": "作者1879年没、1867年刊行。日本の保護期間と戦時加算を考慮しても満了。Commonsは忠実な平面複製、米国PDと明記。原画像を目視確認。",
+          "credit": "Pascal Coste（1840年、1867年刊行）",
+          "checked_on": "2026-12-07"
+        },
+        "checked_on": "2026-12-07"
       },
       "sources": [
         {
@@ -571,7 +585,7 @@
         "note": "画像未選定・権利未確認"
       },
       "validation": {
-        "status": "pending"
+        "status": "pending_single_pass"
       },
       "branch": "mako-research",
       "updated_at": "2026-12-06T02:28:05+09:00",
@@ -582,7 +596,7 @@
       "id": "fri-mummy-curse-newspapers",
       "topic_key": "mummy-curse-newspapers",
       "weekday": 4,
-      "stage": "drafted",
+      "stage": "image_ready",
       "status": "pending_independent_audit",
       "episode_guid": "14303dfa-c3a0-4c07-a28c-0e91371e25a6",
       "draft": {
@@ -601,11 +615,25 @@
           {
             "name": "National Museums Scotland",
             "url": "https://www.nms.ac.uk/discover-catalogue/ancient-egyptian-tomb-warnings-curses-and-ghosts",
-            "supports": "19世紀の創作、1922年以降の報道、独占取材とカーナーヴォン卿の死"
+            "supports": "本文36–38行：19世紀の創作、1922年以降の報道、独占取材とカーナーヴォン卿の死。最後は筆者の解釈。"
           }
         ],
         "episode_guid": "14303dfa-c3a0-4c07-a28c-0e91371e25a6",
-        "review_status": "pending"
+        "review_status": "source_checked",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_photo",
+          "asset_title": "Tutankhamun tomb photographs 2 011.jpg",
+          "relation": "1922年のツタンカーメン王墓前室の発掘記録。呪い報道の契機となった発掘の歴史資料。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Tutankhamun_tomb_photographs_2_011.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Tutankhamun_tomb_photographs_2_011.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Tutankhamun_tomb_photographs_2_011.jpg",
+          "rights_basis": "作者1940年没。日本の旧保護期間50年と英国戦時加算約10年を加えても満了。Commonsは原産国・米国PDと明記。原画像を目視確認。",
+          "credit": "Harry Burton（1922年）",
+          "checked_on": "2026-12-07"
+        },
+        "checked_on": "2026-12-07"
       },
       "sources": [
         {
@@ -619,7 +647,7 @@
         "note": "画像未選定・権利未確認"
       },
       "validation": {
-        "status": "pending"
+        "status": "pending_single_pass"
       },
       "branch": "mako-research",
       "updated_at": "2026-12-06T02:28:05+09:00",
