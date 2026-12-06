@@ -8615,5 +8615,41 @@
       "checked_on": "2026-12-07"
     },
     "checked_on": "2026-12-07"
+  },
+  {
+    "id": "fri-mummy-curse-newspapers",
+    "topic_key": "mummy-curse-newspapers",
+    "weekday": 4,
+    "category": "銀幕人文学",
+    "title": "呪いを育てた新聞",
+    "posts": [
+      "『ハムナプトラ』のようなミイラ映画を支える呪いのイメージ。実は古代の墓だけでなく、近代の新聞文化にもそのルーツがある。#まこの映画小話",
+      "スコットランド国立博物館によると、ミイラの呪いという発想は19世紀の創作にも見られ、1922年のツタンカーメン王墓発見後の報道で広く浸透した。",
+      "発掘の支援者カーナーヴォン卿の死は、超自然的な報復という物語に結びつけられた。博物館は、独占取材から外れた新聞にも魅力的な話題だったと指摘する。",
+      "古代の呪いを描く映画を観ながら、近代の人々がどんな古代像を作り上げたのか考えてみるのも面白い。恐怖の歴史は、メディアの歴史でもある。"
+    ],
+    "sources": [
+      {
+        "name": "National Museums Scotland",
+        "url": "https://www.nms.ac.uk/discover-catalogue/ancient-egyptian-tomb-warnings-curses-and-ghosts",
+        "supports": "本文36–38行：19世紀の創作、1922年以降の報道、独占取材とカーナーヴォン卿の死。最後は筆者の解釈。"
+      }
+    ],
+    "episode_guid": "14303dfa-c3a0-4c07-a28c-0e91371e25a6",
+    "review_status": "source_checked",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "archival_photo",
+      "asset_title": "Tutankhamun tomb photographs 2 011.jpg",
+      "relation": "1922年のツタンカーメン王墓前室の発掘記録。呪い報道の契機となった発掘の歴史資料。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tutankhamun_tomb_photographs_2_011.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Tutankhamun_tomb_photographs_2_011.jpg",
+      "license": "public_domain",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Tutankhamun_tomb_photographs_2_011.jpg",
+      "rights_basis": "作者1940年没。日本の旧保護期間50年と英国戦時加算約10年を加えても満了。Commonsは原産国・米国PDと明記。原画像を目視確認。",
+      "credit": "Harry Burton（1922年）",
+      "checked_on": "2026-12-07"
+    },
+    "checked_on": "2026-12-07"
   }
 ]
