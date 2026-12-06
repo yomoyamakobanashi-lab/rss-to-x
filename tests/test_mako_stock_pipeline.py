@@ -51,3 +51,11 @@ class StockPipelineTest(unittest.TestCase):
             self.assertEqual(validate(row,[],{"status":"candidate_only"}),"image_review_or_download_required")
         with patch("scripts.mako_image_enricher.bank.visual_assets",return_value=[("poster","https://example.org/image.jpg")]):
             self.assertEqual(approved_asset({"poster":{}}),("poster","https://example.org/image.jpg"))
+
+    def test_ready_writer_asset_precedes_old_discovery(self):
+        q={"items":[{"draft":{"id":"old","topic_key":"old","review_status":"pending"}},
+                    {"draft":{"id":"ready","topic_key":"ready","review_status":"source_checked"}}]}
+        with patch("scripts.mako_image_enricher.approved_asset",side_effect=lambda r: ("poster","https://example.org/a.jpg") if r["id"]=="ready" else None), patch("scripts.mako_image_enricher.enrich",return_value={"status":"verified_existing_asset"}):
+            result=collect(q,{},[],1)
+        self.assertIn("ready",result)
+        self.assertNotIn("old",result)

@@ -57,9 +57,9 @@ def discover(row):
 def enrich(row):
     asset = approved_asset(row)
     if asset:
-        field, url = asset
-        if bank._reachable_image(row, url):
-            return {"status": "verified_existing_asset", "field": field, "url": url}
+        for field, url in bank.visual_assets(row):
+            if bank._reachable_image(row, url):
+                return {"status": "verified_existing_asset", "field": field, "url": url}
         return {"status": "hold", "reason": "Approved image currently unavailable"}
     return {"status": "review_required", "candidates": discover(row)}
 
@@ -81,7 +81,14 @@ def collect(queue, old, existing, limit=6):
     def priority(item):
         row = item.get("draft") or {}
         prior = old.get(row.get("id"), {})
-        return prior.get("last_attempt", "")
+        # Writer-completed assets and changed drafts must precede discovery-only work.
+        try:
+            row = materialize(item)
+            ready = row.get("review_status") == "source_checked" and bool(approved_asset(row))
+        except (ValueError, KeyError, TypeError):
+            ready = False
+        changed = prior.get("digest") != fingerprint(row)
+        return (not ready, not changed, prior.get("last_attempt", ""))
     for item in sorted(queue["items"], key=priority):
         if not isinstance(item.get("draft"), dict) or not item["draft"].get("id"):
             continue
