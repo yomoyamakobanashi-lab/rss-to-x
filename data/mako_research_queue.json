@@ -264,7 +264,7 @@
       "topic_key": "toy-story-object-identity",
       "weekday": 3,
       "stage": "drafted",
-      "status": "pending_independent_audit",
+      "status": "source_checked",
       "episode_guid": "47ad36cd-b281-45fa-9fce-02ea355c105f",
       "draft": {
         "id": "thu-toy-story-object-identity",
@@ -280,31 +280,54 @@
         ],
         "sources": [
           {
-            "name": "Pixar Toy Story 作品紹介（監査時確認）",
+            "name": "Pixar公式作品紹介",
             "url": "https://www.pixar.com/toy-story",
-            "supports": "登場人物と物語の基本設定。心理学的解釈は執筆者の読み。"
+            "supports": "登場人物紹介と冒頭のあらすじ：ウッディのお気に入りの座への不安、バズの宇宙任務への信念、二人の協力。存在意義は筆者の解釈。"
           }
         ],
         "episode_guid": "47ad36cd-b281-45fa-9fce-02ea355c105f",
-        "review_status": "pending"
+        "review_status": "source_checked",
+        "checked_on": "2026-12-06",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_title": "Toy Horse",
+          "asset_kind": "related_object",
+          "relation": "18世紀の玩具の馬。玩具に与えられる役割を考えるための歴史資料で、映画の小道具ではない。",
+          "source_url": "https://www.metmuseum.org/art/collection/search/8765",
+          "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/8765/3057/main-image",
+          "license": "CC0",
+          "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
+          "rights_basis": "18世紀制作、1910年収蔵の歴史資料。作品ページでPublic Domain、MetのOpen Access方針でCC0による無制限利用を確認。",
+          "credit": "The Met, Toy Horse (1770–1800), 11.60.192",
+          "checked_on": "2026-12-06"
+        }
       },
       "sources": [
         {
-          "name": "Pixar Toy Story 作品紹介（監査時確認）",
+          "name": "Pixar公式作品紹介",
           "url": "https://www.pixar.com/toy-story",
-          "supports": "登場人物と物語の基本設定。心理学的解釈は執筆者の読み。"
+          "supports": "登場人物紹介と冒頭のあらすじ：ウッディのお気に入りの座への不安、バズの宇宙任務への信念、二人の協力。存在意義は筆者の解釈。"
         }
       ],
       "image": {
-        "status": "pending",
-        "note": "関連画像未選定。監査担当で確認。"
+        "status": "rights_checked",
+        "asset_title": "Toy Horse",
+        "asset_kind": "related_object",
+        "relation": "18世紀の玩具の馬。玩具に与えられる役割を考えるための歴史資料で、映画の小道具ではない。",
+        "source_url": "https://www.metmuseum.org/art/collection/search/8765",
+        "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/8765/3057/main-image",
+        "license": "CC0",
+        "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
+        "rights_basis": "18世紀制作、1910年収蔵の歴史資料。作品ページでPublic Domain、MetのOpen Access方針でCC0による無制限利用を確認。",
+        "credit": "The Met, Toy Horse (1770–1800), 11.60.192",
+        "checked_on": "2026-12-06"
       },
       "validation": {
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-05T21:29:01+09:00",
-      "next_action": "独立監査担当による出典・GUID・画像・重複・投稿仕様確認",
+      "updated_at": "2026-12-06T19:29:34+09:00",
+      "next_action": "単一パス機械検証・本番反映",
       "blocker": null
     },
     {
@@ -360,7 +383,7 @@
       "topic_key": "james-peach-fifty-models",
       "weekday": 2,
       "stage": "drafted",
-      "status": "pending_independent_audit",
+      "status": "source_checked",
       "episode_guid": "4e151320-13ad-4573-adcb-9da6c265349b",
       "draft": {
         "id": "wed-james-peach-fifty-models",
@@ -378,29 +401,52 @@
           {
             "name": "Disney D23 公式事典",
             "url": "https://d23.com/a-to-z/james-and-the-giant-peach-film/",
-            "supports": "50個超の桃、3インチから20フィート、実写・ストップモーション・CGの併用。"
+            "supports": "本文90–92行：実写、ストップモーションとCG・デジタル効果、50個超の桃、3インチから直径20フィート。"
           }
         ],
         "topic_key": "james-peach-fifty-models",
-        "review_status": "pending"
+        "review_status": "source_checked",
+        "checked_on": "2026-12-06",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_title": "Still Life with Peaches and Grapes",
+          "asset_kind": "historical_art",
+          "relation": "桃を描いた歴史的絵画。桃という題材の視覚的参照で、映画の撮影模型ではない。",
+          "source_url": "https://www.metmuseum.org/art/collection/search/437428",
+          "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437428/2065868/main-image",
+          "license": "CC0",
+          "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
+          "rights_basis": "1881年制作、作者1919年没。日本でも保護期間経過。作品ページPublic Domain、MetのOpen Access方針でCC0による無制限利用を確認。",
+          "credit": "Auguste Renoir, The Met, 56.218 (1881)",
+          "checked_on": "2026-12-06"
+        }
       },
       "sources": [
         {
           "name": "Disney D23 公式事典",
           "url": "https://d23.com/a-to-z/james-and-the-giant-peach-film/",
-          "supports": "50個超の桃、3インチから20フィート、実写・ストップモーション・CGの併用。"
+          "supports": "本文90–92行：実写、ストップモーションとCG・デジタル効果、50個超の桃、3インチから直径20フィート。"
         }
       ],
       "image": {
-        "status": "pending",
-        "note": "画像未選定・権利未確認"
+        "status": "rights_checked",
+        "asset_title": "Still Life with Peaches and Grapes",
+        "asset_kind": "historical_art",
+        "relation": "桃を描いた歴史的絵画。桃という題材の視覚的参照で、映画の撮影模型ではない。",
+        "source_url": "https://www.metmuseum.org/art/collection/search/437428",
+        "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437428/2065868/main-image",
+        "license": "CC0",
+        "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
+        "rights_basis": "1881年制作、作者1919年没。日本でも保護期間経過。作品ページPublic Domain、MetのOpen Access方針でCC0による無制限利用を確認。",
+        "credit": "Auguste Renoir, The Met, 56.218 (1881)",
+        "checked_on": "2026-12-06"
       },
       "validation": {
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-06T01:32:02+09:00",
-      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "updated_at": "2026-12-06T19:29:34+09:00",
+      "next_action": "単一パス機械検証・本番反映",
       "blocker": null
     },
     {
