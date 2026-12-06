@@ -1,0 +1,5 @@
+{
+  "queue_commit_sha": "c459522764ee03499c4db5a328d82366f89aac72",
+  "requested_at_jst": "2026-12-06T21:04:00+09:00",
+  "reason": "Recover missing scheduled stock processing after PR 195"
+}
