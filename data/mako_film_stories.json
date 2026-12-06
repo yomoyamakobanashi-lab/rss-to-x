@@ -8651,5 +8651,41 @@
       "checked_on": "2026-12-07"
     },
     "checked_on": "2026-12-07"
+  },
+  {
+    "id": "fri-babe-language-boundaries",
+    "weekday": 4,
+    "category": "銀幕人文学",
+    "title": "羊を動かす言葉",
+    "topic_key": "babe-language-boundaries",
+    "posts": [
+      "『ベイブ』は、豚が牧羊犬の仕事をする映画。でもその成功の鍵は、犬の真似をすることではなく、羊との話し方を変えることにある。#まこの映画小話",
+      "牧羊犬にとって羊は追い立てる対象だが、ベイブは羊に頼み、相手の言葉を聞く。種族ごとに固定された役割を、対話によって横断していく。",
+      "面白いのは、ベイブが犬より強い犬になる必要がないことだ。既存の仕事の方法そのものを問い直すことで、豚のまま仕事を成し遂げる。",
+      "能力とは既存の規範に適応することだけなのか。『ベイブ』は、誰が何をできるかという社会の分類と、その分類を支える慣習を考える寓話としても読める。"
+    ],
+    "sources": [
+      {
+        "name": "National Film and Sound Archive of Australia, Babe: Make them feel inferior",
+        "url": "https://www.nfsa.gov.au/collection/item/babe-make-them-feel-inferior",
+        "supports": "場面要約・教育資料：威圧による失敗、羊の助言、礼儀と協力による成功。社会的分類への接続は筆者の解釈。"
+      }
+    ],
+    "episode_guid": "299ff1af-e72a-4a7f-9b1f-853444ca3b51",
+    "review_status": "source_checked",
+    "checked_on": "2026-12-07",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "historical_art",
+      "asset_title": "A Seated Shepherd with His Dog and Sheep",
+      "relation": "牧羊犬と羊を描いた19世紀の素描。映画の場面写真ではない。",
+      "source_url": "https://www.metmuseum.org/art/collection/search/337802",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/A_Seated_Shepherd_with_His_Dog_and_Sheep_MET_DP807720.jpg",
+      "license": "CC0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:A_Seated_Shepherd_with_His_Dog_and_Sheep_MET_DP807720.jpg",
+      "rights_basis": "Met作品目録はPublic Domain、作者1875年没。日本の保護期間満了。Commons個別ページ165–166行にMet提供画像の世界的CC0、102行にJPEG 1.67MBと原画像リンク。直接取得は機械検証待ち。",
+      "credit": "Jean-François Millet / The Metropolitan Museum of Art, 1972.118.223",
+      "checked_on": "2026-12-07"
+    }
   }
 ]
