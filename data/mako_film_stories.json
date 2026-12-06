@@ -8275,5 +8275,57 @@
         "note": "回転施設の構想図。Mrazvan22自身の2009年作、CC BY-SA 4.0。本編のセット図面とは区別。 配信URLはCI run 46350298783の登録138件全件で取得確認。"
       }
     }
+  },
+  {
+    "id": "wed-cinderella-1899-dore-dissolve",
+    "topic_key": "cinderella-1899-dore-dissolve",
+    "weekday": 2,
+    "category": "シネフィルの処方箋",
+    "title": "絵本のページをめくる映画",
+    "posts": [
+      "1899年の映画『シンデレラ』。ジョルジュ・メリエスはセットの着想をギュスターヴ・ドレの木版画から得ていた。#まこの映画小話",
+      "アメリカ映画協会の資料によれば、メリエスはドレの挿絵をセットの着想源にした。紙の上に描かれたおとぎ話の空間を、俳優が動き回れる舞台へと変換したわけだ。",
+      "さらにこの映画では、前の映像が薄れながら次の映像が現れるディゾルブによって場面を切り替えている。挿絵を立体化するだけでなく、場面と場面を映像そのものの変化でつないだ。",
+      "絵本では読者がページをめくる。舞台では幕が場面を隔てる。映画では、ひとつの世界が別の世界へ溶けていく。おとぎ話の魔法は、物語の中だけでなく、映画という表現形式にも宿っていたのだ。"
+    ],
+    "sources": [
+      {
+        "name": "American Film Institute Catalog",
+        "url": "https://catalog.afi.com/Film/30249-CINDERELLA",
+        "supports": "History: 1899年版はメリエス初の大きな国際的成功、ドレの木版画をセットの着想に使用、初期のディゾルブによる場面転換。開いた本文41–47行。"
+      }
+    ],
+    "review_status": "source_checked",
+    "checked_on": "2026-12-05",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_title": "Cendrillon1.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cendrillon1.JPG",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Cendrillon1.JPG",
+      "asset_kind": "historical_art",
+      "relation": "ドレによるペローのシンデレラ挿絵。魔法使いがカボチャをくり抜く場面。特定の映画セットとの一対一の対応は主張しない。",
+      "license": "public_domain",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Cendrillon1.JPG",
+      "rights_basis": "Commons個別ページ119–150行：1867年版の挿絵、ドレ没1883年、PD-Art、米国PD、PDM。",
+      "credit": "Gustave Doré（ペロー童話集の挿絵）／Wikimedia Commons",
+      "checked_on": "2026-12-05",
+      "note": "個別ページ104、239–247行：JPEG、776×1000、242744 bytes（カタログ値）。直接画像を開いて目視確認済み。実CI取得は未実施。",
+      "qa_review": {
+        "status": "rechecked",
+        "checked_on": "2026-12-06",
+        "note": "Commons個別ページ104、119–150行でペロー童話のドレ挿絵、1867年版、作者没1883年、忠実な平面複製およびPD-Artの権利根拠を確認。保護期間は日本の戦時加算を含めても満了。特定セットの直接の原画とは断定しない。既存CI 47478598683で画像取得成功、変更後のCIを待つ。"
+      }
+    },
+    "poster": {
+      "status": "pending",
+      "film_title": "Cinderella",
+      "year": 1899,
+      "review_note": "公式ポスター許諾未確認。原作挿絵を使用。"
+    },
+    "qa_review": {
+      "status": "rechecked",
+      "checked_on": "2026-12-06",
+      "note": "AFI Catalog History本文41–47行でドレの木版画をセットの着想に用いたこと、ディゾルブによる場面転換を独立確認。断定の強すぎた親投稿を修正し、最終投稿は筆者の解釈と判別可能。1899年作品と番組内の別版を混同しないため番組トップへ誘導。"
+    }
   }
 ]
