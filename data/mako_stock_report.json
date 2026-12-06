@@ -8,6 +8,54 @@
   "thu-toy-story-object-identity": {
     "status": "duplicate_or_published"
   },
+  "fri-babe-language-boundaries": {
+    "digest": "b5fb29172eb5eb4463b78f18888e375fb419fc3895c3a06d6c9b7cacb4bf0648",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/A_Seated_Shepherd_with_His_Dog_and_Sheep_MET_DP807720.jpg",
+      "digest": "b5fb29172eb5eb4463b78f18888e375fb419fc3895c3a06d6c9b7cacb4bf0648",
+      "last_attempt": "2026-12-06T20:31:03.222975+00:00"
+    },
+    "last_attempt": "2026-12-06T20:31:03.355252+00:00",
+    "draft": {
+      "id": "fri-babe-language-boundaries",
+      "weekday": 4,
+      "category": "銀幕人文学",
+      "title": "羊を動かす言葉",
+      "topic_key": "babe-language-boundaries",
+      "posts": [
+        "『ベイブ』は、豚が牧羊犬の仕事をする映画。でもその成功の鍵は、犬の真似をすることではなく、羊との話し方を変えることにある。#まこの映画小話",
+        "牧羊犬にとって羊は追い立てる対象だが、ベイブは羊に頼み、相手の言葉を聞く。種族ごとに固定された役割を、対話によって横断していく。",
+        "面白いのは、ベイブが犬より強い犬になる必要がないことだ。既存の仕事の方法そのものを問い直すことで、豚のまま仕事を成し遂げる。",
+        "能力とは既存の規範に適応することだけなのか。『ベイブ』は、誰が何をできるかという社会の分類と、その分類を支える慣習を考える寓話としても読める。"
+      ],
+      "sources": [
+        {
+          "name": "National Film and Sound Archive of Australia, Babe: Make them feel inferior",
+          "url": "https://www.nfsa.gov.au/collection/item/babe-make-them-feel-inferior",
+          "supports": "場面要約・教育資料：威圧による失敗、羊の助言、礼儀と協力による成功。社会的分類への接続は筆者の解釈。"
+        }
+      ],
+      "episode_guid": "299ff1af-e72a-4a7f-9b1f-853444ca3b51",
+      "review_status": "source_checked",
+      "checked_on": "2026-12-07",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "A Seated Shepherd with His Dog and Sheep",
+        "relation": "牧羊犬と羊を描いた19世紀の素描。映画の場面写真ではない。",
+        "source_url": "https://www.metmuseum.org/art/collection/search/337802",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/A_Seated_Shepherd_with_His_Dog_and_Sheep_MET_DP807720.jpg",
+        "license": "CC0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:A_Seated_Shepherd_with_His_Dog_and_Sheep_MET_DP807720.jpg",
+        "rights_basis": "Met作品目録はPublic Domain、作者1875年没。日本の保護期間満了。Commons個別ページ165–166行にMet提供画像の世界的CC0、102行にJPEG 1.67MBと原画像リンク。直接取得は機械検証待ち。",
+        "credit": "Jean-François Millet / The Metropolitan Museum of Art, 1972.118.223",
+        "checked_on": "2026-12-07"
+      }
+    }
+  },
   "wed-james-peach-fifty-models": {
     "status": "duplicate_or_published"
   },
@@ -17,25 +65,14 @@
   "wed-aladdin-throne-room-shapes": {
     "status": "duplicate_or_published"
   },
+  "fri-mummy-curse-newspapers": {
+    "status": "duplicate_or_published"
+  },
   "fri-sacred-deer-revenge-justice": {
     "status": "duplicate_or_published"
   },
   "thu-prometheus-invitation-inference": {
     "status": "duplicate_or_published"
-  },
-  "fri-mummy-curse-newspapers": {
-    "status": "duplicate_or_published"
-  },
-  "fri-babe-language-boundaries": {
-    "digest": "3984ed74aad2f2d9de1c7e597e8132f88bd43a1548d0ea1eb51fa3283af3e98e",
-    "status": "source_confirmation_required",
-    "image": {
-      "status": "review_required",
-      "candidates": [],
-      "digest": "3984ed74aad2f2d9de1c7e597e8132f88bd43a1548d0ea1eb51fa3283af3e98e",
-      "last_attempt": "2026-12-05T23:45:21.088621+00:00"
-    },
-    "last_attempt": "2026-12-06T19:31:18.105840+00:00"
   },
   "fri-home-alone-cultural-preservation": {
     "digest": "a1239272b1f4ad23cde01ef8a2059c8add3999c79f137c37db8ee9d942e2e4c9",
@@ -74,7 +111,7 @@
       "digest": "a1239272b1f4ad23cde01ef8a2059c8add3999c79f137c37db8ee9d942e2e4c9",
       "last_attempt": "2026-12-06T03:35:56.848797+00:00"
     },
-    "last_attempt": "2026-12-06T19:31:18.106080+00:00"
+    "last_attempt": "2026-12-06T20:31:03.382495+00:00"
   },
   "wed-home-alone-musical-counterpoint": {
     "digest": "47a669adf21f3ff48b0131c28edd64dec16ff77ab27885c326375daa9494fe02",
@@ -113,7 +150,7 @@
       "digest": "47a669adf21f3ff48b0131c28edd64dec16ff77ab27885c326375daa9494fe02",
       "last_attempt": "2026-12-06T03:35:56.876213+00:00"
     },
-    "last_attempt": "2026-12-06T19:31:18.106252+00:00"
+    "last_attempt": "2026-12-06T20:31:03.382673+00:00"
   },
   "wed-thief-bagdad-many-directors": {
     "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
@@ -206,7 +243,7 @@
       "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
       "last_attempt": "2026-12-06T03:35:57.389466+00:00"
     },
-    "last_attempt": "2026-12-06T19:31:18.106405+00:00"
+    "last_attempt": "2026-12-06T20:31:03.382800+00:00"
   },
   "fri-spy-kids-tuxedo-origin": {
     "digest": "bb42db99ebf0fbac84686fb6b1652020e83ab6f2b38db11b10f52a6351a6d0d3",
@@ -272,7 +309,7 @@
       "digest": "bb42db99ebf0fbac84686fb6b1652020e83ab6f2b38db11b10f52a6351a6d0d3",
       "last_attempt": "2026-12-06T03:35:57.889143+00:00"
     },
-    "last_attempt": "2026-12-06T19:31:18.106598+00:00"
+    "last_attempt": "2026-12-06T20:31:03.382942+00:00"
   },
   "wed-reservoir-dogs-absent-heist": {
     "digest": "d96a85cec5564a3b54c7c8fffe16deabdf388ecf811108e453e04480fa809001",
@@ -311,7 +348,7 @@
       "digest": "d96a85cec5564a3b54c7c8fffe16deabdf388ecf811108e453e04480fa809001",
       "last_attempt": "2026-12-06T03:35:58.300447+00:00"
     },
-    "last_attempt": "2026-12-06T19:31:18.106774+00:00"
+    "last_attempt": "2026-12-06T20:31:03.383081+00:00"
   },
   "fri-matrix-mediated-reality": {
     "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
@@ -381,7 +418,7 @@
       "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
       "last_attempt": "2026-12-06T12:09:06.519537+00:00"
     },
-    "last_attempt": "2026-12-06T19:31:18.106922+00:00"
+    "last_attempt": "2026-12-06T20:31:03.383204+00:00"
   },
   "sun-bttf-archive-reels": {
     "digest": "e5b5eb0ae2862886922d1f70b26291f0f6152e38267129b3a7f5095e5eae2554",
@@ -392,7 +429,7 @@
       "digest": "e5b5eb0ae2862886922d1f70b26291f0f6152e38267129b3a7f5095e5eae2554",
       "last_attempt": "2026-12-06T12:09:40.061800+00:00"
     },
-    "last_attempt": "2026-12-06T19:31:18.107074+00:00"
+    "last_attempt": "2026-12-06T20:31:03.383324+00:00"
   },
   "fri-alien-workplace-contract": {
     "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
@@ -403,7 +440,7 @@
       "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
       "last_attempt": "2026-12-06T12:46:09.729267+00:00"
     },
-    "last_attempt": "2026-12-06T19:31:18.107240+00:00"
+    "last_attempt": "2026-12-06T20:31:03.383459+00:00"
   },
   "sun-tora-san-television-revival": {
     "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
@@ -414,7 +451,7 @@
       "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
       "last_attempt": "2026-12-06T12:46:10.283143+00:00"
     },
-    "last_attempt": "2026-12-06T19:31:18.107409+00:00"
+    "last_attempt": "2026-12-06T20:31:03.383610+00:00"
   },
   "fri-call-me-by-your-name-scholarship": {
     "digest": "bdef83f16ba0500f08d13cab069ca27368c6e91f10f7b9a16d07154925e040cb",
@@ -425,6 +462,6 @@
       "digest": "bdef83f16ba0500f08d13cab069ca27368c6e91f10f7b9a16d07154925e040cb",
       "last_attempt": "2026-12-06T12:46:10.741629+00:00"
     },
-    "last_attempt": "2026-12-06T19:31:18.107596+00:00"
+    "last_attempt": "2026-12-06T20:31:03.383742+00:00"
   }
 }
