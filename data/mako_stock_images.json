@@ -1,11 +1,4 @@
 {
-  "fri-babe-language-boundaries": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/A_Seated_Shepherd_with_His_Dog_and_Sheep_MET_DP807720.jpg",
-    "digest": "b5fb29172eb5eb4463b78f18888e375fb419fc3895c3a06d6c9b7cacb4bf0648",
-    "last_attempt": "2026-12-06T20:32:18.984586+00:00"
-  },
   "fri-home-alone-cultural-preservation": {
     "status": "review_required",
     "candidates": [
