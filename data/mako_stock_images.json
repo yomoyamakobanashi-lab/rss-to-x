@@ -4,14 +4,14 @@
     "field": "related_image",
     "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321961/692180/main-image",
     "digest": "e8db7cffa093741fb2d1c7b37fd7e36ad311c56bc39e6907397ed2bd8a84f897",
-    "last_attempt": "2026-12-06T13:19:03.719464+00:00"
+    "last_attempt": "2026-12-06T13:38:44.654420+00:00"
   },
   "fri-sacred-deer-revenge-justice": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Sacrifice_of_Iphigenia_MET_DP854832.jpg",
     "digest": "477439b4a03f2b1e3bd7db2ca74291480d2fe0c01585e8085ab4d4595d19c566",
-    "last_attempt": "2026-12-06T13:19:03.930430+00:00"
+    "last_attempt": "2026-12-06T13:38:46.719592+00:00"
   },
   "fri-babe-language-boundaries": {
     "status": "review_required",
