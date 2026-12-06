@@ -1,44 +1,45 @@
 {
+  "thu-prometheus-invitation-inference": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321961/692180/main-image",
+    "digest": "e8db7cffa093741fb2d1c7b37fd7e36ad311c56bc39e6907397ed2bd8a84f897",
+    "last_attempt": "2026-12-06T12:45:16.568022+00:00"
+  },
   "fri-alice-cheshire-cat-idiom": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cheshire_Cat_vanishing_%28detail%29.jpg",
     "digest": "8ba3152ddb43c62c514e7501540c9f3afd9ee65c8d6a060de603ac32ed9f7b65",
-    "last_attempt": "2026-12-06T12:09:38.651065+00:00"
+    "last_attempt": "2026-12-06T12:45:16.754350+00:00"
   },
   "thu-toy-story-object-identity": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/8765/3057/main-image",
     "digest": "5fd55db6e5458b20f740fc100546d644266e64340bbc69936242016125a4a913",
-    "last_attempt": "2026-12-06T12:09:38.976849+00:00"
+    "last_attempt": "2026-12-06T12:45:17.166478+00:00"
   },
   "wed-james-peach-fifty-models": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437428/2065868/main-image",
     "digest": "1dabb881f54644e099874b5cdd10b59d7b560a9fb59900846f6e4e89412b20aa",
-    "last_attempt": "2026-12-06T12:09:39.054311+00:00"
+    "last_attempt": "2026-12-06T12:45:18.301376+00:00"
   },
   "thu-witch-uncertainty-faith": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/The_Witch_MET_DP815535.jpg",
     "digest": "fbd1a3f208d9187370f41802c75dc9a31862592c80890e530cb0acd13ae46916",
-    "last_attempt": "2026-12-06T12:09:39.286322+00:00"
+    "last_attempt": "2026-12-06T12:45:18.564423+00:00"
   },
   "fri-sacred-deer-revenge-justice": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Sacrifice_of_Iphigenia_MET_DP854832.jpg",
     "digest": "477439b4a03f2b1e3bd7db2ca74291480d2fe0c01585e8085ab4d4595d19c566",
-    "last_attempt": "2026-12-06T12:09:39.547740+00:00"
-  },
-  "sun-bttf-archive-reels": {
-    "status": "review_required",
-    "candidates": [],
-    "digest": "e5b5eb0ae2862886922d1f70b26291f0f6152e38267129b3a7f5095e5eae2554",
-    "last_attempt": "2026-12-06T12:09:40.061800+00:00"
+    "last_attempt": "2026-12-06T12:45:18.868041+00:00"
   },
   "fri-babe-language-boundaries": {
     "status": "review_required",
@@ -487,5 +488,11 @@
     ],
     "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
     "last_attempt": "2026-12-06T12:09:06.519537+00:00"
+  },
+  "sun-bttf-archive-reels": {
+    "status": "review_required",
+    "candidates": [],
+    "digest": "e5b5eb0ae2862886922d1f70b26291f0f6152e38267129b3a7f5095e5eae2554",
+    "last_attempt": "2026-12-06T12:09:40.061800+00:00"
   }
 }
