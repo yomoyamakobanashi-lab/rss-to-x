@@ -408,7 +408,7 @@
       "topic_key": "witch-uncertainty-faith",
       "weekday": 3,
       "stage": "drafted",
-      "status": "pending_independent_audit",
+      "status": "source_checked",
       "episode_guid": "d6bad1a2-deae-4302-97b0-82c5473243bc",
       "draft": {
         "id": "thu-witch-uncertainty-faith",
@@ -427,28 +427,61 @@
             "name": "A24 公式作品紹介",
             "url": "https://a24films.com/films/the-witch",
             "supports": "孤立した一家、不可解な出来事、疑念と信仰。心理学的接続は執筆者の解釈。"
+          },
+          {
+            "name": "APA Dictionary of Psychology",
+            "url": "https://dictionary.apa.org/confirmation-bias",
+            "supports": "確証バイアスの定義。映画への適用は筆者の解釈。"
           }
         ],
         "topic_key": "witch-uncertainty-faith",
-        "review_status": "pending"
+        "review_status": "source_checked",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_art",
+          "asset_title": "The Witch",
+          "relation": "1500年頃の魔女を描く銅版画。映画の時代そのものの資料ではなく、魔女像の歴史的な関連図版。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Witch_MET_DP815535.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/The_Witch_MET_DP815535.jpg",
+          "license": "CC0",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_Witch_MET_DP815535.jpg",
+          "rights_basis": "Met作品目録391138は作者没1528年、Public Domainを明示。原作品の保護期間は日本を含め満了。Commons個別ページ271–284行にMet提供の世界的CC0、104行にJPEG 2.75MB。直接画像の取得は機械処理待ち。",
+          "credit": "Albrecht Dürer／The Met（17.37.31）",
+          "checked_on": "2026-12-06"
+        },
+        "checked_on": "2026-12-06"
       },
       "sources": [
         {
           "name": "A24 公式作品紹介",
           "url": "https://a24films.com/films/the-witch",
           "supports": "孤立した一家、不可解な出来事、疑念と信仰。心理学的接続は執筆者の解釈。"
+        },
+        {
+          "name": "APA Dictionary of Psychology",
+          "url": "https://dictionary.apa.org/confirmation-bias",
+          "supports": "確証バイアスの定義。映画への適用は筆者の解釈。"
         }
       ],
       "image": {
-        "status": "pending",
-        "note": "画像未選定・権利未確認"
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "The Witch",
+        "relation": "1500年頃の魔女を描く銅版画。映画の時代そのものの資料ではなく、魔女像の歴史的な関連図版。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Witch_MET_DP815535.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/The_Witch_MET_DP815535.jpg",
+        "license": "CC0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_Witch_MET_DP815535.jpg",
+        "rights_basis": "Met作品目録391138は作者没1528年、Public Domainを明示。原作品の保護期間は日本を含め満了。Commons個別ページ271–284行にMet提供の世界的CC0、104行にJPEG 2.75MB。直接画像の取得は機械処理待ち。",
+        "credit": "Albrecht Dürer／The Met（17.37.31）",
+        "checked_on": "2026-12-06"
       },
       "validation": {
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-06T01:32:02+09:00",
-      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "updated_at": "2026-12-06T15:28:00+09:00",
+      "next_action": "単一パス機械処理による画像取得・本番反映",
       "blocker": null
     },
     {
@@ -812,7 +845,7 @@
       "topic_key": "sacred-deer-revenge-justice",
       "weekday": 4,
       "stage": "drafted",
-      "status": "pending_independent_audit",
+      "status": "source_checked",
       "episode_guid": "70daa985-e398-4efe-89b6-287d0a888680",
       "draft": {
         "id": "fri-sacred-deer-revenge-justice",
@@ -822,37 +855,70 @@
         "title": "償いと復讐は同じなのか",
         "episode_guid": "70daa985-e398-4efe-89b6-287d0a888680",
         "posts": [
-          "『聖なる鹿殺し』は、過去の過ちを償うことと、誰かに苦痛を与えることが同じなのかを問いかける映画として読める。#まこの映画小話",
-          "A24の公式紹介では、外科医とその妻が、過去の致命的な過ちへの復讐を求める少年に脅かされる物語として説明されている。",
-          "責任を問うことには、被害の回復や再発防止という目的がありうる。しかし、苦痛を等しく配分したとしても、失われたものが戻るとは限らない。",
-          "この映画の不条理さは、正義を単純な貸し借りの計算として扱うことの危うさにも通じる。誰かが苦しむことで、本当に過去の罪は清算されるのだろうか。"
+          "『聖なる鹿殺し』を観ると、古代ギリシャの神話が別の角度から見えてくる。罪の代償を払うのは、罪を犯した本人でなければならないのか。#まこの映画小話",
+          "神話の一伝承では、王アガメムノンが女神の聖なる鹿を殺したため、娘イピゲネイアの犠牲を求められる。女神は最後に娘を救い、代わりに鹿を置く。",
+          "映画では、過去の致命的な過ちへの復讐を求める少年が外科医の一家を脅かす。神話と重ねて読むと、責任を負う者と代償を払う者が一致しないという問題が浮かぶ。",
+          "誰かに苦痛を与えることと、過去の過ちを償うことは同じなのか。正義を貸し借りの計算として扱う危うさを、この映画から考えてみたい。"
         ],
         "sources": [
           {
             "name": "A24 公式作品紹介",
             "url": "https://a24films.com/films/the-killing-of-a-sacred-deer",
             "supports": "外科医の過ちと少年の復讐という設定。倫理的論点は筆者の解釈。"
+          },
+          {
+            "name": "The Metropolitan Museum of Art",
+            "url": "https://www.metmuseum.org/art/collection/search/361904",
+            "supports": "神話の聖なる鹿、娘の犠牲要求、鹿による代替という伝承。映画との比較は筆者の解釈。"
           }
         ],
-        "review_status": "pending"
+        "review_status": "source_checked",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_art",
+          "asset_title": "The Sacrifice of Iphigenia",
+          "relation": "神話の犠牲と代償を描く17世紀版画。映画の場面写真ではない。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Sacrifice_of_Iphigenia_MET_DP854832.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Sacrifice_of_Iphigenia_MET_DP854832.jpg",
+          "license": "CC0",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_Sacrifice_of_Iphigenia_MET_DP854832.jpg",
+          "rights_basis": "Met作品目録361904は作者没1650年、出版者没1691年、Public Domainを明示。日本を含め原作品の保護期間は満了。Commons個別ページ177–183行にMet提供の世界的CC0、103行にJPEG 4.21MB。直接画像の取得は機械処理待ち。",
+          "credit": "Pietro Testa／The Met（26.70.3(43)）",
+          "checked_on": "2026-12-06"
+        },
+        "checked_on": "2026-12-06"
       },
       "sources": [
         {
           "name": "A24 公式作品紹介",
           "url": "https://a24films.com/films/the-killing-of-a-sacred-deer",
           "supports": "外科医の過ちと少年の復讐という設定。倫理的論点は筆者の解釈。"
+        },
+        {
+          "name": "The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/361904",
+          "supports": "神話の聖なる鹿、娘の犠牲要求、鹿による代替という伝承。映画との比較は筆者の解釈。"
         }
       ],
       "image": {
-        "status": "pending",
-        "note": "画像未選定・権利未確認"
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "The Sacrifice of Iphigenia",
+        "relation": "神話の犠牲と代償を描く17世紀版画。映画の場面写真ではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Sacrifice_of_Iphigenia_MET_DP854832.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Sacrifice_of_Iphigenia_MET_DP854832.jpg",
+        "license": "CC0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_Sacrifice_of_Iphigenia_MET_DP854832.jpg",
+        "rights_basis": "Met作品目録361904は作者没1650年、出版者没1691年、Public Domainを明示。日本を含め原作品の保護期間は満了。Commons個別ページ177–183行にMet提供の世界的CC0、103行にJPEG 4.21MB。直接画像の取得は機械処理待ち。",
+        "credit": "Pietro Testa／The Met（26.70.3(43)）",
+        "checked_on": "2026-12-06"
       },
       "validation": {
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-06T05:30:00+09:00",
-      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "updated_at": "2026-12-06T15:28:00+09:00",
+      "next_action": "単一パス機械処理による画像取得・本番反映",
       "blocker": null
     },
     {
