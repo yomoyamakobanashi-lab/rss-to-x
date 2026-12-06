@@ -1155,10 +1155,29 @@
           {
             "name": "20世紀スタジオ公式",
             "url": "https://www.20thcenturystudios.jp/movies/prometheus",
-            "supports": "古代遺跡の共通サインを招待状と分析するエリザベスの設定。"
+            "supports": "公式あらすじ25行：時代・場所の異なる古代遺跡の共通サインを知的生命体からの招待状と分析したエリザベス。記号と意図の区別は筆者の解釈。"
+          },
+          {
+            "name": "The Metropolitan Museum of Art",
+            "url": "https://www.metmuseum.org/art/collection/search/321961",
+            "supports": "関連図版の名称・年代・材質・所蔵情報。映画の遺物ではない。"
           }
         ],
-        "review_status": "pending"
+        "review_status": "source_checked",
+        "checked_on": "2026-12-06",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "related_object",
+          "asset_title": "Cuneiform tablet: fragment of a list of ziqpu-stars",
+          "relation": "古代メソポタミアの星の記録。映画に登場する遺物ではなく、古代の天体記録とその解釈を考える関連資料。",
+          "source_url": "https://www.metmuseum.org/art/collection/search/321961",
+          "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321961/692180/main-image",
+          "license": "CC0",
+          "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
+          "rights_basis": "紀元前1千年紀後半の粘土板、1886年収蔵。作品ページ29行でPublic Domain、Open Access方針23行でCC0無制限利用を明示。原作品の保護期間は日本を含め満了。直接画像を開いて確認済み。",
+          "credit": "The Metropolitan Museum of Art, 86.11.337",
+          "checked_on": "2026-12-06"
+        }
       },
       "sources": [
         {
