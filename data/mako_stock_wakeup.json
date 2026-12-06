@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "b2b3d0068cf7f70ace3968ae7a82475a2b93f7ca",
-  "requested_at_jst": "2026-12-07T03:21:14+09:00",
-  "reason": "Retry completed Mummy story after correcting the unsupported historical_photo category to archival_photo."
+  "queue_commit_sha": "380d9f77bb32a05aae06fd1b35c8df225a0db7a3",
+  "requested_at_jst": "2026-12-07T05:30:28+09:00",
+  "reason": "Process source-checked Babe draft with rights-checked image added after latest stock run."
 }
