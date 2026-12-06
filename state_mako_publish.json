@@ -131,8 +131,11 @@
       "story": {
         "kind": "story",
         "key": "sun-kuleshov",
-        "status": "reserved",
-        "reserved_at": "2026-12-06T21:44:42.515435+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-06T21:44:42.515435+09:00",
+        "buffer_id": "6b1558bcb4760ec00e7c41cd",
+        "external_link": "https://twitter.com/_macobana/status/2129557657694433386",
+        "confirmed_at": "2026-12-06T21:44:48.116681+09:00"
       }
     }
   },
