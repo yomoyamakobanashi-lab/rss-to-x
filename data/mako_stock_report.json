@@ -10,9 +10,9 @@
       "field": "related_image",
       "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321961/692180/main-image",
       "digest": "e8db7cffa093741fb2d1c7b37fd7e36ad311c56bc39e6907397ed2bd8a84f897",
-      "last_attempt": "2026-12-06T12:45:16.568022+00:00"
+      "last_attempt": "2026-12-06T12:46:07.226578+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.046236+00:00",
+    "last_attempt": "2026-12-06T12:46:10.900227+00:00",
     "draft": {
       "id": "thu-prometheus-invitation-inference",
       "topic_key": "prometheus-invitation-inference",
@@ -56,222 +56,16 @@
     }
   },
   "fri-alice-cheshire-cat-idiom": {
-    "digest": "8ba3152ddb43c62c514e7501540c9f3afd9ee65c8d6a060de603ac32ed9f7b65",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cheshire_Cat_vanishing_%28detail%29.jpg",
-      "digest": "8ba3152ddb43c62c514e7501540c9f3afd9ee65c8d6a060de603ac32ed9f7b65",
-      "last_attempt": "2026-12-06T12:45:16.754350+00:00"
-    },
-    "last_attempt": "2026-12-06T12:45:19.082511+00:00",
-    "draft": {
-      "id": "fri-alice-cheshire-cat-idiom",
-      "topic_key": "alice-cheshire-cat-idiom",
-      "weekday": 4,
-      "category": "銀幕人文学",
-      "title": "笑いだけが残る猫",
-      "posts": [
-        "『ふしぎの国のアリス』のチェシャ猫。実は、アリスが生まれる前から英語の世界では笑っていた。#まこの映画小話",
-        "キャロルの原作以前から、チェシャ猫のように笑うという慣用表現が存在した。つまり、作家がゼロから生み出した奇妙な猫ではなく、既存の言葉遊びを物語の登場人物にしたのだ。",
-        "原作では猫の身体が消え、笑いだけが残る。普通なら笑顔は身体の一部なのに、ここでは身体より長く存在する。言葉の比喩を文字どおりの光景へ変える、ナンセンス文学ならではの逆転だ。",
-        "ディズニーの映画でも印象的なこの場面。アニメーションは、現実には成立しない言葉の論理を、目に見える出来事として成立させる。チェシャ猫の笑顔は、文学と映像の接点としても面白い。"
-      ],
-      "sources": [
-        {
-          "url": "https://bunkyo.repo.nii.ac.jp/record/4508/files/BKSE240004.pdf",
-          "supports": "冒頭27頁：慣用表現の先行、原稿から刊行版への追加",
-          "name": "文教大学機関リポジトリ掲載論文"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Alice%27s_adventures_in_Wonderland_%28IA_alicesadventures00carr_10%29.pdf#page=114",
-          "supports": "84頁：身体が消え笑いが残る原作本文と挿絵",
-          "name": "Lewis Carroll, Alice’s Adventures in Wonderland"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-04",
-      "qa_review": {
-        "status": "rechecked",
-        "checked_on": "2026-12-04",
-        "note": "保存済み原典2件と画像権利記録を照合。実CI検証待ち。"
-      },
-      "related_image": {
-        "status": "rights_checked",
-        "asset_title": "John Tenniel Cheshire Cat vanishing (detail)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cheshire_Cat_vanishing_%28detail%29.jpg",
-        "note": "2026-12-02: Commons個別ページ100–147, 191–204行を確認。1865年、Tenniel没1914年、own scan、PD-Art、米国PD、647×647 JPEG 198809 bytes（カタログ値）。実画像を開き、樹上の猫の顔が残る挿絵を目視確認。日本の戦時加算・木版彫師の権利と実CI取得は未検証。",
-        "asset_kind": "historical_art",
-        "relation": "原作第6章のチェシャ猫が消える場面の挿絵部分。",
-        "license": "public_domain",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Cheshire_Cat_vanishing_(detail).jpg",
-        "rights_basis": "1865年刊行、Tenniel没1914年。Dalziel兄弟による木版彫刻はBritish Museum資料 https://artsandculture.google.com/asset/sir-john-tenniel-alice-and-the-cheshire-cat-a-design-engraved-on-wood-by-the-dalziel-brothers/TgGNH8PLxMvKsQ および https://www.metmuseum.org/art/collection/search/347160 で確認。工房の彫師は https://thereallewiscarroll.com/Pages/JohnTenniel.html に記載の最晩年没1906年。日本の旧保護期間50年に英国戦時加算約10年を加えても満了済み。Commonsは忠実な平面スキャン、米国PD、JPEG 198809 bytesと記載。実画像は前回目視済み、CI取得は未実施。",
-        "credit": "John Tenniel／Dalziel Brothers（1865年原作挿絵、部分）",
-        "checked_on": "2026-12-04",
-        "qa_review": {
-          "status": "rechecked",
-          "checked_on": "2026-12-04",
-          "note": "彫師・保護期間・画像関連性確認。実CI取得待ち。"
-        }
-      },
-      "poster": {
-        "status": "pending",
-        "film_title": "Alice in Wonderland",
-        "year": 1951,
-        "review_note": "公式ポスターの転載許諾未確認。原作挿絵を使用。"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "thu-toy-story-object-identity": {
-    "digest": "5fd55db6e5458b20f740fc100546d644266e64340bbc69936242016125a4a913",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/8765/3057/main-image",
-      "digest": "5fd55db6e5458b20f740fc100546d644266e64340bbc69936242016125a4a913",
-      "last_attempt": "2026-12-06T12:45:17.166478+00:00"
-    },
-    "last_attempt": "2026-12-06T12:45:19.119225+00:00",
-    "draft": {
-      "id": "thu-toy-story-object-identity",
-      "weekday": 3,
-      "category": "映画心理学講義",
-      "title": "玩具にとっての失業",
-      "topic_key": "toy-story-object-identity",
-      "posts": [
-        "『トイ・ストーリー』のウッディは、なぜバズにあれほど嫉妬するのか。単なる人気争いではなく、自分の存在意義を失う恐怖として見ると面白い。#まこの映画小話",
-        "ウッディはアンディのお気に入りであることに誇りを持つ。新入りのバズがその座を奪うと、彼は仲間としての価値まで失ったかのように振る舞う。",
-        "一方のバズは自分を本物の宇宙飛行士だと信じている。二人とも、自分が何者であるかという物語が崩れる危機に直面するのだ。",
-        "二人の友情は、役割や肩書だけでは自分の価値を決められないという読み方を可能にする。子どもの玩具を描いた映画なのに、大人の職業的アイデンティティにも通じる。"
-      ],
-      "sources": [
-        {
-          "name": "Pixar公式作品紹介",
-          "url": "https://www.pixar.com/toy-story",
-          "supports": "登場人物紹介と冒頭のあらすじ：ウッディのお気に入りの座への不安、バズの宇宙任務への信念、二人の協力。存在意義は筆者の解釈。"
-        }
-      ],
-      "episode_guid": "47ad36cd-b281-45fa-9fce-02ea355c105f",
-      "review_status": "source_checked",
-      "checked_on": "2026-12-06",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_title": "Toy Horse",
-        "asset_kind": "related_object",
-        "relation": "18世紀の玩具の馬。玩具に与えられる役割を考えるための歴史資料で、映画の小道具ではない。",
-        "source_url": "https://www.metmuseum.org/art/collection/search/8765",
-        "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/8765/3057/main-image",
-        "license": "CC0",
-        "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
-        "rights_basis": "18世紀制作、1910年収蔵の歴史資料。作品ページでPublic Domain、MetのOpen Access方針でCC0による無制限利用を確認。",
-        "credit": "The Met, Toy Horse (1770–1800), 11.60.192",
-        "checked_on": "2026-12-06"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "wed-james-peach-fifty-models": {
-    "digest": "1dabb881f54644e099874b5cdd10b59d7b560a9fb59900846f6e4e89412b20aa",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437428/2065868/main-image",
-      "digest": "1dabb881f54644e099874b5cdd10b59d7b560a9fb59900846f6e4e89412b20aa",
-      "last_attempt": "2026-12-06T12:45:18.301376+00:00"
-    },
-    "last_attempt": "2026-12-06T12:45:19.154987+00:00",
-    "draft": {
-      "id": "wed-james-peach-fifty-models",
-      "weekday": 2,
-      "category": "シネフィルの処方箋",
-      "title": "桃は一個ではなかった",
-      "episode_guid": "4e151320-13ad-4573-adcb-9da6c265349b",
-      "posts": [
-        "『ジャイアント・ピーチ』の巨大な桃。実は撮影用に50個以上の桃が作られていた。ひとつの果物を映すために、なぜそんなに必要だったのか。#まこの映画小話",
-        "ディズニーの公式事典D23によると、撮影用の桃は約7.6cmのミニチュアから直径約6mの巨大なものまで用意された。画面では同じ桃でも、撮影する対象の大きさは一定ではない。",
-        "この映画は実写と人形アニメーションを組み合わせ、CGやデジタル効果も利用している。観客がひとつの世界として受け取る映像は、異なる素材や撮影技法の集合体なのだ。",
-        "映画のリアリティとは、必ずしも本物をそのまま撮ることではない。異なる大きさの模型をひとつの桃だと信じさせることにも、映画ならではの魔法がある。"
-      ],
-      "sources": [
-        {
-          "name": "Disney D23 公式事典",
-          "url": "https://d23.com/a-to-z/james-and-the-giant-peach-film/",
-          "supports": "本文90–92行：実写、ストップモーションとCG・デジタル効果、50個超の桃、3インチから直径20フィート。"
-        }
-      ],
-      "topic_key": "james-peach-fifty-models",
-      "review_status": "source_checked",
-      "checked_on": "2026-12-06",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_title": "Still Life with Peaches and Grapes",
-        "asset_kind": "historical_art",
-        "relation": "桃を描いた歴史的絵画。桃という題材の視覚的参照で、映画の撮影模型ではない。",
-        "source_url": "https://www.metmuseum.org/art/collection/search/437428",
-        "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437428/2065868/main-image",
-        "license": "CC0",
-        "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
-        "rights_basis": "1881年制作、作者1919年没。日本でも保護期間経過。作品ページPublic Domain、MetのOpen Access方針でCC0による無制限利用を確認。",
-        "credit": "Auguste Renoir, The Met, 56.218 (1881)",
-        "checked_on": "2026-12-06"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "thu-witch-uncertainty-faith": {
-    "digest": "fbd1a3f208d9187370f41802c75dc9a31862592c80890e530cb0acd13ae46916",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/The_Witch_MET_DP815535.jpg",
-      "digest": "fbd1a3f208d9187370f41802c75dc9a31862592c80890e530cb0acd13ae46916",
-      "last_attempt": "2026-12-06T12:45:18.564423+00:00"
-    },
-    "last_attempt": "2026-12-06T12:45:19.190549+00:00",
-    "draft": {
-      "id": "thu-witch-uncertainty-faith",
-      "weekday": 3,
-      "category": "映画心理学講義",
-      "title": "疑いが確信に変わるとき",
-      "episode_guid": "d6bad1a2-deae-4302-97b0-82c5473243bc",
-      "posts": [
-        "ホラー映画『ウィッチ』の恐怖は、怪異そのものだけではない。何が起きているのか分からない人々が、互いを疑い始めることにもある。#まこの映画小話",
-        "人里離れた場所で暮らす一家に不可解な出来事が起き、信仰が試される。原因が分からない状況では、何かを説明できるという感覚そのものが魅力を持つ。",
-        "心理学には、自分の既存の信念に合う情報を重視しやすい確証バイアスという概念がある。この映画をその視点から読むと、疑念が新たな疑念を呼ぶ構造が見えてくる。",
-        "信仰を持つこと自体が問題なのではない。自分の説明が誤っている可能性を認められなくなったとき、身近な人さえ脅威に見えてしまう。怪異とは別の恐怖がそこにある。"
-      ],
-      "sources": [
-        {
-          "name": "A24 公式作品紹介",
-          "url": "https://a24films.com/films/the-witch",
-          "supports": "孤立した一家、不可解な出来事、疑念と信仰。心理学的接続は執筆者の解釈。"
-        },
-        {
-          "name": "APA Dictionary of Psychology",
-          "url": "https://dictionary.apa.org/confirmation-bias",
-          "supports": "確証バイアスの定義。映画への適用は筆者の解釈。"
-        }
-      ],
-      "topic_key": "witch-uncertainty-faith",
-      "review_status": "source_checked",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "historical_art",
-        "asset_title": "The Witch",
-        "relation": "1500年頃の魔女を描く銅版画。映画の時代そのものの資料ではなく、魔女像の歴史的な関連図版。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:The_Witch_MET_DP815535.jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/The_Witch_MET_DP815535.jpg",
-        "license": "CC0",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_Witch_MET_DP815535.jpg",
-        "rights_basis": "Met作品目録391138は作者没1528年、Public Domainを明示。原作品の保護期間は日本を含め満了。Commons個別ページ271–284行にMet提供の世界的CC0、104行にJPEG 2.75MB。直接画像の取得は機械処理待ち。",
-        "credit": "Albrecht Dürer／The Met（17.37.31）",
-        "checked_on": "2026-12-06"
-      },
-      "checked_on": "2026-12-06"
-    }
+    "status": "duplicate_or_published"
   },
   "fri-sacred-deer-revenge-justice": {
     "digest": "477439b4a03f2b1e3bd7db2ca74291480d2fe0c01585e8085ab4d4595d19c566",
@@ -281,9 +75,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Sacrifice_of_Iphigenia_MET_DP854832.jpg",
       "digest": "477439b4a03f2b1e3bd7db2ca74291480d2fe0c01585e8085ab4d4595d19c566",
-      "last_attempt": "2026-12-06T12:45:18.868041+00:00"
+      "last_attempt": "2026-12-06T12:46:09.006266+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.226774+00:00",
+    "last_attempt": "2026-12-06T12:46:10.934231+00:00",
     "draft": {
       "id": "fri-sacred-deer-revenge-justice",
       "topic_key": "sacred-deer-revenge-justice",
@@ -335,7 +129,7 @@
       "digest": "3984ed74aad2f2d9de1c7e597e8132f88bd43a1548d0ea1eb51fa3283af3e98e",
       "last_attempt": "2026-12-05T23:45:21.088621+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.261734+00:00"
+    "last_attempt": "2026-12-06T12:46:10.968022+00:00"
   },
   "wed-aladdin-throne-room-shapes": {
     "digest": "fb69dad10bdcedc026dfcaf52c4147d5aa1ec6f01135ecea7ffcb3e85ffbf5dc",
@@ -378,7 +172,7 @@
       "digest": "fb69dad10bdcedc026dfcaf52c4147d5aa1ec6f01135ecea7ffcb3e85ffbf5dc",
       "last_attempt": "2026-12-05T23:45:22.771798+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.261996+00:00"
+    "last_attempt": "2026-12-06T12:46:10.968221+00:00"
   },
   "fri-mummy-curse-newspapers": {
     "digest": "9b34b48672cf107b9e957244fec3859704ec43ae7c1c5fa44fe9b2f771233f2b",
@@ -471,7 +265,7 @@
       "digest": "9b34b48672cf107b9e957244fec3859704ec43ae7c1c5fa44fe9b2f771233f2b",
       "last_attempt": "2026-12-05T23:45:23.144614+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.262228+00:00"
+    "last_attempt": "2026-12-06T12:46:10.968403+00:00"
   },
   "fri-home-alone-cultural-preservation": {
     "digest": "a1239272b1f4ad23cde01ef8a2059c8add3999c79f137c37db8ee9d942e2e4c9",
@@ -510,7 +304,7 @@
       "digest": "a1239272b1f4ad23cde01ef8a2059c8add3999c79f137c37db8ee9d942e2e4c9",
       "last_attempt": "2026-12-06T03:35:56.848797+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.262423+00:00"
+    "last_attempt": "2026-12-06T12:46:10.968579+00:00"
   },
   "wed-home-alone-musical-counterpoint": {
     "digest": "47a669adf21f3ff48b0131c28edd64dec16ff77ab27885c326375daa9494fe02",
@@ -549,7 +343,7 @@
       "digest": "47a669adf21f3ff48b0131c28edd64dec16ff77ab27885c326375daa9494fe02",
       "last_attempt": "2026-12-06T03:35:56.876213+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.262602+00:00"
+    "last_attempt": "2026-12-06T12:46:10.968744+00:00"
   },
   "wed-thief-bagdad-many-directors": {
     "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
@@ -642,7 +436,7 @@
       "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
       "last_attempt": "2026-12-06T03:35:57.389466+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.262773+00:00"
+    "last_attempt": "2026-12-06T12:46:10.968900+00:00"
   },
   "fri-spy-kids-tuxedo-origin": {
     "digest": "bb42db99ebf0fbac84686fb6b1652020e83ab6f2b38db11b10f52a6351a6d0d3",
@@ -708,7 +502,7 @@
       "digest": "bb42db99ebf0fbac84686fb6b1652020e83ab6f2b38db11b10f52a6351a6d0d3",
       "last_attempt": "2026-12-06T03:35:57.889143+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.263008+00:00"
+    "last_attempt": "2026-12-06T12:46:10.969081+00:00"
   },
   "wed-reservoir-dogs-absent-heist": {
     "digest": "d96a85cec5564a3b54c7c8fffe16deabdf388ecf811108e453e04480fa809001",
@@ -747,7 +541,7 @@
       "digest": "d96a85cec5564a3b54c7c8fffe16deabdf388ecf811108e453e04480fa809001",
       "last_attempt": "2026-12-06T03:35:58.300447+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.263210+00:00"
+    "last_attempt": "2026-12-06T12:46:10.969284+00:00"
   },
   "fri-matrix-mediated-reality": {
     "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
@@ -817,7 +611,7 @@
       "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
       "last_attempt": "2026-12-06T12:09:06.519537+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.263382+00:00"
+    "last_attempt": "2026-12-06T12:46:10.969451+00:00"
   },
   "sun-bttf-archive-reels": {
     "digest": "e5b5eb0ae2862886922d1f70b26291f0f6152e38267129b3a7f5095e5eae2554",
@@ -828,30 +622,39 @@
       "digest": "e5b5eb0ae2862886922d1f70b26291f0f6152e38267129b3a7f5095e5eae2554",
       "last_attempt": "2026-12-06T12:09:40.061800+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.263555+00:00"
+    "last_attempt": "2026-12-06T12:46:10.969610+00:00"
   },
   "fri-alien-workplace-contract": {
     "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
     "status": "source_confirmation_required",
     "image": {
-      "status": "queued"
+      "status": "review_required",
+      "candidates": [],
+      "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
+      "last_attempt": "2026-12-06T12:46:09.729267+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.263744+00:00"
+    "last_attempt": "2026-12-06T12:46:10.969790+00:00"
   },
   "sun-tora-san-television-revival": {
     "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
     "status": "source_confirmation_required",
     "image": {
-      "status": "queued"
+      "status": "review_required",
+      "candidates": [],
+      "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
+      "last_attempt": "2026-12-06T12:46:10.283143+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.263949+00:00"
+    "last_attempt": "2026-12-06T12:46:10.969968+00:00"
   },
   "fri-call-me-by-your-name-scholarship": {
     "digest": "bdef83f16ba0500f08d13cab069ca27368c6e91f10f7b9a16d07154925e040cb",
     "status": "source_confirmation_required",
     "image": {
-      "status": "queued"
+      "status": "review_required",
+      "candidates": [],
+      "digest": "bdef83f16ba0500f08d13cab069ca27368c6e91f10f7b9a16d07154925e040cb",
+      "last_attempt": "2026-12-06T12:46:10.741629+00:00"
     },
-    "last_attempt": "2026-12-06T12:45:19.264133+00:00"
+    "last_attempt": "2026-12-06T12:46:10.970134+00:00"
   }
 }
