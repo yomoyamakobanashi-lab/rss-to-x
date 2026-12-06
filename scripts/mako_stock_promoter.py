@@ -127,7 +127,7 @@ def main():
         if len(rows) >= 4:
             break
     if not rows:
-        print("No independently cleared new stories")
+        print("No source-confirmed image-backed new stories")
         return
     raw = cmd("git","show","origin/main:"+BANK)+"\n"
     name = PREFIX+hashlib.sha256((cmd("git","rev-parse","origin/main")+json.dumps(rows,sort_keys=True)).encode()).hexdigest()[:16]
@@ -135,9 +135,9 @@ def main():
     Path(BANK).write_text(append_rows(raw,rows),encoding="utf-8")
     bank.load_bank(require_full=True)
     cmd("git","add",BANK)
-    cmd("git","commit","-m","Append independently cleared film stories")
+    cmd("git","commit","-m","Append source-confirmed film stories")
     cmd("git","push","origin",name)
-    print(cmd("gh","pr","create","--base","main","--head",name,"--title","Append independently cleared film stories","--body","Append-only automated stock promotion. Existing visual audit required before merge."))
+    print(cmd("gh","pr","create","--base","main","--head",name,"--title","Append source-confirmed film stories","--body","Append-only automated stock promotion. Existing visual audit required before merge."))
     cmd("gh","workflow","run",CI,"--ref",name)
 
 if __name__ == "__main__":

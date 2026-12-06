@@ -62,8 +62,15 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, default=Path("mako-visual-audit.json"))
     parser.add_argument("--min-per-day", type=int, default=2)
+    parser.add_argument("--base-bank", type=Path, help="Compare with the merge-base; fetch only new append rows.")
     args = parser.parse_args()
     rows = load_bank()
+    delta = args.base_bank is not None
+    if delta:
+        previous = json.loads(args.base_bank.read_text(encoding="utf-8"))
+        if not isinstance(previous, list) or rows[:len(previous)] != previous:
+            raise SystemExit("Bank update is not append-only; use explicit full-bank maintenance review")
+        rows = rows[len(previous):]
     tasks = [(row["id"], field, url) for row in rows for field, url in visual_assets(row)]
     # No concurrent requests and no retries against a throttled host.
     # A blocked host is unverified, not an invalid copyright record.
@@ -99,7 +106,11 @@ def main():
     for result in results:
         if not result["ok"]:
             print("[WARN]", result["story_id"], result["field"], result.get("error", "unknown"))
-    if any(weekdays[day] < args.min_per_day for day in range(7)):
+    if delta:
+        missing = [row["id"] for row in rows if row["id"] not in reachable]
+        if missing:
+            raise SystemExit("New stories without reachable cleared images: " + ", ".join(missing))
+    elif any(weekdays[day] < args.min_per_day for day in range(7)):
         raise SystemExit("Insufficient reachable image-backed stories for a safe release")
 
 

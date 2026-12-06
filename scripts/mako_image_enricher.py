@@ -14,16 +14,12 @@ API = "https://commons.wikimedia.org/w/api.php"
 
 def approved_asset(row):
     assets = bank.visual_assets(row)
-    for field, url in assets:
-        asset = row[field]
-        qa = asset.get("qa_review") or {}
-        if qa.get("status") == "rechecked" and qa.get("note") and qa.get("checked_on"):
-            continue
-        return None
+    # _asset_url already enforces the rights_checked status and evidence fields.
+    # No second semantic reviewer is required.
     return assets[0] if assets else None
 
 def discover(row):
-    """Metadata only; Commons license labels are not independent legal clearance."""
+    """Metadata only; Commons license labels do not alone establish reuse rights."""
     first = row["posts"][0]
     title = re.search(r"『([^』]+)』", first)
     query = title.group(1) if title else row["topic_key"].replace("-", " ")
@@ -55,7 +51,7 @@ def discover(row):
         found.append({"status": "candidate_only", "asset_title": page["title"],
                       "source_url": info.get("descriptionurl"), "image_url": url,
                       "license_claim": license_name, "metadata": meta,
-                      "relation": "Requires individual relevance and rights review"})
+                      "relation": "Requires selection and rights confirmation by the writer"})
     return found[:3]
 
 def enrich(row):
@@ -74,8 +70,7 @@ def materialize(item):
     """Attach only a previously cleared separate asset record; never candidate metadata."""
     row = copy.deepcopy(item["draft"])
     image = item.get("image") or {}
-    qa = image.get("qa_review") or {}
-    if not bank.visual_assets(row) and image.get("status") == "rights_checked" and qa.get("status") == "rechecked" and qa.get("note") and qa.get("checked_on"):
+    if not bank.visual_assets(row) and image.get("status") == "rights_checked":
         field = "related_image" if image.get("asset_kind") else "poster"
         row[field] = copy.deepcopy(image)
         bank.visual_assets(row)

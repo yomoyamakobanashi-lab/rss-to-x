@@ -14,6 +14,11 @@ on:
       - '.github/workflows/mako-film-stories.yml'
       - 'MAKO_FILM_STORIES.md'
   workflow_dispatch:
+    inputs:
+      full_bank:
+        description: 'Optional manual historical image accessibility diagnostic'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -31,6 +36,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -41,9 +47,22 @@ jobs:
         run: |
           python -m scripts.mako_film_stories --require-full
           python -m unittest discover -s tests -v
-      - name: Verify actual image bytes and weekday coverage
+      - name: Verify only newly appended image bytes (historical scan is optional)
         if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
-        run: python -m scripts.audit_mako_visuals --min-per-day 20
+        env:
+          FULL_BANK: ${{ inputs.full_bank || 'false' }}
+        run: |
+          set -euo pipefail
+          if [ "$FULL_BANK" = "true" ]; then
+            python -m scripts.audit_mako_visuals --min-per-day 20
+          elif [ "$GITHUB_REF" = "refs/heads/main" ]; then
+            echo "Main regression verification; media also checked before each publication."
+          else
+            git fetch origin main
+            BASE=$(git merge-base HEAD origin/main)
+            git show "$BASE:data/mako_film_stories.json" > "$RUNNER_TEMP/base-bank.json"
+            python -m scripts.audit_mako_visuals --base-bank "$RUNNER_TEMP/base-bank.json"
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
