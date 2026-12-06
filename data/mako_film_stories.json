@@ -8579,5 +8579,41 @@
       "checked_on": "2026-12-06"
     },
     "checked_on": "2026-12-06"
+  },
+  {
+    "id": "wed-aladdin-throne-room-shapes",
+    "topic_key": "aladdin-throne-room-shapes",
+    "weekday": 2,
+    "category": "シネフィルの処方箋",
+    "title": "王座の間にも性格がある",
+    "posts": [
+      "『アラジン』では、王座の間まで登場人物の性格に合わせて変化する。背景美術は、ただの豪華な飾りではない。#まこの映画小話",
+      "ディズニー公式アーカイブによれば、制作陣はイランのイスファハンの建築も参考にした。サルタンの王座の間では、丸みのある柱列や淡い青と金色が、彼の体形や衣装と呼応する。",
+      "ジャファーが権力を手にすると、同じ部屋が強烈な赤と暗い金色を帯びる。人物の交代を、空間の色彩でも伝えているのだ。",
+      "次に観るときは人物だけでなく、その背後にも注目してみてほしい。台詞を聞かなくても、誰が世界を支配しているのか、背景が語っている。"
+    ],
+    "sources": [
+      {
+        "name": "Walt Disney Archives / D23",
+        "url": "https://d23.com/youll-always-be-a-prince-to-me-30-years-of-aladdin/",
+        "supports": "本文75–91行：イスファハンの建築写真、王座の間の形状・配色とサルタン、ジャファーの対比。最後は筆者の解釈。"
+      }
+    ],
+    "episode_guid": "70c3bcbf-7f48-4490-b8ea-e8df93010868",
+    "review_status": "source_checked",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "historical_art",
+      "asset_title": "Plan of the Jama mosque by Pascal Coste.png",
+      "relation": "制作の参考となったイスファハンの建築文化を示す1840年のモスク平面図。映画で使用された図面ではない。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plan_of_the_Jama_mosque_by_Pascal_Coste.png",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Plan_of_the_Jama_mosque_by_Pascal_Coste.png",
+      "license": "public_domain",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Plan_of_the_Jama_mosque_by_Pascal_Coste.png",
+      "rights_basis": "作者1879年没、1867年刊行。日本の保護期間と戦時加算を考慮しても満了。Commonsは忠実な平面複製、米国PDと明記。原画像を目視確認。",
+      "credit": "Pascal Coste（1840年、1867年刊行）",
+      "checked_on": "2026-12-07"
+    },
+    "checked_on": "2026-12-07"
   }
 ]
