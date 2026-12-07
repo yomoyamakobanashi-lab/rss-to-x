@@ -147,6 +147,12 @@
         "buffer_id": "6b162bd1e32eb2caf20f904e",
         "external_link": "https://twitter.com/_macobana/status/2129784302166565124",
         "confirmed_at": "2026-12-07T12:45:22.919916+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "mon-mummy-curse-press",
+        "status": "reserved",
+        "reserved_at": "2026-12-07T22:16:15.403983+09:00"
       }
     }
   },
@@ -157,7 +163,8 @@
     "thu-twelve-angry-men",
     "fri-schindler-lists",
     "sat-back-to-the-future-casting",
-    "sun-kuleshov"
+    "sun-kuleshov",
+    "mon-mummy-curse-press"
   ],
   "start_jst": "2026-12-01"
 }
