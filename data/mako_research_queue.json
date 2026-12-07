@@ -827,7 +827,7 @@
       "topic_key": "spy-kids-tuxedo-origin",
       "weekday": 4,
       "stage": "drafted",
-      "status": "pending_independent_audit",
+      "status": "source_checked",
       "episode_guid": "899c44de-1e64-4240-b74e-38100dcd808a",
       "draft": {
         "id": "fri-spy-kids-tuxedo-origin",
@@ -854,7 +854,21 @@
             "supports": "両親を救う子どもたちという設定"
           }
         ],
-        "review_status": "pending"
+        "review_status": "source_checked",
+        "checked_on": "2026-12-08",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "person",
+          "asset_title": "Robert Rodriguez (2007)",
+          "relation": "監督本人の2007年の授賞式写真。映画の場面写真ではない。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Rodriguez,_Robert_(2007).jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rodriguez,_Robert_(2007).jpg",
+          "license": "CC BY 2.0",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Rodriguez,_Robert_(2007).jpg",
+          "rights_basis": "Commons個別ページ118–133行に撮影者、CC BY 2.0、Flickrライセンス確認記録。日本を含む世界的許諾。報道的文脈で使用し推薦を示唆しない。",
+          "credit": "pinguino k / CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
+          "checked_on": "2026-12-08"
+        }
       },
       "sources": [
         {
@@ -869,15 +883,24 @@
         }
       ],
       "image": {
-        "status": "pending",
-        "note": "画像未選定・権利未確認"
+        "status": "rights_checked",
+        "asset_kind": "person",
+        "asset_title": "Robert Rodriguez (2007)",
+        "relation": "監督本人の2007年の授賞式写真。映画の場面写真ではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rodriguez,_Robert_(2007).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rodriguez,_Robert_(2007).jpg",
+        "license": "CC BY 2.0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Rodriguez,_Robert_(2007).jpg",
+        "rights_basis": "Commons個別ページ118–133行に撮影者、CC BY 2.0、Flickrライセンス確認記録。日本を含む世界的許諾。報道的文脈で使用し推薦を示唆しない。",
+        "credit": "pinguino k / CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
+        "checked_on": "2026-12-08"
       },
       "validation": {
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-06T04:32:17+09:00",
-      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "updated_at": "2026-12-08T02:28:36+09:00",
+      "next_action": "単一パス機械処理による画像取得・本番反映",
       "blocker": null
     },
     {
@@ -1303,7 +1326,7 @@
       "topic_key": "call-me-by-your-name-scholarship",
       "weekday": 4,
       "stage": "drafted",
-      "status": "pending_independent_audit",
+      "status": "source_checked",
       "episode_guid": "943a77db-0c75-419a-85c3-6d194f19edb0",
       "draft": {
         "id": "fri-call-me-by-your-name-scholarship",
@@ -1314,7 +1337,7 @@
         "episode_guid": "943a77db-0c75-419a-85c3-6d194f19edb0",
         "posts": [
           "『君の名前で僕を呼んで』の舞台には、古典音楽や学問があふれている。だが、知識が豊かなことと、自分の感情を理解できることは同じではない。#まこの映画小話",
-          "舞台は1983年の北イタリア。エリオは音楽や読書に親しみ、父は古代ギリシャ・ローマ文化を研究する教授。そこに研究助手としてオリヴァーが訪れる。",
+          "舞台は1983年の北イタリア。エリオは音楽の採譜に親しみ、父は古代ギリシャ・ローマ文化を研究する教授。そこに研究助手としてオリヴァーが訪れる。",
           "この環境を背景にすると、作品には一つの対照が見えてくる。過去の文化を読み解く知性があっても、目の前の人間との関係をどう築くかには、唯一の正解がない。",
           "学問は世界を理解するための手段になる。しかし、理解することと経験することは別だ。この映画の夏は、知識だけでは代替できない経験の時間としても読むことができる。"
         ],
@@ -1322,28 +1345,61 @@
           {
             "name": "Sony Pictures Classics公式作品紹介",
             "url": "https://www.sonyclassics.com/film/callmebyyourname",
-            "supports": "時代、舞台、音楽、父の専門分野、研究助手の設定"
+            "supports": "時代、舞台、音楽の採譜、父の専門分野、研究助手の設定。その他は筆者の解釈。"
+          },
+          {
+            "name": "Università della Valle d’Aosta 学位論文（45頁）",
+            "url": "https://univda.unitesi.cineca.it/retrieve/fd157edf-3c21-473f-af63-9592a93d98bf/LIN_609_KONDE_Fanny.pdf#page=45",
+            "supports": "クレマのドゥオーモ広場での撮影と場面の説明"
           }
         ],
-        "review_status": "pending"
+        "review_status": "source_checked",
+        "checked_on": "2026-12-08",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "location",
+          "asset_title": "Crema - Piazza Duomo",
+          "relation": "映画の撮影地クレマのドゥオーモ広場。映画の場面写真ではない。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Crema_-_Piazza_Duomo.JPG",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Crema_-_Piazza_Duomo.JPG",
+          "license": "CC BY-SA 3.0",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Crema_-_Piazza_Duomo.JPG",
+          "rights_basis": "Commons個別ページ119–142行に撮影者自身の許諾、CC BY-SA 3.0 Unported。日本を含む世界的許諾。改変時は同一条件で配布。",
+          "credit": "Brisckerly / CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/",
+          "checked_on": "2026-12-08"
+        }
       },
       "sources": [
         {
           "name": "Sony Pictures Classics公式作品紹介",
           "url": "https://www.sonyclassics.com/film/callmebyyourname",
-          "supports": "時代、舞台、音楽、父の専門分野、研究助手の設定"
+          "supports": "時代、舞台、音楽の採譜、父の専門分野、研究助手の設定。その他は筆者の解釈。"
+        },
+        {
+          "name": "Università della Valle d’Aosta 学位論文（45頁）",
+          "url": "https://univda.unitesi.cineca.it/retrieve/fd157edf-3c21-473f-af63-9592a93d98bf/LIN_609_KONDE_Fanny.pdf#page=45",
+          "supports": "クレマのドゥオーモ広場での撮影と場面の説明"
         }
       ],
       "image": {
-        "status": "pending",
-        "note": "画像未選定・権利未確認。独自図版または関連資料候補。"
+        "status": "rights_checked",
+        "asset_kind": "location",
+        "asset_title": "Crema - Piazza Duomo",
+        "relation": "映画の撮影地クレマのドゥオーモ広場。映画の場面写真ではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Crema_-_Piazza_Duomo.JPG",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Crema_-_Piazza_Duomo.JPG",
+        "license": "CC BY-SA 3.0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Crema_-_Piazza_Duomo.JPG",
+        "rights_basis": "Commons個別ページ119–142行に撮影者自身の許諾、CC BY-SA 3.0 Unported。日本を含む世界的許諾。改変時は同一条件で配布。",
+        "credit": "Brisckerly / CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/",
+        "checked_on": "2026-12-08"
       },
       "validation": {
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-06T08:32:17+09:00",
-      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "updated_at": "2026-12-08T02:28:36+09:00",
+      "next_action": "単一パス機械処理による画像取得・本番反映",
       "blocker": null
     }
   ],
