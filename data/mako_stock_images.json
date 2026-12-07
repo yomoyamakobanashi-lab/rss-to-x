@@ -1,4 +1,12 @@
 {
+  "fri-spy-kids-tuxedo-origin": {
+    "status": "hold",
+    "reason": "Invalid related image kind: fri-spy-kids-tuxedo-origin"
+  },
+  "fri-call-me-by-your-name-scholarship": {
+    "status": "hold",
+    "reason": "Invalid related image kind: fri-call-me-by-your-name-scholarship"
+  },
   "fri-home-alone-cultural-preservation": {
     "status": "review_required",
     "candidates": [
@@ -155,67 +163,6 @@
     "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
     "last_attempt": "2026-12-06T03:35:57.389466+00:00"
   },
-  "fri-spy-kids-tuxedo-origin": {
-    "status": "review_required",
-    "candidates": [
-      {
-        "status": "candidate_only",
-        "asset_title": "File:Spy Kids - Mission Critical logo.png",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Spy_Kids_-_Mission_Critical_logo.png",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Spy_Kids_-_Mission_Critical_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license_claim": "Public domain",
-        "metadata": {
-          "Credit": {
-            "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.imdb.com/title/tt6714408\">https://www.imdb.com/title/tt6714408</a>",
-            "source": "commons-desc-page"
-          },
-          "Artist": {
-            "value": "Troublemaker Studios",
-            "source": "commons-desc-page"
-          },
-          "LicenseShortName": {
-            "value": "Public domain",
-            "source": "commons-desc-page",
-            "hidden": ""
-          },
-          "UsageTerms": {
-            "value": "Public domain",
-            "source": "commons-desc-page"
-          }
-        },
-        "relation": "Requires selection and rights confirmation by the writer"
-      },
-      {
-        "status": "candidate_only",
-        "asset_title": "File:Spy Kids logo.webp",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Spy_Kids_logo.webp",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Spy_Kids_logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license_claim": "Public domain",
-        "metadata": {
-          "Credit": {
-            "value": "Spy Kids (film)",
-            "source": "commons-desc-page"
-          },
-          "Artist": {
-            "value": "Troublemaker Studios",
-            "source": "commons-desc-page"
-          },
-          "LicenseShortName": {
-            "value": "Public domain",
-            "source": "commons-desc-page",
-            "hidden": ""
-          },
-          "UsageTerms": {
-            "value": "Public domain",
-            "source": "commons-desc-page"
-          }
-        },
-        "relation": "Requires selection and rights confirmation by the writer"
-      }
-    ],
-    "digest": "bb42db99ebf0fbac84686fb6b1652020e83ab6f2b38db11b10f52a6351a6d0d3",
-    "last_attempt": "2026-12-06T03:35:57.889143+00:00"
-  },
   "wed-reservoir-dogs-absent-heist": {
     "status": "review_required",
     "candidates": [
@@ -332,11 +279,5 @@
     "candidates": [],
     "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
     "last_attempt": "2026-12-06T12:46:10.283143+00:00"
-  },
-  "fri-call-me-by-your-name-scholarship": {
-    "status": "review_required",
-    "candidates": [],
-    "digest": "bdef83f16ba0500f08d13cab069ca27368c6e91f10f7b9a16d07154925e040cb",
-    "last_attempt": "2026-12-06T12:46:10.741629+00:00"
   }
 }
