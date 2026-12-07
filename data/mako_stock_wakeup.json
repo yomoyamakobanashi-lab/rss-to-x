@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "380d9f77bb32a05aae06fd1b35c8df225a0db7a3",
-  "requested_at_jst": "2026-12-07T05:30:28+09:00",
-  "reason": "Process source-checked Babe draft with rights-checked image added after latest stock run."
+  "queue_commit_sha": "fa77abe0479700c3f0986c482e1fd9398cbb5935",
+  "requested_at_jst": "2026-12-08T02:53:22+09:00",
+  "reason": "Two source-checked drafts with rights-checked images were added after the last stock run."
 }
