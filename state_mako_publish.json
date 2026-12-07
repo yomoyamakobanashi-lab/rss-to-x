@@ -142,8 +142,11 @@
       "companion": {
         "kind": "funny",
         "key": "funny:1:all-episode-017",
-        "status": "reserved",
-        "reserved_at": "2026-12-07T12:45:19.815991+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-07T12:45:19.815991+09:00",
+        "buffer_id": "6b162bd1e32eb2caf20f904e",
+        "external_link": "https://twitter.com/_macobana/status/2129784302166565124",
+        "confirmed_at": "2026-12-07T12:45:22.919916+09:00"
       }
     }
   },
