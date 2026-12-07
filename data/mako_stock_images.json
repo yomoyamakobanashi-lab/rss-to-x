@@ -1,11 +1,17 @@
 {
   "fri-spy-kids-tuxedo-origin": {
-    "status": "hold",
-    "reason": "Unapproved poster license: fri-spy-kids-tuxedo-origin"
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rodriguez,_Robert_(2007).jpg",
+    "digest": "2cc9b3c05896e657aa00f9d87e6f61b6469a87d8cb8b6dcd21b815a7bad54809",
+    "last_attempt": "2026-12-07T23:59:41.924255+00:00"
   },
   "fri-call-me-by-your-name-scholarship": {
-    "status": "hold",
-    "reason": "Unapproved poster license: fri-call-me-by-your-name-scholarship"
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Crema_-_Piazza_Duomo.JPG",
+    "digest": "25255599b1221dbc12c2eaae43d871cbd1986fb442a7c8f0237624f9eb26437b",
+    "last_attempt": "2026-12-07T23:59:42.115296+00:00"
   },
   "fri-home-alone-cultural-preservation": {
     "status": "review_required",
