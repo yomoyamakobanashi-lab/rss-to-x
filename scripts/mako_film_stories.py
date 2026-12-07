@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse
 import json
+import re
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -23,6 +24,15 @@ POSTER_HOSTS = {"upload.wikimedia.org", "thumb.wikimedia.org", "collectionapi.me
 MEDIA_USER_AGENT = "ReelPalFilmStories/1.1 (https://github.com/yomoyamakobanashi-lab/rss-to-x; editorial image accessibility)"
 _BLOCKED_MEDIA_HOSTS = set()
 
+def approved_license(value):
+    """Accept equivalent labels and official CC versions, not NC or ND."""
+    if not isinstance(value, str):
+        return False
+    label = re.sub(r"[\s_-]+", "-", value.strip().upper())
+    return label in {"PUBLIC-DOMAIN", "CC0", "CC0-1.0", "RIGHTS-HOLDER-PERMISSION"} or bool(
+        re.fullmatch(r"CC-BY(?:-SA)?(?:-(?:1\.0|2\.0|2\.5|3\.0|4\.0))?", label)
+    )
+
 def _asset_url(item, field):
     poster = item.get(field)
     if poster is None:
@@ -42,7 +52,7 @@ def _asset_url(item, field):
     if field == "related_image" and poster["asset_kind"] not in {"archival_photo", "historical_art", "book_cover", "film_still", "scientific_image", "diagram", "related_object"}:
         raise ValueError("Invalid related image kind: " + item["id"])
     date.fromisoformat(poster["checked_on"])
-    if poster["license"] not in POSTER_LICENSES:
+    if not approved_license(poster["license"]):
         raise ValueError("Unapproved poster license: " + item["id"])
     for key in ("source_url", "image_url", "rights_evidence_url"):
         u = urlsplit(poster[key])
