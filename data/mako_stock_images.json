@@ -1,11 +1,11 @@
 {
   "fri-spy-kids-tuxedo-origin": {
     "status": "hold",
-    "reason": "Invalid related image kind: fri-spy-kids-tuxedo-origin"
+    "reason": "Unapproved poster license: fri-spy-kids-tuxedo-origin"
   },
   "fri-call-me-by-your-name-scholarship": {
     "status": "hold",
-    "reason": "Invalid related image kind: fri-call-me-by-your-name-scholarship"
+    "reason": "Unapproved poster license: fri-call-me-by-your-name-scholarship"
   },
   "fri-home-alone-cultural-preservation": {
     "status": "review_required",
