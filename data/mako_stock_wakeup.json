@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "fa77abe0479700c3f0986c482e1fd9398cbb5935",
-  "requested_at_jst": "2026-12-08T02:53:22+09:00",
-  "reason": "Two source-checked drafts with rights-checked images were added after the last stock run."
+  "queue_commit_sha": "12cb9c0d27140262233cd807a0be97126cdcea5a",
+  "requested_at_jst": "2026-12-08T02:54:28+09:00",
+  "reason": "Revalidate two rights-checked documentary photographs after correcting their asset_kind."
 }
