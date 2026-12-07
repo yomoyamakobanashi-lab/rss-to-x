@@ -858,7 +858,7 @@
         "checked_on": "2026-12-08",
         "related_image": {
           "status": "rights_checked",
-          "asset_kind": "person",
+          "asset_kind": "archival_photo",
           "asset_title": "Robert Rodriguez (2007)",
           "relation": "監督本人の2007年の授賞式写真。映画の場面写真ではない。",
           "source_url": "https://commons.wikimedia.org/wiki/File:Rodriguez,_Robert_(2007).jpg",
@@ -884,7 +884,7 @@
       ],
       "image": {
         "status": "rights_checked",
-        "asset_kind": "person",
+        "asset_kind": "archival_photo",
         "asset_title": "Robert Rodriguez (2007)",
         "relation": "監督本人の2007年の授賞式写真。映画の場面写真ではない。",
         "source_url": "https://commons.wikimedia.org/wiki/File:Rodriguez,_Robert_(2007).jpg",
@@ -1357,7 +1357,7 @@
         "checked_on": "2026-12-08",
         "related_image": {
           "status": "rights_checked",
-          "asset_kind": "location",
+          "asset_kind": "archival_photo",
           "asset_title": "Crema - Piazza Duomo",
           "relation": "映画の撮影地クレマのドゥオーモ広場。映画の場面写真ではない。",
           "source_url": "https://commons.wikimedia.org/wiki/File:Crema_-_Piazza_Duomo.JPG",
@@ -1383,7 +1383,7 @@
       ],
       "image": {
         "status": "rights_checked",
-        "asset_kind": "location",
+        "asset_kind": "archival_photo",
         "asset_title": "Crema - Piazza Duomo",
         "relation": "映画の撮影地クレマのドゥオーモ広場。映画の場面写真ではない。",
         "source_url": "https://commons.wikimedia.org/wiki/File:Crema_-_Piazza_Duomo.JPG",
