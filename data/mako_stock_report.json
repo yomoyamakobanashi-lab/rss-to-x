@@ -23,6 +23,12 @@
   "fri-mummy-curse-newspapers": {
     "status": "duplicate_or_published"
   },
+  "fri-sacred-deer-revenge-justice": {
+    "status": "duplicate_or_published"
+  },
+  "thu-prometheus-invitation-inference": {
+    "status": "duplicate_or_published"
+  },
   "fri-spy-kids-tuxedo-origin": {
     "digest": "2cc9b3c05896e657aa00f9d87e6f61b6469a87d8cb8b6dcd21b815a7bad54809",
     "status": "ready",
@@ -31,9 +37,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rodriguez,_Robert_(2007).jpg",
       "digest": "2cc9b3c05896e657aa00f9d87e6f61b6469a87d8cb8b6dcd21b815a7bad54809",
-      "last_attempt": "2026-12-07T23:59:41.924255+00:00"
+      "last_attempt": "2026-12-08T04:17:33.139624+00:00"
     },
-    "last_attempt": "2026-12-07T23:59:42.298947+00:00",
+    "last_attempt": "2026-12-08T04:17:33.373447+00:00",
     "draft": {
       "id": "fri-spy-kids-tuxedo-origin",
       "topic_key": "spy-kids-tuxedo-origin",
@@ -76,12 +82,6 @@
       }
     }
   },
-  "fri-sacred-deer-revenge-justice": {
-    "status": "duplicate_or_published"
-  },
-  "thu-prometheus-invitation-inference": {
-    "status": "duplicate_or_published"
-  },
   "fri-call-me-by-your-name-scholarship": {
     "digest": "25255599b1221dbc12c2eaae43d871cbd1986fb442a7c8f0237624f9eb26437b",
     "status": "ready",
@@ -90,9 +90,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Crema_-_Piazza_Duomo.JPG",
       "digest": "25255599b1221dbc12c2eaae43d871cbd1986fb442a7c8f0237624f9eb26437b",
-      "last_attempt": "2026-12-07T23:59:42.115296+00:00"
+      "last_attempt": "2026-12-08T04:17:33.234521+00:00"
     },
-    "last_attempt": "2026-12-07T23:59:42.338974+00:00",
+    "last_attempt": "2026-12-08T04:17:33.402075+00:00",
     "draft": {
       "id": "fri-call-me-by-your-name-scholarship",
       "topic_key": "call-me-by-your-name-scholarship",
@@ -172,7 +172,7 @@
       "digest": "a1239272b1f4ad23cde01ef8a2059c8add3999c79f137c37db8ee9d942e2e4c9",
       "last_attempt": "2026-12-06T03:35:56.848797+00:00"
     },
-    "last_attempt": "2026-12-07T23:59:42.379389+00:00"
+    "last_attempt": "2026-12-08T04:17:33.432968+00:00"
   },
   "wed-home-alone-musical-counterpoint": {
     "digest": "47a669adf21f3ff48b0131c28edd64dec16ff77ab27885c326375daa9494fe02",
@@ -211,7 +211,7 @@
       "digest": "47a669adf21f3ff48b0131c28edd64dec16ff77ab27885c326375daa9494fe02",
       "last_attempt": "2026-12-06T03:35:56.876213+00:00"
     },
-    "last_attempt": "2026-12-07T23:59:42.379610+00:00"
+    "last_attempt": "2026-12-08T04:17:33.433252+00:00"
   },
   "wed-thief-bagdad-many-directors": {
     "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
@@ -304,7 +304,7 @@
       "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
       "last_attempt": "2026-12-06T03:35:57.389466+00:00"
     },
-    "last_attempt": "2026-12-07T23:59:42.379813+00:00"
+    "last_attempt": "2026-12-08T04:17:33.433460+00:00"
   },
   "wed-reservoir-dogs-absent-heist": {
     "digest": "d96a85cec5564a3b54c7c8fffe16deabdf388ecf811108e453e04480fa809001",
@@ -343,7 +343,7 @@
       "digest": "d96a85cec5564a3b54c7c8fffe16deabdf388ecf811108e453e04480fa809001",
       "last_attempt": "2026-12-06T03:35:58.300447+00:00"
     },
-    "last_attempt": "2026-12-07T23:59:42.380012+00:00"
+    "last_attempt": "2026-12-08T04:17:33.433696+00:00"
   },
   "fri-matrix-mediated-reality": {
     "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
@@ -413,7 +413,7 @@
       "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
       "last_attempt": "2026-12-06T12:09:06.519537+00:00"
     },
-    "last_attempt": "2026-12-07T23:59:42.380183+00:00"
+    "last_attempt": "2026-12-08T04:17:33.433901+00:00"
   },
   "sun-bttf-archive-reels": {
     "digest": "e5b5eb0ae2862886922d1f70b26291f0f6152e38267129b3a7f5095e5eae2554",
@@ -424,7 +424,7 @@
       "digest": "e5b5eb0ae2862886922d1f70b26291f0f6152e38267129b3a7f5095e5eae2554",
       "last_attempt": "2026-12-06T12:09:40.061800+00:00"
     },
-    "last_attempt": "2026-12-07T23:59:42.380355+00:00"
+    "last_attempt": "2026-12-08T04:17:33.434155+00:00"
   },
   "fri-alien-workplace-contract": {
     "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
@@ -435,7 +435,7 @@
       "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
       "last_attempt": "2026-12-06T12:46:09.729267+00:00"
     },
-    "last_attempt": "2026-12-07T23:59:42.380591+00:00"
+    "last_attempt": "2026-12-08T04:17:33.434394+00:00"
   },
   "sun-tora-san-television-revival": {
     "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
@@ -446,6 +446,6 @@
       "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
       "last_attempt": "2026-12-06T12:46:10.283143+00:00"
     },
-    "last_attempt": "2026-12-07T23:59:42.380823+00:00"
+    "last_attempt": "2026-12-08T04:17:33.434637+00:00"
   }
 }
