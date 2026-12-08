@@ -1,85 +1,31 @@
 {
+  "fri-home-alone-cultural-preservation": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Home_Alone_House.jpg",
+    "digest": "fa6f46a158da27979219d72e63f23e533989d73df04af61c04d4e5c81910f710",
+    "last_attempt": "2026-12-08T10:48:31.371608+00:00"
+  },
+  "wed-home-alone-musical-counterpoint": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Johnwilliams2006.JPG",
+    "digest": "8d22b469a16b0426038d794615360752b5dd39e0d6823ca384bdf3949f07b900",
+    "last_attempt": "2026-12-08T10:48:31.466564+00:00"
+  },
   "fri-spy-kids-tuxedo-origin": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rodriguez,_Robert_(2007).jpg",
     "digest": "2cc9b3c05896e657aa00f9d87e6f61b6469a87d8cb8b6dcd21b815a7bad54809",
-    "last_attempt": "2026-12-08T04:17:33.139624+00:00"
+    "last_attempt": "2026-12-08T10:48:31.576914+00:00"
   },
   "fri-call-me-by-your-name-scholarship": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Crema_-_Piazza_Duomo.JPG",
     "digest": "25255599b1221dbc12c2eaae43d871cbd1986fb442a7c8f0237624f9eb26437b",
-    "last_attempt": "2026-12-08T04:17:33.234521+00:00"
-  },
-  "fri-home-alone-cultural-preservation": {
-    "status": "review_required",
-    "candidates": [
-      {
-        "status": "candidate_only",
-        "asset_title": "File:Kevin sam w domu 4 logo.png",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Kevin_sam_w_domu_4_logo.png",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kevin_sam_w_domu_4_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license_claim": "Public domain",
-        "metadata": {
-          "Credit": {
-            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
-            "source": "commons-desc-page"
-          },
-          "Artist": {
-            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Pottero&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Pottero (page does not exist)\">Pottero</a>",
-            "source": "commons-desc-page"
-          },
-          "LicenseShortName": {
-            "value": "Public domain",
-            "source": "commons-desc-page",
-            "hidden": ""
-          },
-          "UsageTerms": {
-            "value": "Public domain",
-            "source": "commons-desc-page"
-          }
-        },
-        "relation": "Requires selection and rights confirmation by the writer"
-      }
-    ],
-    "digest": "a1239272b1f4ad23cde01ef8a2059c8add3999c79f137c37db8ee9d942e2e4c9",
-    "last_attempt": "2026-12-06T03:35:56.848797+00:00"
-  },
-  "wed-home-alone-musical-counterpoint": {
-    "status": "review_required",
-    "candidates": [
-      {
-        "status": "candidate_only",
-        "asset_title": "File:Kevin sam w domu 4 logo.png",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Kevin_sam_w_domu_4_logo.png",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kevin_sam_w_domu_4_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license_claim": "Public domain",
-        "metadata": {
-          "Credit": {
-            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
-            "source": "commons-desc-page"
-          },
-          "Artist": {
-            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Pottero&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Pottero (page does not exist)\">Pottero</a>",
-            "source": "commons-desc-page"
-          },
-          "LicenseShortName": {
-            "value": "Public domain",
-            "source": "commons-desc-page",
-            "hidden": ""
-          },
-          "UsageTerms": {
-            "value": "Public domain",
-            "source": "commons-desc-page"
-          }
-        },
-        "relation": "Requires selection and rights confirmation by the writer"
-      }
-    ],
-    "digest": "47a669adf21f3ff48b0131c28edd64dec16ff77ab27885c326375daa9494fe02",
-    "last_attempt": "2026-12-06T03:35:56.876213+00:00"
+    "last_attempt": "2026-12-08T10:48:31.755191+00:00"
   },
   "wed-thief-bagdad-many-directors": {
     "status": "review_required",
