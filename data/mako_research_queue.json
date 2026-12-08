@@ -673,7 +673,7 @@
       "topic_key": "home-alone-cultural-preservation",
       "weekday": 4,
       "stage": "drafted",
-      "status": "pending_independent_audit",
+      "status": "source_checked",
       "episode_guid": "5361b355-47b2-4351-9ff3-78e4e4263e95",
       "draft": {
         "id": "fri-home-alone-cultural-preservation",
@@ -683,37 +683,60 @@
         "title": "留守番が文化遺産になるまで",
         "posts": [
           "『ホーム・アローン』は2023年、米国の国立フィルム登録簿に選ばれた。クリスマスの定番コメディが、保存すべき映画文化として認められたのだ。#まこの映画小話",
-          "米国議会図書館の紹介は、子どもの機転を描く喜劇としての魅力と、世代を越えて楽しめる演出に言及している。映画の文化的価値は、難解さだけで決まるものではない。",
+          "米国議会図書館は、文化的・歴史的・美学的な重要性を基準に作品を選ぶ。2023年には本作を含む25作品を登録し、12月には本作の上映も企画した。",
           "毎年同じ季節に同じ映画を観るという行為は、物語を楽しむだけでなく、家族や過去の記憶を呼び戻す儀式にもなりうる。",
           "映画を保存することは、映像そのものを残すことだけではない。人々が何を笑い、どんな時間を共有してきたかを、後世に伝えることでもある。"
         ],
         "sources": [
           {
-            "name": "Library of Congress",
-            "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/?loclr=blogcop",
-            "supports": "2023年登録、世代横断的な魅力。視聴習慣については筆者の考察。"
+            "name": "Library of Congress, 2023年12月13日公式発表",
+            "url": "https://www.loc.gov/item/prn-23-101/",
+            "supports": "登録年、選定基準、25作品、12月上映企画。視聴習慣と保存の意味は筆者の考察。"
           }
         ],
         "episode_guid": "5361b355-47b2-4351-9ff3-78e4e4263e95",
-        "review_status": "pending"
+        "review_status": "source_checked",
+        "checked_on": "2026-12-08",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "archival_photo",
+          "asset_title": "Home Alone House (2009)",
+          "relation": "映画のロケ地となった住宅の外観を2009年に撮影した資料写真。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Home_Alone_House.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Home_Alone_House.jpg",
+          "license": "CC BY-SA 2.0",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Home_Alone_House.jpg",
+          "rights_basis": "撮影者anarchosynのCC BY-SA 2.0 Generic世界的許諾をCommonsが2012年1月6日に確認。公道から見える建築外観の写真。原画像使用、作者・許諾リンク・出典表示。",
+          "credit": "anarchosyn（無改変） https://creativecommons.org/licenses/by-sa/2.0/",
+          "checked_on": "2026-12-08"
+        }
       },
       "sources": [
         {
-          "name": "Library of Congress",
-          "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/?loclr=blogcop",
-          "supports": "2023年登録、世代横断的な魅力。視聴習慣については筆者の考察。"
+          "name": "Library of Congress, 2023年12月13日公式発表",
+          "url": "https://www.loc.gov/item/prn-23-101/",
+          "supports": "登録年、選定基準、25作品、12月上映企画。視聴習慣と保存の意味は筆者の考察。"
         }
       ],
       "image": {
-        "status": "pending",
-        "note": "画像未選定・権利未確認"
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Home Alone House (2009)",
+        "relation": "映画のロケ地となった住宅の外観を2009年に撮影した資料写真。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Home_Alone_House.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Home_Alone_House.jpg",
+        "license": "CC BY-SA 2.0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Home_Alone_House.jpg",
+        "rights_basis": "撮影者anarchosynのCC BY-SA 2.0 Generic世界的許諾をCommonsが2012年1月6日に確認。公道から見える建築外観の写真。原画像使用、作者・許諾リンク・出典表示。",
+        "credit": "anarchosyn（無改変） https://creativecommons.org/licenses/by-sa/2.0/",
+        "checked_on": "2026-12-08"
       },
       "validation": {
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-06T03:33:46+09:00",
-      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "updated_at": "2026-12-08T19:33:08+09:00",
+      "next_action": "単一パス機械処理へ引渡し",
       "blocker": null
     },
     {
