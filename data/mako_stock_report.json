@@ -23,6 +23,12 @@
   "fri-mummy-curse-newspapers": {
     "status": "duplicate_or_published"
   },
+  "fri-sacred-deer-revenge-justice": {
+    "status": "duplicate_or_published"
+  },
+  "thu-prometheus-invitation-inference": {
+    "status": "duplicate_or_published"
+  },
   "wed-reservoir-dogs-absent-heist": {
     "digest": "659dc6e4355b946cfc2c8ca6b0d637ae71020041db071deae7c1c0ea6b389cfe",
     "status": "ready",
@@ -31,9 +37,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Quentin_Tarantino_(Berlin_Film_Festival_2009).jpg",
       "digest": "659dc6e4355b946cfc2c8ca6b0d637ae71020041db071deae7c1c0ea6b389cfe",
-      "last_attempt": "2026-12-10T06:48:20.852925+00:00"
+      "last_attempt": "2026-12-10T08:02:16.602341+00:00"
     },
-    "last_attempt": "2026-12-10T06:48:21.396911+00:00",
+    "last_attempt": "2026-12-10T08:02:17.476703+00:00",
     "draft": {
       "id": "wed-reservoir-dogs-absent-heist",
       "topic_key": "reservoir-dogs-absent-heist",
@@ -71,9 +77,6 @@
       "checked_on": "2026-12-10"
     }
   },
-  "fri-sacred-deer-revenge-justice": {
-    "status": "duplicate_or_published"
-  },
   "sun-bttf-archive-reels": {
     "digest": "d369654be40a57ea898f77aff253cbfd8f01c61b5abaafdc0b65dab2afc843e3",
     "status": "ready",
@@ -82,9 +85,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/35mm_reels_and_boxes.jpg",
       "digest": "d369654be40a57ea898f77aff253cbfd8f01c61b5abaafdc0b65dab2afc843e3",
-      "last_attempt": "2026-12-10T06:48:20.975198+00:00"
+      "last_attempt": "2026-12-10T08:02:16.809030+00:00"
     },
-    "last_attempt": "2026-12-10T06:48:21.432343+00:00",
+    "last_attempt": "2026-12-10T08:02:17.501306+00:00",
     "draft": {
       "id": "sun-bttf-archive-reels",
       "topic_key": "bttf-archive-reels",
@@ -127,9 +130,6 @@
       "checked_on": "2026-12-10"
     }
   },
-  "thu-prometheus-invitation-inference": {
-    "status": "duplicate_or_published"
-  },
   "fri-home-alone-cultural-preservation": {
     "digest": "fa6f46a158da27979219d72e63f23e533989d73df04af61c04d4e5c81910f710",
     "status": "ready",
@@ -138,9 +138,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Home_Alone_House.jpg",
       "digest": "fa6f46a158da27979219d72e63f23e533989d73df04af61c04d4e5c81910f710",
-      "last_attempt": "2026-12-10T06:48:21.032547+00:00"
+      "last_attempt": "2026-12-10T08:02:16.947460+00:00"
     },
-    "last_attempt": "2026-12-10T06:48:21.467315+00:00",
+    "last_attempt": "2026-12-10T08:02:17.526046+00:00",
     "draft": {
       "id": "fri-home-alone-cultural-preservation",
       "topic_key": "home-alone-cultural-preservation",
@@ -186,9 +186,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Johnwilliams2006.JPG",
       "digest": "8d22b469a16b0426038d794615360752b5dd39e0d6823ca384bdf3949f07b900",
-      "last_attempt": "2026-12-10T06:48:21.077425+00:00"
+      "last_attempt": "2026-12-10T08:02:17.055991+00:00"
     },
-    "last_attempt": "2026-12-10T06:48:21.502196+00:00",
+    "last_attempt": "2026-12-10T08:02:17.549807+00:00",
     "draft": {
       "id": "wed-home-alone-musical-counterpoint",
       "topic_key": "home-alone-musical-counterpoint",
@@ -234,9 +234,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rodriguez,_Robert_(2007).jpg",
       "digest": "2cc9b3c05896e657aa00f9d87e6f61b6469a87d8cb8b6dcd21b815a7bad54809",
-      "last_attempt": "2026-12-10T06:48:21.115137+00:00"
+      "last_attempt": "2026-12-10T08:02:17.175518+00:00"
     },
-    "last_attempt": "2026-12-10T06:48:21.536444+00:00",
+    "last_attempt": "2026-12-10T08:02:17.578674+00:00",
     "draft": {
       "id": "fri-spy-kids-tuxedo-origin",
       "topic_key": "spy-kids-tuxedo-origin",
@@ -287,9 +287,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Crema_-_Piazza_Duomo.JPG",
       "digest": "25255599b1221dbc12c2eaae43d871cbd1986fb442a7c8f0237624f9eb26437b",
-      "last_attempt": "2026-12-10T06:48:21.233488+00:00"
+      "last_attempt": "2026-12-10T08:02:17.348827+00:00"
     },
-    "last_attempt": "2026-12-10T06:48:21.570898+00:00",
+    "last_attempt": "2026-12-10T08:02:17.603036+00:00",
     "draft": {
       "id": "fri-call-me-by-your-name-scholarship",
       "topic_key": "call-me-by-your-name-scholarship",
@@ -423,7 +423,7 @@
       "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
       "last_attempt": "2026-12-06T03:35:57.389466+00:00"
     },
-    "last_attempt": "2026-12-10T06:48:21.605628+00:00"
+    "last_attempt": "2026-12-10T08:02:17.627096+00:00"
   },
   "fri-matrix-mediated-reality": {
     "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
@@ -493,7 +493,7 @@
       "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
       "last_attempt": "2026-12-06T12:09:06.519537+00:00"
     },
-    "last_attempt": "2026-12-10T06:48:21.605844+00:00"
+    "last_attempt": "2026-12-10T08:02:17.627240+00:00"
   },
   "fri-alien-workplace-contract": {
     "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
@@ -504,7 +504,7 @@
       "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
       "last_attempt": "2026-12-06T12:46:09.729267+00:00"
     },
-    "last_attempt": "2026-12-10T06:48:21.606016+00:00"
+    "last_attempt": "2026-12-10T08:02:17.627350+00:00"
   },
   "sun-tora-san-television-revival": {
     "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
@@ -515,6 +515,6 @@
       "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
       "last_attempt": "2026-12-06T12:46:10.283143+00:00"
     },
-    "last_attempt": "2026-12-10T06:48:21.606203+00:00"
+    "last_attempt": "2026-12-10T08:02:17.627471+00:00"
   }
 }
