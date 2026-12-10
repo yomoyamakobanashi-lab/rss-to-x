@@ -1,31 +1,45 @@
 {
+  "wed-reservoir-dogs-absent-heist": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Quentin_Tarantino_(Berlin_Film_Festival_2009).jpg",
+    "digest": "659dc6e4355b946cfc2c8ca6b0d637ae71020041db071deae7c1c0ea6b389cfe",
+    "last_attempt": "2026-12-10T06:48:20.852925+00:00"
+  },
+  "sun-bttf-archive-reels": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/35mm_reels_and_boxes.jpg",
+    "digest": "d369654be40a57ea898f77aff253cbfd8f01c61b5abaafdc0b65dab2afc843e3",
+    "last_attempt": "2026-12-10T06:48:20.975198+00:00"
+  },
   "fri-home-alone-cultural-preservation": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Home_Alone_House.jpg",
     "digest": "fa6f46a158da27979219d72e63f23e533989d73df04af61c04d4e5c81910f710",
-    "last_attempt": "2026-12-09T22:31:13.172342+00:00"
+    "last_attempt": "2026-12-10T06:48:21.032547+00:00"
   },
   "wed-home-alone-musical-counterpoint": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Johnwilliams2006.JPG",
     "digest": "8d22b469a16b0426038d794615360752b5dd39e0d6823ca384bdf3949f07b900",
-    "last_attempt": "2026-12-09T22:31:13.274158+00:00"
+    "last_attempt": "2026-12-10T06:48:21.077425+00:00"
   },
   "fri-spy-kids-tuxedo-origin": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rodriguez,_Robert_(2007).jpg",
     "digest": "2cc9b3c05896e657aa00f9d87e6f61b6469a87d8cb8b6dcd21b815a7bad54809",
-    "last_attempt": "2026-12-09T22:31:13.380245+00:00"
+    "last_attempt": "2026-12-10T06:48:21.115137+00:00"
   },
   "fri-call-me-by-your-name-scholarship": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Crema_-_Piazza_Duomo.JPG",
     "digest": "25255599b1221dbc12c2eaae43d871cbd1986fb442a7c8f0237624f9eb26437b",
-    "last_attempt": "2026-12-09T22:31:13.504122+00:00"
+    "last_attempt": "2026-12-10T06:48:21.233488+00:00"
   },
   "wed-thief-bagdad-many-directors": {
     "status": "review_required",
@@ -115,40 +129,6 @@
     "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
     "last_attempt": "2026-12-06T03:35:57.389466+00:00"
   },
-  "wed-reservoir-dogs-absent-heist": {
-    "status": "review_required",
-    "candidates": [
-      {
-        "status": "candidate_only",
-        "asset_title": "File:Le iene logo.png",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Le_iene_logo.png",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Le_iene_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license_claim": "Public domain",
-        "metadata": {
-          "Credit": {
-            "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.netflix.com/it/title/902003\">https://www.netflix.com/it/title/902003</a>",
-            "source": "commons-desc-page"
-          },
-          "Artist": {
-            "value": "Miramax",
-            "source": "commons-desc-page"
-          },
-          "LicenseShortName": {
-            "value": "Public domain",
-            "source": "commons-desc-page",
-            "hidden": ""
-          },
-          "UsageTerms": {
-            "value": "Public domain",
-            "source": "commons-desc-page"
-          }
-        },
-        "relation": "Requires selection and rights confirmation by the writer"
-      }
-    ],
-    "digest": "d96a85cec5564a3b54c7c8fffe16deabdf388ecf811108e453e04480fa809001",
-    "last_attempt": "2026-12-06T03:35:58.300447+00:00"
-  },
   "fri-matrix-mediated-reality": {
     "status": "review_required",
     "candidates": [
@@ -213,12 +193,6 @@
     ],
     "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
     "last_attempt": "2026-12-06T12:09:06.519537+00:00"
-  },
-  "sun-bttf-archive-reels": {
-    "status": "review_required",
-    "candidates": [],
-    "digest": "e5b5eb0ae2862886922d1f70b26291f0f6152e38267129b3a7f5095e5eae2554",
-    "last_attempt": "2026-12-06T12:09:40.061800+00:00"
   },
   "fri-alien-workplace-contract": {
     "status": "review_required",
