@@ -193,8 +193,11 @@
       "story": {
         "kind": "story",
         "key": "thu-rashomon-memory",
-        "status": "reserved",
-        "reserved_at": "2026-12-10T22:00:15.411212+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-10T22:00:15.411212+09:00",
+        "buffer_id": "6b1aa26d4b3ea34360cc57ca",
+        "external_link": "https://twitter.com/_macobana/status/2131011182685290927",
+        "confirmed_at": "2026-12-10T22:00:42.708996+09:00"
       }
     }
   },
