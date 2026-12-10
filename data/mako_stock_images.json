@@ -1,4 +1,18 @@
 {
+  "fri-matrix-mediated-reality": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Keanu_Reeves-2019.jpg",
+    "digest": "72ff21801420e080ef26106d6a2cf84bd7287b7f979222c34506aa1515f42950",
+    "last_attempt": "2026-12-10T16:00:30.017116+00:00"
+  },
+  "fri-alien-workplace-contract": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Sigourney_Weaver_by_Gage_Skidmore.jpg",
+    "digest": "2da3a387d0784e5a33269c68ba1ed2e74e2ae3ef710d6ab27331d7c05a0ade46",
+    "last_attempt": "2026-12-10T16:00:30.158125+00:00"
+  },
   "wed-thief-bagdad-many-directors": {
     "status": "review_required",
     "candidates": [
@@ -86,77 +100,6 @@
     ],
     "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
     "last_attempt": "2026-12-06T03:35:57.389466+00:00"
-  },
-  "fri-matrix-mediated-reality": {
-    "status": "review_required",
-    "candidates": [
-      {
-        "status": "candidate_only",
-        "asset_title": "File:Extracellular Matrix gl.png",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Extracellular_Matrix_gl.png",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Extracellular_Matrix_gl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license_claim": "CC0",
-        "metadata": {
-          "Credit": {
-            "value": "This file was derived from:  <a href=\"//commons.wikimedia.org/wiki/File:Extracellular_Matrix.png\" title=\"File:Extracellular Matrix.png\">Extracellular Matrix.png</a>: <span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Extracellular_Matrix.png\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Extracellular_Matrix.png/60px-Extracellular_Matrix.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"33\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Extracellular_Matrix.png/120px-Extracellular_Matrix.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1262\" data-file-height=\"845\"></a></span><br>",
-            "source": "commons-desc-page"
-          },
-          "Artist": {
-            "value": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Extracellular_Matrix.png\" title=\"File:Extracellular Matrix.png\">Extracellular matrix gl.png</a>: <a href=\"https://en.wikipedia.org/wiki/User:Twooars\" class=\"extiw\" title=\"en:User:Twooars\">Twooars</a></li>\n<li>derivative work:<a href=\"https://gl.wikipedia.org/wiki/User:Miguelferig\" class=\"extiw\" title=\"gl:User:Miguelferig\">Miguelferig</a></li></ul>",
-            "source": "commons-desc-page"
-          },
-          "LicenseShortName": {
-            "value": "CC0",
-            "source": "commons-desc-page",
-            "hidden": ""
-          },
-          "UsageTerms": {
-            "value": "Creative Commons Zero, Public Domain Dedication",
-            "source": "commons-desc-page"
-          },
-          "LicenseUrl": {
-            "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "commons-desc-page"
-          }
-        },
-        "relation": "Requires selection and rights confirmation by the writer"
-      },
-      {
-        "status": "candidate_only",
-        "asset_title": "File:Extracellular Matrix numbers.png",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Extracellular_Matrix_numbers.png",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Extracellular_Matrix_numbers.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license_claim": "Public domain",
-        "metadata": {
-          "Credit": {
-            "value": "Number version of <a href=\"//commons.wikimedia.org/wiki/File:Extracellular_Matrix.png\" title=\"File:Extracellular Matrix.png\">this Commons file</a>",
-            "source": "commons-desc-page"
-          },
-          "Artist": {
-            "value": "Me, after Twooars",
-            "source": "commons-desc-page"
-          },
-          "LicenseShortName": {
-            "value": "Public domain",
-            "source": "commons-desc-page",
-            "hidden": ""
-          },
-          "UsageTerms": {
-            "value": "Public domain",
-            "source": "commons-desc-page"
-          }
-        },
-        "relation": "Requires selection and rights confirmation by the writer"
-      }
-    ],
-    "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
-    "last_attempt": "2026-12-06T12:09:06.519537+00:00"
-  },
-  "fri-alien-workplace-contract": {
-    "status": "review_required",
-    "candidates": [],
-    "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
-    "last_attempt": "2026-12-06T12:46:09.729267+00:00"
   },
   "sun-tora-san-television-revival": {
     "status": "review_required",
