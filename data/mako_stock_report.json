@@ -38,6 +38,15 @@
   "fri-sacred-deer-revenge-justice": {
     "status": "duplicate_or_published"
   },
+  "sun-bttf-archive-reels": {
+    "status": "duplicate_or_published"
+  },
+  "thu-prometheus-invitation-inference": {
+    "status": "duplicate_or_published"
+  },
+  "fri-call-me-by-your-name-scholarship": {
+    "status": "duplicate_or_published"
+  },
   "fri-matrix-mediated-reality": {
     "digest": "72ff21801420e080ef26106d6a2cf84bd7287b7f979222c34506aa1515f42950",
     "status": "ready",
@@ -46,9 +55,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Keanu_Reeves-2019.jpg",
       "digest": "72ff21801420e080ef26106d6a2cf84bd7287b7f979222c34506aa1515f42950",
-      "last_attempt": "2026-12-10T16:00:30.017116+00:00"
+      "last_attempt": "2026-12-10T16:02:16.001284+00:00"
     },
-    "last_attempt": "2026-12-10T16:00:30.354493+00:00",
+    "last_attempt": "2026-12-10T16:02:16.450631+00:00",
     "draft": {
       "id": "fri-matrix-mediated-reality",
       "topic_key": "matrix-mediated-reality",
@@ -86,9 +95,6 @@
       }
     }
   },
-  "sun-bttf-archive-reels": {
-    "status": "duplicate_or_published"
-  },
   "fri-alien-workplace-contract": {
     "digest": "2da3a387d0784e5a33269c68ba1ed2e74e2ae3ef710d6ab27331d7c05a0ade46",
     "status": "ready",
@@ -97,9 +103,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Sigourney_Weaver_by_Gage_Skidmore.jpg",
       "digest": "2da3a387d0784e5a33269c68ba1ed2e74e2ae3ef710d6ab27331d7c05a0ade46",
-      "last_attempt": "2026-12-10T16:00:30.158125+00:00"
+      "last_attempt": "2026-12-10T16:02:16.240697+00:00"
     },
-    "last_attempt": "2026-12-10T16:00:30.400701+00:00",
+    "last_attempt": "2026-12-10T16:02:16.499435+00:00",
     "draft": {
       "id": "fri-alien-workplace-contract",
       "topic_key": "alien-workplace-contract",
@@ -136,12 +142,6 @@
         "checked_on": "2026-12-11"
       }
     }
-  },
-  "thu-prometheus-invitation-inference": {
-    "status": "duplicate_or_published"
-  },
-  "fri-call-me-by-your-name-scholarship": {
-    "status": "duplicate_or_published"
   },
   "wed-thief-bagdad-many-directors": {
     "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
@@ -234,7 +234,7 @@
       "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
       "last_attempt": "2026-12-06T03:35:57.389466+00:00"
     },
-    "last_attempt": "2026-12-10T16:00:30.446590+00:00"
+    "last_attempt": "2026-12-10T16:02:16.548663+00:00"
   },
   "sun-tora-san-television-revival": {
     "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
@@ -245,6 +245,6 @@
       "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
       "last_attempt": "2026-12-06T12:46:10.283143+00:00"
     },
-    "last_attempt": "2026-12-10T16:00:30.446871+00:00"
+    "last_attempt": "2026-12-10T16:02:16.548985+00:00"
   }
 }
