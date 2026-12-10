@@ -8918,5 +8918,77 @@
       "credit": "Brisckerly / CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/",
       "checked_on": "2026-12-08"
     }
+  },
+  {
+    "id": "fri-matrix-mediated-reality",
+    "topic_key": "matrix-mediated-reality",
+    "weekday": 4,
+    "category": "銀幕人文学",
+    "title": "現実を疑うための眼鏡",
+    "episode_guid": "2f0cc584-52e9-4c90-b43f-5086b28b065f",
+    "posts": [
+      "『マトリックス』の恐ろしさは、偽物の世界が本物そっくりなことより、そこで暮らす人には偽物だと判断する基準が見つけにくいことにある。#まこの映画小話",
+      "英国映画協会は、この映画がボードリヤールへの言及を含み、媒介された現実認識への不安を捉えていると指摘する。派手なアクションの背後には、認識をめぐる問題がある。",
+      "私たちは世界のすべてを直接経験しているわけではない。地図やニュース、他人の証言を通して、見たことのない場所や出来事を理解している。",
+      "だからこそ、現実を疑うことと、あらゆる情報を否定することは違う。何を根拠に信じるのか。その問いこそ、映画の外でも生き続けている。"
+    ],
+    "sources": [
+      {
+        "name": "BFI 作品解説",
+        "url": "https://www.bfi.org.uk/film/cc7edbb1-17e5-509b-935b-725045d722aa/the-matrix",
+        "supports": "BFI本文7–11行：仮想現実の設定、ボードリヤールへの言及と媒介された現実認識。その他は筆者の解釈。"
+      }
+    ],
+    "review_status": "source_checked",
+    "checked_on": "2026-12-11",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "archival_photo",
+      "asset_title": "Keanu Reeves-2019.jpg",
+      "relation": "ネオ役の俳優の2019年の写真。映画の場面写真ではない。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves-2019.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Keanu_Reeves-2019.jpg",
+      "license": "CC BY 2.0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves-2019.jpg",
+      "rights_basis": "Commons 124–146行、州政府のFlickr由来、既存トリミング版、世界的許諾。 日本を含む。実画像を開いて確認済み。",
+      "credit": "Governo do Estado de São Paulo / Gilberto Marques（既存トリミング版） / CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
+      "checked_on": "2026-12-11"
+    }
+  },
+  {
+    "id": "fri-alien-workplace-contract",
+    "topic_key": "alien-workplace-contract",
+    "weekday": 4,
+    "category": "銀幕人文学",
+    "title": "宇宙船にも労働契約がある",
+    "episode_guid": "24ae9826-9108-4171-ad82-8cdcaca8e10b",
+    "posts": [
+      "『エイリアン』（1979年）の宇宙船は、冒険家の乗り物ではない。鉱石を運ぶ商業船だ。怪物より先に乗組員を縛るものがある。労働契約である。#まこの映画小話",
+      "ノストロモ号が謎の信号を調べることになった際、技師パーカーは報酬に不満を示す。科学主任アッシュは、調査を拒めば契約上の取り分を失うと説明する。",
+      "この場面が面白いのは、危険を冒す理由が英雄的な使命感だけではないことだ。仕事を断る自由があっても、生活を支える報酬を失うなら、その自由はどこまで実質的なのだろう。",
+      "宇宙という非日常に、賃金や契約という日常を持ち込む。怪物が現れる前から、乗組員の選択肢は狭められている。『エイリアン』は職場の恐怖としても読める。"
+    ],
+    "sources": [
+      {
+        "name": "AFI Catalog",
+        "url": "https://catalog.afi.com/Film/53908-Alien",
+        "supports": "Synopsis 1031–1033行：商業船、会社の調査指示、パーカーの報酬への不満、アッシュの契約説明。以降は筆者の解釈。"
+      }
+    ],
+    "review_status": "source_checked",
+    "checked_on": "2026-12-11",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "archival_photo",
+      "asset_title": "Sigourney Weaver by Gage Skidmore.jpg",
+      "relation": "リプリー役の俳優、2016年のイベント写真。映画の場面写真ではない。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sigourney_Weaver_by_Gage_Skidmore.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Sigourney_Weaver_by_Gage_Skidmore.jpg",
+      "license": "CC BY-SA 3.0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Sigourney_Weaver_by_Gage_Skidmore.jpg",
+      "rights_basis": "撮影者自身の作品、Commons 135–161行。世界的許諾、改変時は同一条件。 日本を含む。実画像を開いて確認済み。",
+      "credit": "Gage Skidmore / CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/",
+      "checked_on": "2026-12-11"
+    }
   }
 ]
