@@ -42,110 +42,10 @@
     "status": "duplicate_or_published"
   },
   "fri-spy-kids-tuxedo-origin": {
-    "digest": "2cc9b3c05896e657aa00f9d87e6f61b6469a87d8cb8b6dcd21b815a7bad54809",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rodriguez,_Robert_(2007).jpg",
-      "digest": "2cc9b3c05896e657aa00f9d87e6f61b6469a87d8cb8b6dcd21b815a7bad54809",
-      "last_attempt": "2026-12-10T08:04:34.486171+00:00"
-    },
-    "last_attempt": "2026-12-10T08:04:34.834458+00:00",
-    "draft": {
-      "id": "fri-spy-kids-tuxedo-origin",
-      "topic_key": "spy-kids-tuxedo-origin",
-      "weekday": 4,
-      "category": "銀幕人文学",
-      "title": "タキシードから生まれたスパイ",
-      "episode_guid": "899c44de-1e64-4240-b74e-38100dcd808a",
-      "posts": [
-        "『スパイキッズ』の発想のきっかけは、別の映画に登場する子どもたちのタキシード姿だった。#まこの映画小話",
-        "ロバート・ロドリゲス監督は2001年のインタビューで、『フォー・ルームス』の撮影中、正装した子どもたちを見て小さなスパイのようだと思ったと語っている。",
-        "しかし完成した映画では、子どもは単に大人のスパイを小さくした存在ではない。誘拐された両親を救うのは、子どもたち自身だ。守る側と守られる側が逆転する。",
-        "子ども向け映画とは、大人の物語を簡単にしたものなのだろうか。『スパイキッズ』はむしろ、大人中心の物語では脇役になりがちな子どもに、世界を動かす役割を与えている。"
-      ],
-      "sources": [
-        {
-          "name": "The Harvard Crimson, A Chat with Robert Rodriguez (2001)",
-          "url": "https://www.thecrimson.com/article/2001/4/6/a-chat-with-robert-rodriguez-pwhen/",
-          "supports": "監督本人によるタキシード姿と企画の発端の説明"
-        },
-        {
-          "name": "Miramax 公式作品紹介",
-          "url": "https://www.miramax.com/movie/spy-kids/",
-          "supports": "両親を救う子どもたちという設定"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-08",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "archival_photo",
-        "asset_title": "Robert Rodriguez (2007)",
-        "relation": "監督本人の2007年の授賞式写真。映画の場面写真ではない。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Rodriguez,_Robert_(2007).jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rodriguez,_Robert_(2007).jpg",
-        "license": "CC BY 2.0",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Rodriguez,_Robert_(2007).jpg",
-        "rights_basis": "Commons個別ページ118–133行に撮影者、CC BY 2.0、Flickrライセンス確認記録。日本を含む世界的許諾。報道的文脈で使用し推薦を示唆しない。",
-        "credit": "pinguino k / CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
-        "checked_on": "2026-12-08"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "fri-call-me-by-your-name-scholarship": {
-    "digest": "25255599b1221dbc12c2eaae43d871cbd1986fb442a7c8f0237624f9eb26437b",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Crema_-_Piazza_Duomo.JPG",
-      "digest": "25255599b1221dbc12c2eaae43d871cbd1986fb442a7c8f0237624f9eb26437b",
-      "last_attempt": "2026-12-10T08:04:34.633709+00:00"
-    },
-    "last_attempt": "2026-12-10T08:04:34.880285+00:00",
-    "draft": {
-      "id": "fri-call-me-by-your-name-scholarship",
-      "topic_key": "call-me-by-your-name-scholarship",
-      "weekday": 4,
-      "category": "銀幕人文学",
-      "title": "知識では解けない夏",
-      "episode_guid": "943a77db-0c75-419a-85c3-6d194f19edb0",
-      "posts": [
-        "『君の名前で僕を呼んで』の舞台には、古典音楽や学問があふれている。だが、知識が豊かなことと、自分の感情を理解できることは同じではない。#まこの映画小話",
-        "舞台は1983年の北イタリア。エリオは音楽の採譜に親しみ、父は古代ギリシャ・ローマ文化を研究する教授。そこに研究助手としてオリヴァーが訪れる。",
-        "この環境を背景にすると、作品には一つの対照が見えてくる。過去の文化を読み解く知性があっても、目の前の人間との関係をどう築くかには、唯一の正解がない。",
-        "学問は世界を理解するための手段になる。しかし、理解することと経験することは別だ。この映画の夏は、知識だけでは代替できない経験の時間としても読むことができる。"
-      ],
-      "sources": [
-        {
-          "name": "Sony Pictures Classics公式作品紹介",
-          "url": "https://www.sonyclassics.com/film/callmebyyourname",
-          "supports": "時代、舞台、音楽の採譜、父の専門分野、研究助手の設定。その他は筆者の解釈。"
-        },
-        {
-          "name": "Università della Valle d’Aosta 学位論文（45頁）",
-          "url": "https://univda.unitesi.cineca.it/retrieve/fd157edf-3c21-473f-af63-9592a93d98bf/LIN_609_KONDE_Fanny.pdf#page=45",
-          "supports": "クレマのドゥオーモ広場での撮影と場面の説明"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-08",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "archival_photo",
-        "asset_title": "Crema - Piazza Duomo",
-        "relation": "映画の撮影地クレマのドゥオーモ広場。映画の場面写真ではない。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Crema_-_Piazza_Duomo.JPG",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Crema_-_Piazza_Duomo.JPG",
-        "license": "CC BY-SA 3.0",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Crema_-_Piazza_Duomo.JPG",
-        "rights_basis": "Commons個別ページ119–142行に撮影者自身の許諾、CC BY-SA 3.0 Unported。日本を含む世界的許諾。改変時は同一条件で配布。",
-        "credit": "Brisckerly / CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/",
-        "checked_on": "2026-12-08"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "wed-thief-bagdad-many-directors": {
     "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
@@ -238,7 +138,7 @@
       "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
       "last_attempt": "2026-12-06T03:35:57.389466+00:00"
     },
-    "last_attempt": "2026-12-10T08:04:34.934223+00:00"
+    "last_attempt": "2026-12-10T10:45:57.269322+00:00"
   },
   "fri-matrix-mediated-reality": {
     "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
@@ -308,7 +208,7 @@
       "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
       "last_attempt": "2026-12-06T12:09:06.519537+00:00"
     },
-    "last_attempt": "2026-12-10T08:04:34.934562+00:00"
+    "last_attempt": "2026-12-10T10:45:57.269590+00:00"
   },
   "fri-alien-workplace-contract": {
     "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
@@ -319,7 +219,7 @@
       "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
       "last_attempt": "2026-12-06T12:46:09.729267+00:00"
     },
-    "last_attempt": "2026-12-10T08:04:34.934803+00:00"
+    "last_attempt": "2026-12-10T10:45:57.269758+00:00"
   },
   "sun-tora-san-television-revival": {
     "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
@@ -330,6 +230,6 @@
       "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
       "last_attempt": "2026-12-06T12:46:10.283143+00:00"
     },
-    "last_attempt": "2026-12-10T08:04:34.935048+00:00"
+    "last_attempt": "2026-12-10T10:45:57.269935+00:00"
   }
 }
