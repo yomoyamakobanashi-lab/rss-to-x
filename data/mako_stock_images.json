@@ -1,45 +1,17 @@
 {
-  "wed-reservoir-dogs-absent-heist": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Quentin_Tarantino_(Berlin_Film_Festival_2009).jpg",
-    "digest": "659dc6e4355b946cfc2c8ca6b0d637ae71020041db071deae7c1c0ea6b389cfe",
-    "last_attempt": "2026-12-10T08:02:16.602341+00:00"
-  },
-  "sun-bttf-archive-reels": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/35mm_reels_and_boxes.jpg",
-    "digest": "d369654be40a57ea898f77aff253cbfd8f01c61b5abaafdc0b65dab2afc843e3",
-    "last_attempt": "2026-12-10T08:02:16.809030+00:00"
-  },
-  "fri-home-alone-cultural-preservation": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Home_Alone_House.jpg",
-    "digest": "fa6f46a158da27979219d72e63f23e533989d73df04af61c04d4e5c81910f710",
-    "last_attempt": "2026-12-10T08:02:16.947460+00:00"
-  },
-  "wed-home-alone-musical-counterpoint": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Johnwilliams2006.JPG",
-    "digest": "8d22b469a16b0426038d794615360752b5dd39e0d6823ca384bdf3949f07b900",
-    "last_attempt": "2026-12-10T08:02:17.055991+00:00"
-  },
   "fri-spy-kids-tuxedo-origin": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rodriguez,_Robert_(2007).jpg",
     "digest": "2cc9b3c05896e657aa00f9d87e6f61b6469a87d8cb8b6dcd21b815a7bad54809",
-    "last_attempt": "2026-12-10T08:02:17.175518+00:00"
+    "last_attempt": "2026-12-10T08:02:50.930900+00:00"
   },
   "fri-call-me-by-your-name-scholarship": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Crema_-_Piazza_Duomo.JPG",
     "digest": "25255599b1221dbc12c2eaae43d871cbd1986fb442a7c8f0237624f9eb26437b",
-    "last_attempt": "2026-12-10T08:02:17.348827+00:00"
+    "last_attempt": "2026-12-10T08:02:51.038834+00:00"
   },
   "wed-thief-bagdad-many-directors": {
     "status": "review_required",

@@ -30,201 +30,16 @@
     "status": "duplicate_or_published"
   },
   "wed-reservoir-dogs-absent-heist": {
-    "digest": "659dc6e4355b946cfc2c8ca6b0d637ae71020041db071deae7c1c0ea6b389cfe",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Quentin_Tarantino_(Berlin_Film_Festival_2009).jpg",
-      "digest": "659dc6e4355b946cfc2c8ca6b0d637ae71020041db071deae7c1c0ea6b389cfe",
-      "last_attempt": "2026-12-10T08:02:16.602341+00:00"
-    },
-    "last_attempt": "2026-12-10T08:02:17.476703+00:00",
-    "draft": {
-      "id": "wed-reservoir-dogs-absent-heist",
-      "topic_key": "reservoir-dogs-absent-heist",
-      "weekday": 2,
-      "category": "シネフィルの処方箋",
-      "title": "強盗映画から強盗を抜く",
-      "episode_guid": "b36bf3ef-92a2-4dd9-ab1d-3ede1513ca60",
-      "posts": [
-        "『レザボア・ドッグス』は強盗映画なのに、肝心の強盗そのものを見せない。映画は何を映さないかでも面白くなる。#まこの映画小話",
-        "英国映画協会の作品論も、この省略と時間軸の組み替えに注目している。事件の前後を描きながら、中心となる出来事を観客の想像に委ねるのだ。",
-        "もし強盗の全貌を最初に見せていたら、登場人物の説明を正解と照合できる。しかし、この映画では彼らの言葉そのものが疑いの対象になる。",
-        "映画の編集は、出来事を順番に並べる作業ではない。観客がいつ何を知るかを設計する仕事でもある。見せないことで生まれる緊張感に注目したい。"
-      ],
-      "sources": [
-        {
-          "name": "British Film Institute",
-          "url": "https://www.bfi.org.uk/features/reservoir-dogs-quentin-tarantino",
-          "supports": "強盗場面の省略と時間軸の構成。観客の認識については筆者の解釈。"
-        }
-      ],
-      "review_status": "source_checked",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "archival_photo",
-        "asset_title": "Quentin Tarantino (Berlin Film Festival 2009).jpg",
-        "relation": "監督本人の2009年ベルリン映画祭の写真。映画の場面写真ではない。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_(Berlin_Film_Festival_2009).jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Quentin_Tarantino_(Berlin_Film_Festival_2009).jpg",
-        "license": "CC BY 3.0",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_(Berlin_Film_Festival_2009).jpg",
-        "rights_basis": "Commons個別ページ114–132行で撮影者、Ipernityの許諾確認、CC BY 3.0 Unportedを確認。日本を含む世界的許諾。映画批評の文脈で使用し推薦を示唆しない。 原画像を開いて確認済み。",
-        "credit": "Siebbi / CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
-        "checked_on": "2026-12-10"
-      },
-      "checked_on": "2026-12-10"
-    }
+    "status": "duplicate_or_published"
   },
   "sun-bttf-archive-reels": {
-    "digest": "d369654be40a57ea898f77aff253cbfd8f01c61b5abaafdc0b65dab2afc843e3",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/35mm_reels_and_boxes.jpg",
-      "digest": "d369654be40a57ea898f77aff253cbfd8f01c61b5abaafdc0b65dab2afc843e3",
-      "last_attempt": "2026-12-10T08:02:16.809030+00:00"
-    },
-    "last_attempt": "2026-12-10T08:02:17.501306+00:00",
-    "draft": {
-      "id": "sun-bttf-archive-reels",
-      "topic_key": "bttf-archive-reels",
-      "weekday": 6,
-      "category": "映画トリビア研究所",
-      "title": "タイムマシンを保存する図書館",
-      "episode_guid": "73938f1f-b8be-4b52-abed-24269a0d31b6",
-      "posts": [
-        "『バック・トゥ・ザ・フューチャー』には、映画の外にも時間旅行を支える場所がある。米国議会図書館だ。#まこの映画小話",
-        "1985年公開の本作は2007年、米国の国立フィルム登録簿に選ばれた。議会図書館は登録作品を将来の世代に残すため、他のアーカイブや映画会社とも協力している。",
-        "映画の保存とは、作品のタイトルを記録するだけではない。上映用フィルムのような物理的な媒体も含め、未来の観客が作品に触れられるようにする営みだ。",
-        "過去を変える物語を、未来へ残す。マーティの冒険を何十年後も楽しめるようにするには、現実の世界では地道な保存活動が欠かせない。"
-      ],
-      "sources": [
-        {
-          "name": "米国議会図書館 2007年登録発表",
-          "url": "https://www.loc.gov/item/prn-07-254/librarian-of-congress-announces-2007-film-registry",
-          "supports": "1985年作品、2007年登録"
-        },
-        {
-          "name": "米国議会図書館 Information Bulletin",
-          "url": "https://www.loc.gov/loc/lcib/08012/registry.html",
-          "supports": "登録作品の保存と他機関との協力"
-        }
-      ],
-      "review_status": "source_checked",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "archival_photo",
-        "asset_title": "35mm reels and boxes.jpg",
-        "relation": "35mm上映用フィルムと輸送容器の資料写真。別作品のフィルムであり、本作の保存資料ではない。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:35mm_reels_and_boxes.jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/35mm_reels_and_boxes.jpg",
-        "license": "CC BY-SA 2.0",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:35mm_reels_and_boxes.jpg",
-        "rights_basis": "Commons個別ページ113–129行で撮影者、Flickr許諾確認、CC BY-SA 2.0 Genericを確認。日本を含む世界的許諾。改変時は同一条件。 原画像を開いて確認済み。",
-        "credit": "christian razukas / CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/",
-        "checked_on": "2026-12-10"
-      },
-      "checked_on": "2026-12-10"
-    }
+    "status": "duplicate_or_published"
   },
   "fri-home-alone-cultural-preservation": {
-    "digest": "fa6f46a158da27979219d72e63f23e533989d73df04af61c04d4e5c81910f710",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Home_Alone_House.jpg",
-      "digest": "fa6f46a158da27979219d72e63f23e533989d73df04af61c04d4e5c81910f710",
-      "last_attempt": "2026-12-10T08:02:16.947460+00:00"
-    },
-    "last_attempt": "2026-12-10T08:02:17.526046+00:00",
-    "draft": {
-      "id": "fri-home-alone-cultural-preservation",
-      "topic_key": "home-alone-cultural-preservation",
-      "weekday": 4,
-      "category": "銀幕人文学",
-      "title": "留守番が文化遺産になるまで",
-      "posts": [
-        "『ホーム・アローン』は2023年、米国の国立フィルム登録簿に選ばれた。クリスマスの定番コメディが、保存すべき映画文化として認められたのだ。#まこの映画小話",
-        "米国議会図書館は、文化的・歴史的・美学的な重要性を基準に作品を選ぶ。2023年には本作を含む25作品を登録し、12月には本作の上映も企画した。",
-        "毎年同じ季節に同じ映画を観るという行為は、物語を楽しむだけでなく、家族や過去の記憶を呼び戻す儀式にもなりうる。",
-        "映画を保存することは、映像そのものを残すことだけではない。人々が何を笑い、どんな時間を共有してきたかを、後世に伝えることでもある。"
-      ],
-      "sources": [
-        {
-          "name": "Library of Congress, 2023年12月13日公式発表",
-          "url": "https://www.loc.gov/item/prn-23-101/",
-          "supports": "登録年、選定基準、25作品、12月上映企画。視聴習慣と保存の意味は筆者の考察。"
-        }
-      ],
-      "episode_guid": "5361b355-47b2-4351-9ff3-78e4e4263e95",
-      "review_status": "source_checked",
-      "checked_on": "2026-12-08",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "archival_photo",
-        "asset_title": "Home Alone House (2009)",
-        "relation": "映画のロケ地となった住宅の外観を2009年に撮影した資料写真。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Home_Alone_House.jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Home_Alone_House.jpg",
-        "license": "CC BY-SA 2.0",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Home_Alone_House.jpg",
-        "rights_basis": "撮影者anarchosynのCC BY-SA 2.0 Generic世界的許諾をCommonsが2012年1月6日に確認。公道から見える建築外観の写真。原画像使用、作者・許諾リンク・出典表示。",
-        "credit": "anarchosyn（無改変） https://creativecommons.org/licenses/by-sa/2.0/",
-        "checked_on": "2026-12-08"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "wed-home-alone-musical-counterpoint": {
-    "digest": "8d22b469a16b0426038d794615360752b5dd39e0d6823ca384bdf3949f07b900",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Johnwilliams2006.JPG",
-      "digest": "8d22b469a16b0426038d794615360752b5dd39e0d6823ca384bdf3949f07b900",
-      "last_attempt": "2026-12-10T08:02:17.055991+00:00"
-    },
-    "last_attempt": "2026-12-10T08:02:17.549807+00:00",
-    "draft": {
-      "id": "wed-home-alone-musical-counterpoint",
-      "topic_key": "home-alone-musical-counterpoint",
-      "weekday": 2,
-      "category": "シネフィルの処方箋",
-      "title": "騒動の映画に流れる郷愁",
-      "posts": [
-        "『ホーム・アローン』はドタバタ喜劇なのに、音楽を聴くだけで妙に懐かしい気持ちになる。ジョン・ウィリアムズの音楽にも注目したい。#まこの映画小話",
-        "米国議会図書館の作品紹介でも、ウィリアムズの劇伴と楽曲『Somewhere in My Memory』が取り上げられている。",
-        "画面の騒々しさと、音楽が呼び起こす温かな家庭のイメージ。この二つの感情は必ずしも同じ方向を向いていない。だからこそ、笑いの背後に寂しさも感じられる。",
-        "映像と音楽が同じ感情を強調するだけでなく、異なる感情を重ねることで、喜劇にも奥行きが生まれる。次に観るときは、音楽が何を語っているか耳を傾けてみてほしい。"
-      ],
-      "sources": [
-        {
-          "name": "Library of Congress",
-          "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/?loclr=blogcop",
-          "supports": "作曲者と楽曲名。映像と音楽の関係は筆者の作品解釈。"
-        }
-      ],
-      "episode_guid": "5361b355-47b2-4351-9ff3-78e4e4263e95",
-      "review_status": "source_checked",
-      "checked_on": "2026-12-08",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "archival_photo",
-        "asset_title": "John Williams, Boston Symphony Hall, May 2006",
-        "relation": "本作の作曲者の写真。映画本編の画像ではない。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Johnwilliams2006.JPG",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Johnwilliams2006.JPG",
-        "license": "CC BY-SA 3.0",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Johnwilliams2006.JPG",
-        "rights_basis": "NationalparksによるCC BY-SA 3.0 Unportedの世界的許諾。原画像を使用し、作者・許諾・出典を表示。改変時は同条件。",
-        "credit": "Nationalparks（無改変）",
-        "checked_on": "2026-12-08"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "fri-spy-kids-tuxedo-origin": {
     "digest": "2cc9b3c05896e657aa00f9d87e6f61b6469a87d8cb8b6dcd21b815a7bad54809",
@@ -234,9 +49,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rodriguez,_Robert_(2007).jpg",
       "digest": "2cc9b3c05896e657aa00f9d87e6f61b6469a87d8cb8b6dcd21b815a7bad54809",
-      "last_attempt": "2026-12-10T08:02:17.175518+00:00"
+      "last_attempt": "2026-12-10T08:02:50.930900+00:00"
     },
-    "last_attempt": "2026-12-10T08:02:17.578674+00:00",
+    "last_attempt": "2026-12-10T08:02:51.222191+00:00",
     "draft": {
       "id": "fri-spy-kids-tuxedo-origin",
       "topic_key": "spy-kids-tuxedo-origin",
@@ -287,9 +102,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Crema_-_Piazza_Duomo.JPG",
       "digest": "25255599b1221dbc12c2eaae43d871cbd1986fb442a7c8f0237624f9eb26437b",
-      "last_attempt": "2026-12-10T08:02:17.348827+00:00"
+      "last_attempt": "2026-12-10T08:02:51.038834+00:00"
     },
-    "last_attempt": "2026-12-10T08:02:17.603036+00:00",
+    "last_attempt": "2026-12-10T08:02:51.264307+00:00",
     "draft": {
       "id": "fri-call-me-by-your-name-scholarship",
       "topic_key": "call-me-by-your-name-scholarship",
@@ -423,7 +238,7 @@
       "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
       "last_attempt": "2026-12-06T03:35:57.389466+00:00"
     },
-    "last_attempt": "2026-12-10T08:02:17.627096+00:00"
+    "last_attempt": "2026-12-10T08:02:51.305017+00:00"
   },
   "fri-matrix-mediated-reality": {
     "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
@@ -493,7 +308,7 @@
       "digest": "1ec5672498618f0a934c06cda5d1305bd1dba0efc73d0b3d1e49cc7233452e57",
       "last_attempt": "2026-12-06T12:09:06.519537+00:00"
     },
-    "last_attempt": "2026-12-10T08:02:17.627240+00:00"
+    "last_attempt": "2026-12-10T08:02:51.305254+00:00"
   },
   "fri-alien-workplace-contract": {
     "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
@@ -504,7 +319,7 @@
       "digest": "30679280a2d45d803f84c7f396d3d03a02a0a40fafb2f6784b0fc2bf532a3e7c",
       "last_attempt": "2026-12-06T12:46:09.729267+00:00"
     },
-    "last_attempt": "2026-12-10T08:02:17.627350+00:00"
+    "last_attempt": "2026-12-10T08:02:51.305468+00:00"
   },
   "sun-tora-san-television-revival": {
     "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
@@ -515,6 +330,6 @@
       "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
       "last_attempt": "2026-12-06T12:46:10.283143+00:00"
     },
-    "last_attempt": "2026-12-10T08:02:17.627471+00:00"
+    "last_attempt": "2026-12-10T08:02:51.305671+00:00"
   }
 }
