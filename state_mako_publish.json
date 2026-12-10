@@ -189,6 +189,12 @@
         "buffer_id": "6b1a5c7dc0e3979f17d2c4c4",
         "external_link": "https://twitter.com/_macobana/status/2130936076541837532",
         "confirmed_at": "2026-12-10T17:02:08.831250+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "thu-rashomon-memory",
+        "status": "reserved",
+        "reserved_at": "2026-12-10T22:00:15.411212+09:00"
       }
     }
   },
@@ -200,7 +206,8 @@
     "fri-schindler-lists",
     "sat-back-to-the-future-casting",
     "sun-kuleshov",
-    "mon-mummy-curse-press"
+    "mon-mummy-curse-press",
+    "thu-rashomon-memory"
   ],
   "start_jst": "2026-12-01"
 }
