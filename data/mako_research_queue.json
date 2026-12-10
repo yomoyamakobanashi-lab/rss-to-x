@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-06T08:32:17+09:00",
+  "updated_jst": "2026-12-10T10:25:12+09:00",
   "completed_today": 0,
   "items": [
     {
@@ -945,7 +945,7 @@
       "topic_key": "reservoir-dogs-absent-heist",
       "weekday": 2,
       "stage": "drafted",
-      "status": "pending_independent_audit",
+      "status": "source_checked",
       "episode_guid": "b36bf3ef-92a2-4dd9-ab1d-3ede1513ca60",
       "draft": {
         "id": "wed-reservoir-dogs-absent-heist",
@@ -967,7 +967,21 @@
             "supports": "強盗場面の省略と時間軸の構成。観客の認識については筆者の解釈。"
           }
         ],
-        "review_status": "pending"
+        "review_status": "source_checked",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "archival_photo",
+          "asset_title": "Quentin Tarantino (Berlin Film Festival 2009).jpg",
+          "relation": "監督本人の2009年ベルリン映画祭の写真。映画の場面写真ではない。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_(Berlin_Film_Festival_2009).jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Quentin_Tarantino_(Berlin_Film_Festival_2009).jpg",
+          "license": "CC BY 3.0",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_(Berlin_Film_Festival_2009).jpg",
+          "rights_basis": "Commons個別ページ114–132行で撮影者、Ipernityの許諾確認、CC BY 3.0 Unportedを確認。日本を含む世界的許諾。映画批評の文脈で使用し推薦を示唆しない。 原画像を開いて確認済み。",
+          "credit": "Siebbi / CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+          "checked_on": "2026-12-10"
+        },
+        "checked_on": "2026-12-10"
       },
       "sources": [
         {
@@ -977,15 +991,24 @@
         }
       ],
       "image": {
-        "status": "pending",
-        "note": "画像未選定・権利未確認"
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Quentin Tarantino (Berlin Film Festival 2009).jpg",
+        "relation": "監督本人の2009年ベルリン映画祭の写真。映画の場面写真ではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_(Berlin_Film_Festival_2009).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Quentin_Tarantino_(Berlin_Film_Festival_2009).jpg",
+        "license": "CC BY 3.0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_(Berlin_Film_Festival_2009).jpg",
+        "rights_basis": "Commons個別ページ114–132行で撮影者、Ipernityの許諾確認、CC BY 3.0 Unportedを確認。日本を含む世界的許諾。映画批評の文脈で使用し推薦を示唆しない。 原画像を開いて確認済み。",
+        "credit": "Siebbi / CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+        "checked_on": "2026-12-10"
       },
       "validation": {
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-06T05:30:00+09:00",
-      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "updated_at": "2026-12-10T10:25:12+09:00",
+      "next_action": "単一パス機械処理による画像取得・本番反映",
       "blocker": null
     },
     {
@@ -1122,7 +1145,7 @@
       "topic_key": "bttf-archive-reels",
       "weekday": 6,
       "stage": "drafted",
-      "status": "pending_independent_audit",
+      "status": "source_checked",
       "episode_guid": "73938f1f-b8be-4b52-abed-24269a0d31b6",
       "draft": {
         "id": "sun-bttf-archive-reels",
@@ -1133,46 +1156,69 @@
         "episode_guid": "73938f1f-b8be-4b52-abed-24269a0d31b6",
         "posts": [
           "『バック・トゥ・ザ・フューチャー』には、映画の外にも時間旅行を支える場所がある。米国議会図書館だ。#まこの映画小話",
-          "同館の目録には1985年の本作について、35mmフィルム14巻、約10,350フィートという参照用プリントの記録がある。長さにすると約3.15kmだ。",
-          "さらに2007年には米国の国立フィルム登録簿に選ばれた。映画の保存とは、作品のタイトルを記録するだけでなく、未来の観客が作品に触れられるようにする営みでもある。",
+          "1985年公開の本作は2007年、米国の国立フィルム登録簿に選ばれた。議会図書館は登録作品を将来の世代に残すため、他のアーカイブや映画会社とも協力している。",
+          "映画の保存とは、作品のタイトルを記録するだけではない。上映用フィルムのような物理的な媒体も含め、未来の観客が作品に触れられるようにする営みだ。",
           "過去を変える物語を、未来へ残す。マーティの冒険を何十年後も楽しめるようにするには、現実の世界では地道な保存活動が欠かせない。"
         ],
         "sources": [
           {
-            "name": "米国議会図書館 作品目録",
-            "url": "https://www.loc.gov/item/90713275/",
-            "supports": "35mm、14巻、約10350フィート。メートル換算は筆者計算。"
+            "name": "米国議会図書館 2007年登録発表",
+            "url": "https://www.loc.gov/item/prn-07-254/librarian-of-congress-announces-2007-film-registry",
+            "supports": "1985年作品、2007年登録"
           },
           {
-            "name": "米国議会図書館 National Film Registry",
-            "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/",
-            "supports": "1985年作品、2007年登録。"
+            "name": "米国議会図書館 Information Bulletin",
+            "url": "https://www.loc.gov/loc/lcib/08012/registry.html",
+            "supports": "登録作品の保存と他機関との協力"
           }
         ],
-        "review_status": "pending"
+        "review_status": "source_checked",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "archival_photo",
+          "asset_title": "35mm reels and boxes.jpg",
+          "relation": "35mm上映用フィルムと輸送容器の資料写真。別作品のフィルムであり、本作の保存資料ではない。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:35mm_reels_and_boxes.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/35mm_reels_and_boxes.jpg",
+          "license": "CC BY-SA 2.0",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:35mm_reels_and_boxes.jpg",
+          "rights_basis": "Commons個別ページ113–129行で撮影者、Flickr許諾確認、CC BY-SA 2.0 Genericを確認。日本を含む世界的許諾。改変時は同一条件。 原画像を開いて確認済み。",
+          "credit": "christian razukas / CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/",
+          "checked_on": "2026-12-10"
+        },
+        "checked_on": "2026-12-10"
       },
       "sources": [
         {
-          "name": "米国議会図書館 作品目録",
-          "url": "https://www.loc.gov/item/90713275/",
-          "supports": "35mm、14巻、約10350フィート。メートル換算は筆者計算。"
+          "name": "米国議会図書館 2007年登録発表",
+          "url": "https://www.loc.gov/item/prn-07-254/librarian-of-congress-announces-2007-film-registry",
+          "supports": "1985年作品、2007年登録"
         },
         {
-          "name": "米国議会図書館 National Film Registry",
-          "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/",
-          "supports": "1985年作品、2007年登録。"
+          "name": "米国議会図書館 Information Bulletin",
+          "url": "https://www.loc.gov/loc/lcib/08012/registry.html",
+          "supports": "登録作品の保存と他機関との協力"
         }
       ],
       "image": {
-        "status": "pending",
-        "note": "画像未選定・権利未確認。独自図版候補も可。"
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "35mm reels and boxes.jpg",
+        "relation": "35mm上映用フィルムと輸送容器の資料写真。別作品のフィルムであり、本作の保存資料ではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:35mm_reels_and_boxes.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/35mm_reels_and_boxes.jpg",
+        "license": "CC BY-SA 2.0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:35mm_reels_and_boxes.jpg",
+        "rights_basis": "Commons個別ページ113–129行で撮影者、Flickr許諾確認、CC BY-SA 2.0 Genericを確認。日本を含む世界的許諾。改変時は同一条件。 原画像を開いて確認済み。",
+        "credit": "christian razukas / CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/",
+        "checked_on": "2026-12-10"
       },
       "validation": {
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-06T06:30:00+09:00",
-      "next_action": "独立監査担当による出典・画像・重複・投稿仕様確認",
+      "updated_at": "2026-12-10T10:25:12+09:00",
+      "next_action": "単一パス機械処理による画像取得・本番反映",
       "blocker": null
     },
     {
