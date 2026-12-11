@@ -209,6 +209,12 @@
         "buffer_id": "6b1b746ad26164b7b9e4d5ab",
         "external_link": "https://twitter.com/_macobana/status/2131236643902214458",
         "confirmed_at": "2026-12-11T12:56:28.165911+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "fri-the-witch",
+        "status": "reserved",
+        "reserved_at": "2026-12-11T22:00:39.763535+09:00"
       }
     }
   },
@@ -221,7 +227,8 @@
     "sat-back-to-the-future-casting",
     "sun-kuleshov",
     "mon-mummy-curse-press",
-    "thu-rashomon-memory"
+    "thu-rashomon-memory",
+    "fri-the-witch"
   ],
   "start_jst": "2026-12-01"
 }
