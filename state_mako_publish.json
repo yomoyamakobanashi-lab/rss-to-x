@@ -199,6 +199,14 @@
         "external_link": "https://twitter.com/_macobana/status/2131011182685290927",
         "confirmed_at": "2026-12-10T22:00:42.708996+09:00"
       }
+    },
+    "2026-12-11": {
+      "companion": {
+        "kind": "funny",
+        "key": "funny:1:extra-ep022-mj-thigh",
+        "status": "reserved",
+        "reserved_at": "2026-12-11T12:56:24.939287+09:00"
+      }
     }
   },
   "used_story_ids": [
