@@ -29,6 +29,30 @@
   "wed-home-alone-musical-counterpoint": {
     "status": "duplicate_or_published"
   },
+  "fri-spy-kids-tuxedo-origin": {
+    "status": "duplicate_or_published"
+  },
+  "wed-reservoir-dogs-absent-heist": {
+    "status": "duplicate_or_published"
+  },
+  "fri-sacred-deer-revenge-justice": {
+    "status": "duplicate_or_published"
+  },
+  "fri-matrix-mediated-reality": {
+    "status": "duplicate_or_published"
+  },
+  "sun-bttf-archive-reels": {
+    "status": "duplicate_or_published"
+  },
+  "fri-alien-workplace-contract": {
+    "status": "duplicate_or_published"
+  },
+  "thu-prometheus-invitation-inference": {
+    "status": "duplicate_or_published"
+  },
+  "fri-call-me-by-your-name-scholarship": {
+    "status": "duplicate_or_published"
+  },
   "wed-thief-bagdad-many-directors": {
     "digest": "78d26206c456d8e26072c1d2d2959a7deaeb4fae67eb2d793e02c66587460968",
     "status": "ready",
@@ -37,9 +61,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Michael_Powell-1943.jpg",
       "digest": "78d26206c456d8e26072c1d2d2959a7deaeb4fae67eb2d793e02c66587460968",
-      "last_attempt": "2026-12-11T00:00:17.446909+00:00"
+      "last_attempt": "2026-12-11T00:01:48.543374+00:00"
     },
-    "last_attempt": "2026-12-11T00:00:19.500813+00:00",
+    "last_attempt": "2026-12-11T00:01:48.969918+00:00",
     "draft": {
       "id": "wed-thief-bagdad-many-directors",
       "topic_key": "thief-bagdad-many-directors",
@@ -76,21 +100,6 @@
       "checked_on": "2026-12-11"
     }
   },
-  "fri-spy-kids-tuxedo-origin": {
-    "status": "duplicate_or_published"
-  },
-  "wed-reservoir-dogs-absent-heist": {
-    "status": "duplicate_or_published"
-  },
-  "fri-sacred-deer-revenge-justice": {
-    "status": "duplicate_or_published"
-  },
-  "sun-bttf-archive-reels": {
-    "status": "duplicate_or_published"
-  },
-  "thu-prometheus-invitation-inference": {
-    "status": "duplicate_or_published"
-  },
   "sun-tora-san-television-revival": {
     "digest": "36cfddd6cd7ab9dfd6b8d410e5b6d32cfe58034e4ff173c46f431e0226fbed0e",
     "status": "ready",
@@ -99,9 +108,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Shibamata_Station_March_11_2021_various_17_52_16_985000.jpeg",
       "digest": "36cfddd6cd7ab9dfd6b8d410e5b6d32cfe58034e4ff173c46f431e0226fbed0e",
-      "last_attempt": "2026-12-11T00:00:19.356761+00:00"
+      "last_attempt": "2026-12-11T00:01:48.829380+00:00"
     },
-    "last_attempt": "2026-12-11T00:00:19.531591+00:00",
+    "last_attempt": "2026-12-11T00:01:49.000593+00:00",
     "draft": {
       "id": "sun-tora-san-television-revival",
       "topic_key": "tora-san-television-revival",
@@ -143,14 +152,5 @@
       },
       "checked_on": "2026-12-11"
     }
-  },
-  "fri-call-me-by-your-name-scholarship": {
-    "status": "duplicate_or_published"
-  },
-  "fri-matrix-mediated-reality": {
-    "status": "duplicate_or_published"
-  },
-  "fri-alien-workplace-contract": {
-    "status": "duplicate_or_published"
   }
 }
