@@ -8990,5 +8990,81 @@
       "credit": "Gage Skidmore / CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/",
       "checked_on": "2026-12-11"
     }
+  },
+  {
+    "id": "wed-thief-bagdad-many-directors",
+    "topic_key": "thief-bagdad-many-directors",
+    "weekday": 2,
+    "category": "シネフィルの処方箋",
+    "title": "監督が三人いる魔法の国",
+    "posts": [
+      "1940年版『バグダッドの盗賊』には、監督が三人もクレジットされている。映画の統一感は、必ずしも一人の作家から生まれるわけではない。#まこの映画小話",
+      "クライテリオンの作品資料には、ルートヴィヒ・ベルガー、マイケル・パウエル、ティム・ウェランの三人が監督として記載されている。製作はアレクサンダー・コルダ。",
+      "さらに美術はヴィンセント・コルダ、撮影はジョルジュ・ペリナール、特殊効果はローレンス・バトラー。鮮やかな色彩と幻想的な世界を支える仕事は、監督だけではない。",
+      "映画を監督一人の表現として読むのも面白い。でも、作品を支える美術や撮影、特殊効果の仕事に目を向けると、別の映画史が見えてくる。"
+    ],
+    "sources": [
+      {
+        "name": "Criterion Collection",
+        "url": "https://www.criterion.com/films/544",
+        "supports": "作品紹介とCast & Credits：1940年、監督三名、製作・美術・撮影・特殊効果の担当者。統一感については筆者の解釈。"
+      }
+    ],
+    "review_status": "source_checked",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "archival_photo",
+      "asset_title": "Michael_Powell-1943.jpg",
+      "relation": "共同監督マイケル・パウエルの1943年の写真。本作の撮影現場ではない。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Powell-1943.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Michael_Powell-1943.jpg",
+      "license": "Public domain",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Michael_Powell-1943.jpg",
+      "rights_basis": "Commons 119–135行、1943年英国海軍公式写真、1957年以前の政府写真のCrown copyright満了、HMSOは世界的満了を明示、日本を含む。機械的複製。原画像確認済み。",
+      "credit": "James, P G (Lt), Royal Navy official photographer / Public domain",
+      "checked_on": "2026-12-11"
+    },
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "sun-tora-san-television-revival",
+    "topic_key": "tora-san-television-revival",
+    "weekday": 6,
+    "category": "映画トリビア研究所",
+    "title": "一度死んだ寅さん",
+    "episode_guid": "2c524fa0-0806-40ab-998f-77fd7e62e118",
+    "posts": [
+      "国民的映画シリーズ『男はつらいよ』。実は寅さんは、映画の第1作が公開される前に一度死んでいる。#まこの映画小話",
+      "1968年に始まったテレビ版では、最終回で寅さんがハブに噛まれて命を落とす。松竹の作品資料によると、この結末に視聴者から抗議が殺到したという。",
+      "脚本を担当した山田洋次は映画化を企画。1969年8月に映画第1作が公開された。テレビで終わったはずの物語が、今度は映画館で始まったのだ。",
+      "物語の結末を決めるのは作り手だが、その物語が社会の中で生き続けるかどうかは受け手にも左右される。寅さんの誕生史には、観客と映画の関係が凝縮されている。"
+    ],
+    "sources": [
+      {
+        "name": "松竹作品データベース",
+        "url": "https://www.shochiku.co.jp/cinema/database/03834/",
+        "supports": "本文52–61行：公開日、テレビ版の結末、抗議、映画化、主人公の故郷柴又。"
+      },
+      {
+        "name": "山田洋次公式サイト",
+        "url": "https://movies.shochiku.co.jp/yamadayoji/otokohatsuraiyo01/",
+        "supports": "本文18–26行：テレビ版から映画化への経緯。"
+      }
+    ],
+    "review_status": "source_checked",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "archival_photo",
+      "asset_title": "Shibamata_Station_March_11_2021_various_17_52_16_985000.jpeg",
+      "relation": "映画の主人公の故郷・柴又の駅改札（2021年）。映画の場面写真ではない。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shibamata_Station_March_11_2021_various_17_52_16_985000.jpeg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Shibamata_Station_March_11_2021_various_17_52_16_985000.jpeg",
+      "license": "CC BY 4.0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Shibamata_Station_March_11_2021_various_17_52_16_985000.jpeg",
+      "rights_basis": "Commons 119–143行、撮影者自身の作品、CC BY 4.0 International、日本を含む世界的許諾。原画像確認済み。",
+      "credit": "Nesnad / CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "checked_on": "2026-12-11"
+    },
+    "checked_on": "2026-12-11"
   }
 ]
