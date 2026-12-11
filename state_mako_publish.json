@@ -204,8 +204,11 @@
       "companion": {
         "kind": "funny",
         "key": "funny:1:extra-ep022-mj-thigh",
-        "status": "reserved",
-        "reserved_at": "2026-12-11T12:56:24.939287+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-11T12:56:24.939287+09:00",
+        "buffer_id": "6b1b746ad26164b7b9e4d5ab",
+        "external_link": "https://twitter.com/_macobana/status/2131236643902214458",
+        "confirmed_at": "2026-12-11T12:56:28.165911+09:00"
       }
     }
   },
