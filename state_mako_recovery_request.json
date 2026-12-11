@@ -1,6 +1,6 @@
 {
-  "date_jst": "2026-12-10",
+  "date_jst": "2026-12-11",
   "slot": "story",
-  "reason": "No evening publisher run or story reservation after 21:30 JST. No unresolved sends or active posting jobs.",
-  "requested_at_jst": "2026-12-10T21:59:52+09:00"
+  "reason": "Evening schedule missed. Story unreserved after 21:30 JST, with no unresolved sends or active jobs.",
+  "requested_at_jst": "2026-12-11T22:00:05+09:00"
 }
