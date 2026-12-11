@@ -1,110 +1,16 @@
 {
-  "fri-matrix-mediated-reality": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Keanu_Reeves-2019.jpg",
-    "digest": "72ff21801420e080ef26106d6a2cf84bd7287b7f979222c34506aa1515f42950",
-    "last_attempt": "2026-12-10T16:02:16.001284+00:00"
-  },
-  "fri-alien-workplace-contract": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Sigourney_Weaver_by_Gage_Skidmore.jpg",
-    "digest": "2da3a387d0784e5a33269c68ba1ed2e74e2ae3ef710d6ab27331d7c05a0ade46",
-    "last_attempt": "2026-12-10T16:02:16.240697+00:00"
-  },
   "wed-thief-bagdad-many-directors": {
-    "status": "review_required",
-    "candidates": [
-      {
-        "status": "candidate_only",
-        "asset_title": "File:Fairbanks Thief of Bagdad 1924 Miner Co Poster.jpg",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Fairbanks_Thief_of_Bagdad_1924_Miner_Co_Poster.jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Fairbanks_Thief_of_Bagdad_1924_Miner_Co_Poster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license_claim": "Public domain",
-        "metadata": {
-          "Credit": {
-            "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://web.archive.org/web/20230523022955/https://cdn11.bigcommerce.com/s-yzgoj/images/stencil/1280x1280/products/2880589/5951612/MOVCD3991__65079.1679596345.jpg?c=2\">https://web.archive.org/web/20230523022955/https://cdn11.bigcommerce.com/s-yzgoj/images/stencil/1280x1280/products/2880589/5951612/MOVCD3991__65079.1679596345.jpg?c=2</a>",
-            "source": "commons-desc-page"
-          },
-          "Artist": {
-            "value": "H. C. Miner Litho Co.",
-            "source": "commons-desc-page"
-          },
-          "LicenseShortName": {
-            "value": "Public domain",
-            "source": "commons-desc-page",
-            "hidden": ""
-          },
-          "UsageTerms": {
-            "value": "Public domain",
-            "source": "commons-desc-page"
-          }
-        },
-        "relation": "Requires selection and rights confirmation by the writer"
-      },
-      {
-        "status": "candidate_only",
-        "asset_title": "File:The Thief of Bagdad (1940).jpg",
-        "source_url": "https://commons.wikimedia.org/wiki/File:The_Thief_of_Bagdad_(1940).jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_Thief_of_Bagdad_%281940%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license_claim": "Public domain",
-        "metadata": {
-          "Credit": {
-            "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://fanboydestroy.com/2014/11/07/random-film-of-the-week-the-thief-of-bagdad-1940/\">https://fanboydestroy.com/2014/11/07/random-film-of-the-week-the-thief-of-bagdad-1940/</a>",
-            "source": "commons-desc-page"
-          },
-          "Artist": {
-            "value": "United Artists",
-            "source": "commons-desc-page"
-          },
-          "LicenseShortName": {
-            "value": "Public domain",
-            "source": "commons-desc-page",
-            "hidden": ""
-          },
-          "UsageTerms": {
-            "value": "Public domain",
-            "source": "commons-desc-page"
-          }
-        },
-        "relation": "Requires selection and rights confirmation by the writer"
-      },
-      {
-        "status": "candidate_only",
-        "asset_title": "File:The Thief of Bagdad (1940) (cropped).jpg",
-        "source_url": "https://commons.wikimedia.org/wiki/File:The_Thief_of_Bagdad_(1940)_(cropped).jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/The_Thief_of_Bagdad_%281940%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license_claim": "Public domain",
-        "metadata": {
-          "Credit": {
-            "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://fanboydestroy.com/2014/11/07/random-film-of-the-week-the-thief-of-bagdad-1940/\">https://fanboydestroy.com/2014/11/07/random-film-of-the-week-the-thief-of-bagdad-1940/</a>",
-            "source": "commons-desc-page"
-          },
-          "Artist": {
-            "value": "United Artists",
-            "source": "commons-desc-page"
-          },
-          "LicenseShortName": {
-            "value": "Public domain",
-            "source": "commons-desc-page",
-            "hidden": ""
-          },
-          "UsageTerms": {
-            "value": "Public domain",
-            "source": "commons-desc-page"
-          }
-        },
-        "relation": "Requires selection and rights confirmation by the writer"
-      }
-    ],
-    "digest": "c19c58c0560754c83291815784cabc013245ff2cfcd5ebd323cbb49351b9ee20",
-    "last_attempt": "2026-12-06T03:35:57.389466+00:00"
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Michael_Powell-1943.jpg",
+    "digest": "78d26206c456d8e26072c1d2d2959a7deaeb4fae67eb2d793e02c66587460968",
+    "last_attempt": "2026-12-11T00:00:17.446909+00:00"
   },
   "sun-tora-san-television-revival": {
-    "status": "review_required",
-    "candidates": [],
-    "digest": "d970da91e8498a771a95cdbdfd5e262ce35a4ebbae1786c989cb33bcf92fadb6",
-    "last_attempt": "2026-12-06T12:46:10.283143+00:00"
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Shibamata_Station_March_11_2021_various_17_52_16_985000.jpeg",
+    "digest": "36cfddd6cd7ab9dfd6b8d410e5b6d32cfe58034e4ff173c46f431e0226fbed0e",
+    "last_attempt": "2026-12-11T00:00:19.356761+00:00"
   }
 }
