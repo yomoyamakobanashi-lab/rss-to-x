@@ -213,8 +213,11 @@
       "story": {
         "kind": "story",
         "key": "fri-the-witch",
-        "status": "reserved",
-        "reserved_at": "2026-12-11T22:00:39.763535+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-11T22:00:39.763535+09:00",
+        "buffer_id": "6b1bf3fa67bf2591fb140382",
+        "external_link": "https://twitter.com/_macobana/status/2131373614129610964",
+        "confirmed_at": "2026-12-11T22:00:45.675945+09:00"
       }
     }
   },
