@@ -1,9 +1,9 @@
 {
-  "sun-reynaud-praxinoscope-mirrors": {
+  "sun-kinetoscope-private-viewing": {
     "status": "verified_existing_asset",
     "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lanature1879_praxinoscope_reynaud.png",
-    "digest": "a716d7dc7dd28477f113b0293a9671a1a312cab09acf2d6ecaa7c713f1a4b548",
-    "last_attempt": "2026-12-12T23:01:18.268058+00:00"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
+    "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
+    "last_attempt": "2026-12-12T23:59:30.766542+00:00"
   }
 }

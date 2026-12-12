@@ -74,40 +74,40 @@
   "sun-phenakistoscope-loop-animation": {
     "status": "duplicate_or_published"
   },
-  "sun-reynaud-praxinoscope-mirrors": {
-    "digest": "a716d7dc7dd28477f113b0293a9671a1a312cab09acf2d6ecaa7c713f1a4b548",
+  "sun-kinetoscope-private-viewing": {
+    "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
     "status": "ready",
     "image": {
       "status": "verified_existing_asset",
       "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lanature1879_praxinoscope_reynaud.png",
-      "digest": "a716d7dc7dd28477f113b0293a9671a1a312cab09acf2d6ecaa7c713f1a4b548",
-      "last_attempt": "2026-12-12T23:01:18.268058+00:00"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
+      "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
+      "last_attempt": "2026-12-12T23:59:30.766542+00:00"
     },
-    "last_attempt": "2026-12-12T23:01:18.446928+00:00",
+    "last_attempt": "2026-12-12T23:59:30.925197+00:00",
     "draft": {
-      "id": "sun-reynaud-praxinoscope-mirrors",
-      "topic_key": "reynaud-praxinoscope-mirrors",
+      "id": "sun-kinetoscope-private-viewing",
+      "topic_key": "kinetoscope-private-viewing",
       "weekday": 6,
       "episode_guid": "",
       "category": "映画トリビア研究所",
-      "title": "映画以前、鏡がアニメを明るくした",
+      "title": "映画はかつて、一人で箱を覗くものだった",
       "posts": [
-        "動く絵をもっと明るく見せたい。1877年、フランスのエミール・レイノーは、そんな問題を12枚の鏡で解決しようとした。#まこの映画小話",
-        "従来の回転式の映像玩具は、細い隙間を通して絵を見るため暗くなりやすかった。レイノーのプラキシノスコープは、円筒の中央に鏡を並べ、外周の絵を映す仕組みだった。",
-        "1878年のパリ万博にも登場。翌年の報告書には、中央にろうそくを置けば夜でも周囲から動く絵を楽しめると記されている。掲載図版にはランプシェードのような覆いも見える。",
-        "映画史を物語や撮影技術だけでなく、観客にどれだけ明瞭な映像を届けられるかという歴史として読むと、この小さな装置も重要な一歩に見えてくる。"
+        "映画を観るために、スクリーンではなく木箱を覗き込む。1890年代のキネトスコープは、そんな一人用の映像鑑賞装置だった。#まこの映画小話",
+        "エジソンの研究所では、ディクソンが実験の中心を担った。撮影するキネトグラフと、撮影済みの映像を鑑賞するキネトスコープは別の装置だった。",
+        "箱の中ではフィルムが連続して走り、電灯と回転シャッターによって一コマずつ短時間だけ照らされる。1893年には公開実演が行われた。図版を見ると、箱の中に長いフィルムを収める工夫がよくわかる。",
+        "大勢でスクリーンを見つめる映画館と、一人で映像を楽しむスマートフォン。映画史を鑑賞体験の歴史として捉えると、後者にも意外な先祖がいたと考えられる。"
       ],
       "sources": [
         {
-          "name": "Cinémathèque française / CNC: Praxinoscope (CNC-AP-96-13)",
-          "url": "https://www.cinematheque.fr/fr/catalogues/appareils/collection/praxinoscopecnc-ap-96-13.html",
-          "supports": "1877年8月30日の特許出願、12枚の鏡と12枚の絵、従来のスリットによる暗さを改善する設計。"
+          "name": "Library of Congress: Origins of Motion Pictures",
+          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/origins-of-motion-pictures/",
+          "supports": "ディクソンの実験への貢献、上部の覗き穴、連続フィルムと電灯・回転シャッター、1893年の公開実演。"
         },
         {
-          "name": "Cinémathèque française: Praxinoscope (AP-94-1047)",
-          "url": "https://www.cinematheque.fr/fr/catalogues/appareils/collection/praxinoscopeap-94-1047.html",
-          "supports": "1878年パリ万博での展示、1879年の報告書に記されたろうそくによる照明と複数方向からの観覧。"
+          "name": "George Eastman Museum: Kinetoscope",
+          "url": "https://collections.eastman.org/objects/78087/kinetoscope",
+          "supports": "1894年製の現存装置、35mmフィルム、撮影機と鑑賞機の区別。"
         }
       ],
       "review_status": "source_checked",
@@ -115,16 +115,19 @@
       "related_image": {
         "status": "rights_checked",
         "asset_kind": "archival_photo",
-        "asset_title": "Le praxinoscope, La Nature, 1879, no. 296, p. 133",
-        "relation": "照明と鏡を備えた装置の同時代の版画。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lanature1879_praxinoscope_reynaud.png",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lanature1879_praxinoscope_reynaud.png",
+        "asset_title": "Kinetoscope interior illustration, La Nature (1894)",
+        "relation": "覗き穴と内部のフィルム経路を示す同時代の図版。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kinetoscope.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
         "license": "public_domain",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Lanature1879_praxinoscope_reynaud.png",
-        "rights_basis": "1879年フランス刊行の図版。Commonsでは作者不詳、PD OldおよびPublic Domain Mark表示。日本の匿名著作物の公表後保護期間と戦時加算を考慮しても満了。米国でも1879年刊行のため満了。原画像PNGを直接表示し装置の版画を確認。",
-        "credit": "La Nature (1879), p. 133 / Cnam / Wikimedia Commons (Public Domain)",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Kinetoscope.jpg",
+        "rights_basis": "Commonsは1894年刊行、作者1906年没、PD-old-100-expiredおよび米国PD、Public Domain Markを表示。日本でも死後70年と戦時加算を考慮して満了。原JPEGを直接表示し図版を確認。",
+        "credit": "La Nature (1894) / Wikimedia Commons (Public Domain)",
         "checked_on": "2026-12-13"
       }
     }
+  },
+  "sun-reynaud-praxinoscope-mirrors": {
+    "status": "duplicate_or_published"
   }
 }
