@@ -68,40 +68,40 @@
   "sun-annabelle-hand-colored-film": {
     "status": "duplicate_or_published"
   },
-  "sun-muybridge-horse-motion-analysis": {
-    "digest": "169a6845cec29f2d200c1e8e7871123d4c4ec71e1fdea48704d859e207d9e01b",
+  "sun-phenakistoscope-loop-animation": {
+    "digest": "0de6bc46a3bdb2730c546ed62e7e6fed11d0fe26965c0d2b71c7c8c2d0a37be9",
     "status": "ready",
     "image": {
       "status": "verified_existing_asset",
       "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Eadweard_Muybridge-Sallie_Gardner_1878.jpg",
-      "digest": "169a6845cec29f2d200c1e8e7871123d4c4ec71e1fdea48704d859e207d9e01b",
-      "last_attempt": "2026-12-12T19:01:29.843238+00:00"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Phenakistiscope.png",
+      "digest": "0de6bc46a3bdb2730c546ed62e7e6fed11d0fe26965c0d2b71c7c8c2d0a37be9",
+      "last_attempt": "2026-12-12T21:00:11.691377+00:00"
     },
-    "last_attempt": "2026-12-12T19:01:30.017512+00:00",
+    "last_attempt": "2026-12-12T21:00:11.892097+00:00",
     "draft": {
-      "id": "sun-muybridge-horse-motion-analysis",
-      "topic_key": "muybridge-horse-motion-analysis",
+      "id": "sun-phenakistoscope-loop-animation",
+      "topic_key": "phenakistoscope-loop-animation",
       "weekday": 6,
       "episode_guid": "",
       "category": "映画トリビア研究所",
-      "title": "映画の前に、馬の走りを分解した写真",
+      "title": "映画より先に生まれた、紙のループアニメ",
       "posts": [
-        "映画が誕生する前、写真は馬の走りを一瞬ずつ切り分けていた。1878年、マイブリッジが撮影した『動く馬』だ。#まこの映画小話",
-        "米国議会図書館に残る資料には、競走馬サリー・ガードナーの12コマの写真が並ぶ。高速露光によって、走る馬の脚の位置を一瞬ずつ記録した。",
-        "写真を見ると、四つの蹄が地面から離れる瞬間がある。肉眼では捉えにくい動作を、時間の異なる写真を並べることで観察できるようになった。",
-        "ここに映画の面白い逆説がある。動きを細かく分解する技術が、やがて動きを再構成する映像表現の基礎にもなる。映画の歴史は、時間を観察する技術の歴史としても読める。"
+        "映画館もフィルムもない1830年代、紙の円盤を回すだけで絵が動いて見える装置があった。フェナキスティスコープだ。#まこの映画小話",
+        "円盤に少しずつ姿勢の異なる人物を描き、鏡に向けて回転させる。外周の細い隙間から鏡をのぞくと、絵が連続した動きに見える。",
+        "英国科学博物館には、綱渡りや踊り、風車などを描いた1830年代の市販円盤が残る。動く絵は、映画以前から家庭でも楽しめる娯楽になっていた。",
+        "円盤には始まりも終わりもない。現代のループ動画と重ねて考えると、短い動作を何度も楽しむ映像文化は、映画の上映形式よりも古いことが見えてくる。"
       ],
       "sources": [
         {
-          "name": "Library of Congress: The Horse in Motion",
-          "url": "https://www.loc.gov/item/97502309/",
-          "supports": "1878年6月19日のサリー・ガードナーの12コマの写真、撮影者、原資料。"
+          "name": "Science Museum Group: Phenakistoscope disc",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8084522",
+          "supports": "1830年代の市販円盤、鏡とスリットを用いた観察方法、プラトーの装置。"
         },
         {
-          "name": "Library of Congress: The Horse in Motion collection",
-          "url": "https://www.loc.gov/item/2005684184/",
-          "supports": "高速露光による馬の脚の連続動作の記録と映画の先駆的資料としての位置づけ。"
+          "name": "Wikimedia Commons: Phenakistiscope.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Phenakistiscope.png",
+          "supports": "1832年の原図として収録された人物の連続姿勢、出典書誌と画像の権利表示。"
         }
       ],
       "review_status": "source_checked",
@@ -109,16 +109,19 @@
       "related_image": {
         "status": "rights_checked",
         "asset_kind": "archival_photo",
-        "asset_title": "Eadweard Muybridge — Sallie Gardner at a Gallop (1878)",
-        "relation": "映画以前の連続写真の実物。12コマの配列と脚の動きを確認できる。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge-Sallie_Gardner_1878.jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Eadweard_Muybridge-Sallie_Gardner_1878.jpg",
+        "asset_title": "Plateau's phenakistiscope — historical illustration",
+        "relation": "円盤上に異なる姿勢の人物が並ぶ歴史的図版。装置の原理を視覚的に示す。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Phenakistiscope.png",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Phenakistiscope.png",
         "license": "public_domain",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge-Sallie_Gardner_1878.jpg",
-        "rights_basis": "1878年公開、撮影者1904年没。Commons 155–162行で米国PD・死後100年以下の国でPD、LOCも公開制限なし。日本の旧保護期間および戦時加算を含め満了。原画像JPEGを直接開き12コマの写真を目視確認。",
-        "credit": "Eadweard Muybridge / Library of Congress / Wikimedia Commons (Public Domain)",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Phenakistiscope.png",
+        "rights_basis": "1832年の匿名原図の平面的複製。CommonsのPD-oldおよびPublic Domain Mark表示を確認。日本の匿名著作物の公表後70年（戦時加算を考慮しても）を大幅に経過。原画像PNGを直接開き円盤図を目視確認。",
+        "credit": "Historical illustration from Joseph Plateau, Correspondance Mathématique et Physique / Wikimedia Commons (Public Domain)",
         "checked_on": "2026-12-13"
       }
     }
+  },
+  "sun-muybridge-horse-motion-analysis": {
+    "status": "duplicate_or_published"
   }
 }

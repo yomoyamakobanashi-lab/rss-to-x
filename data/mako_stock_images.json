@@ -1,9 +1,9 @@
 {
-  "sun-muybridge-horse-motion-analysis": {
+  "sun-phenakistoscope-loop-animation": {
     "status": "verified_existing_asset",
     "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Eadweard_Muybridge-Sallie_Gardner_1878.jpg",
-    "digest": "169a6845cec29f2d200c1e8e7871123d4c4ec71e1fdea48704d859e207d9e01b",
-    "last_attempt": "2026-12-12T19:01:29.843238+00:00"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Phenakistiscope.png",
+    "digest": "0de6bc46a3bdb2730c546ed62e7e6fed11d0fe26965c0d2b71c7c8c2d0a37be9",
+    "last_attempt": "2026-12-12T21:00:11.691377+00:00"
   }
 }
