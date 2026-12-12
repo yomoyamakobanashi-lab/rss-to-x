@@ -9107,5 +9107,41 @@
       "credit": "William Heise / Library of Congress via Wikimedia Commons / Public Domain",
       "checked_on": "2026-12-12"
     }
+  },
+  {
+    "id": "sun-great-train-robbery-variable-ending",
+    "topic_key": "great-train-robbery-variable-ending",
+    "weekday": 6,
+    "episode_guid": "",
+    "category": "映画トリビア研究所",
+    "title": "上映する人が結末を選べた映画",
+    "posts": [
+      "1903年の『大列車強盗』には、冒頭に置いても最後に置いてもよいとされた映像がある。映画の上映順は、今ほど固定されていなかった。#まこの映画小話",
+      "米国議会図書館によると、エドウィン・S・ポーターが監督・撮影したこの映画は14の場面からなる。西部を描く物語だが、撮影地はニュージャージー州だった。",
+      "登場人物を大きく映した独立のショットについて、ポーターは上映者に冒頭での使用も提案していた。同じ映像でも、観客が物語を知る前と後では意味が変わりうる。",
+      "冒頭なら予告、最後なら余韻として機能する、と考えることもできる。映画の意味を決めるのは映像の内容だけでなく、その映像をどこに置くかでもある。"
+    ],
+    "sources": [
+      {
+        "name": "Library of Congress: National Film Registry",
+        "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/",
+        "supports": "1903年作品、14場面、ニュージャージー撮影、独立したクローズアップを冒頭にも置けるという上映者への提案。"
+      }
+    ],
+    "review_status": "source_checked",
+    "checked_on": "2026-12-12",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "archival_photo",
+      "asset_title": "The Great Train Robbery (1903), film frame",
+      "relation": "上映順を選べた独立したクローズアップの映画本編静止画。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Great_train_robbery_Barnes.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Great_train_robbery_Barnes.jpg",
+      "license": "public_domain",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Great_train_robbery_Barnes.jpg",
+      "rights_basis": "Commons個別ページ119–150行で1903年公開、Porter没1941年、米国PDおよび死後80年以下の国でPDを確認。日本の旧保護期間と米国戦時加算を考慮しても満了。原画像URLは個別ページのリンクから取得、直接表示はウェブツールで失敗したため機械取得検証に委ねる。",
+      "credit": "Edwin S. Porter / The Kobal Collection via Wikimedia Commons / Public Domain",
+      "checked_on": "2026-12-12"
+    }
   }
 ]
