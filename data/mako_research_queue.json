@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-13T03:31:45+09:00",
-  "completed_today": 1,
+  "updated_jst": "2026-12-13T05:26:33+09:00",
+  "completed_today": 2,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -1866,6 +1866,87 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-13T03:31:45+09:00",
+      "next_action": "単一パス機械処理による画像取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-phenakistoscope-loop-animation",
+      "topic_key": "phenakistoscope-loop-animation",
+      "weekday": 6,
+      "stage": "drafted",
+      "status": "source_checked",
+      "episode_guid": "",
+      "draft": {
+        "id": "sun-phenakistoscope-loop-animation",
+        "topic_key": "phenakistoscope-loop-animation",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "映画より先に生まれた、紙のループアニメ",
+        "posts": [
+          "映画館もフィルムもない1830年代、紙の円盤を回すだけで絵が動いて見える装置があった。フェナキスティスコープだ。#まこの映画小話",
+          "円盤に少しずつ姿勢の異なる人物を描き、鏡に向けて回転させる。外周の細い隙間から鏡をのぞくと、絵が連続した動きに見える。",
+          "英国科学博物館には、綱渡りや踊り、風車などを描いた1830年代の市販円盤が残る。動く絵は、映画以前から家庭でも楽しめる娯楽になっていた。",
+          "円盤には始まりも終わりもない。現代のループ動画と重ねて考えると、短い動作を何度も楽しむ映像文化は、映画の上映形式よりも古いことが見えてくる。"
+        ],
+        "sources": [
+          {
+            "name": "Science Museum Group: Phenakistoscope disc",
+            "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8084522",
+            "supports": "1830年代の市販円盤、鏡とスリットを用いた観察方法、プラトーの装置。"
+          },
+          {
+            "name": "Wikimedia Commons: Phenakistiscope.png",
+            "url": "https://commons.wikimedia.org/wiki/File:Phenakistiscope.png",
+            "supports": "1832年の原図として収録された人物の連続姿勢、出典書誌と画像の権利表示。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-13",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "archival_photo",
+          "asset_title": "Plateau's phenakistiscope — historical illustration",
+          "relation": "円盤上に異なる姿勢の人物が並ぶ歴史的図版。装置の原理を視覚的に示す。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Phenakistiscope.png",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Phenakistiscope.png",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Phenakistiscope.png",
+          "rights_basis": "1832年の匿名原図の平面的複製。CommonsのPD-oldおよびPublic Domain Mark表示を確認。日本の匿名著作物の公表後70年（戦時加算を考慮しても）を大幅に経過。原画像PNGを直接開き円盤図を目視確認。",
+          "credit": "Historical illustration from Joseph Plateau, Correspondance Mathématique et Physique / Wikimedia Commons (Public Domain)",
+          "checked_on": "2026-12-13"
+        }
+      },
+      "sources": [
+        {
+          "name": "Science Museum Group: Phenakistoscope disc",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8084522",
+          "supports": "1830年代の市販円盤、鏡とスリットを用いた観察方法、プラトーの装置。"
+        },
+        {
+          "name": "Wikimedia Commons: Phenakistiscope.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Phenakistiscope.png",
+          "supports": "1832年の原図として収録された人物の連続姿勢、出典書誌と画像の権利表示。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Plateau's phenakistiscope — historical illustration",
+        "relation": "円盤上に異なる姿勢の人物が並ぶ歴史的図版。装置の原理を視覚的に示す。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Phenakistiscope.png",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Phenakistiscope.png",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Phenakistiscope.png",
+        "rights_basis": "1832年の匿名原図の平面的複製。CommonsのPD-oldおよびPublic Domain Mark表示を確認。日本の匿名著作物の公表後70年（戦時加算を考慮しても）を大幅に経過。原画像PNGを直接開き円盤図を目視確認。",
+        "credit": "Historical illustration from Joseph Plateau, Correspondance Mathématique et Physique / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-13"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-13T05:26:33+09:00",
       "next_action": "単一パス機械処理による画像取得・本番反映",
       "blocker": null
     }
