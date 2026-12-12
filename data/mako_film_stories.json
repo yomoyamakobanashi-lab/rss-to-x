@@ -9143,5 +9143,46 @@
       "credit": "Edwin S. Porter / The Kobal Collection via Wikimedia Commons / Public Domain",
       "checked_on": "2026-12-12"
     }
+  },
+  {
+    "id": "sun-annabelle-hand-colored-film",
+    "topic_key": "annabelle-hand-colored-film",
+    "weekday": 6,
+    "episode_guid": "",
+    "category": "映画トリビア研究所",
+    "title": "映画の色を一コマずつ筆で塗った時代",
+    "posts": [
+      "カラー映画は、カラー撮影が普及するよりずっと前から存在した。1895年の『アナベルの蛇の舞』には、手作業で色を加えた上映用フィルムがあった。#まこの映画小話",
+      "ニューヨーク近代美術館によれば、初期の彩色映画では上映用フィルムの一コマ一コマに筆で染料を塗る作業が行われた。色は撮影後に加える特殊効果でもあった。",
+      "同館は、黒い背景と素早い動きが彩色のずれを目立たなくする効果を指摘している。舞踊映画は初期の彩色技術と相性がよかったのだ。",
+      "映画の色は現実を再現するだけのものではない。踊る布に色を与えることで、身体の動きそのものを幻想的な見世物へ変えることもできる。初期映画にはそんな表現の可能性がすでに見える。"
+    ],
+    "sources": [
+      {
+        "name": "Library of Congress: National Film Registry",
+        "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/",
+        "supports": "1895年のエジソン社短編、アナベル・ムーアの舞踊シリーズ、多数のプリントへの手彩色、2024年登録。"
+      },
+      {
+        "name": "MoMA: Serpentine Dance by Annabelle",
+        "url": "https://www.moma.org/collection/works/319628",
+        "supports": "初期カラー映画では上映用プリントの各コマに筆で染料を塗った。舞踊映画の黒背景と速い動きは彩色のずれを目立ちにくくした。"
+      }
+    ],
+    "review_status": "source_checked",
+    "checked_on": "2026-12-12",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "archival_photo",
+      "asset_title": "Annabelle’s Serpentine Dance (1895) High Quality Frame 1",
+      "relation": "1895年の映画の手彩色された本編静止画。黄色の衣装が確認できる。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Annabelle%E2%80%99s_Serpentine_Dance_(1895)_High_Quality_Frame_1.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Annabelle%E2%80%99s_Serpentine_Dance_(1895)_High_Quality_Frame_1.jpg",
+      "license": "public_domain",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Annabelle%E2%80%99s_Serpentine_Dance_(1895)_High_Quality_Frame_1.jpg",
+      "rights_basis": "Commons個別ページで1895年公開の米国PD映画の静止画と確認。日本でも1895年公開の映画の旧法・現行法の保護期間は戦時加算を含め満了。原画の忠実な複製であり独立した創作的改変は見られない。原画像URLを開きJPEG表示確認済み。",
+      "credit": "William K. L. Dickson / William Heise, via Wikimedia Commons (Public Domain)",
+      "checked_on": "2026-12-12"
+    }
   }
 ]
