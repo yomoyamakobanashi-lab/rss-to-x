@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "9e4e0fe5aa5fd17718f52d1a5a7eb56d77da2593",
-  "requested_at_jst": "2026-12-13T03:59:44+09:00",
-  "reason": "Process the source-checked Muybridge draft and rights-checked image added after the last stock run."
+  "queue_commit_sha": "b0b4f8b3430a0010bd26f9933ef9ea613c4c84f7",
+  "requested_at_jst": "2026-12-13T05:59:42+09:00",
+  "reason": "Process the source-checked phenakistoscope draft and rights-checked image added after the last stock run."
 }
