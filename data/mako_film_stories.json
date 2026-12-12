@@ -9184,5 +9184,46 @@
       "credit": "William K. L. Dickson / William Heise, via Wikimedia Commons (Public Domain)",
       "checked_on": "2026-12-12"
     }
+  },
+  {
+    "id": "sun-muybridge-horse-motion-analysis",
+    "topic_key": "muybridge-horse-motion-analysis",
+    "weekday": 6,
+    "episode_guid": "",
+    "category": "映画トリビア研究所",
+    "title": "映画の前に、馬の走りを分解した写真",
+    "posts": [
+      "映画が誕生する前、写真は馬の走りを一瞬ずつ切り分けていた。1878年、マイブリッジが撮影した『動く馬』だ。#まこの映画小話",
+      "米国議会図書館に残る資料には、競走馬サリー・ガードナーの12コマの写真が並ぶ。高速露光によって、走る馬の脚の位置を一瞬ずつ記録した。",
+      "写真を見ると、四つの蹄が地面から離れる瞬間がある。肉眼では捉えにくい動作を、時間の異なる写真を並べることで観察できるようになった。",
+      "ここに映画の面白い逆説がある。動きを細かく分解する技術が、やがて動きを再構成する映像表現の基礎にもなる。映画の歴史は、時間を観察する技術の歴史としても読める。"
+    ],
+    "sources": [
+      {
+        "name": "Library of Congress: The Horse in Motion",
+        "url": "https://www.loc.gov/item/97502309/",
+        "supports": "1878年6月19日のサリー・ガードナーの12コマの写真、撮影者、原資料。"
+      },
+      {
+        "name": "Library of Congress: The Horse in Motion collection",
+        "url": "https://www.loc.gov/item/2005684184/",
+        "supports": "高速露光による馬の脚の連続動作の記録と映画の先駆的資料としての位置づけ。"
+      }
+    ],
+    "review_status": "source_checked",
+    "checked_on": "2026-12-13",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "archival_photo",
+      "asset_title": "Eadweard Muybridge — Sallie Gardner at a Gallop (1878)",
+      "relation": "映画以前の連続写真の実物。12コマの配列と脚の動きを確認できる。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge-Sallie_Gardner_1878.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Eadweard_Muybridge-Sallie_Gardner_1878.jpg",
+      "license": "public_domain",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge-Sallie_Gardner_1878.jpg",
+      "rights_basis": "1878年公開、撮影者1904年没。Commons 155–162行で米国PD・死後100年以下の国でPD、LOCも公開制限なし。日本の旧保護期間および戦時加算を含め満了。原画像JPEGを直接開き12コマの写真を目視確認。",
+      "credit": "Eadweard Muybridge / Library of Congress / Wikimedia Commons (Public Domain)",
+      "checked_on": "2026-12-13"
+    }
   }
 ]
