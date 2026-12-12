@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "307226acbbc498c89ec48a9c125f9b43b16e2a9d",
-  "requested_at_jst": "2026-12-12T09:01:10+09:00",
-  "reason": "Revalidate the corrected Sunday category after stock report held The Kiss for Invalid category."
+  "queue_commit_sha": "f69ef612b8b3bb4ed66643507c6464d829ac6ac1",
+  "requested_at_jst": "2026-12-12T18:00:23+09:00",
+  "reason": "Process the source-checked Great Train Robbery draft with its rights-checked image after the latest queue update."
 }
