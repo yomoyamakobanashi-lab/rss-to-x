@@ -233,8 +233,11 @@
       "story": {
         "kind": "story",
         "key": "sat-jaws-broken-shark",
-        "status": "reserved",
-        "reserved_at": "2026-12-12T22:00:08.038582+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-12T22:00:08.038582+09:00",
+        "buffer_id": "6b1d4563bc9ba00e32680e95",
+        "external_link": "https://twitter.com/_macobana/status/2131735912308429184",
+        "confirmed_at": "2026-12-12T22:00:27.669688+09:00"
       }
     }
   },
