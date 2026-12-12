@@ -58,5 +58,11 @@
   },
   "fri-call-me-by-your-name-scholarship": {
     "status": "duplicate_or_published"
+  },
+  "sun-kiss-1896-stage-screen": {
+    "digest": "d0661ea18e61a2d870de8d8e81407c066d5f73e68d8b68c1acddab644aa3ccbb",
+    "status": "hold",
+    "reason": "Invalid category",
+    "last_attempt": "2026-12-12T00:00:19.943450+00:00"
   }
 }
