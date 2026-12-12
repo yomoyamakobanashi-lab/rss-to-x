@@ -1,9 +1,9 @@
 {
-  "sun-phenakistoscope-loop-animation": {
+  "sun-reynaud-praxinoscope-mirrors": {
     "status": "verified_existing_asset",
     "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Phenakistiscope.png",
-    "digest": "0de6bc46a3bdb2730c546ed62e7e6fed11d0fe26965c0d2b71c7c8c2d0a37be9",
-    "last_attempt": "2026-12-12T21:01:27.773970+00:00"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lanature1879_praxinoscope_reynaud.png",
+    "digest": "a716d7dc7dd28477f113b0293a9671a1a312cab09acf2d6ecaa7c713f1a4b548",
+    "last_attempt": "2026-12-12T23:00:09.673232+00:00"
   }
 }
