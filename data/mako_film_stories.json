@@ -9266,5 +9266,46 @@
       "credit": "Historical illustration from Joseph Plateau, Correspondance Mathématique et Physique / Wikimedia Commons (Public Domain)",
       "checked_on": "2026-12-13"
     }
+  },
+  {
+    "id": "sun-reynaud-praxinoscope-mirrors",
+    "topic_key": "reynaud-praxinoscope-mirrors",
+    "weekday": 6,
+    "episode_guid": "",
+    "category": "映画トリビア研究所",
+    "title": "映画以前、鏡がアニメを明るくした",
+    "posts": [
+      "動く絵をもっと明るく見せたい。1877年、フランスのエミール・レイノーは、そんな問題を12枚の鏡で解決しようとした。#まこの映画小話",
+      "従来の回転式の映像玩具は、細い隙間を通して絵を見るため暗くなりやすかった。レイノーのプラキシノスコープは、円筒の中央に鏡を並べ、外周の絵を映す仕組みだった。",
+      "1878年のパリ万博にも登場。翌年の報告書には、中央にろうそくを置けば夜でも周囲から動く絵を楽しめると記されている。掲載図版にはランプシェードのような覆いも見える。",
+      "映画史を物語や撮影技術だけでなく、観客にどれだけ明瞭な映像を届けられるかという歴史として読むと、この小さな装置も重要な一歩に見えてくる。"
+    ],
+    "sources": [
+      {
+        "name": "Cinémathèque française / CNC: Praxinoscope (CNC-AP-96-13)",
+        "url": "https://www.cinematheque.fr/fr/catalogues/appareils/collection/praxinoscopecnc-ap-96-13.html",
+        "supports": "1877年8月30日の特許出願、12枚の鏡と12枚の絵、従来のスリットによる暗さを改善する設計。"
+      },
+      {
+        "name": "Cinémathèque française: Praxinoscope (AP-94-1047)",
+        "url": "https://www.cinematheque.fr/fr/catalogues/appareils/collection/praxinoscopeap-94-1047.html",
+        "supports": "1878年パリ万博での展示、1879年の報告書に記されたろうそくによる照明と複数方向からの観覧。"
+      }
+    ],
+    "review_status": "source_checked",
+    "checked_on": "2026-12-13",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "archival_photo",
+      "asset_title": "Le praxinoscope, La Nature, 1879, no. 296, p. 133",
+      "relation": "照明と鏡を備えた装置の同時代の版画。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lanature1879_praxinoscope_reynaud.png",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lanature1879_praxinoscope_reynaud.png",
+      "license": "public_domain",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Lanature1879_praxinoscope_reynaud.png",
+      "rights_basis": "1879年フランス刊行の図版。Commonsでは作者不詳、PD OldおよびPublic Domain Mark表示。日本の匿名著作物の公表後保護期間と戦時加算を考慮しても満了。米国でも1879年刊行のため満了。原画像PNGを直接表示し装置の版画を確認。",
+      "credit": "La Nature (1879), p. 133 / Cnam / Wikimedia Commons (Public Domain)",
+      "checked_on": "2026-12-13"
+    }
   }
 ]
