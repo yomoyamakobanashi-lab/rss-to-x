@@ -229,6 +229,12 @@
         "buffer_id": "6b1cc6ceeb81417f37ea8cfc",
         "external_link": "https://twitter.com/_macobana/status/2131599986571813188",
         "confirmed_at": "2026-12-12T13:00:16.107730+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "sat-jaws-broken-shark",
+        "status": "reserved",
+        "reserved_at": "2026-12-12T22:00:08.038582+09:00"
       }
     }
   },
@@ -242,7 +248,8 @@
     "sun-kuleshov",
     "mon-mummy-curse-press",
     "thu-rashomon-memory",
-    "fri-the-witch"
+    "fri-the-witch",
+    "sat-jaws-broken-shark"
   ],
   "start_jst": "2026-12-01"
 }
