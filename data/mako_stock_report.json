@@ -68,6 +68,9 @@
   "sun-annabelle-hand-colored-film": {
     "status": "duplicate_or_published"
   },
+  "sun-muybridge-horse-motion-analysis": {
+    "status": "duplicate_or_published"
+  },
   "sun-phenakistoscope-loop-animation": {
     "digest": "0de6bc46a3bdb2730c546ed62e7e6fed11d0fe26965c0d2b71c7c8c2d0a37be9",
     "status": "ready",
@@ -76,9 +79,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Phenakistiscope.png",
       "digest": "0de6bc46a3bdb2730c546ed62e7e6fed11d0fe26965c0d2b71c7c8c2d0a37be9",
-      "last_attempt": "2026-12-12T21:00:11.691377+00:00"
+      "last_attempt": "2026-12-12T21:01:27.773970+00:00"
     },
-    "last_attempt": "2026-12-12T21:00:11.892097+00:00",
+    "last_attempt": "2026-12-12T21:01:27.895539+00:00",
     "draft": {
       "id": "sun-phenakistoscope-loop-animation",
       "topic_key": "phenakistoscope-loop-animation",
@@ -120,8 +123,5 @@
         "checked_on": "2026-12-13"
       }
     }
-  },
-  "sun-muybridge-horse-motion-analysis": {
-    "status": "duplicate_or_published"
   }
 }
