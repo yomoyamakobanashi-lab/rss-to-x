@@ -60,56 +60,6 @@
     "status": "duplicate_or_published"
   },
   "sun-kiss-1896-stage-screen": {
-    "digest": "7729866daf9e5453e453e53c4fc29bedec34a4d9ce1e6c839c3ed0b65c8a163c",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/May_Irwin_Kiss.ogv/250px-May_Irwin_Kiss.ogv.jpg",
-      "digest": "7729866daf9e5453e453e53c4fc29bedec34a4d9ce1e6c839c3ed0b65c8a163c",
-      "last_attempt": "2026-12-12T00:02:58.920309+00:00"
-    },
-    "last_attempt": "2026-12-12T00:02:59.104828+00:00",
-    "draft": {
-      "id": "sun-kiss-1896-stage-screen",
-      "topic_key": "kiss-1896-stage-screen",
-      "weekday": 6,
-      "category": "映画トリビア研究所",
-      "title": "キスだけで観客を呼んだ映画",
-      "episode_guid": "",
-      "posts": [
-        "1896年、キスをする二人を撮っただけの短編が、エジソンの映写機で上映された作品の人気をさらった。しかも発端は新聞社の依頼だった。#まこの映画小話",
-        "出演したメイ・アーウィンとジョン・ライスは、舞台喜劇『The Widow Jones』の一場面をカメラの前で再演した。米国議会図書館の資料によれば、依頼したのはニューヨーク・ワールド紙だった。",
-        "1900年には、この作品をもとに別のキス映画まで作られた。エジソン社のカタログは、キスという題材が観客に人気であることを宣伝している。",
-        "舞台では物語の一部だった行為が、映画ではそれだけで商品になる。初期映画の魅力は、物語だけでなく、人間の身振りを切り出して見せることにもあったのではないか。"
-      ],
-      "sources": [
-        {
-          "name": "Library of Congress: May Irwin kiss",
-          "url": "https://www.loc.gov/item/00694131/",
-          "supports": "舞台喜劇の再演、新聞社の依頼、1896年の人気、撮影者。"
-        },
-        {
-          "name": "Library of Congress: The kiss (1900)",
-          "url": "https://www.loc.gov/item/00694229/",
-          "supports": "1900年に1896年版をもとに再制作されたこと。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-12",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "archival_photo",
-        "asset_title": "May Irwin Kiss (1896), film frame",
-        "relation": "1896年の映画本編から生成された静止画プレビュー。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:May_Irwin_Kiss.ogv",
-        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/May_Irwin_Kiss.ogv/250px-May_Irwin_Kiss.ogv.jpg",
-        "license": "Public domain",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:May_Irwin_Kiss.ogv",
-        "rights_basis": "個別ページに原産国および死後100年以下の国でPD、米国でも公開年によるPDと明記。1896年公開の映画で日本の映画保護期間も満了。静止画プレビューを実際に確認。",
-        "credit": "William Heise / Library of Congress via Wikimedia Commons / Public Domain",
-        "checked_on": "2026-12-12"
-      }
-    }
+    "status": "duplicate_or_published"
   }
 }
