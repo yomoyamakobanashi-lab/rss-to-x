@@ -77,6 +77,64 @@
   "sun-reynaud-praxinoscope-mirrors": {
     "status": "duplicate_or_published"
   },
+  "sun-rarebit-fiend-dream-effects": {
+    "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
+      "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
+      "last_attempt": "2026-12-13T13:00:40.885466+00:00"
+    },
+    "last_attempt": "2026-12-13T13:00:41.785414+00:00",
+    "draft": {
+      "id": "sun-rarebit-fiend-dream-effects",
+      "topic_key": "rarebit-fiend-dream-effects",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "チーズの悪夢が映画の特殊効果を育てた",
+      "posts": [
+        "チーズを食べすぎた男の悪夢を描くため、1906年の映画は当時の特殊効果を総動員した。CGがない時代、夢はどう撮られたのか。#まこの映画小話",
+        "『Dream of a Rarebit Fiend』はウィンザー・マッケイの新聞漫画に着想を得た作品。チーズを使った料理を食べた人物が奇妙な悪夢を見るという設定を借りている。",
+        "映画では二重露光で街を揺らし、コマ撮りで靴を動かし、画面を分割して眠る男と小さな悪魔を同時に映した。特殊効果の制作には約二か月を要したという。",
+        "掲載画像は同じ漫画シリーズの1906年の別エピソード。路面電車が傾く悪夢が描かれる。漫画も映画も、日常の風景を変形させて主観的な体験を伝える表現として読める。"
+      ],
+      "sources": [
+        {
+          "name": "Library of Congress: Lauren Rabinovitz, Dream of a Rarebit Fiend",
+          "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/dream_rarebit.pdf",
+          "supports": "漫画の設定を借りた映画、二重露光・分割画面・ストップモーション、約二か月の制作期間。"
+        },
+        {
+          "name": "AFI Catalog: Dream of a Rarebit Fiend",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/29091",
+          "supports": "1906年2月公開、エジソン社製作、ポーター監督、漫画に着想。"
+        },
+        {
+          "name": "Library of Congress: Dream of a rarebit fiend",
+          "url": "https://www.loc.gov/pictures/item/2005680624/",
+          "supports": "1906年の同シリーズ漫画原画、路面電車が傾く悪夢、作者と権利情報。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-13",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "Winsor McCay, Dream of a rarebit fiend (1906)",
+        "relation": "映画の着想源となった漫画シリーズの同年の別エピソード。映画の直接の原作回ではない。",
+        "source_url": "https://www.loc.gov/pictures/item/2005680624/",
+        "image_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://www.loc.gov/pictures/item/2005680624/",
+        "rights_basis": "LOCは1906年の原画、作者McCay（1934年没）、出版制限なし、原画からのデジタル複製と記載。日本でも死後70年と米国戦時加算を考慮して満了。JPEGを直接表示し確認。",
+        "credit": "Winsor McCay (Silas) / Library of Congress, LC-DIG-ppmsca-07860",
+        "checked_on": "2026-12-13"
+      }
+    }
+  },
   "sun-vitascope-edison-branding": {
     "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
     "status": "ready",
@@ -85,9 +143,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-      "last_attempt": "2026-12-13T09:02:26.558456+00:00"
+      "last_attempt": "2026-12-13T13:00:41.025671+00:00"
     },
-    "last_attempt": "2026-12-13T09:02:27.110953+00:00",
+    "last_attempt": "2026-12-13T13:00:41.823063+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -138,9 +196,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-      "last_attempt": "2026-12-13T09:02:26.777446+00:00"
+      "last_attempt": "2026-12-13T13:00:41.487291+00:00"
     },
-    "last_attempt": "2026-12-13T09:02:27.154155+00:00",
+    "last_attempt": "2026-12-13T13:00:41.862026+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -191,9 +249,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-      "last_attempt": "2026-12-13T09:02:26.862957+00:00"
+      "last_attempt": "2026-12-13T13:00:41.625764+00:00"
     },
-    "last_attempt": "2026-12-13T09:02:27.197910+00:00",
+    "last_attempt": "2026-12-13T13:00:41.900457+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
