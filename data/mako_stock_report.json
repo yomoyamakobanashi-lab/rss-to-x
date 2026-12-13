@@ -77,6 +77,10 @@
   "sun-reynaud-praxinoscope-mirrors": {
     "status": "duplicate_or_published"
   },
+  "sun-vitascope-edison-branding": {
+    "status": "hold",
+    "reason": "Unapproved poster file host: sun-vitascope-edison-branding"
+  },
   "sun-fred-ott-sneeze-paper-preservation": {
     "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
     "status": "ready",
@@ -85,9 +89,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-      "last_attempt": "2026-12-13T07:00:11.925855+00:00"
+      "last_attempt": "2026-12-13T09:00:09.014640+00:00"
     },
-    "last_attempt": "2026-12-13T07:00:12.152858+00:00",
+    "last_attempt": "2026-12-13T09:00:09.232975+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -138,9 +142,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-      "last_attempt": "2026-12-13T07:00:11.946890+00:00"
+      "last_attempt": "2026-12-13T09:00:09.032883+00:00"
     },
-    "last_attempt": "2026-12-13T07:00:12.202520+00:00",
+    "last_attempt": "2026-12-13T09:00:09.281605+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
