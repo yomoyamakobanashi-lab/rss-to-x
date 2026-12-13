@@ -1,5 +1,5 @@
 {
   "queue_commit_sha": "67d6de3b05b8a4d1910090fbc88c9683f7cfac1d",
-  "requested_at_jst": "2026-12-14T00:59:56+09:00",
-  "reason": "No stock run since 22:15 JST. Reconcile four ready drafts and unmerged PR #212, preserving CI approval requirements."
+  "requested_at_jst": "2026-12-14T05:00:16+09:00",
+  "reason": "No stock run since 01:34 JST. Reconcile four ready drafts and unmerged PR #212 after three missed schedules. Preserve required CI approval."
 }
