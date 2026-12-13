@@ -77,6 +77,10 @@
   "sun-reynaud-praxinoscope-mirrors": {
     "status": "duplicate_or_published"
   },
+  "sun-zoetrope-shared-animation": {
+    "status": "hold",
+    "reason": "Invalid related image kind: sun-zoetrope-shared-animation"
+  },
   "sun-rarebit-fiend-dream-effects": {
     "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
     "status": "ready",
@@ -85,9 +89,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-      "last_attempt": "2026-12-13T20:00:39.845619+00:00"
+      "last_attempt": "2026-12-13T21:00:21.556674+00:00"
     },
-    "last_attempt": "2026-12-13T20:00:40.183532+00:00",
+    "last_attempt": "2026-12-13T21:00:21.897342+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -143,9 +147,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-      "last_attempt": "2026-12-13T20:00:39.887503+00:00"
+      "last_attempt": "2026-12-13T21:00:21.596255+00:00"
     },
-    "last_attempt": "2026-12-13T20:00:40.233373+00:00",
+    "last_attempt": "2026-12-13T21:00:21.982981+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -196,9 +200,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-      "last_attempt": "2026-12-13T20:00:39.968545+00:00"
+      "last_attempt": "2026-12-13T21:00:21.656948+00:00"
     },
-    "last_attempt": "2026-12-13T20:00:40.283708+00:00",
+    "last_attempt": "2026-12-13T21:00:22.033468+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -249,9 +253,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-      "last_attempt": "2026-12-13T20:00:39.986843+00:00"
+      "last_attempt": "2026-12-13T21:00:21.678560+00:00"
     },
-    "last_attempt": "2026-12-13T20:00:40.335333+00:00",
+    "last_attempt": "2026-12-13T21:00:22.089246+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
