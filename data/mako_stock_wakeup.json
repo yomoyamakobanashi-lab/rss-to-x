@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "a7f2544beff63b68bce7462584a3db1628b138d4",
-  "requested_at_jst": "2026-12-13T07:59:47+09:00",
-  "reason": "Process the source-checked praxinoscope draft and rights-checked image added after the last stock run."
+  "queue_commit_sha": "12acb2f3bf60e91a05860e0d46b91f8a1fd929f6",
+  "requested_at_jst": "2026-12-13T09:59:58+09:00",
+  "reason": "Reconcile unmerged PR #212 after dispatch success and pull_request action_required. Preserve approval gate."
 }
