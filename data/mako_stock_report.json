@@ -77,6 +77,64 @@
   "sun-reynaud-praxinoscope-mirrors": {
     "status": "duplicate_or_published"
   },
+  "sun-reynaud-live-music": {
+    "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+      "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
+      "last_attempt": "2026-12-13T22:00:36.585312+00:00"
+    },
+    "last_attempt": "2026-12-13T22:00:37.597492+00:00",
+    "draft": {
+      "id": "sun-reynaud-live-music",
+      "topic_key": "reynaud-live-music",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "上映するたびに変わったアニメーション",
+      "posts": [
+        "1892年、パリで上映されたアニメーションには、すでに専用の音楽があった。しかも上映するたびに演奏が変わり得た。#まこの映画小話",
+        "エミール・レイノーの光学劇場では、操作者が手回しで絵の進む速度を変えたり、動きを繰り返したりできた。観客の反応に合わせることもできたという。",
+        "作曲家ガストン・ポーランは作品のために音楽を書き、ピアニストは映像の動きに合わせて生演奏した。当時の公演広告にも作曲家の名前が大きく記されている。",
+        "同じ絵の帯を使っても、上映のテンポと音楽は固定されていない。初期のアニメーションは、完成品の再生というより、舞台芸術に近い側面も持っていたのではないだろうか。"
+      ],
+      "sources": [
+        {
+          "name": "Association française du cinéma d’animation: Emile Reynaud",
+          "url": "https://www.afca.asso.fr/ressources/patrimoine/Reynaud",
+          "supports": "1892年10月28日初演、手動操作による速度調整・反復、Gaston Paulinのオリジナル音楽と生演奏の同期。Un spectacle musical節。"
+        },
+        {
+          "name": "Les Arts Décoratifs: pré-cinéma",
+          "url": "https://collections.madparis.fr/fr/document/collections/627abaab3edd9548006c6713",
+          "supports": "1892年の公演広告と初演日、作曲家名。"
+        },
+        {
+          "name": "Metropolitan Museum of Art / Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Gr%C3%A9vin,_Pantomimes_Lumineuses,_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud,_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+          "supports": "1892年のシェレによる公演広告、作曲家名、CC0権利表示。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-14",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "Jules Chéret, Pantomimes Lumineuses (1892)",
+        "relation": "レイノーの光学劇場の公演広告。作曲家名が印刷されている。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Gr%C3%A9vin,_Pantomimes_Lumineuses,_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud,_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+        "license": "CC0 1.0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Gr%C3%A9vin,_Pantomimes_Lumineuses,_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud,_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+        "rights_basis": "Commons 119–165行：作者1932年没、1892年刊行、Met提供のデジタル画像にCC0 1.0 Universal。日本を含む世界で商用利用可能。原寸JPEG直接表示確認（3.25MB）。",
+        "credit": "Jules Chéret / The Metropolitan Museum of Art, 41.12.119 / CC0 1.0",
+        "checked_on": "2026-12-14"
+      }
+    }
+  },
   "sun-zoetrope-shared-animation": {
     "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
     "status": "ready",
@@ -85,9 +143,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-      "last_attempt": "2026-12-13T21:01:49.544472+00:00"
+      "last_attempt": "2026-12-13T22:00:36.850104+00:00"
     },
-    "last_attempt": "2026-12-13T21:01:50.165199+00:00",
+    "last_attempt": "2026-12-13T22:00:37.628911+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -143,9 +201,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-      "last_attempt": "2026-12-13T21:01:49.599450+00:00"
+      "last_attempt": "2026-12-13T22:00:36.920668+00:00"
     },
-    "last_attempt": "2026-12-13T21:01:50.214580+00:00",
+    "last_attempt": "2026-12-13T22:00:37.660149+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -201,9 +259,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-      "last_attempt": "2026-12-13T21:01:49.642566+00:00"
+      "last_attempt": "2026-12-13T22:00:37.048919+00:00"
     },
-    "last_attempt": "2026-12-13T21:01:50.263370+00:00",
+    "last_attempt": "2026-12-13T22:00:37.696080+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -254,9 +312,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-      "last_attempt": "2026-12-13T21:01:49.857772+00:00"
+      "last_attempt": "2026-12-13T22:00:37.338453+00:00"
     },
-    "last_attempt": "2026-12-13T21:01:50.312547+00:00",
+    "last_attempt": "2026-12-13T22:00:37.727304+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -307,9 +365,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-      "last_attempt": "2026-12-13T21:01:49.951508+00:00"
+      "last_attempt": "2026-12-13T22:00:37.455889+00:00"
     },
-    "last_attempt": "2026-12-13T21:01:50.361697+00:00",
+    "last_attempt": "2026-12-13T22:00:37.758175+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
