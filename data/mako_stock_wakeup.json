@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "12acb2f3bf60e91a05860e0d46b91f8a1fd929f6",
-  "requested_at_jst": "2026-12-13T09:59:58+09:00",
-  "reason": "Reconcile unmerged PR #212 after dispatch success and pull_request action_required. Preserve approval gate."
+  "queue_commit_sha": "bd306428528112e6dca4e3a9bdcb6afc121c26ef",
+  "requested_at_jst": "2026-12-13T15:59:51+09:00",
+  "reason": "No stock run since 13:00 JST. Reconcile two ready items and unmerged #212 with existing CI requirements."
 }
