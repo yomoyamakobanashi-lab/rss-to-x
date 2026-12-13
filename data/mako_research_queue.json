@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-13T17:30:19+09:00",
-  "completed_today": 6,
+  "updated_jst": "2026-12-13T21:34:35+09:00",
+  "completed_today": 7,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -2271,6 +2271,97 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-13T17:30:19+09:00",
+      "next_action": "単一パス機械処理による画像取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-rarebit-fiend-dream-effects",
+      "topic_key": "rarebit-fiend-dream-effects",
+      "weekday": 6,
+      "stage": "drafted",
+      "status": "source_checked",
+      "episode_guid": "",
+      "draft": {
+        "id": "sun-rarebit-fiend-dream-effects",
+        "topic_key": "rarebit-fiend-dream-effects",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "チーズの悪夢が映画の特殊効果を育てた",
+        "posts": [
+          "チーズを食べすぎた男の悪夢を描くため、1906年の映画は当時の特殊効果を総動員した。CGがない時代、夢はどう撮られたのか。#まこの映画小話",
+          "『Dream of a Rarebit Fiend』はウィンザー・マッケイの新聞漫画に着想を得た作品。チーズを使った料理を食べた人物が奇妙な悪夢を見るという設定を借りている。",
+          "映画では二重露光で街を揺らし、コマ撮りで靴を動かし、画面を分割して眠る男と小さな悪魔を同時に映した。特殊効果の制作には約二か月を要したという。",
+          "掲載画像は同じ漫画シリーズの1906年の別エピソード。路面電車が傾く悪夢が描かれる。漫画も映画も、日常の風景を変形させて主観的な体験を伝える表現として読める。"
+        ],
+        "sources": [
+          {
+            "name": "Library of Congress: Lauren Rabinovitz, Dream of a Rarebit Fiend",
+            "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/dream_rarebit.pdf",
+            "supports": "漫画の設定を借りた映画、二重露光・分割画面・ストップモーション、約二か月の制作期間。"
+          },
+          {
+            "name": "AFI Catalog: Dream of a Rarebit Fiend",
+            "url": "https://catalog.afi.com/Catalog/moviedetails/29091",
+            "supports": "1906年2月公開、エジソン社製作、ポーター監督、漫画に着想。"
+          },
+          {
+            "name": "Library of Congress: Dream of a rarebit fiend",
+            "url": "https://www.loc.gov/pictures/item/2005680624/",
+            "supports": "1906年の同シリーズ漫画原画、路面電車が傾く悪夢、作者と権利情報。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-13",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_art",
+          "asset_title": "Winsor McCay, Dream of a rarebit fiend (1906)",
+          "relation": "映画の着想源となった漫画シリーズの同年の別エピソード。映画の直接の原作回ではない。",
+          "source_url": "https://www.loc.gov/pictures/item/2005680624/",
+          "image_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://www.loc.gov/pictures/item/2005680624/",
+          "rights_basis": "LOCは1906年の原画、作者McCay（1934年没）、出版制限なし、原画からのデジタル複製と記載。日本でも死後70年と米国戦時加算を考慮して満了。JPEGを直接表示し確認。",
+          "credit": "Winsor McCay (Silas) / Library of Congress, LC-DIG-ppmsca-07860",
+          "checked_on": "2026-12-13"
+        }
+      },
+      "sources": [
+        {
+          "name": "Library of Congress: Lauren Rabinovitz, Dream of a Rarebit Fiend",
+          "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/dream_rarebit.pdf",
+          "supports": "漫画の設定を借りた映画、二重露光・分割画面・ストップモーション、約二か月の制作期間。"
+        },
+        {
+          "name": "AFI Catalog: Dream of a Rarebit Fiend",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/29091",
+          "supports": "1906年2月公開、エジソン社製作、ポーター監督、漫画に着想。"
+        },
+        {
+          "name": "Library of Congress: Dream of a rarebit fiend",
+          "url": "https://www.loc.gov/pictures/item/2005680624/",
+          "supports": "1906年の同シリーズ漫画原画、路面電車が傾く悪夢、作者と権利情報。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "Winsor McCay, Dream of a rarebit fiend (1906)",
+        "relation": "映画の着想源となった漫画シリーズの同年の別エピソード。映画の直接の原作回ではない。",
+        "source_url": "https://www.loc.gov/pictures/item/2005680624/",
+        "image_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://www.loc.gov/pictures/item/2005680624/",
+        "rights_basis": "LOCは1906年の原画、作者McCay（1934年没）、出版制限なし、原画からのデジタル複製と記載。日本でも死後70年と米国戦時加算を考慮して満了。JPEGを直接表示し確認。",
+        "credit": "Winsor McCay (Silas) / Library of Congress, LC-DIG-ppmsca-07860",
+        "checked_on": "2026-12-13"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-13T21:34:35+09:00",
       "next_action": "単一パス機械処理による画像取得・本番反映",
       "blocker": null
     }
