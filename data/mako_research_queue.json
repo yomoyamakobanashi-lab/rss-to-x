@@ -2406,7 +2406,7 @@
         "checked_on": "2026-12-14",
         "related_image": {
           "status": "rights_checked",
-          "asset_kind": "historical_object",
+          "asset_kind": "related_object",
           "asset_title": "Zoetrope at MUNCYT, Alcobendas",
           "relation": "映画以前の光学玩具ゾートロープの展示品写真。映画の静止画ではない。",
           "source_url": "https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
@@ -2437,7 +2437,7 @@
       ],
       "image": {
         "status": "rights_checked",
-        "asset_kind": "historical_object",
+        "asset_kind": "related_object",
         "asset_title": "Zoetrope at MUNCYT, Alcobendas",
         "relation": "映画以前の光学玩具ゾートロープの展示品写真。映画の静止画ではない。",
         "source_url": "https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
