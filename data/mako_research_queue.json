@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-13T08:31:05+09:00",
-  "completed_today": 4,
+  "updated_jst": "2026-12-13T12:33:34+09:00",
+  "completed_today": 5,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -2109,6 +2109,87 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-13T08:31:05+09:00",
+      "next_action": "単一パス機械処理による画像取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-fred-ott-sneeze-paper-preservation",
+      "topic_key": "fred-ott-sneeze-paper-preservation",
+      "weekday": 6,
+      "stage": "drafted",
+      "status": "source_checked",
+      "episode_guid": "",
+      "draft": {
+        "id": "sun-fred-ott-sneeze-paper-preservation",
+        "topic_key": "fred-ott-sneeze-paper-preservation",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "くしゃみを救った、紙の映画",
+        "posts": [
+          "1894年、男がくしゃみをするだけの短い映画が撮られた。面白いのは、その映像が紙に印刷されて保存されたことだ。#まこの映画小話",
+          "当時の米国には映画を独立した著作物として登録する制度がまだなかった。そこで製作者はフィルムの各コマを印画紙に焼き付け、写真として著作権を登録した。",
+          "『フレッド・オットのくしゃみ』では45コマの写真が提出された。米国議会図書館が公開する動画は、その紙焼き写真を再撮影して動く映像に戻したものだ。",
+          "権利を守るための手続きが、結果として映像そのものを未来へ残した。映画の歴史は、撮影技術だけでなく、何をどう保存するかという制度の歴史でもある。"
+        ],
+        "sources": [
+          {
+            "name": "Library of Congress: The Paper Print Film Collection",
+            "url": "https://www.loc.gov/collections/early-films-of-new-york-1898-to-1906/articles-and-essays/the-paper-print-film-collection-at-the-library-of-congress/",
+            "supports": "1912年以前の映画の写真としての登録、紙焼きによる保存、3000本以上の所蔵。"
+          },
+          {
+            "name": "Library of Congress: Edison Kinetoscopic Record of a Sneeze",
+            "url": "https://www.youtube.com/watch?v=2wnOpDWSbyw",
+            "supports": "1894年のくしゃみの映像、45コマの紙焼きによる登録、再撮影による動画化。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-13",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "archival_photo",
+          "asset_title": "Fred Ott's Sneeze (1894)",
+          "relation": "著作権登録に用いられた45コマの紙焼き写真。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Fred_Ott%27s_Sneeze.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Fred_Ott%27s_Sneeze.jpg",
+          "rights_basis": "1894年米国登録、Dickson没1935年（異説1937年）。Commonsの米国PDおよびPD-old-80、Public Domain Markを確認。日本の旧死後50年と戦時加算を含めても満了済み。原JPEGを直接表示し45コマを確認。",
+          "credit": "W. K. L. Dickson / Library of Congress / Wikimedia Commons (Public Domain)",
+          "checked_on": "2026-12-13"
+        }
+      },
+      "sources": [
+        {
+          "name": "Library of Congress: The Paper Print Film Collection",
+          "url": "https://www.loc.gov/collections/early-films-of-new-york-1898-to-1906/articles-and-essays/the-paper-print-film-collection-at-the-library-of-congress/",
+          "supports": "1912年以前の映画の写真としての登録、紙焼きによる保存、3000本以上の所蔵。"
+        },
+        {
+          "name": "Library of Congress: Edison Kinetoscopic Record of a Sneeze",
+          "url": "https://www.youtube.com/watch?v=2wnOpDWSbyw",
+          "supports": "1894年のくしゃみの映像、45コマの紙焼きによる登録、再撮影による動画化。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Fred Ott's Sneeze (1894)",
+        "relation": "著作権登録に用いられた45コマの紙焼き写真。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fred_Ott%27s_Sneeze.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Fred_Ott%27s_Sneeze.jpg",
+        "rights_basis": "1894年米国登録、Dickson没1935年（異説1937年）。Commonsの米国PDおよびPD-old-80、Public Domain Markを確認。日本の旧死後50年と戦時加算を含めても満了済み。原JPEGを直接表示し45コマを確認。",
+        "credit": "W. K. L. Dickson / Library of Congress / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-13"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-13T12:33:34+09:00",
       "next_action": "単一パス機械処理による画像取得・本番反映",
       "blocker": null
     }
