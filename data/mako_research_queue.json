@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-13T21:34:35+09:00",
-  "completed_today": 7,
+  "updated_jst": "2026-12-14T05:25:31+09:00",
+  "completed_today": 1,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -2362,6 +2362,97 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-13T21:34:35+09:00",
+      "next_action": "単一パス機械処理による画像取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-zoetrope-shared-animation",
+      "topic_key": "zoetrope-shared-animation",
+      "weekday": 6,
+      "stage": "drafted",
+      "status": "source_checked",
+      "episode_guid": "",
+      "draft": {
+        "id": "sun-zoetrope-shared-animation",
+        "topic_key": "zoetrope-shared-animation",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "映画以前、みんなでのぞいたアニメーション",
+        "posts": [
+          "映画館が生まれる前から、動く絵を複数人で楽しめる装置があった。円筒を回すだけで始まる、小さな上映会だ。#まこの映画小話",
+          "ゾートロープは円筒の内側に少しずつ姿勢の異なる絵を並べ、回転させながら側面の細い隙間から見る玩具。絵が順番に現れ、動いているように見える。",
+          "円盤型のフェナキスティスコープと違い、円筒の周囲から複数人が同時に楽しめた。後には連続写真を帯にして見る方法にも使われた。",
+          "映画の歴史は撮影技術だけでなく、誰とどう映像を見るかという歴史でもある、と考えると面白い。写真はスペイン国立科学技術博物館の展示品。"
+        ],
+        "sources": [
+          {
+            "name": "National Science and Media Museum: Sound and Vision highlights guide",
+            "url": "https://www.scienceandmediamuseum.org.uk/sites/default/files/2025-07/LargePrint_L5_highlights_compressed.pdf#page=27",
+            "supports": "連続した絵とスリットによる動きの知覚、複数人で同時に見られるゾートロープ。"
+          },
+          {
+            "name": "National Science and Media Museum: Celluloid and Photography, part 3",
+            "url": "https://blog.scienceandmediamuseum.org.uk/celluloid-and-photography-part-3-the-beginnings-of-cinema/",
+            "supports": "連続写真を帯にしてゾートロープで見る方法と映画技術への展開。"
+          },
+          {
+            "name": "Wikimedia Commons: Zarateman",
+            "url": "https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+            "supports": "展示品の写真とCC0利用条件。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-14",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_object",
+          "asset_title": "Zoetrope at MUNCYT, Alcobendas",
+          "relation": "映画以前の光学玩具ゾートロープの展示品写真。映画の静止画ではない。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+          "license": "CC0 1.0",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+          "rights_basis": "撮影者Zarateman本人の作品としてCC0 1.0 Universalを明示。日本を含む世界で商用複製可能。原寸JPEGを直接表示確認。",
+          "credit": "Zarateman / Wikimedia Commons / CC0 1.0",
+          "checked_on": "2026-12-14"
+        }
+      },
+      "sources": [
+        {
+          "name": "National Science and Media Museum: Sound and Vision highlights guide",
+          "url": "https://www.scienceandmediamuseum.org.uk/sites/default/files/2025-07/LargePrint_L5_highlights_compressed.pdf#page=27",
+          "supports": "連続した絵とスリットによる動きの知覚、複数人で同時に見られるゾートロープ。"
+        },
+        {
+          "name": "National Science and Media Museum: Celluloid and Photography, part 3",
+          "url": "https://blog.scienceandmediamuseum.org.uk/celluloid-and-photography-part-3-the-beginnings-of-cinema/",
+          "supports": "連続写真を帯にしてゾートロープで見る方法と映画技術への展開。"
+        },
+        {
+          "name": "Wikimedia Commons: Zarateman",
+          "url": "https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+          "supports": "展示品の写真とCC0利用条件。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_object",
+        "asset_title": "Zoetrope at MUNCYT, Alcobendas",
+        "relation": "映画以前の光学玩具ゾートロープの展示品写真。映画の静止画ではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+        "license": "CC0 1.0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+        "rights_basis": "撮影者Zarateman本人の作品としてCC0 1.0 Universalを明示。日本を含む世界で商用複製可能。原寸JPEGを直接表示確認。",
+        "credit": "Zarateman / Wikimedia Commons / CC0 1.0",
+        "checked_on": "2026-12-14"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-14T05:25:31+09:00",
       "next_action": "単一パス機械処理による画像取得・本番反映",
       "blocker": null
     }
