@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "bd306428528112e6dca4e3a9bdcb6afc121c26ef",
-  "requested_at_jst": "2026-12-13T15:59:51+09:00",
-  "reason": "No stock run since 13:00 JST. Reconcile two ready items and unmerged #212 with existing CI requirements."
+  "queue_commit_sha": "27da0f928a35136abd2d5480075b1c7bc4467c16",
+  "requested_at_jst": "2026-12-13T17:59:49+09:00",
+  "reason": "Source-checked Vitascope draft with rights-checked image added after last stock run."
 }
