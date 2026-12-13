@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "014f145dbda8b7267c845772927e3c52827edb97",
-  "requested_at_jst": "2026-12-14T06:01:30+09:00",
-  "reason": "Run 49163116250 held zoetrope for invalid image kind. Revalidate corrected related_object metadata without changing CI gates."
+  "queue_commit_sha": "b55ba7a57aa2347f25aaa6c5a0ed766f32981664",
+  "requested_at_jst": "2026-12-14T07:00:04+09:00",
+  "reason": "Source-checked sun-reynaud-live-music with rights-checked image added after the 06:01 JST stock run. Preserve PR #212 CI gate."
 }
