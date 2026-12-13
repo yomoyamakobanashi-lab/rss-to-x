@@ -253,8 +253,11 @@
       "story": {
         "kind": "story",
         "key": "sun-melies-moon",
-        "status": "reserved",
-        "reserved_at": "2026-12-13T22:00:06.197785+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-13T22:00:06.197785+09:00",
+        "buffer_id": "6b1e96db2efac0defc197dc6",
+        "external_link": "https://twitter.com/_macobana/status/2132098264535007336",
+        "confirmed_at": "2026-12-13T22:00:17.427069+09:00"
       }
     }
   },
