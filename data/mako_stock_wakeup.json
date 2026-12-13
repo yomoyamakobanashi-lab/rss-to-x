@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "67d6de3b05b8a4d1910090fbc88c9683f7cfac1d",
-  "requested_at_jst": "2026-12-14T05:00:16+09:00",
-  "reason": "No stock run since 01:34 JST. Reconcile four ready drafts and unmerged PR #212 after three missed schedules. Preserve required CI approval."
+  "queue_commit_sha": "65166b7181098d3b7bdc05cd2caa91fa0f9ef48a",
+  "requested_at_jst": "2026-12-14T05:59:51+09:00",
+  "reason": "Source-checked sun-zoetrope-shared-animation with rights-checked image added after the 05:00 JST stock run. Preserve PR #212 CI gate."
 }
