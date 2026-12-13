@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "65166b7181098d3b7bdc05cd2caa91fa0f9ef48a",
-  "requested_at_jst": "2026-12-14T05:59:51+09:00",
-  "reason": "Source-checked sun-zoetrope-shared-animation with rights-checked image added after the 05:00 JST stock run. Preserve PR #212 CI gate."
+  "queue_commit_sha": "014f145dbda8b7267c845772927e3c52827edb97",
+  "requested_at_jst": "2026-12-14T06:01:30+09:00",
+  "reason": "Run 49163116250 held zoetrope for invalid image kind. Revalidate corrected related_object metadata without changing CI gates."
 }
