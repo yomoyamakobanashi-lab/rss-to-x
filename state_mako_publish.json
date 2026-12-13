@@ -249,6 +249,12 @@
         "buffer_id": "6b1e18412efac0defcf4c7b3",
         "external_link": "https://twitter.com/_macobana/status/2131962320230211938",
         "confirmed_at": "2026-12-13T13:00:04.325028+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "sun-melies-moon",
+        "status": "reserved",
+        "reserved_at": "2026-12-13T22:00:06.197785+09:00"
       }
     }
   },
@@ -263,7 +269,8 @@
     "mon-mummy-curse-press",
     "thu-rashomon-memory",
     "fri-the-witch",
-    "sat-jaws-broken-shark"
+    "sat-jaws-broken-shark",
+    "sun-melies-moon"
   ],
   "start_jst": "2026-12-01"
 }
