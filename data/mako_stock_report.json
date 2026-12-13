@@ -78,8 +78,62 @@
     "status": "duplicate_or_published"
   },
   "sun-zoetrope-shared-animation": {
-    "status": "hold",
-    "reason": "Invalid related image kind: sun-zoetrope-shared-animation"
+    "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+      "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
+      "last_attempt": "2026-12-13T21:01:49.544472+00:00"
+    },
+    "last_attempt": "2026-12-13T21:01:50.165199+00:00",
+    "draft": {
+      "id": "sun-zoetrope-shared-animation",
+      "topic_key": "zoetrope-shared-animation",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "映画以前、みんなでのぞいたアニメーション",
+      "posts": [
+        "映画館が生まれる前から、動く絵を複数人で楽しめる装置があった。円筒を回すだけで始まる、小さな上映会だ。#まこの映画小話",
+        "ゾートロープは円筒の内側に少しずつ姿勢の異なる絵を並べ、回転させながら側面の細い隙間から見る玩具。絵が順番に現れ、動いているように見える。",
+        "円盤型のフェナキスティスコープと違い、円筒の周囲から複数人が同時に楽しめた。後には連続写真を帯にして見る方法にも使われた。",
+        "映画の歴史は撮影技術だけでなく、誰とどう映像を見るかという歴史でもある、と考えると面白い。写真はスペイン国立科学技術博物館の展示品。"
+      ],
+      "sources": [
+        {
+          "name": "National Science and Media Museum: Sound and Vision highlights guide",
+          "url": "https://www.scienceandmediamuseum.org.uk/sites/default/files/2025-07/LargePrint_L5_highlights_compressed.pdf#page=27",
+          "supports": "連続した絵とスリットによる動きの知覚、複数人で同時に見られるゾートロープ。"
+        },
+        {
+          "name": "National Science and Media Museum: Celluloid and Photography, part 3",
+          "url": "https://blog.scienceandmediamuseum.org.uk/celluloid-and-photography-part-3-the-beginnings-of-cinema/",
+          "supports": "連続写真を帯にしてゾートロープで見る方法と映画技術への展開。"
+        },
+        {
+          "name": "Wikimedia Commons: Zarateman",
+          "url": "https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+          "supports": "展示品の写真とCC0利用条件。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-14",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "related_object",
+        "asset_title": "Zoetrope at MUNCYT, Alcobendas",
+        "relation": "映画以前の光学玩具ゾートロープの展示品写真。映画の静止画ではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+        "license": "CC0 1.0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+        "rights_basis": "撮影者Zarateman本人の作品としてCC0 1.0 Universalを明示。日本を含む世界で商用複製可能。原寸JPEGを直接表示確認。",
+        "credit": "Zarateman / Wikimedia Commons / CC0 1.0",
+        "checked_on": "2026-12-14"
+      }
+    }
   },
   "sun-rarebit-fiend-dream-effects": {
     "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
@@ -89,9 +143,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-      "last_attempt": "2026-12-13T21:00:21.556674+00:00"
+      "last_attempt": "2026-12-13T21:01:49.599450+00:00"
     },
-    "last_attempt": "2026-12-13T21:00:21.897342+00:00",
+    "last_attempt": "2026-12-13T21:01:50.214580+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -147,9 +201,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-      "last_attempt": "2026-12-13T21:00:21.596255+00:00"
+      "last_attempt": "2026-12-13T21:01:49.642566+00:00"
     },
-    "last_attempt": "2026-12-13T21:00:21.982981+00:00",
+    "last_attempt": "2026-12-13T21:01:50.263370+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -200,9 +254,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-      "last_attempt": "2026-12-13T21:00:21.656948+00:00"
+      "last_attempt": "2026-12-13T21:01:49.857772+00:00"
     },
-    "last_attempt": "2026-12-13T21:00:22.033468+00:00",
+    "last_attempt": "2026-12-13T21:01:50.312547+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -253,9 +307,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-      "last_attempt": "2026-12-13T21:00:21.678560+00:00"
+      "last_attempt": "2026-12-13T21:01:49.951508+00:00"
     },
-    "last_attempt": "2026-12-13T21:00:22.089246+00:00",
+    "last_attempt": "2026-12-13T21:01:50.361697+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
