@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-14T05:25:31+09:00",
-  "completed_today": 1,
+  "updated_jst": "2026-12-14T06:34:56+09:00",
+  "completed_today": 2,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -2453,6 +2453,97 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-14T05:25:31+09:00",
+      "next_action": "単一パス機械処理による画像取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-reynaud-live-music",
+      "topic_key": "reynaud-live-music",
+      "weekday": 6,
+      "stage": "drafted",
+      "status": "source_checked",
+      "episode_guid": "",
+      "draft": {
+        "id": "sun-reynaud-live-music",
+        "topic_key": "reynaud-live-music",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "上映するたびに変わったアニメーション",
+        "posts": [
+          "1892年、パリで上映されたアニメーションには、すでに専用の音楽があった。しかも上映するたびに演奏が変わり得た。#まこの映画小話",
+          "エミール・レイノーの光学劇場では、操作者が手回しで絵の進む速度を変えたり、動きを繰り返したりできた。観客の反応に合わせることもできたという。",
+          "作曲家ガストン・ポーランは作品のために音楽を書き、ピアニストは映像の動きに合わせて生演奏した。当時の公演広告にも作曲家の名前が大きく記されている。",
+          "同じ絵の帯を使っても、上映のテンポと音楽は固定されていない。初期のアニメーションは、完成品の再生というより、舞台芸術に近い側面も持っていたのではないだろうか。"
+        ],
+        "sources": [
+          {
+            "name": "Association française du cinéma d’animation: Emile Reynaud",
+            "url": "https://www.afca.asso.fr/ressources/patrimoine/Reynaud",
+            "supports": "1892年10月28日初演、手動操作による速度調整・反復、Gaston Paulinのオリジナル音楽と生演奏の同期。Un spectacle musical節。"
+          },
+          {
+            "name": "Les Arts Décoratifs: pré-cinéma",
+            "url": "https://collections.madparis.fr/fr/document/collections/627abaab3edd9548006c6713",
+            "supports": "1892年の公演広告と初演日、作曲家名。"
+          },
+          {
+            "name": "Metropolitan Museum of Art / Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Gr%C3%A9vin,_Pantomimes_Lumineuses,_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud,_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+            "supports": "1892年のシェレによる公演広告、作曲家名、CC0権利表示。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-14",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_art",
+          "asset_title": "Jules Chéret, Pantomimes Lumineuses (1892)",
+          "relation": "レイノーの光学劇場の公演広告。作曲家名が印刷されている。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Gr%C3%A9vin,_Pantomimes_Lumineuses,_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud,_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+          "license": "CC0 1.0",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Gr%C3%A9vin,_Pantomimes_Lumineuses,_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud,_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+          "rights_basis": "Commons 119–165行：作者1932年没、1892年刊行、Met提供のデジタル画像にCC0 1.0 Universal。日本を含む世界で商用利用可能。原寸JPEG直接表示確認（3.25MB）。",
+          "credit": "Jules Chéret / The Metropolitan Museum of Art, 41.12.119 / CC0 1.0",
+          "checked_on": "2026-12-14"
+        }
+      },
+      "sources": [
+        {
+          "name": "Association française du cinéma d’animation: Emile Reynaud",
+          "url": "https://www.afca.asso.fr/ressources/patrimoine/Reynaud",
+          "supports": "1892年10月28日初演、手動操作による速度調整・反復、Gaston Paulinのオリジナル音楽と生演奏の同期。Un spectacle musical節。"
+        },
+        {
+          "name": "Les Arts Décoratifs: pré-cinéma",
+          "url": "https://collections.madparis.fr/fr/document/collections/627abaab3edd9548006c6713",
+          "supports": "1892年の公演広告と初演日、作曲家名。"
+        },
+        {
+          "name": "Metropolitan Museum of Art / Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Gr%C3%A9vin,_Pantomimes_Lumineuses,_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud,_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+          "supports": "1892年のシェレによる公演広告、作曲家名、CC0権利表示。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "Jules Chéret, Pantomimes Lumineuses (1892)",
+        "relation": "レイノーの光学劇場の公演広告。作曲家名が印刷されている。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Gr%C3%A9vin,_Pantomimes_Lumineuses,_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud,_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+        "license": "CC0 1.0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Gr%C3%A9vin,_Pantomimes_Lumineuses,_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud,_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+        "rights_basis": "Commons 119–165行：作者1932年没、1892年刊行、Met提供のデジタル画像にCC0 1.0 Universal。日本を含む世界で商用利用可能。原寸JPEG直接表示確認（3.25MB）。",
+        "credit": "Jules Chéret / The Metropolitan Museum of Art, 41.12.119 / CC0 1.0",
+        "checked_on": "2026-12-14"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-14T06:34:56+09:00",
       "next_action": "単一パス機械処理による画像取得・本番反映",
       "blocker": null
     }
