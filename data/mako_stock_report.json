@@ -78,8 +78,57 @@
     "status": "duplicate_or_published"
   },
   "sun-vitascope-edison-branding": {
-    "status": "hold",
-    "reason": "Unapproved poster file host: sun-vitascope-edison-branding"
+    "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
+      "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
+      "last_attempt": "2026-12-13T09:02:26.558456+00:00"
+    },
+    "last_attempt": "2026-12-13T09:02:27.110953+00:00",
+    "draft": {
+      "id": "sun-vitascope-edison-branding",
+      "topic_key": "vitascope-edison-branding",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "エジソンの名で売られた、他人の発明",
+      "posts": [
+        "1896年の映画広告には、エジソン最大の驚異と大書されている。ところが、宣伝された映写機を発明したのは別の二人だった。#まこの映画小話",
+        "映写機ヴィタスコープの発明者はジェンキンスとアーマット。エジソンは装置の製造と上映用フィルムの供給を担い、自らの名前を冠して売り出した。",
+        "同年4月23日、ニューヨークの劇場でヴィタスコープが初演された。スクリーンは金色の額縁で囲まれていた。広告にも、額縁の中で踊る女性と、それを見つめる観客が描かれている。",
+        "新しい技術を広めるために、既に知られた発明家の名前と、見慣れた絵画の形式が使われた。映画の誕生は、技術だけでなく宣伝と鑑賞文化の歴史としても読める。"
+      ],
+      "sources": [
+        {
+          "name": "Library of Congress: American Treasures, Advertising Pictures / Koster and Bial",
+          "url": "https://www.loc.gov/exhibits/treasures/tr22c.html",
+          "supports": "ジェンキンスとアーマットの発明、エジソンの製造・フィルム供給、1896年4月23日の初演、金色の額縁付きスクリーン。"
+        },
+        {
+          "name": "Library of Congress: Edison's greatest marvel--The Vitascope",
+          "url": "https://www.loc.gov/pictures/item/2003689462/",
+          "supports": "1896年の広告、観客と踊る女性の投影、Raff & Gammonの著作権表示、出版制限なし。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-13",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "Edison's greatest marvel--The Vitascope (1896)",
+        "relation": "映写装置をエジソンの名で宣伝した同時代の広告。",
+        "source_url": "https://www.loc.gov/pictures/item/2003689462/",
+        "image_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://www.loc.gov/pictures/item/2003689462/",
+        "rights_basis": "米国議会図書館は1896年刊行、Raff & Gammonの著作権表示、No known restrictions on publication、原資料のデジタル複製と記載。個人作者名のない企業名義の広告で、日本の公表後保護期間と米国戦時加算を考慮しても満了。原資料のJPEG配信画像を直接表示し確認。",
+        "credit": "Metropolitan Print Company / Library of Congress, LC-DIG-ppmsc-03761",
+        "checked_on": "2026-12-13"
+      }
+    }
   },
   "sun-fred-ott-sneeze-paper-preservation": {
     "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
@@ -89,9 +138,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-      "last_attempt": "2026-12-13T09:00:09.014640+00:00"
+      "last_attempt": "2026-12-13T09:02:26.777446+00:00"
     },
-    "last_attempt": "2026-12-13T09:00:09.232975+00:00",
+    "last_attempt": "2026-12-13T09:02:27.154155+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -142,9 +191,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-      "last_attempt": "2026-12-13T09:00:09.032883+00:00"
+      "last_attempt": "2026-12-13T09:02:26.862957+00:00"
     },
-    "last_attempt": "2026-12-13T09:00:09.281605+00:00",
+    "last_attempt": "2026-12-13T09:02:27.197910+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
