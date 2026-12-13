@@ -131,6 +131,19 @@ class MakoPosterTests(unittest.TestCase):
             self.assertIsNone(stories.reachable_poster(row))
             get.assert_called_once()
 
+    def test_loc_prints_jpeg(self):
+        row = item()
+        path = "/storage-services/service/pnp/ppmsc/03700/03761v.jpg"
+        url = "https://tile.loc.gov" + path
+        row["poster"]["image_url"] = url
+        self.assertEqual(stories.poster_url(row), url)
+        for invalid in ("https://tile.loc.gov.invalid.test" + path,
+                        "http://tile.loc.gov" + path, "https://tile.loc.gov:8443" + path,
+                        "https://tile.loc.gov/other.jpg", url + "?redirect=1", url + ".html"):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                row["poster"]["image_url"] = invalid
+                stories.poster_url(row)
+
     def test_institutional_host_and_lookalike(self):
         row=item()
         row["poster"]["image_url"]="https://collectionapi.metmuseum.org/api/collection/v1/iiif/123/456/main-image"
