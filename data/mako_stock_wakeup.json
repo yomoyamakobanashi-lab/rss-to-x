@@ -1,5 +1,5 @@
 {
   "queue_commit_sha": "27da0f928a35136abd2d5480075b1c7bc4467c16",
-  "requested_at_jst": "2026-12-13T17:59:49+09:00",
-  "reason": "Source-checked Vitascope draft with rights-checked image added after last stock run."
+  "requested_at_jst": "2026-12-13T18:02:05+09:00",
+  "reason": "Retry held LOC image through existing stock checks after #213."
 }
