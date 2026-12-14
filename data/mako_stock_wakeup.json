@@ -1,5 +1,5 @@
 {
   "queue_commit_sha": "ae6820ab21d3878750ffc88eb87bc61e82a3ba33",
-  "requested_at_jst": "2026-12-15T00:59:59+09:00",
-  "reason": "Three hourly schedules missing since 22:00 JST. Reconcile eight ready drafts and unmerged PR #212 without bypassing CI approval."
+  "requested_at_jst": "2026-12-15T04:00:21+09:00",
+  "reason": "No hourly stock runs recorded at 01:13, 02:13 or 03:13 JST. Reconcile eight ready drafts and unmerged PR #212 while retaining CI approval requirements."
 }
