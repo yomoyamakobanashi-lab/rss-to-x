@@ -77,6 +77,64 @@
   "sun-reynaud-praxinoscope-mirrors": {
     "status": "duplicate_or_published"
   },
+  "sun-mary-stuart-stop-substitution": {
+    "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
+      "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
+      "last_attempt": "2026-12-14T10:00:21.173940+00:00"
+    },
+    "last_attempt": "2026-12-14T10:00:21.779567+00:00",
+    "draft": {
+      "id": "sun-mary-stuart-stop-substitution",
+      "topic_key": "mary-stuart-stop-substitution",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "カメラを止めることで生まれた特殊効果",
+      "posts": [
+        "映画の特殊効果は、カメラを動かすことだけでなく、止めることからも生まれた。1895年の『メアリー女王の処刑』はその初期の実例だ。#まこの映画小話",
+        "米国議会図書館の解説によれば、撮影担当のウィリアム・ハイゼは撮影を中断し、俳優を人形に置き換えてから撮影を再開した。歴史上の事件を再現する短編だった。",
+        "こうした置換は初期のトリック映画で使われた技法の一つ。撮影された時間には中断があっても、上映される映像では連続した出来事として見せられる。",
+        "映画は現実の時間を記録するだけでなく、観客が感じる時間を作り直すこともできる。この短編は、その表現上の可能性を示す初期の例としても興味深い。"
+      ],
+      "sources": [
+        {
+          "name": "Library of Congress: The execution of Mary, Queen of Scots",
+          "url": "https://www.loc.gov/item/00694120/",
+          "supports": "Notes：1895年撮影、William Heiseによる撮影停止と人形への置換、Robert Thomaeの出演。Musserの映画史研究を参照した目録解説。"
+        },
+        {
+          "name": "Library of Congress: Innovative Animators",
+          "url": "https://www.loc.gov/loc/lcib/9906/animate.html",
+          "supports": "初期トリック映画で撮影停止、置換、多重露光などが用いられたこと。"
+        },
+        {
+          "name": "Wikimedia Commons: MaryExecution.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:MaryExecution.jpg",
+          "supports": "121–140行：1895年の映画からの静止画、米国PD。104行：原画像JPEG。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-14",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "The Execution of Mary Stuart (1895), film still",
+        "relation": "1895年の歴史再現映画の本編静止画。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MaryExecution.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:MaryExecution.jpg",
+        "rights_basis": "1895年米国公開の映画の静止画。Commonsで米国PD表示、LOCで制作年とClark没1950年を確認。日本でも旧法の映画の保護期間および米国戦時加算を考慮して満了。忠実な本編静止画。原画像リンクとJPEG 44KBを確認、直接取得は閲覧環境で失敗したため既存pipelineで検証する。",
+        "credit": "Edison Manufacturing Co. (1895) / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-14"
+      }
+    }
+  },
   "sun-marey-fremont-blacksmith-motion": {
     "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
     "status": "ready",
@@ -85,9 +143,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
       "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
-      "last_attempt": "2026-12-14T08:00:36.930341+00:00"
+      "last_attempt": "2026-12-14T10:00:21.327229+00:00"
     },
-    "last_attempt": "2026-12-14T08:00:37.782516+00:00",
+    "last_attempt": "2026-12-14T10:00:21.832500+00:00",
     "draft": {
       "id": "sun-marey-fremont-blacksmith-motion",
       "topic_key": "marey-fremont-blacksmith-motion",
@@ -138,9 +196,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
-      "last_attempt": "2026-12-14T08:00:37.204014+00:00"
+      "last_attempt": "2026-12-14T10:00:21.553514+00:00"
     },
-    "last_attempt": "2026-12-14T08:00:37.814364+00:00",
+    "last_attempt": "2026-12-14T10:00:21.876805+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -196,9 +254,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-      "last_attempt": "2026-12-14T08:00:37.344878+00:00"
+      "last_attempt": "2026-12-14T10:00:21.575769+00:00"
     },
-    "last_attempt": "2026-12-14T08:00:37.841054+00:00",
+    "last_attempt": "2026-12-14T10:00:21.915850+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -254,9 +312,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-      "last_attempt": "2026-12-14T08:00:37.436812+00:00"
+      "last_attempt": "2026-12-14T10:00:21.617467+00:00"
     },
-    "last_attempt": "2026-12-14T08:00:37.867346+00:00",
+    "last_attempt": "2026-12-14T10:00:21.955888+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -314,7 +372,7 @@
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
       "last_attempt": "2026-12-14T08:00:37.488692+00:00"
     },
-    "last_attempt": "2026-12-14T08:00:37.893812+00:00",
+    "last_attempt": "2026-12-14T10:00:21.994509+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -367,7 +425,7 @@
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
       "last_attempt": "2026-12-14T08:00:37.650154+00:00"
     },
-    "last_attempt": "2026-12-14T08:00:37.920427+00:00",
+    "last_attempt": "2026-12-14T10:00:22.032556+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -418,9 +476,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-      "last_attempt": "2026-12-14T06:49:22.336337+00:00"
+      "last_attempt": "2026-12-14T10:00:21.194658+00:00"
     },
-    "last_attempt": "2026-12-14T08:00:37.947415+00:00",
+    "last_attempt": "2026-12-14T10:00:22.070353+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
