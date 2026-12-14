@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-14T06:34:56+09:00",
-  "completed_today": 2,
+  "updated_jst": "2026-12-14T16:38:31+09:00",
+  "completed_today": 3,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -2545,6 +2545,87 @@
       "branch": "mako-research",
       "updated_at": "2026-12-14T06:34:56+09:00",
       "next_action": "単一パス機械処理による画像取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-marey-fremont-blacksmith-motion",
+      "topic_key": "marey-fremont-blacksmith-motion",
+      "weekday": 6,
+      "stage": "drafted",
+      "status": "source_checked",
+      "episode_guid": "",
+      "draft": {
+        "id": "sun-marey-fremont-blacksmith-motion",
+        "topic_key": "marey-fremont-blacksmith-motion",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "映画とは逆に、時間を一枚に重ねた写真",
+        "posts": [
+          "映画が誕生する直前、フランスでは鍛冶職人が槌を振るう動きを、一枚の写真に重ねて記録する研究が行われていた。#まこの映画小話",
+          "マイブリッジが動きを別々の写真に分けたのに対し、マレーは一枚の写真乾板に繰り返し露光した。1894年には技師フレモンがその方法で鍛冶作業を分析した。",
+          "槌が描く弧を重ねることで、作業に伴う身体の動きが可視化された。メトロポリタン美術館は、この研究を労働時のエネルギー消費の分析と結びつけている。",
+          "映画が連続する静止画から動きを再構成するのに対し、この写真は動きを一枚の静止画に集約する。時間をどう見せるかという点で、両者を対照的な映像表現として読むこともできる。"
+        ],
+        "sources": [
+          {
+            "name": "Metropolitan Museum of Art: Chronophotograph",
+            "url": "https://www.metmuseum.org/art/collection/search/265094",
+            "supports": "31–32行：マイブリッジの別々のネガとマレーの単一乾板への多重露光の違い、フレモンによる鍛冶作業の分析、労働のエネルギー研究。53–61行：1894年、作者、収蔵番号。"
+          },
+          {
+            "name": "Wikimedia Commons / Metropolitan Museum of Art",
+            "url": "https://commons.wikimedia.org/wiki/File:Chronophotograph_MET_DP156448.jpg",
+            "supports": "113–152行：鍛冶職人の槌の軌跡、作者、1894年、Met提供画像のCC0国際許諾。100–102行：JPEG原画像のリンクと容量。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-14",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "archival_photo",
+          "asset_title": "Étienne-Jules Marey and Charles Fremont, Chronophotograph (1894)",
+          "relation": "鍛冶作業の動きを一枚に重ねた連続写真の実物。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Chronophotograph_MET_DP156448.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
+          "license": "CC0 1.0",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Chronophotograph_MET_DP156448.jpg",
+          "rights_basis": "Met提供のデジタル画像にCC0 1.0 Universalを明示（147–152行）。日本を含む世界で商用複製可能。Commons原画像リンク・JPEG 1.06MBの記載を確認。直接取得は閲覧ツールで失敗したため実バイト取得は既存stock pipelineに委ねる。",
+          "credit": "Étienne-Jules Marey / Charles Fremont / Metropolitan Museum of Art, 1987.1054 / CC0 1.0",
+          "checked_on": "2026-12-14"
+        }
+      },
+      "sources": [
+        {
+          "name": "Metropolitan Museum of Art: Chronophotograph",
+          "url": "https://www.metmuseum.org/art/collection/search/265094",
+          "supports": "31–32行：マイブリッジの別々のネガとマレーの単一乾板への多重露光の違い、フレモンによる鍛冶作業の分析、労働のエネルギー研究。53–61行：1894年、作者、収蔵番号。"
+        },
+        {
+          "name": "Wikimedia Commons / Metropolitan Museum of Art",
+          "url": "https://commons.wikimedia.org/wiki/File:Chronophotograph_MET_DP156448.jpg",
+          "supports": "113–152行：鍛冶職人の槌の軌跡、作者、1894年、Met提供画像のCC0国際許諾。100–102行：JPEG原画像のリンクと容量。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Étienne-Jules Marey and Charles Fremont, Chronophotograph (1894)",
+        "relation": "鍛冶作業の動きを一枚に重ねた連続写真の実物。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chronophotograph_MET_DP156448.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
+        "license": "CC0 1.0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Chronophotograph_MET_DP156448.jpg",
+        "rights_basis": "Met提供のデジタル画像にCC0 1.0 Universalを明示（147–152行）。日本を含む世界で商用複製可能。Commons原画像リンク・JPEG 1.06MBの記載を確認。直接取得は閲覧ツールで失敗したため実バイト取得は既存stock pipelineに委ねる。",
+        "credit": "Étienne-Jules Marey / Charles Fremont / Metropolitan Museum of Art, 1987.1054 / CC0 1.0",
+        "checked_on": "2026-12-14"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-14T16:38:31+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
   ],
