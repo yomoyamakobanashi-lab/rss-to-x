@@ -273,8 +273,11 @@
       "story": {
         "kind": "story",
         "key": "mon-blair-witch-fiction",
-        "status": "reserved",
-        "reserved_at": "2026-12-14T22:00:20.546729+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-14T22:00:20.546729+09:00",
+        "buffer_id": "6b1fe871e708f23fdbd31899",
+        "external_link": "https://twitter.com/_macobana/status/2132460755387593028",
+        "confirmed_at": "2026-12-14T22:00:48.463700+09:00"
       }
     }
   },
