@@ -259,6 +259,14 @@
         "external_link": "https://twitter.com/_macobana/status/2132098264535007336",
         "confirmed_at": "2026-12-13T22:00:17.427069+09:00"
       }
+    },
+    "2026-12-14": {
+      "companion": {
+        "kind": "funny",
+        "key": "funny:1:extra-ep054-lottery",
+        "status": "reserved",
+        "reserved_at": "2026-12-14T13:00:03.498994+09:00"
+      }
     }
   },
   "used_story_ids": [
