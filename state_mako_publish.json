@@ -264,8 +264,11 @@
       "companion": {
         "kind": "funny",
         "key": "funny:1:extra-ep054-lottery",
-        "status": "reserved",
-        "reserved_at": "2026-12-14T13:00:03.498994+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-14T13:00:03.498994+09:00",
+        "buffer_id": "6b1f69ca5f81751efe488fe8",
+        "external_link": "https://twitter.com/_macobana/status/2132324750512783363",
+        "confirmed_at": "2026-12-14T13:00:13.484177+09:00"
       }
     }
   },
