@@ -1,5 +1,5 @@
 {
   "queue_commit_sha": "ae6820ab21d3878750ffc88eb87bc61e82a3ba33",
-  "requested_at_jst": "2026-12-14T18:59:58+09:00",
-  "reason": "Queue updated after last stock run. Verify new Mary Stuart image and reconcile ready drafts while preserving PR #212 CI requirements."
+  "requested_at_jst": "2026-12-15T00:59:59+09:00",
+  "reason": "Three hourly schedules missing since 22:00 JST. Reconcile eight ready drafts and unmerged PR #212 without bypassing CI approval."
 }
