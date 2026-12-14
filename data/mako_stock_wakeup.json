@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "b55ba7a57aa2347f25aaa6c5a0ed766f32981664",
-  "requested_at_jst": "2026-12-14T10:00:06+09:00",
-  "reason": "No stock run since 07:00 JST. Reconcile six ready drafts and unmerged PR #212 after three missed schedules. Preserve required CI approval."
+  "queue_commit_sha": "4c7ccb723347dc0b64f06074423031f1fd3d247b",
+  "requested_at_jst": "2026-12-14T17:00:17+09:00",
+  "reason": "Queue updated after last stock run. Verify new Marey image and reconcile ready drafts while preserving PR #212 CI requirements."
 }
