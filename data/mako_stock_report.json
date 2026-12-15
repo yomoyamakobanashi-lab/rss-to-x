@@ -77,6 +77,64 @@
   "sun-reynaud-praxinoscope-mirrors": {
     "status": "duplicate_or_published"
   },
+  "sun-eglinton-tournament-magic-lantern": {
+    "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg/960px-Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg",
+      "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
+      "last_attempt": "2026-12-15T09:00:29.530594+00:00"
+    },
+    "last_attempt": "2026-12-15T09:00:30.106123+00:00",
+    "draft": {
+      "id": "sun-eglinton-tournament-magic-lantern",
+      "topic_key": "eglinton-tournament-magic-lantern",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "映画以前にもあった、イベントの映像化",
+      "posts": [
+        "映画が誕生する半世紀以上前、英国の馬上槍試合はスクリーンで楽しむためのガラス絵にもなった。1839年のエグリントン・トーナメントだ。#まこの映画小話",
+        "メトロポリタン美術館には、この催しを題材にした幻灯機用スライドが残る。木枠に収められた横長のガラスには、色鮮やかな騎馬の場面が三つ並んでいる。",
+        "幻灯機は光源とレンズでガラス絵を投影する装置。同館はこの資料を、当時の催しの人気を背景に作られた関連商品の一つと位置づけている。",
+        "話題の出来事を別の媒体で再び楽しむ。現代のイベント映像や関連商品と重ねてみると、映画以前にも映像と商業の結びつきがあったことが見えてくる。"
+      ],
+      "sources": [
+        {
+          "name": "The Metropolitan Museum of Art: Eglinton Tournament Magic Lantern Slide",
+          "url": "https://www.metmuseum.org/art/collection/search/35929",
+          "supports": "1839年の馬上槍試合の人気を背景とした関連商品、ゴシック復興との関係、ガラス・絵具・木製の資料。"
+        },
+        {
+          "name": "The Metropolitan Museum of Art: The Magic Lantern",
+          "url": "https://www.metmuseum.org/art/collection/search/365307",
+          "supports": "幻灯機は光源とレンズで手彩色ガラス絵を投影する装置。"
+        },
+        {
+          "name": "Wikimedia Commons: Eglinton Tournament Magic Lantern Slide",
+          "url": "https://commons.wikimedia.org/wiki/File:Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg",
+          "supports": "100–102行：画像サイズと縮小版、119–149行：収蔵情報、所蔵館提供とCC0。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-15",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Eglinton Tournament Magic Lantern Slide (Met 2013.136)",
+        "relation": "1839年の馬上槍試合を題材とする映画以前の投影用ガラス絵の現物写真。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg/960px-Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg",
+        "license": "CC0 1.0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg",
+        "rights_basis": "所蔵館提供画像のCC0 1.0 Universal表示を確認。日本を含む世界で商用利用可能。960×236縮小版を直接表示し木枠と三つの騎馬場面を目視確認。",
+        "credit": "The Metropolitan Museum of Art, Gift of Ed and Pieper Dittus, 2013 (2013.136), CC0 1.0",
+        "checked_on": "2026-12-15"
+      }
+    }
+  },
   "tue-hayward-empire-camera-case": {
     "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
     "status": "ready",
@@ -85,9 +143,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
-      "last_attempt": "2026-12-15T03:28:08.248200+00:00"
+      "last_attempt": "2026-12-15T09:00:29.671120+00:00"
     },
-    "last_attempt": "2026-12-15T07:00:40.490166+00:00",
+    "last_attempt": "2026-12-15T09:00:30.168586+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -135,7 +193,7 @@
       "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
       "last_attempt": "2026-12-15T07:00:40.197329+00:00"
     },
-    "last_attempt": "2026-12-15T07:00:40.541146+00:00",
+    "last_attempt": "2026-12-15T09:00:30.221723+00:00",
     "draft": {
       "id": "sun-mary-stuart-stop-substitution",
       "topic_key": "mary-stuart-stop-substitution",
@@ -193,7 +251,7 @@
       "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
       "last_attempt": "2026-12-15T07:00:40.280609+00:00"
     },
-    "last_attempt": "2026-12-15T07:00:40.592120+00:00",
+    "last_attempt": "2026-12-15T09:00:30.275172+00:00",
     "draft": {
       "id": "sun-marey-fremont-blacksmith-motion",
       "topic_key": "marey-fremont-blacksmith-motion",
@@ -244,9 +302,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
-      "last_attempt": "2026-12-15T03:28:08.476199+00:00"
+      "last_attempt": "2026-12-15T09:00:29.799419+00:00"
     },
-    "last_attempt": "2026-12-15T07:00:40.642554+00:00",
+    "last_attempt": "2026-12-15T09:00:30.328418+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -302,9 +360,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-      "last_attempt": "2026-12-15T03:28:08.636397+00:00"
+      "last_attempt": "2026-12-15T09:00:29.823009+00:00"
     },
-    "last_attempt": "2026-12-15T07:00:40.694208+00:00",
+    "last_attempt": "2026-12-15T09:00:30.380695+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -360,9 +418,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-      "last_attempt": "2026-12-15T07:00:39.922289+00:00"
+      "last_attempt": "2026-12-15T09:00:29.867121+00:00"
     },
-    "last_attempt": "2026-12-15T07:00:40.745140+00:00",
+    "last_attempt": "2026-12-15T09:00:30.434023+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -418,9 +476,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-      "last_attempt": "2026-12-15T07:00:39.967726+00:00"
+      "last_attempt": "2026-12-15T09:00:29.902892+00:00"
     },
-    "last_attempt": "2026-12-15T07:00:40.796133+00:00",
+    "last_attempt": "2026-12-15T09:00:30.487346+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -473,7 +531,7 @@
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
       "last_attempt": "2026-12-15T07:00:40.173868+00:00"
     },
-    "last_attempt": "2026-12-15T07:00:40.845880+00:00",
+    "last_attempt": "2026-12-15T09:00:30.540920+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -526,7 +584,7 @@
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
       "last_attempt": "2026-12-15T07:00:40.221185+00:00"
     },
-    "last_attempt": "2026-12-15T07:00:40.896490+00:00",
+    "last_attempt": "2026-12-15T09:00:30.594467+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
