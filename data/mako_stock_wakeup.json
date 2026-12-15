@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "0847e41611355e01ea65e1f129d915a9806b214d",
-  "requested_at_jst": "2026-12-15T16:00:16+09:00",
-  "reason": "No stock runs recorded for 13:13, 14:13 or 15:13 JST. Reconcile nine ready drafts and unmerged PR #212 without bypassing required CI."
+  "queue_commit_sha": "0103c1e091ad65ab7eca2dc3f9499e949b60091f",
+  "requested_at_jst": "2026-12-15T18:00:09+09:00",
+  "reason": "Process source_checked sun-eglinton-tournament-magic-lantern added after the latest stock run. Preserve PR #212 CI requirements."
 }
