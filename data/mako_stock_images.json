@@ -3,22 +3,43 @@
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
-    "digest": "617c6d8717335c8e462792e088c104ab6df4e61baddf73aaca3f936b9d425dc2",
-    "last_attempt": "2026-12-15T02:00:16.204759+00:00"
+    "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
+    "last_attempt": "2026-12-15T02:01:37.717157+00:00"
+  },
+  "sun-reynaud-live-music": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+    "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
+    "last_attempt": "2026-12-15T02:01:37.867541+00:00"
+  },
+  "sun-zoetrope-shared-animation": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+    "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
+    "last_attempt": "2026-12-15T02:01:37.930270+00:00"
+  },
+  "sun-rarebit-fiend-dream-effects": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
+    "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
+    "last_attempt": "2026-12-15T02:01:37.980509+00:00"
   },
   "sun-vitascope-edison-branding": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
     "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-    "last_attempt": "2026-12-15T02:00:16.321373+00:00"
+    "last_attempt": "2026-12-15T02:01:38.021332+00:00"
   },
   "sun-fred-ott-sneeze-paper-preservation": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
     "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-    "last_attempt": "2026-12-15T02:00:16.556785+00:00"
+    "last_attempt": "2026-12-15T02:01:38.113775+00:00"
   },
   "sun-mary-stuart-stop-substitution": {
     "status": "verified_existing_asset",
@@ -40,26 +61,5 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
     "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
     "last_attempt": "2026-12-15T02:00:16.910793+00:00"
-  },
-  "sun-reynaud-live-music": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
-    "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
-    "last_attempt": "2026-12-14T22:23:52.752727+00:00"
-  },
-  "sun-zoetrope-shared-animation": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
-    "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-    "last_attempt": "2026-12-14T22:23:53.015523+00:00"
-  },
-  "sun-rarebit-fiend-dream-effects": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
-    "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-    "last_attempt": "2026-12-14T22:23:53.094765+00:00"
   }
 }
