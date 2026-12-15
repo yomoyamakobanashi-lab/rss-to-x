@@ -1,24 +1,45 @@
 {
+  "tue-hayward-empire-camera-case": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
+    "digest": "617c6d8717335c8e462792e088c104ab6df4e61baddf73aaca3f936b9d425dc2",
+    "last_attempt": "2026-12-15T02:00:16.204759+00:00"
+  },
+  "sun-vitascope-edison-branding": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
+    "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
+    "last_attempt": "2026-12-15T02:00:16.321373+00:00"
+  },
+  "sun-fred-ott-sneeze-paper-preservation": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
+    "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
+    "last_attempt": "2026-12-15T02:00:16.556785+00:00"
+  },
   "sun-mary-stuart-stop-substitution": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
     "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
-    "last_attempt": "2026-12-14T22:23:51.893373+00:00"
+    "last_attempt": "2026-12-15T02:00:16.642320+00:00"
   },
   "sun-kinetoscope-private-viewing": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
     "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-    "last_attempt": "2026-12-14T22:23:52.097013+00:00"
+    "last_attempt": "2026-12-15T02:00:16.746770+00:00"
   },
   "sun-marey-fremont-blacksmith-motion": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
     "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
-    "last_attempt": "2026-12-14T22:23:52.397191+00:00"
+    "last_attempt": "2026-12-15T02:00:16.910793+00:00"
   },
   "sun-reynaud-live-music": {
     "status": "verified_existing_asset",
@@ -40,19 +61,5 @@
     "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
     "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
     "last_attempt": "2026-12-14T22:23:53.094765+00:00"
-  },
-  "sun-vitascope-edison-branding": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
-    "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-    "last_attempt": "2026-12-14T19:00:43.066836+00:00"
-  },
-  "sun-fred-ott-sneeze-paper-preservation": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
-    "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-    "last_attempt": "2026-12-14T19:00:43.158223+00:00"
   }
 }
