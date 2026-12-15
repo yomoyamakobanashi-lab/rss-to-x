@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "4de53efaf98023146146b4266a5a89512a319282",
-  "requested_at_jst": "2026-12-15T10:59:55+09:00",
-  "reason": "Process source_checked tue-hayward-empire-camera-case added after the last scheduled stock run. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "0847e41611355e01ea65e1f129d915a9806b214d",
+  "requested_at_jst": "2026-12-15T11:01:14+09:00",
+  "reason": "Validate corrected Sunday trivia weekday for Hayward camera case after Invalid category in 49443005008. Preserve PR #212 CI requirements."
 }
