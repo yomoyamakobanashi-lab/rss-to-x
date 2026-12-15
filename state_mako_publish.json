@@ -289,6 +289,12 @@
         "buffer_id": "6b20b3a88f61f5c2da4c9e8f",
         "external_link": "https://twitter.com/_macobana/status/2132678937469677621",
         "confirmed_at": "2026-12-15T12:27:37.649733+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "tue-manchurian-mkultra",
+        "status": "reserved",
+        "reserved_at": "2026-12-15T22:00:16.725631+09:00"
       }
     }
   },
@@ -305,7 +311,8 @@
     "fri-the-witch",
     "sat-jaws-broken-shark",
     "sun-melies-moon",
-    "mon-blair-witch-fiction"
+    "mon-blair-witch-fiction",
+    "tue-manchurian-mkultra"
   ],
   "start_jst": "2026-12-01"
 }
