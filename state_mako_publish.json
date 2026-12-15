@@ -293,8 +293,11 @@
       "story": {
         "kind": "story",
         "key": "tue-manchurian-mkultra",
-        "status": "reserved",
-        "reserved_at": "2026-12-15T22:00:16.725631+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-15T22:00:16.725631+09:00",
+        "buffer_id": "6b2139e9aa2253115b7202f2",
+        "external_link": "https://twitter.com/_macobana/status/2132823106171338803",
+        "confirmed_at": "2026-12-15T22:00:36.838936+09:00"
       }
     }
   },
