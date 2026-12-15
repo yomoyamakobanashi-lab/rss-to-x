@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-14T18:29:27+09:00",
-  "completed_today": 4,
+  "updated_jst": "2026-12-15T10:26:18+09:00",
+  "completed_today": 1,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -2716,6 +2716,77 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-14T18:29:27+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "tue-hayward-empire-camera-case",
+      "topic_key": "hayward-empire-camera-case",
+      "weekday": 1,
+      "stage": "drafted",
+      "status": "source_checked",
+      "episode_guid": "",
+      "draft": {
+        "id": "tue-hayward-empire-camera-case",
+        "topic_key": "hayward-empire-camera-case",
+        "weekday": 1,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "映画史を物語る傷だらけの革鞄",
+        "posts": [
+          "映画史の資料はフィルムだけではない。ニュージーランドの博物館には、1920年代の映画撮影機と傷だらけの革ケースが残されている。#まこの映画小話",
+          "オークランド博物館の目録によれば、英国製の35mm撮影機をラダル・ヘイワードが『Rewi’s Last Stand』（1925年）と『Te Kooti’s Trail』（1927年）の撮影に使用した。",
+          "木製の撮影機と革ケースは同じ収蔵番号で管理されている。写真に写るのはケースそのもの。傷の由来までは目録から分からない。",
+          "完成した映像からは見えない、機材を運び、保管するという映画制作の物質的な側面。こうした道具も映画史を読む手掛かりになる。"
+        ],
+        "sources": [
+          {
+            "name": "Auckland Museum collection metadata / Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Camera,_motion_picture_(silent)_(AM_1974.103.2-18).jpg",
+            "supports": "103行：原画像JPEG。120–128、146–152行：英国製35mm撮影機、木製本体と革ケース、Haywardによる1925年・1927年の作品撮影。161–174行：CC BY 4.0。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-15",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "archival_photo",
+          "asset_title": "Empire No 3 cinematograph camera leather case, Auckland Museum 1974.103.2",
+          "relation": "二本の無声映画に使用された撮影機に付属する革製ケースの現物写真。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Camera,_motion_picture_(silent)_(AM_1974.103.2-18).jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
+          "license": "CC BY 4.0",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Camera,_motion_picture_(silent)_(AM_1974.103.2-18).jpg",
+          "rights_basis": "所蔵館によるCC BY 4.0 International明示。日本を含む商用利用可、帰属・ライセンスリンク・変更表示が条件。原画像を開き革ケースと収蔵番号を目視確認。",
+          "credit": "Auckland Museum / 1974.103.2 / CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ （原画像、配信時縮小の場合あり）",
+          "checked_on": "2026-12-15"
+        }
+      },
+      "sources": [
+        {
+          "name": "Auckland Museum collection metadata / Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Camera,_motion_picture_(silent)_(AM_1974.103.2-18).jpg",
+          "supports": "103行：原画像JPEG。120–128、146–152行：英国製35mm撮影機、木製本体と革ケース、Haywardによる1925年・1927年の作品撮影。161–174行：CC BY 4.0。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Empire No 3 cinematograph camera leather case, Auckland Museum 1974.103.2",
+        "relation": "二本の無声映画に使用された撮影機に付属する革製ケースの現物写真。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Camera,_motion_picture_(silent)_(AM_1974.103.2-18).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
+        "license": "CC BY 4.0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Camera,_motion_picture_(silent)_(AM_1974.103.2-18).jpg",
+        "rights_basis": "所蔵館によるCC BY 4.0 International明示。日本を含む商用利用可、帰属・ライセンスリンク・変更表示が条件。原画像を開き革ケースと収蔵番号を目視確認。",
+        "credit": "Auckland Museum / 1974.103.2 / CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ （原画像、配信時縮小の場合あり）",
+        "checked_on": "2026-12-15"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-15T10:26:18+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
