@@ -7,6 +7,35 @@ from scripts.mako_image_enricher import materialize, collect
 from unittest.mock import patch
 
 class StockPipelineTest(unittest.TestCase):
+    def test_loc_cdn_uses_same_approved_storage_resource(self):
+        asset = {
+            "status": "rights_checked",
+            "asset_kind": "historical_art",
+            "asset_title": "The zoopraxiscope - a couple waltzing (c.1893)",
+            "relation": "回転によって踊る二人の動きを表現する彩色石版画の円盤。",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_zoopraxiscope_-_a_couple_waltzing_LCCN00650865.jpg",
+            "image_url": "https://cdn.loc.gov/service/pnp/ppmsca/05900/05949v.jpg",
+            "license": "public_domain",
+            "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_zoopraxiscope_-_a_couple_waltzing_LCCN00650865.jpg",
+            "rights_basis": "1893年頃制作・米国登録、作者1904年没。CommonsのPD表示およびLOCの公開制限なしを確認。日本の旧保護期間と戦時加算を含め満了。原資料の忠実なデジタル複製。配布JPEG URLは資料本文で確認済み、実取得は既存pipelineで検証する。",
+            "credit": "Eadweard Muybridge / Library of Congress, LC-DIG-ppmsca-05949 (Public Domain)",
+            "checked_on": "2026-12-16"
+        }
+        original = asset["image_url"]
+        expected = "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg"
+        for entry in ({"draft": {"id": "x", "related_image": asset}},
+                      {"draft": {"id": "x"}, "image": asset}):
+            row = materialize(entry)
+            self.assertEqual(approved_asset(row), ("related_image", expected))
+            self.assertEqual(row["related_image"], dict(asset, image_url=expected))
+            self.assertEqual(asset["image_url"], original)
+        for invalid in (original + "?v=1", original.replace("gov/", "gov.example/"),
+                        original.replace("05900", ".."), original.replace("https:", "http:")):
+            with self.assertRaises(ValueError):
+                materialize({"draft": {"id": "x", "related_image": dict(asset, image_url=invalid)}})
+        with self.assertRaises(ValueError):
+            materialize({"draft": {"id": "x", "related_image": dict(asset, rights_basis="")}})
+
     def test_append_preserves_old_rows(self):
         old = [{"id":"a","topic_key":"x","posts":["日本語"]}]
         new = [{"id":"b","topic_key":"y"}]

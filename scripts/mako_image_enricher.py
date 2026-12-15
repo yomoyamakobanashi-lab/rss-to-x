@@ -66,13 +66,30 @@ def enrich(row):
 def fingerprint(row):
     return hashlib.sha256(json.dumps(row, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
 
+def normalize_loc_jpeg(asset):
+    """Use the approved LOC storage endpoint for the identical P&P resource."""
+    if not isinstance(asset, dict) or asset.get("status") != "rights_checked":
+        return
+    url = asset.get("image_url")
+    if not isinstance(url, str):
+        return
+    match = re.fullmatch(
+        r"https://cdn\.loc\.gov(/service/pnp/[A-Za-z0-9_-]+/[0-9]+/[A-Za-z0-9_-]+\.jpg)", url
+    )
+    if match:
+        asset["image_url"] = "https://tile.loc.gov/storage-services" + match.group(1)
+
+
 def materialize(item):
     """Attach only a previously cleared separate asset record; never candidate metadata."""
     row = copy.deepcopy(item["draft"])
+    for key in ("related_image", "poster"):
+        normalize_loc_jpeg(row.get(key))
     image = item.get("image") or {}
     if not bank.visual_assets(row) and image.get("status") == "rights_checked":
         field = "related_image" if image.get("asset_kind") else "poster"
         row[field] = copy.deepcopy(image)
+        normalize_loc_jpeg(row[field])
         bank.visual_assets(row)
     return row
 
