@@ -87,7 +87,7 @@
       "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
       "last_attempt": "2026-12-15T23:45:02.800107+00:00"
     },
-    "last_attempt": "2026-12-15T23:45:02.995810+00:00",
+    "last_attempt": "2026-12-16T04:01:45.060859+00:00",
     "draft": {
       "id": "sun-muybridge-waltzing-disc",
       "topic_key": "muybridge-waltzing-disc",
@@ -130,6 +130,59 @@
       }
     }
   },
+  "sun-paris-cries-magic-lantern-1737": {
+    "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
+      "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
+      "last_attempt": "2026-12-16T04:01:44.038376+00:00"
+    },
+    "last_attempt": "2026-12-16T04:01:45.104847+00:00",
+    "draft": {
+      "id": "sun-paris-cries-magic-lantern-1737",
+      "topic_key": "paris-cries-magic-lantern-1737",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "映画以前、幻灯機はパリの風俗画に登場した",
+      "posts": [
+        "映画館が生まれるより150年以上前、幻灯機はすでにパリの風俗を描く版画の題材になっていた。1737年の一枚がメトロポリタン美術館に残る。#まこの映画小話",
+        "版画はブーシャルドンの原画をもとにカイリュスが制作したもの。「パリの物売りの声」というシリーズに属し、箱型の装置と、その傍らに立つ人物が描かれている。",
+        "興味深いのは、幻灯機が発明家の肖像や科学の図解ではなく、都市の生活を扱うシリーズに収められていることだ。これは映像文化を技術だけでなく風俗から考える手掛かりになる。",
+        "映画史をカメラの発明からだけ考えると、映像を見せる人と見る人の歴史が見えにくい。この版画からは、映画以前の映像文化にも目を向けたくなる。"
+      ],
+      "sources": [
+        {
+          "name": "The Metropolitan Museum of Art: The Magic Lantern",
+          "url": "https://www.metmuseum.org/art/collection/search/398287",
+          "supports": "1737年、カイリュスによるブーシャルドン原画の版画、パリの物売りの声シリーズ、作品番号53.600.588(9)、画像のPublic Domain表示。画像には装置と人物が描かれる。"
+        },
+        {
+          "name": "The Metropolitan Museum of Art: Open Access",
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "supports": "パブリックドメイン作品画像をCC0で無制限に利用できる方針。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-16",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "The Magic Lantern (1737), 53.600.588(9)",
+        "relation": "映画以前の幻灯機を扱う人物を描いたパリの風俗版画。",
+        "source_url": "https://www.metmuseum.org/art/collection/search/398287",
+        "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
+        "license": "CC0",
+        "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
+        "rights_basis": "作品ページのPublic Domain表示と所蔵館のCC0方針を確認。日本を含む商用利用可。作者1765年没、原画作者1762年没。作品ページの画像リンクを直接開き表示確認済み。",
+        "credit": "Anne Claude Philippe de Tubières, comte de Caylus, after Edme Bouchardon / The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1953 (CC0)",
+        "checked_on": "2026-12-16"
+      }
+    }
+  },
   "sun-eglinton-tournament-magic-lantern": {
     "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
     "status": "ready",
@@ -140,7 +193,7 @@
       "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
       "last_attempt": "2026-12-15T23:45:02.464008+00:00"
     },
-    "last_attempt": "2026-12-15T23:45:03.040098+00:00",
+    "last_attempt": "2026-12-16T04:01:45.148501+00:00",
     "draft": {
       "id": "sun-eglinton-tournament-magic-lantern",
       "topic_key": "eglinton-tournament-magic-lantern",
@@ -198,7 +251,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-15T23:45:02.553788+00:00"
     },
-    "last_attempt": "2026-12-15T23:45:03.084125+00:00",
+    "last_attempt": "2026-12-16T04:01:45.192757+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -244,9 +297,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
       "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
-      "last_attempt": "2026-12-15T22:02:49.786630+00:00"
+      "last_attempt": "2026-12-16T04:01:44.655499+00:00"
     },
-    "last_attempt": "2026-12-15T23:45:03.128269+00:00",
+    "last_attempt": "2026-12-16T04:01:45.236323+00:00",
     "draft": {
       "id": "sun-mary-stuart-stop-substitution",
       "topic_key": "mary-stuart-stop-substitution",
@@ -304,7 +357,7 @@
       "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
       "last_attempt": "2026-12-15T23:45:02.397512+00:00"
     },
-    "last_attempt": "2026-12-15T23:45:03.173886+00:00",
+    "last_attempt": "2026-12-16T04:01:45.280432+00:00",
     "draft": {
       "id": "sun-marey-fremont-blacksmith-motion",
       "topic_key": "marey-fremont-blacksmith-motion",
@@ -357,7 +410,7 @@
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
       "last_attempt": "2026-12-15T23:45:02.710935+00:00"
     },
-    "last_attempt": "2026-12-15T23:45:03.218551+00:00",
+    "last_attempt": "2026-12-16T04:01:45.324001+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -415,7 +468,7 @@
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
       "last_attempt": "2026-12-15T23:45:02.738342+00:00"
     },
-    "last_attempt": "2026-12-15T23:45:03.263375+00:00",
+    "last_attempt": "2026-12-16T04:01:45.367653+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -471,9 +524,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-      "last_attempt": "2026-12-15T22:02:49.410828+00:00"
+      "last_attempt": "2026-12-16T04:01:44.113707+00:00"
     },
-    "last_attempt": "2026-12-15T23:45:03.307730+00:00",
+    "last_attempt": "2026-12-16T04:01:45.412119+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -529,9 +582,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-      "last_attempt": "2026-12-15T22:02:49.462735+00:00"
+      "last_attempt": "2026-12-16T04:01:44.173628+00:00"
     },
-    "last_attempt": "2026-12-15T23:45:03.352969+00:00",
+    "last_attempt": "2026-12-16T04:01:45.455633+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -582,9 +635,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-      "last_attempt": "2026-12-15T22:02:49.677210+00:00"
+      "last_attempt": "2026-12-16T04:01:44.532110+00:00"
     },
-    "last_attempt": "2026-12-15T23:45:03.396912+00:00",
+    "last_attempt": "2026-12-16T04:01:45.500197+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -635,9 +688,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-      "last_attempt": "2026-12-15T22:02:49.909123+00:00"
+      "last_attempt": "2026-12-16T04:01:44.868093+00:00"
     },
-    "last_attempt": "2026-12-15T23:45:03.440689+00:00",
+    "last_attempt": "2026-12-16T04:01:45.544024+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
