@@ -84,7 +84,7 @@ def normalize_stock_asset(field, asset):
     normalize_loc_jpeg(asset)
     if (field == "related_image" and isinstance(asset, dict)
             and asset.get("status") == "rights_checked"
-            and asset.get("asset_kind") == "historical_device"):
+            and asset.get("asset_kind") in ("historical_device", "historical_advertisement")):
         asset["asset_kind"] = "related_object"
 
 
