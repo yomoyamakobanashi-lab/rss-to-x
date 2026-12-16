@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "5898204590ca148bbe0c40ae9f4208f4e5146e24",
-  "requested_at_jst": "2026-12-16T21:00:03+09:00",
-  "reason": "Process source_checked and rights_checked sun-thaumatrope-bird-cage added after stock run 49773717431. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "46c59e21656ee8e1a57c1b32e4cf6b44f8defb47",
+  "requested_at_jst": "2026-12-17T01:00:14+09:00",
+  "reason": "Process source_checked and rights_checked thu-kinetophone-1913-sync added after stock run 49802560805. Preserve PR #212 CI requirements."
 }
