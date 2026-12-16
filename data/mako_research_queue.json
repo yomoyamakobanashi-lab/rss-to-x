@@ -3215,6 +3215,97 @@
       "updated_at": "2026-12-16T20:25:46+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
+    },
+    {
+      "id": "sun-alice-1903-family-cast",
+      "topic_key": "alice-1903-family-cast",
+      "weekday": 6,
+      "stage": "drafted",
+      "status": "source_checked",
+      "episode_guid": "",
+      "draft": {
+        "id": "sun-alice-1903-family-cast",
+        "topic_key": "alice-1903-family-cast",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "最初のアリス映画には監督の飼い猫が出ていた",
+        "posts": [
+          "映画史上最初の『不思議の国のアリス』には、監督の家の猫が出演していた。1903年、英国で作られた無声映画の話だ。#まこの映画小話",
+          "監督はセシル・ヘップワースとパーシー・ストウ。ヘップワース自身はカエルの従者、妻は赤の女王を演じ、チェシャ猫には家の猫が起用されたとBFIは紹介している。",
+          "映像は原作のジョン・テニエルの挿絵を踏まえて作られた。後世に残ったフィルムはひどく傷んでいたが、英国映画協会が修復し、当時の着色も復元した。",
+          "巨大な製作費やCGがなくても、身近な人や動物を使って異世界を作ることはできる。映画の黎明期のアリスには、そんな手作りの魅力がある。"
+        ],
+        "sources": [
+          {
+            "name": "BFI Player: Alice in Wonderland (1903)",
+            "url": "https://player.bfi.org.uk/free/film/watch-alice-in-wonderland-1903-online",
+            "supports": "最初の映画化、監督夫妻の出演、家の猫、テニエルの挿絵、損傷素材からの復元。"
+          },
+          {
+            "name": "AFI Catalog: Alice in Wonderland",
+            "url": "https://catalog.afi.com/Film/31529-ALICE-IN-WONDERLAND",
+            "supports": "1903年作品、監督・出演者、BFIによる復元。"
+          },
+          {
+            "name": "Wikimedia Commons: Alice in Wonderland 1903 film title.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File:Alice_in_Wonderland_1903_film_title.jpg",
+            "supports": "未修復版のタイトル画面、1903年、PD-old-70-expiredと米国PD。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-16",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "film_still",
+          "asset_title": "Alice in Wonderland 1903 film title.jpg",
+          "relation": "1903年の映画化作品そのもののタイトル画面。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Alice_in_Wonderland_1903_film_title.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Alice_in_Wonderland_1903_film_title.jpg",
+          "license": "Public Domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Alice_in_Wonderland_1903_film_title.jpg",
+          "rights_basis": "未修復の1903年映画の静止画。Commonsで著作者1953年没、死後70年経過および米国PDを確認。日本でも旧法・現行法の映画保護期間および英国戦時加算を考慮して満了。原画像表示確認。",
+          "credit": "Cecil M. Hepworth / Wikimedia Commons (Public Domain)",
+          "checked_on": "2026-12-16"
+        }
+      },
+      "sources": [
+        {
+          "name": "BFI Player: Alice in Wonderland (1903)",
+          "url": "https://player.bfi.org.uk/free/film/watch-alice-in-wonderland-1903-online",
+          "supports": "最初の映画化、監督夫妻の出演、家の猫、テニエルの挿絵、損傷素材からの復元。"
+        },
+        {
+          "name": "AFI Catalog: Alice in Wonderland",
+          "url": "https://catalog.afi.com/Film/31529-ALICE-IN-WONDERLAND",
+          "supports": "1903年作品、監督・出演者、BFIによる復元。"
+        },
+        {
+          "name": "Wikimedia Commons: Alice in Wonderland 1903 film title.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Alice_in_Wonderland_1903_film_title.jpg",
+          "supports": "未修復版のタイトル画面、1903年、PD-old-70-expiredと米国PD。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "film_still",
+        "asset_title": "Alice in Wonderland 1903 film title.jpg",
+        "relation": "1903年の映画化作品そのもののタイトル画面。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alice_in_Wonderland_1903_film_title.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Alice_in_Wonderland_1903_film_title.jpg",
+        "license": "Public Domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Alice_in_Wonderland_1903_film_title.jpg",
+        "rights_basis": "未修復の1903年映画の静止画。Commonsで著作者1953年没、死後70年経過および米国PDを確認。日本でも旧法・現行法の映画保護期間および英国戦時加算を考慮して満了。原画像表示確認。",
+        "credit": "Cecil M. Hepworth / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-16"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-16T21:31:59+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
     }
   ],
   "schema_version": 2,
