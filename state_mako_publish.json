@@ -309,6 +309,12 @@
         "buffer_id": "6b220d0911a78920f8645292",
         "external_link": "https://twitter.com/_macobana/status/2133049784608940100",
         "confirmed_at": "2026-12-16T13:01:14.564382+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "wed-caligari-expressionism",
+        "status": "reserved",
+        "reserved_at": "2026-12-16T22:00:24.472991+09:00"
       }
     }
   },
@@ -326,7 +332,8 @@
     "sat-jaws-broken-shark",
     "sun-melies-moon",
     "mon-blair-witch-fiction",
-    "tue-manchurian-mkultra"
+    "tue-manchurian-mkultra",
+    "wed-caligari-expressionism"
   ],
   "start_jst": "2026-12-01"
 }
