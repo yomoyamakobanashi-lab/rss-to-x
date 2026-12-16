@@ -87,7 +87,7 @@
       "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
       "last_attempt": "2026-12-16T08:00:15.767402+00:00"
     },
-    "last_attempt": "2026-12-16T09:00:38.022599+00:00",
+    "last_attempt": "2026-12-16T09:03:09.692580+00:00",
     "draft": {
       "id": "sun-muybridge-waltzing-disc",
       "topic_key": "muybridge-waltzing-disc",
@@ -131,8 +131,57 @@
     }
   },
   "sun-holmes-stereoscope-1859": {
-    "status": "hold",
-    "reason": "Invalid related image kind: sun-holmes-stereoscope-1859"
+    "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Holmes_stereoscope.jpg",
+      "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
+      "last_attempt": "2026-12-16T09:03:08.584568+00:00"
+    },
+    "last_attempt": "2026-12-16T09:03:09.736490+00:00",
+    "draft": {
+      "id": "sun-holmes-stereoscope-1859",
+      "topic_key": "holmes-stereoscope-1859",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "映画以前、家庭で楽しまれた3D写真",
+      "posts": [
+        "3D映像を家庭で楽しむ文化は、映画の誕生よりも古い。1859年、医師で詩人のオリバー・ウェンデル・ホームズは手持ち式の立体写真鑑賞器を考案した。#まこの映画小話",
+        "左右の目に少し異なる写真を見せることで、平面の写真が奥行きを持って見える。掲載画像はホームズ式立体鏡の復刻品だ。",
+        "19世紀後半には立体写真が家庭に普及し、観光地などの写真カードが通信販売や店頭で売られた。学校でも教材として使われたという。",
+        "動く映像ではないが、遠い場所を目の前に感じさせる娯楽だった。映画史を鑑賞体験の歴史として考えるなら、こうした家庭の光学玩具にも注目したい。"
+      ],
+      "sources": [
+        {
+          "name": "Library of Congress: Stereograph Cards — About this Collection",
+          "url": "https://www.loc.gov/collections/stereograph-cards/about-this-collection/",
+          "supports": "左右の写真による立体視、1859年のホームズの手持ち式鑑賞器、19世紀末の家庭での普及、通信販売や教育利用。 "
+        },
+        {
+          "name": "Wikimedia Commons: Holmes stereoscope.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Holmes_stereoscope.jpg",
+          "supports": "2006年撮影の復刻器具の写真、作者Davepape、世界的なPD宣言とCC0。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-16",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "related_object",
+        "asset_title": "Holmes stereoscope (reproduction), photograph 2006",
+        "relation": "1859年に考案された形式の復刻立体鏡と写真カード。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Holmes_stereoscope.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Holmes_stereoscope.jpg",
+        "license": "CC0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Holmes_stereoscope.jpg",
+        "rights_basis": "作者による世界的PD宣言とCC0、商用利用可の明記を確認。日本を含む。原画像リンクを開き表示確認。",
+        "credit": "Davepape / Wikimedia Commons (CC0)",
+        "checked_on": "2026-12-16"
+      }
+    }
   },
   "sun-paris-cries-magic-lantern-1737": {
     "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
@@ -144,7 +193,7 @@
       "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
       "last_attempt": "2026-12-16T09:00:36.966624+00:00"
     },
-    "last_attempt": "2026-12-16T09:00:38.079813+00:00",
+    "last_attempt": "2026-12-16T09:03:09.780102+00:00",
     "draft": {
       "id": "sun-paris-cries-magic-lantern-1737",
       "topic_key": "paris-cries-magic-lantern-1737",
@@ -195,9 +244,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg/960px-Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg",
       "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
-      "last_attempt": "2026-12-16T08:00:15.318926+00:00"
+      "last_attempt": "2026-12-16T09:03:08.916071+00:00"
     },
-    "last_attempt": "2026-12-16T09:00:38.129171+00:00",
+    "last_attempt": "2026-12-16T09:03:09.823550+00:00",
     "draft": {
       "id": "sun-eglinton-tournament-magic-lantern",
       "topic_key": "eglinton-tournament-magic-lantern",
@@ -253,9 +302,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
-      "last_attempt": "2026-12-16T08:00:15.483834+00:00"
+      "last_attempt": "2026-12-16T09:03:09.134594+00:00"
     },
-    "last_attempt": "2026-12-16T09:00:38.178678+00:00",
+    "last_attempt": "2026-12-16T09:03:09.867010+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -303,7 +352,7 @@
       "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
       "last_attempt": "2026-12-16T09:00:37.669716+00:00"
     },
-    "last_attempt": "2026-12-16T09:00:38.228162+00:00",
+    "last_attempt": "2026-12-16T09:03:09.910565+00:00",
     "draft": {
       "id": "sun-mary-stuart-stop-substitution",
       "topic_key": "mary-stuart-stop-substitution",
@@ -359,9 +408,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
       "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
-      "last_attempt": "2026-12-16T08:00:15.295438+00:00"
+      "last_attempt": "2026-12-16T09:03:08.743049+00:00"
     },
-    "last_attempt": "2026-12-16T09:00:38.278183+00:00",
+    "last_attempt": "2026-12-16T09:03:09.954716+00:00",
     "draft": {
       "id": "sun-marey-fremont-blacksmith-motion",
       "topic_key": "marey-fremont-blacksmith-motion",
@@ -412,9 +461,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
-      "last_attempt": "2026-12-16T08:00:15.662779+00:00"
+      "last_attempt": "2026-12-16T09:03:09.366238+00:00"
     },
-    "last_attempt": "2026-12-16T09:00:38.327758+00:00",
+    "last_attempt": "2026-12-16T09:03:09.999179+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -470,9 +519,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-      "last_attempt": "2026-12-16T08:00:15.726205+00:00"
+      "last_attempt": "2026-12-16T09:03:09.501909+00:00"
     },
-    "last_attempt": "2026-12-16T09:00:38.377618+00:00",
+    "last_attempt": "2026-12-16T09:03:10.044109+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -530,7 +579,7 @@
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
       "last_attempt": "2026-12-16T09:00:37.119338+00:00"
     },
-    "last_attempt": "2026-12-16T09:00:38.427104+00:00",
+    "last_attempt": "2026-12-16T09:03:10.088155+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -588,7 +637,7 @@
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
       "last_attempt": "2026-12-16T09:00:37.160216+00:00"
     },
-    "last_attempt": "2026-12-16T09:00:38.476324+00:00",
+    "last_attempt": "2026-12-16T09:03:10.131889+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -641,7 +690,7 @@
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
       "last_attempt": "2026-12-16T09:00:37.547250+00:00"
     },
-    "last_attempt": "2026-12-16T09:00:38.526003+00:00",
+    "last_attempt": "2026-12-16T09:03:10.175661+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -694,7 +743,7 @@
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
       "last_attempt": "2026-12-16T09:00:37.811521+00:00"
     },
-    "last_attempt": "2026-12-16T09:00:38.575595+00:00",
+    "last_attempt": "2026-12-16T09:03:10.221761+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
