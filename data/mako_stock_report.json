@@ -85,9 +85,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
       "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
-      "last_attempt": "2026-12-16T10:20:43.469850+00:00"
+      "last_attempt": "2026-12-16T13:01:07.158381+00:00"
     },
-    "last_attempt": "2026-12-16T12:00:34.965525+00:00",
+    "last_attempt": "2026-12-16T13:01:08.302219+00:00",
     "draft": {
       "id": "sun-muybridge-waltzing-disc",
       "topic_key": "muybridge-waltzing-disc",
@@ -140,7 +140,7 @@
       "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
       "last_attempt": "2026-12-16T12:00:34.123778+00:00"
     },
-    "last_attempt": "2026-12-16T12:00:35.003704+00:00",
+    "last_attempt": "2026-12-16T13:01:08.329482+00:00",
     "draft": {
       "id": "sun-holmes-stereoscope-1859",
       "topic_key": "holmes-stereoscope-1859",
@@ -193,7 +193,7 @@
       "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
       "last_attempt": "2026-12-16T12:00:33.881202+00:00"
     },
-    "last_attempt": "2026-12-16T12:00:35.041675+00:00",
+    "last_attempt": "2026-12-16T13:01:08.356619+00:00",
     "draft": {
       "id": "sun-thaumatrope-bird-cage",
       "topic_key": "thaumatrope-bird-cage",
@@ -242,6 +242,64 @@
       }
     }
   },
+  "sun-alice-1903-family-cast": {
+    "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Alice_in_Wonderland_1903_film_title.jpg",
+      "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
+      "last_attempt": "2026-12-16T13:01:06.658318+00:00"
+    },
+    "last_attempt": "2026-12-16T13:01:08.384119+00:00",
+    "draft": {
+      "id": "sun-alice-1903-family-cast",
+      "topic_key": "alice-1903-family-cast",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "最初のアリス映画には監督の飼い猫が出ていた",
+      "posts": [
+        "映画史上最初の『不思議の国のアリス』には、監督の家の猫が出演していた。1903年、英国で作られた無声映画の話だ。#まこの映画小話",
+        "監督はセシル・ヘップワースとパーシー・ストウ。ヘップワース自身はカエルの従者、妻は赤の女王を演じ、チェシャ猫には家の猫が起用されたとBFIは紹介している。",
+        "映像は原作のジョン・テニエルの挿絵を踏まえて作られた。後世に残ったフィルムはひどく傷んでいたが、英国映画協会が修復し、当時の着色も復元した。",
+        "巨大な製作費やCGがなくても、身近な人や動物を使って異世界を作ることはできる。映画の黎明期のアリスには、そんな手作りの魅力がある。"
+      ],
+      "sources": [
+        {
+          "name": "BFI Player: Alice in Wonderland (1903)",
+          "url": "https://player.bfi.org.uk/free/film/watch-alice-in-wonderland-1903-online",
+          "supports": "最初の映画化、監督夫妻の出演、家の猫、テニエルの挿絵、損傷素材からの復元。"
+        },
+        {
+          "name": "AFI Catalog: Alice in Wonderland",
+          "url": "https://catalog.afi.com/Film/31529-ALICE-IN-WONDERLAND",
+          "supports": "1903年作品、監督・出演者、BFIによる復元。"
+        },
+        {
+          "name": "Wikimedia Commons: Alice in Wonderland 1903 film title.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Alice_in_Wonderland_1903_film_title.jpg",
+          "supports": "未修復版のタイトル画面、1903年、PD-old-70-expiredと米国PD。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-16",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "film_still",
+        "asset_title": "Alice in Wonderland 1903 film title.jpg",
+        "relation": "1903年の映画化作品そのもののタイトル画面。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alice_in_Wonderland_1903_film_title.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Alice_in_Wonderland_1903_film_title.jpg",
+        "license": "Public Domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Alice_in_Wonderland_1903_film_title.jpg",
+        "rights_basis": "未修復の1903年映画の静止画。Commonsで著作者1953年没、死後70年経過および米国PDを確認。日本でも旧法・現行法の映画保護期間および英国戦時加算を考慮して満了。原画像表示確認。",
+        "credit": "Cecil M. Hepworth / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-16"
+      }
+    }
+  },
   "sun-paris-cries-magic-lantern-1737": {
     "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
     "status": "ready",
@@ -250,9 +308,9 @@
       "field": "related_image",
       "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
       "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
-      "last_attempt": "2026-12-16T10:20:43.960979+00:00"
+      "last_attempt": "2026-12-16T13:01:08.094369+00:00"
     },
-    "last_attempt": "2026-12-16T12:00:35.079910+00:00",
+    "last_attempt": "2026-12-16T13:01:08.411713+00:00",
     "draft": {
       "id": "sun-paris-cries-magic-lantern-1737",
       "topic_key": "paris-cries-magic-lantern-1737",
@@ -305,7 +363,7 @@
       "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
       "last_attempt": "2026-12-16T12:00:34.593903+00:00"
     },
-    "last_attempt": "2026-12-16T12:00:35.117682+00:00",
+    "last_attempt": "2026-12-16T13:01:08.438838+00:00",
     "draft": {
       "id": "sun-eglinton-tournament-magic-lantern",
       "topic_key": "eglinton-tournament-magic-lantern",
@@ -363,7 +421,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-16T12:00:34.797083+00:00"
     },
-    "last_attempt": "2026-12-16T12:00:35.155348+00:00",
+    "last_attempt": "2026-12-16T13:01:08.465743+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -411,7 +469,7 @@
       "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
       "last_attempt": "2026-12-16T10:20:44.377792+00:00"
     },
-    "last_attempt": "2026-12-16T12:00:35.192718+00:00",
+    "last_attempt": "2026-12-16T13:01:08.492862+00:00",
     "draft": {
       "id": "sun-mary-stuart-stop-substitution",
       "topic_key": "mary-stuart-stop-substitution",
@@ -469,7 +527,7 @@
       "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
       "last_attempt": "2026-12-16T12:00:34.333708+00:00"
     },
-    "last_attempt": "2026-12-16T12:00:35.230263+00:00",
+    "last_attempt": "2026-12-16T13:01:08.520699+00:00",
     "draft": {
       "id": "sun-marey-fremont-blacksmith-motion",
       "topic_key": "marey-fremont-blacksmith-motion",
@@ -520,9 +578,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
-      "last_attempt": "2026-12-16T09:03:09.366238+00:00"
+      "last_attempt": "2026-12-16T13:01:06.912130+00:00"
     },
-    "last_attempt": "2026-12-16T12:00:35.268190+00:00",
+    "last_attempt": "2026-12-16T13:01:08.547684+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -578,9 +636,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-      "last_attempt": "2026-12-16T09:03:09.501909+00:00"
+      "last_attempt": "2026-12-16T13:01:07.033567+00:00"
     },
-    "last_attempt": "2026-12-16T12:00:35.306046+00:00",
+    "last_attempt": "2026-12-16T13:01:08.575378+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -636,9 +694,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-      "last_attempt": "2026-12-16T10:20:44.017411+00:00"
+      "last_attempt": "2026-12-16T13:01:08.165852+00:00"
     },
-    "last_attempt": "2026-12-16T12:00:35.344610+00:00",
+    "last_attempt": "2026-12-16T13:01:08.602628+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -696,7 +754,7 @@
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
       "last_attempt": "2026-12-16T10:20:44.076629+00:00"
     },
-    "last_attempt": "2026-12-16T12:00:35.382420+00:00",
+    "last_attempt": "2026-12-16T13:01:08.629613+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -749,7 +807,7 @@
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
       "last_attempt": "2026-12-16T10:20:44.287788+00:00"
     },
-    "last_attempt": "2026-12-16T12:00:35.420430+00:00",
+    "last_attempt": "2026-12-16T13:01:08.656706+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -802,7 +860,7 @@
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
       "last_attempt": "2026-12-16T12:00:33.903130+00:00"
     },
-    "last_attempt": "2026-12-16T12:00:35.459418+00:00",
+    "last_attempt": "2026-12-16T13:01:08.683639+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
