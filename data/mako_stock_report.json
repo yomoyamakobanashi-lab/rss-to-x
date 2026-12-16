@@ -85,9 +85,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
       "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
-      "last_attempt": "2026-12-16T08:00:15.767402+00:00"
+      "last_attempt": "2026-12-16T10:20:43.469850+00:00"
     },
-    "last_attempt": "2026-12-16T09:03:09.692580+00:00",
+    "last_attempt": "2026-12-16T10:20:44.548358+00:00",
     "draft": {
       "id": "sun-muybridge-waltzing-disc",
       "topic_key": "muybridge-waltzing-disc",
@@ -140,7 +140,7 @@
       "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
       "last_attempt": "2026-12-16T09:03:08.584568+00:00"
     },
-    "last_attempt": "2026-12-16T09:03:09.736490+00:00",
+    "last_attempt": "2026-12-16T10:20:44.588953+00:00",
     "draft": {
       "id": "sun-holmes-stereoscope-1859",
       "topic_key": "holmes-stereoscope-1859",
@@ -191,9 +191,9 @@
       "field": "related_image",
       "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
       "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
-      "last_attempt": "2026-12-16T09:00:36.966624+00:00"
+      "last_attempt": "2026-12-16T10:20:43.960979+00:00"
     },
-    "last_attempt": "2026-12-16T09:03:09.780102+00:00",
+    "last_attempt": "2026-12-16T10:20:44.628146+00:00",
     "draft": {
       "id": "sun-paris-cries-magic-lantern-1737",
       "topic_key": "paris-cries-magic-lantern-1737",
@@ -246,7 +246,7 @@
       "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
       "last_attempt": "2026-12-16T09:03:08.916071+00:00"
     },
-    "last_attempt": "2026-12-16T09:03:09.823550+00:00",
+    "last_attempt": "2026-12-16T10:20:44.667359+00:00",
     "draft": {
       "id": "sun-eglinton-tournament-magic-lantern",
       "topic_key": "eglinton-tournament-magic-lantern",
@@ -304,7 +304,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-16T09:03:09.134594+00:00"
     },
-    "last_attempt": "2026-12-16T09:03:09.867010+00:00",
+    "last_attempt": "2026-12-16T10:20:44.706359+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -350,9 +350,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
       "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
-      "last_attempt": "2026-12-16T09:00:37.669716+00:00"
+      "last_attempt": "2026-12-16T10:20:44.377792+00:00"
     },
-    "last_attempt": "2026-12-16T09:03:09.910565+00:00",
+    "last_attempt": "2026-12-16T10:20:44.745901+00:00",
     "draft": {
       "id": "sun-mary-stuart-stop-substitution",
       "topic_key": "mary-stuart-stop-substitution",
@@ -410,7 +410,7 @@
       "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
       "last_attempt": "2026-12-16T09:03:08.743049+00:00"
     },
-    "last_attempt": "2026-12-16T09:03:09.954716+00:00",
+    "last_attempt": "2026-12-16T10:20:44.786054+00:00",
     "draft": {
       "id": "sun-marey-fremont-blacksmith-motion",
       "topic_key": "marey-fremont-blacksmith-motion",
@@ -463,7 +463,7 @@
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
       "last_attempt": "2026-12-16T09:03:09.366238+00:00"
     },
-    "last_attempt": "2026-12-16T09:03:09.999179+00:00",
+    "last_attempt": "2026-12-16T10:20:44.826347+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -521,7 +521,7 @@
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
       "last_attempt": "2026-12-16T09:03:09.501909+00:00"
     },
-    "last_attempt": "2026-12-16T09:03:10.044109+00:00",
+    "last_attempt": "2026-12-16T10:20:44.867185+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -577,9 +577,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-      "last_attempt": "2026-12-16T09:00:37.119338+00:00"
+      "last_attempt": "2026-12-16T10:20:44.017411+00:00"
     },
-    "last_attempt": "2026-12-16T09:03:10.088155+00:00",
+    "last_attempt": "2026-12-16T10:20:44.906883+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -635,9 +635,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-      "last_attempt": "2026-12-16T09:00:37.160216+00:00"
+      "last_attempt": "2026-12-16T10:20:44.076629+00:00"
     },
-    "last_attempt": "2026-12-16T09:03:10.131889+00:00",
+    "last_attempt": "2026-12-16T10:20:44.946169+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -688,9 +688,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-      "last_attempt": "2026-12-16T09:00:37.547250+00:00"
+      "last_attempt": "2026-12-16T10:20:44.287788+00:00"
     },
-    "last_attempt": "2026-12-16T09:03:10.175661+00:00",
+    "last_attempt": "2026-12-16T10:20:44.985700+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -743,7 +743,7 @@
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
       "last_attempt": "2026-12-16T09:00:37.811521+00:00"
     },
-    "last_attempt": "2026-12-16T09:03:10.221761+00:00",
+    "last_attempt": "2026-12-16T10:20:45.025897+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
