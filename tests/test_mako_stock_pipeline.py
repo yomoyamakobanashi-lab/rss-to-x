@@ -7,6 +7,31 @@ from scripts.mako_image_enricher import materialize, collect
 from unittest.mock import patch
 
 class StockPipelineTest(unittest.TestCase):
+    def test_historical_device_is_a_related_object(self):
+        asset = {
+            "status": "rights_checked",
+            "asset_kind": "historical_device",
+            "asset_title": "Holmes stereoscope (reproduction), photograph 2006",
+            "relation": "1859年に考案された形式の復刻立体鏡と写真カード。",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Holmes_stereoscope.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Holmes_stereoscope.jpg",
+            "license": "CC0",
+            "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Holmes_stereoscope.jpg",
+            "rights_basis": "作者による世界的PD宣言とCC0、商用利用可の明記を確認。日本を含む。原画像リンクを開き表示確認。",
+            "credit": "Davepape / Wikimedia Commons (CC0)",
+            "checked_on": "2026-12-16"
+        }
+        for entry in ({"draft": {"id": "x", "related_image": asset}},
+                      {"draft": {"id": "x"}, "image": asset}):
+            row = materialize(entry)
+            self.assertEqual(row["related_image"], dict(asset, asset_kind="related_object"))
+            self.assertEqual(approved_asset(row), ("related_image", asset["image_url"]))
+            self.assertEqual(asset["asset_kind"], "historical_device")
+        for invalid in (dict(asset, asset_kind="unknown"), dict(asset, rights_basis=""),
+                        dict(asset, status="candidate_only"), dict(asset, license="unknown")):
+            with self.assertRaises(ValueError):
+                materialize({"draft": {"id": "x", "related_image": invalid}})
+
     def test_loc_cdn_uses_same_approved_storage_resource(self):
         asset = {
             "status": "rights_checked",
