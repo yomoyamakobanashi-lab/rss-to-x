@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "243061d072fd12cb39df633ab5d1ae6d4d366ce3",
-  "requested_at_jst": "2026-12-16T07:00:01+09:00",
-  "reason": "Process source_checked and rights_checked sun-muybridge-waltzing-disc added after the latest stock run. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "e6e0b531e1e19121f1838371620c8b9264b37b93",
+  "requested_at_jst": "2026-12-16T18:00:11+09:00",
+  "reason": "Process source_checked and rights_checked sun-holmes-stereoscope-1859 added after stock run 49748867190. Preserve PR #212 CI requirements."
 }
