@@ -304,8 +304,11 @@
       "companion": {
         "kind": "funny",
         "key": "funny:1:extra-ep090-maggot-medicine",
-        "status": "reserved",
-        "reserved_at": "2026-12-16T13:01:11.299778+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-16T13:01:11.299778+09:00",
+        "buffer_id": "6b220d0911a78920f8645292",
+        "external_link": "https://twitter.com/_macobana/status/2133049784608940100",
+        "confirmed_at": "2026-12-16T13:01:14.564382+09:00"
       }
     }
   },
