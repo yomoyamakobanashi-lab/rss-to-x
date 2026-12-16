@@ -87,7 +87,7 @@
       "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
       "last_attempt": "2026-12-16T10:20:43.469850+00:00"
     },
-    "last_attempt": "2026-12-16T10:20:44.548358+00:00",
+    "last_attempt": "2026-12-16T12:00:34.965525+00:00",
     "draft": {
       "id": "sun-muybridge-waltzing-disc",
       "topic_key": "muybridge-waltzing-disc",
@@ -138,9 +138,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Holmes_stereoscope.jpg",
       "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
-      "last_attempt": "2026-12-16T09:03:08.584568+00:00"
+      "last_attempt": "2026-12-16T12:00:34.123778+00:00"
     },
-    "last_attempt": "2026-12-16T10:20:44.588953+00:00",
+    "last_attempt": "2026-12-16T12:00:35.003704+00:00",
     "draft": {
       "id": "sun-holmes-stereoscope-1859",
       "topic_key": "holmes-stereoscope-1859",
@@ -183,6 +183,65 @@
       }
     }
   },
+  "sun-thaumatrope-bird-cage": {
+    "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
+      "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
+      "last_attempt": "2026-12-16T12:00:33.881202+00:00"
+    },
+    "last_attempt": "2026-12-16T12:00:35.041675+00:00",
+    "draft": {
+      "id": "sun-thaumatrope-bird-cage",
+      "topic_key": "thaumatrope-bird-cage",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "鳥を捕まえる、映画以前の視覚トリック",
+      "posts": [
+        "鳥の絵と空の鳥籠。別々の絵なのに、紙を回すだけで鳥が籠に入って見える。19世紀の光学玩具、ソーマトロープだ。#まこの映画小話",
+        "円盤の表裏に別々の絵を描き、左右の紐を使って高速で回転させる。英国科学博物館はこの玩具を1825年の医師ジョン・エアトン・パリスの発明として紹介している。",
+        "この玩具は二つの絵を重ねて見せるもの。映画の連続した動きとは区別したい。映像の運動知覚を単純に残像だけで説明する説にも、後の研究は疑問を投げかけている。",
+        "絵そのものではなく、見る人の知覚に仕掛けを施す。映画以前の玩具をそう捉えると、映像表現の歴史が少し違って見えてくる。",
+        "写真：Marcin Wichary, Humble beginnings, pt. 1（CC BY 2.0） https://creativecommons.org/licenses/by/2.0/"
+      ],
+      "sources": [
+        {
+          "name": "Museum of the Moving Image: Thaumatrope",
+          "url": "https://movingimage.org/collections/descriptions-for-gallery-objects/thaumatrope/",
+          "supports": "鳥と籠の両面図、回転による融合、19世紀の光学玩具と視覚理論の再検討。"
+        },
+        {
+          "name": "Science Museum Group: Movie-Pictures The Latest Novelty",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8085499",
+          "supports": "1825年のParisへの帰属、両面の絵を回転させる玩具の構造。"
+        },
+        {
+          "name": "Wikimedia Commons: Humble beginnings, pt. 1",
+          "url": "https://commons.wikimedia.org/wiki/File:Humble_beginnings,_pt._1_(2150574179)_(2).jpg",
+          "supports": "2007年撮影、作者、CC BY 2.0とFlickrライセンス確認記録。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-16",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "related_object",
+        "asset_title": "Humble beginnings, pt. 1 (2150574179) (2).jpg",
+        "relation": "鳥籠の絵を備えたソーマトロープの展示写真。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Humble_beginnings,_pt._1_(2150574179)_(2).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
+        "license": "CC BY 2.0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Humble_beginnings,_pt._1_(2150574179)_(2).jpg",
+        "rights_basis": "CommonsのFlickr確認済みCC BY 2.0 Generic。日本を含む商用利用可、作者・題名・出典・ライセンス明示、改変時は明示。原画像表示確認。",
+        "credit": "Marcin Wichary, Humble beginnings, pt. 1 / Wikimedia Commons / CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
+        "checked_on": "2026-12-16"
+      }
+    }
+  },
   "sun-paris-cries-magic-lantern-1737": {
     "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
     "status": "ready",
@@ -193,7 +252,7 @@
       "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
       "last_attempt": "2026-12-16T10:20:43.960979+00:00"
     },
-    "last_attempt": "2026-12-16T10:20:44.628146+00:00",
+    "last_attempt": "2026-12-16T12:00:35.079910+00:00",
     "draft": {
       "id": "sun-paris-cries-magic-lantern-1737",
       "topic_key": "paris-cries-magic-lantern-1737",
@@ -244,9 +303,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg/960px-Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg",
       "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
-      "last_attempt": "2026-12-16T09:03:08.916071+00:00"
+      "last_attempt": "2026-12-16T12:00:34.593903+00:00"
     },
-    "last_attempt": "2026-12-16T10:20:44.667359+00:00",
+    "last_attempt": "2026-12-16T12:00:35.117682+00:00",
     "draft": {
       "id": "sun-eglinton-tournament-magic-lantern",
       "topic_key": "eglinton-tournament-magic-lantern",
@@ -302,9 +361,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
-      "last_attempt": "2026-12-16T09:03:09.134594+00:00"
+      "last_attempt": "2026-12-16T12:00:34.797083+00:00"
     },
-    "last_attempt": "2026-12-16T10:20:44.706359+00:00",
+    "last_attempt": "2026-12-16T12:00:35.155348+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -352,7 +411,7 @@
       "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
       "last_attempt": "2026-12-16T10:20:44.377792+00:00"
     },
-    "last_attempt": "2026-12-16T10:20:44.745901+00:00",
+    "last_attempt": "2026-12-16T12:00:35.192718+00:00",
     "draft": {
       "id": "sun-mary-stuart-stop-substitution",
       "topic_key": "mary-stuart-stop-substitution",
@@ -408,9 +467,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
       "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
-      "last_attempt": "2026-12-16T09:03:08.743049+00:00"
+      "last_attempt": "2026-12-16T12:00:34.333708+00:00"
     },
-    "last_attempt": "2026-12-16T10:20:44.786054+00:00",
+    "last_attempt": "2026-12-16T12:00:35.230263+00:00",
     "draft": {
       "id": "sun-marey-fremont-blacksmith-motion",
       "topic_key": "marey-fremont-blacksmith-motion",
@@ -463,7 +522,7 @@
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
       "last_attempt": "2026-12-16T09:03:09.366238+00:00"
     },
-    "last_attempt": "2026-12-16T10:20:44.826347+00:00",
+    "last_attempt": "2026-12-16T12:00:35.268190+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -521,7 +580,7 @@
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
       "last_attempt": "2026-12-16T09:03:09.501909+00:00"
     },
-    "last_attempt": "2026-12-16T10:20:44.867185+00:00",
+    "last_attempt": "2026-12-16T12:00:35.306046+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -579,7 +638,7 @@
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
       "last_attempt": "2026-12-16T10:20:44.017411+00:00"
     },
-    "last_attempt": "2026-12-16T10:20:44.906883+00:00",
+    "last_attempt": "2026-12-16T12:00:35.344610+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -637,7 +696,7 @@
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
       "last_attempt": "2026-12-16T10:20:44.076629+00:00"
     },
-    "last_attempt": "2026-12-16T10:20:44.946169+00:00",
+    "last_attempt": "2026-12-16T12:00:35.382420+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -690,7 +749,7 @@
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
       "last_attempt": "2026-12-16T10:20:44.287788+00:00"
     },
-    "last_attempt": "2026-12-16T10:20:44.985700+00:00",
+    "last_attempt": "2026-12-16T12:00:35.420430+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -741,9 +800,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-      "last_attempt": "2026-12-16T09:00:37.811521+00:00"
+      "last_attempt": "2026-12-16T12:00:33.903130+00:00"
     },
-    "last_attempt": "2026-12-16T10:20:45.025897+00:00",
+    "last_attempt": "2026-12-16T12:00:35.459418+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
