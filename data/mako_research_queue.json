@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-16T06:32:41+09:00",
+  "updated_jst": "2026-12-16T12:29:31+09:00",
   "completed_today": 1,
   "items": [
     {
@@ -2959,6 +2959,87 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-16T06:32:41+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-paris-cries-magic-lantern-1737",
+      "topic_key": "paris-cries-magic-lantern-1737",
+      "weekday": 6,
+      "stage": "drafted",
+      "status": "source_checked",
+      "episode_guid": "",
+      "draft": {
+        "id": "sun-paris-cries-magic-lantern-1737",
+        "topic_key": "paris-cries-magic-lantern-1737",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "映画以前、幻灯機はパリの風俗画に登場した",
+        "posts": [
+          "映画館が生まれるより150年以上前、幻灯機はすでにパリの風俗を描く版画の題材になっていた。1737年の一枚がメトロポリタン美術館に残る。#まこの映画小話",
+          "版画はブーシャルドンの原画をもとにカイリュスが制作したもの。「パリの物売りの声」というシリーズに属し、箱型の装置と、その傍らに立つ人物が描かれている。",
+          "興味深いのは、幻灯機が発明家の肖像や科学の図解ではなく、都市の生活を扱うシリーズに収められていることだ。これは映像文化を技術だけでなく風俗から考える手掛かりになる。",
+          "映画史をカメラの発明からだけ考えると、映像を見せる人と見る人の歴史が見えにくい。この版画からは、映画以前の映像文化にも目を向けたくなる。"
+        ],
+        "sources": [
+          {
+            "name": "The Metropolitan Museum of Art: The Magic Lantern",
+            "url": "https://www.metmuseum.org/art/collection/search/398287",
+            "supports": "1737年、カイリュスによるブーシャルドン原画の版画、パリの物売りの声シリーズ、作品番号53.600.588(9)、画像のPublic Domain表示。画像には装置と人物が描かれる。"
+          },
+          {
+            "name": "The Metropolitan Museum of Art: Open Access",
+            "url": "https://www.metmuseum.org/hubs/open-access",
+            "supports": "パブリックドメイン作品画像をCC0で無制限に利用できる方針。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-16",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_art",
+          "asset_title": "The Magic Lantern (1737), 53.600.588(9)",
+          "relation": "映画以前の幻灯機を扱う人物を描いたパリの風俗版画。",
+          "source_url": "https://www.metmuseum.org/art/collection/search/398287",
+          "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
+          "license": "CC0",
+          "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
+          "rights_basis": "作品ページのPublic Domain表示と所蔵館のCC0方針を確認。日本を含む商用利用可。作者1765年没、原画作者1762年没。作品ページの画像リンクを直接開き表示確認済み。",
+          "credit": "Anne Claude Philippe de Tubières, comte de Caylus, after Edme Bouchardon / The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1953 (CC0)",
+          "checked_on": "2026-12-16"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Metropolitan Museum of Art: The Magic Lantern",
+          "url": "https://www.metmuseum.org/art/collection/search/398287",
+          "supports": "1737年、カイリュスによるブーシャルドン原画の版画、パリの物売りの声シリーズ、作品番号53.600.588(9)、画像のPublic Domain表示。画像には装置と人物が描かれる。"
+        },
+        {
+          "name": "The Metropolitan Museum of Art: Open Access",
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "supports": "パブリックドメイン作品画像をCC0で無制限に利用できる方針。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "The Magic Lantern (1737), 53.600.588(9)",
+        "relation": "映画以前の幻灯機を扱う人物を描いたパリの風俗版画。",
+        "source_url": "https://www.metmuseum.org/art/collection/search/398287",
+        "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
+        "license": "CC0",
+        "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
+        "rights_basis": "作品ページのPublic Domain表示と所蔵館のCC0方針を確認。日本を含む商用利用可。作者1765年没、原画作者1762年没。作品ページの画像リンクを直接開き表示確認済み。",
+        "credit": "Anne Claude Philippe de Tubières, comte de Caylus, after Edme Bouchardon / The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1953 (CC0)",
+        "checked_on": "2026-12-16"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-16T12:29:31+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
