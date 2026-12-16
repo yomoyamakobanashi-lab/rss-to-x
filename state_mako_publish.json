@@ -299,6 +299,14 @@
         "external_link": "https://twitter.com/_macobana/status/2132823106171338803",
         "confirmed_at": "2026-12-15T22:00:36.838936+09:00"
       }
+    },
+    "2026-12-16": {
+      "companion": {
+        "kind": "funny",
+        "key": "funny:1:extra-ep090-maggot-medicine",
+        "status": "reserved",
+        "reserved_at": "2026-12-16T13:01:11.299778+09:00"
+      }
     }
   },
   "used_story_ids": [
