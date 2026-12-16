@@ -80,16 +80,24 @@ def normalize_loc_jpeg(asset):
         asset["image_url"] = "https://tile.loc.gov/storage-services" + match.group(1)
 
 
+def normalize_stock_asset(field, asset):
+    normalize_loc_jpeg(asset)
+    if (field == "related_image" and isinstance(asset, dict)
+            and asset.get("status") == "rights_checked"
+            and asset.get("asset_kind") == "historical_device"):
+        asset["asset_kind"] = "related_object"
+
+
 def materialize(item):
     """Attach only a previously cleared separate asset record; never candidate metadata."""
     row = copy.deepcopy(item["draft"])
     for key in ("related_image", "poster"):
-        normalize_loc_jpeg(row.get(key))
+        normalize_stock_asset(key, row.get(key))
     image = item.get("image") or {}
     if not bank.visual_assets(row) and image.get("status") == "rights_checked":
         field = "related_image" if image.get("asset_kind") else "poster"
         row[field] = copy.deepcopy(image)
-        normalize_loc_jpeg(row[field])
+        normalize_stock_asset(field, row[field])
         bank.visual_assets(row)
     return row
 
