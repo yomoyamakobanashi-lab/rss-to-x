@@ -3306,6 +3306,97 @@
       "updated_at": "2026-12-16T21:31:59+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
+    },
+    {
+      "id": "thu-kinetophone-1913-sync",
+      "topic_key": "kinetophone-1913-sync",
+      "weekday": 3,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "thu-kinetophone-1913-sync",
+        "topic_key": "kinetophone-1913-sync",
+        "weekday": 3,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "完璧な音声同期を宣伝したエジソンの失敗",
+        "posts": [
+          "映画の音と口の動きがズレる。1913年、エジソンはその問題を解決したと宣伝していた。ところが、わずか2年後には音声映画から撤退する。#まこの映画小話",
+          "キネトフォンは劇場の映写機と蓄音機を長い滑車機構で連結し、映像と音を合わせる装置だった。1913年には19本の音声映画が製作された。",
+          "ところがフィルムが切れると、蓄音機の音との同期が崩れる。操作に不慣れな映写技師もいて、観客の不満につながったと米国議会図書館は説明している。",
+          "当時の広告は完全な同期と操作の容易さを強調している。現実との落差が面白い。発明が成立することと、劇場で毎回安定して上映できることは別問題だったのだ。"
+        ],
+        "sources": [
+          {
+            "name": "Library of Congress: Early Edison Experiments with Sight and Sound",
+            "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/early-edison-experiments-with-sight-and-sound/",
+            "supports": "1913年の映写機と蓄音機の連結、19作品、同期不良、1915年の撤退。"
+          },
+          {
+            "name": "Library of Congress: Decline of the Edison Company",
+            "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/decline-of-the-edison-company/",
+            "supports": "同期の困難と題材への反応が不振の要因。"
+          },
+          {
+            "name": "The Moving Picture World, 1913-01-25, p.372 (Wikimedia Commons)",
+            "url": "https://commons.wikimedia.org/wiki/File:Ad_for_Thomas_Edison%27s_Kinetophone,_1913.jpeg",
+            "supports": "完全な同期と操作の容易さを宣伝した当時の広告。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-17",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_advertisement",
+          "asset_title": "Ad for Thomas Edison's Kinetophone, 1913",
+          "relation": "1913年のキネトフォンの販売広告そのもの。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ad_for_Thomas_Edison%27s_Kinetophone,_1913.jpeg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
+          "license": "Public Domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Ad_for_Thomas_Edison%27s_Kinetophone,_1913.jpeg",
+          "rights_basis": "1913年1月25日米国公表の団体名義広告。米国PD表示、原画像表示確認。日本でも団体名義の公表後70年に米国戦時加算約10年を加える保守的計算でも満了。文化庁 https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html を参照。忠実な複製・切り抜き。",
+          "credit": "American Talking Picture Company / The Moving Picture World / Wikimedia Commons (Public Domain)",
+          "checked_on": "2026-12-17"
+        }
+      },
+      "sources": [
+        {
+          "name": "Library of Congress: Early Edison Experiments with Sight and Sound",
+          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/early-edison-experiments-with-sight-and-sound/",
+          "supports": "1913年の映写機と蓄音機の連結、19作品、同期不良、1915年の撤退。"
+        },
+        {
+          "name": "Library of Congress: Decline of the Edison Company",
+          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/decline-of-the-edison-company/",
+          "supports": "同期の困難と題材への反応が不振の要因。"
+        },
+        {
+          "name": "The Moving Picture World, 1913-01-25, p.372 (Wikimedia Commons)",
+          "url": "https://commons.wikimedia.org/wiki/File:Ad_for_Thomas_Edison%27s_Kinetophone,_1913.jpeg",
+          "supports": "完全な同期と操作の容易さを宣伝した当時の広告。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_advertisement",
+        "asset_title": "Ad for Thomas Edison's Kinetophone, 1913",
+        "relation": "1913年のキネトフォンの販売広告そのもの。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ad_for_Thomas_Edison%27s_Kinetophone,_1913.jpeg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
+        "license": "Public Domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Ad_for_Thomas_Edison%27s_Kinetophone,_1913.jpeg",
+        "rights_basis": "1913年1月25日米国公表の団体名義広告。米国PD表示、原画像表示確認。日本でも団体名義の公表後70年に米国戦時加算約10年を加える保守的計算でも満了。文化庁 https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html を参照。忠実な複製・切り抜き。",
+        "credit": "American Talking Picture Company / The Moving Picture World / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-17"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-17T00:32:10+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
     }
   ],
   "schema_version": 2,
