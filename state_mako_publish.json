@@ -313,8 +313,11 @@
       "story": {
         "kind": "story",
         "key": "wed-caligari-expressionism",
-        "status": "reserved",
-        "reserved_at": "2026-12-16T22:00:24.472991+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-16T22:00:24.472991+09:00",
+        "buffer_id": "6b228b7554d3de51f532ac39",
+        "external_link": "https://twitter.com/_macobana/status/2133185538853052521",
+        "confirmed_at": "2026-12-16T22:00:43.145063+09:00"
       }
     }
   },
