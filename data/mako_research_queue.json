@@ -3123,6 +3123,98 @@
       "updated_at": "2026-12-16T17:25:16+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
+    },
+    {
+      "id": "sun-thaumatrope-bird-cage",
+      "topic_key": "thaumatrope-bird-cage",
+      "weekday": 6,
+      "stage": "drafted",
+      "status": "source_checked",
+      "episode_guid": "",
+      "draft": {
+        "id": "sun-thaumatrope-bird-cage",
+        "topic_key": "thaumatrope-bird-cage",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "鳥を捕まえる、映画以前の視覚トリック",
+        "posts": [
+          "鳥の絵と空の鳥籠。別々の絵なのに、紙を回すだけで鳥が籠に入って見える。19世紀の光学玩具、ソーマトロープだ。#まこの映画小話",
+          "円盤の表裏に別々の絵を描き、左右の紐を使って高速で回転させる。英国科学博物館はこの玩具を1825年の医師ジョン・エアトン・パリスの発明として紹介している。",
+          "この玩具は二つの絵を重ねて見せるもの。映画の連続した動きとは区別したい。映像の運動知覚を単純に残像だけで説明する説にも、後の研究は疑問を投げかけている。",
+          "絵そのものではなく、見る人の知覚に仕掛けを施す。映画以前の玩具をそう捉えると、映像表現の歴史が少し違って見えてくる。",
+          "写真：Marcin Wichary, Humble beginnings, pt. 1（CC BY 2.0） https://creativecommons.org/licenses/by/2.0/"
+        ],
+        "sources": [
+          {
+            "name": "Museum of the Moving Image: Thaumatrope",
+            "url": "https://movingimage.org/collections/descriptions-for-gallery-objects/thaumatrope/",
+            "supports": "鳥と籠の両面図、回転による融合、19世紀の光学玩具と視覚理論の再検討。"
+          },
+          {
+            "name": "Science Museum Group: Movie-Pictures The Latest Novelty",
+            "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8085499",
+            "supports": "1825年のParisへの帰属、両面の絵を回転させる玩具の構造。"
+          },
+          {
+            "name": "Wikimedia Commons: Humble beginnings, pt. 1",
+            "url": "https://commons.wikimedia.org/wiki/File:Humble_beginnings,_pt._1_(2150574179)_(2).jpg",
+            "supports": "2007年撮影、作者、CC BY 2.0とFlickrライセンス確認記録。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-16",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_device",
+          "asset_title": "Humble beginnings, pt. 1 (2150574179) (2).jpg",
+          "relation": "鳥籠の絵を備えたソーマトロープの展示写真。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Humble_beginnings,_pt._1_(2150574179)_(2).jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
+          "license": "CC BY 2.0",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Humble_beginnings,_pt._1_(2150574179)_(2).jpg",
+          "rights_basis": "CommonsのFlickr確認済みCC BY 2.0 Generic。日本を含む商用利用可、作者・題名・出典・ライセンス明示、改変時は明示。原画像表示確認。",
+          "credit": "Marcin Wichary, Humble beginnings, pt. 1 / Wikimedia Commons / CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
+          "checked_on": "2026-12-16"
+        }
+      },
+      "sources": [
+        {
+          "name": "Museum of the Moving Image: Thaumatrope",
+          "url": "https://movingimage.org/collections/descriptions-for-gallery-objects/thaumatrope/",
+          "supports": "鳥と籠の両面図、回転による融合、19世紀の光学玩具と視覚理論の再検討。"
+        },
+        {
+          "name": "Science Museum Group: Movie-Pictures The Latest Novelty",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8085499",
+          "supports": "1825年のParisへの帰属、両面の絵を回転させる玩具の構造。"
+        },
+        {
+          "name": "Wikimedia Commons: Humble beginnings, pt. 1",
+          "url": "https://commons.wikimedia.org/wiki/File:Humble_beginnings,_pt._1_(2150574179)_(2).jpg",
+          "supports": "2007年撮影、作者、CC BY 2.0とFlickrライセンス確認記録。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_device",
+        "asset_title": "Humble beginnings, pt. 1 (2150574179) (2).jpg",
+        "relation": "鳥籠の絵を備えたソーマトロープの展示写真。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Humble_beginnings,_pt._1_(2150574179)_(2).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
+        "license": "CC BY 2.0",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Humble_beginnings,_pt._1_(2150574179)_(2).jpg",
+        "rights_basis": "CommonsのFlickr確認済みCC BY 2.0 Generic。日本を含む商用利用可、作者・題名・出典・ライセンス明示、改変時は明示。原画像表示確認。",
+        "credit": "Marcin Wichary, Humble beginnings, pt. 1 / Wikimedia Commons / CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
+        "checked_on": "2026-12-16"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-16T20:25:46+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
     }
   ],
   "schema_version": 2,
