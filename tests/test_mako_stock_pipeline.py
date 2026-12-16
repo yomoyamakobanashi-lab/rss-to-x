@@ -7,6 +7,31 @@ from scripts.mako_image_enricher import materialize, collect
 from unittest.mock import patch
 
 class StockPipelineTest(unittest.TestCase):
+    def test_historical_advertisement_is_a_related_object(self):
+        asset = {
+            "status": "rights_checked",
+            "asset_kind": "historical_advertisement",
+            "asset_title": "Ad for Thomas Edison's Kinetophone, 1913",
+            "relation": "1913年のキネトフォンの販売広告そのもの。",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ad_for_Thomas_Edison%27s_Kinetophone,_1913.jpeg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
+            "license": "Public Domain",
+            "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Ad_for_Thomas_Edison%27s_Kinetophone,_1913.jpeg",
+            "rights_basis": "1913年1月25日米国公表の団体名義広告。米国PD表示、原画像表示確認。日本でも団体名義の公表後70年に米国戦時加算約10年を加える保守的計算でも満了。文化庁 https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html を参照。忠実な複製・切り抜き。",
+            "credit": "American Talking Picture Company / The Moving Picture World / Wikimedia Commons (Public Domain)",
+            "checked_on": "2026-12-17"
+        }
+        for entry in ({"draft": {"id": "ad", "related_image": asset}},
+                      {"draft": {"id": "ad"}, "image": asset}):
+            row = materialize(entry)
+            self.assertEqual(row["related_image"], dict(asset, asset_kind="related_object"))
+            self.assertEqual(approved_asset(row), ("related_image", asset["image_url"]))
+            self.assertEqual(asset["asset_kind"], "historical_advertisement")
+        for invalid in (dict(asset, asset_kind="unknown"), dict(asset, rights_basis=""),
+                        dict(asset, status="candidate_only"), dict(asset, license="unknown")):
+            with self.assertRaises(ValueError):
+                materialize({"draft": {"id": "ad", "related_image": invalid}})
+
     def test_historical_device_is_a_related_object(self):
         asset = {
             "status": "rights_checked",
