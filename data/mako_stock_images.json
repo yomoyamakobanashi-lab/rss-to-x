@@ -1,4 +1,81 @@
 {
+  "sun-robertson-phantasmagoria-rear-projection": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/M%C3%A9moires_r%C3%A9cr%C3%A9atifs%2C_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_%28vol._1_frontispiece%29.jpg",
+    "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
+    "last_attempt": "2026-12-17T02:02:37.889668+00:00"
+  },
+  "sun-alice-1903-family-cast": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Alice_in_Wonderland_1903_film_title.jpg",
+    "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
+    "last_attempt": "2026-12-17T02:02:37.967540+00:00"
+  },
+  "sun-reynaud-live-music": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+    "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
+    "last_attempt": "2026-12-17T02:02:38.231414+00:00"
+  },
+  "sun-zoetrope-shared-animation": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+    "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
+    "last_attempt": "2026-12-17T02:02:38.375837+00:00"
+  },
+  "sun-muybridge-waltzing-disc": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
+    "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
+    "last_attempt": "2026-12-17T02:02:39.070819+00:00"
+  },
+  "sun-paris-cries-magic-lantern-1737": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
+    "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
+    "last_attempt": "2026-12-17T02:02:39.563887+00:00"
+  },
+  "sun-rarebit-fiend-dream-effects": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
+    "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
+    "last_attempt": "2026-12-17T01:24:01.855401+00:00"
+  },
+  "sun-vitascope-edison-branding": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
+    "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
+    "last_attempt": "2026-12-17T01:24:01.918936+00:00"
+  },
+  "sun-fred-ott-sneeze-paper-preservation": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
+    "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
+    "last_attempt": "2026-12-17T01:24:02.030461+00:00"
+  },
+  "sun-mary-stuart-stop-substitution": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
+    "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
+    "last_attempt": "2026-12-17T01:24:02.064288+00:00"
+  },
+  "sun-thaumatrope-bird-cage": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
+    "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
+    "last_attempt": "2026-12-17T01:24:02.246545+00:00"
+  },
   "sun-kinetoscope-private-viewing": {
     "status": "verified_existing_asset",
     "field": "related_image",
@@ -40,79 +117,5 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
     "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
     "last_attempt": "2026-12-17T02:00:59.868656+00:00"
-  },
-  "sun-alice-1903-family-cast": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Alice_in_Wonderland_1903_film_title.jpg",
-    "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
-    "last_attempt": "2026-12-17T00:54:36.979970+00:00"
-  },
-  "sun-reynaud-live-music": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
-    "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
-    "last_attempt": "2026-12-17T00:54:37.126520+00:00"
-  },
-  "sun-zoetrope-shared-animation": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
-    "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-    "last_attempt": "2026-12-17T00:54:37.168634+00:00"
-  },
-  "sun-muybridge-waltzing-disc": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
-    "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
-    "last_attempt": "2026-12-17T00:54:37.248169+00:00"
-  },
-  "sun-paris-cries-magic-lantern-1737": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
-    "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
-    "last_attempt": "2026-12-17T01:24:01.781373+00:00"
-  },
-  "sun-rarebit-fiend-dream-effects": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
-    "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-    "last_attempt": "2026-12-17T01:24:01.855401+00:00"
-  },
-  "sun-vitascope-edison-branding": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
-    "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-    "last_attempt": "2026-12-17T01:24:01.918936+00:00"
-  },
-  "sun-fred-ott-sneeze-paper-preservation": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
-    "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-    "last_attempt": "2026-12-17T01:24:02.030461+00:00"
-  },
-  "sun-mary-stuart-stop-substitution": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
-    "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
-    "last_attempt": "2026-12-17T01:24:02.064288+00:00"
-  },
-  "sun-thaumatrope-bird-cage": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
-    "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
-    "last_attempt": "2026-12-17T01:24:02.246545+00:00"
-  },
-  "sun-robertson-phantasmagoria-rear-projection": {
-    "status": "hold",
-    "reason": "Invalid related image kind: sun-robertson-phantasmagoria-rear-projection"
   }
 }
