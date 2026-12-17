@@ -329,6 +329,12 @@
         "buffer_id": "6b235e6ef2e4ce8c6e5b1fcb",
         "external_link": "https://twitter.com/_macobana/status/2133412061140951180",
         "confirmed_at": "2026-12-17T13:00:48.321303+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "thu-memento-anterograde",
+        "status": "reserved",
+        "reserved_at": "2026-12-17T22:00:12.536550+09:00"
       }
     }
   },
@@ -347,7 +353,8 @@
     "sun-melies-moon",
     "mon-blair-witch-fiction",
     "tue-manchurian-mkultra",
-    "wed-caligari-expressionism"
+    "wed-caligari-expressionism",
+    "thu-memento-anterograde"
   ],
   "start_jst": "2026-12-01"
 }
