@@ -1,6 +1,6 @@
 {
   "date_jst": "2026-12-17",
-  "slot": "companion",
-  "reason": "Missed midday schedule. Companion unreserved after 12:30 JST, all prior sends resolved, Actions idle.",
-  "requested_at_jst": "2026-12-17T13:00:14+09:00"
+  "slot": "story",
+  "reason": "Missed evening schedule. Story unreserved after 21:30 JST, all prior sends resolved, Actions idle.",
+  "requested_at_jst": "2026-12-17T21:59:56+09:00"
 }
