@@ -87,7 +87,7 @@
       "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
       "last_attempt": "2026-12-17T14:00:41.200783+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.408398+00:00",
+    "last_attempt": "2026-12-17T14:02:42.120612+00:00",
     "draft": {
       "id": "sun-muybridge-waltzing-disc",
       "topic_key": "muybridge-waltzing-disc",
@@ -140,7 +140,7 @@
       "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
       "last_attempt": "2026-12-17T12:00:49.045751+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.440156+00:00",
+    "last_attempt": "2026-12-17T14:02:42.166033+00:00",
     "draft": {
       "id": "sun-holmes-stereoscope-1859",
       "topic_key": "holmes-stereoscope-1859",
@@ -193,7 +193,7 @@
       "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
       "last_attempt": "2026-12-17T12:00:48.932128+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.474759+00:00",
+    "last_attempt": "2026-12-17T14:02:42.211811+00:00",
     "draft": {
       "id": "sun-thaumatrope-bird-cage",
       "topic_key": "thaumatrope-bird-cage",
@@ -246,7 +246,7 @@
     "digest": "48ef3b81cf0a30887aef986769a0fe39f395ddef5e76c1e4442fe513933a0db9",
     "status": "hold",
     "reason": "Invalid category",
-    "last_attempt": "2026-12-17T14:00:42.507098+00:00"
+    "last_attempt": "2026-12-17T14:02:42.255914+00:00"
   },
   "sun-robertson-phantasmagoria-rear-projection": {
     "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
@@ -258,7 +258,7 @@
       "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
       "last_attempt": "2026-12-17T13:01:11.678587+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.507186+00:00",
+    "last_attempt": "2026-12-17T14:02:42.256043+00:00",
     "draft": {
       "id": "sun-robertson-phantasmagoria-rear-projection",
       "topic_key": "robertson-phantasmagoria-rear-projection",
@@ -314,9 +314,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/1868_linett_kineograph_patent_fig._III.jpg",
       "digest": "8022e1a285e6903783391a711c87a4692c65443e4418447f65f98d55348b5e48",
-      "last_attempt": "2026-12-17T09:00:37.780659+00:00"
+      "last_attempt": "2026-12-17T14:02:41.297404+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.538175+00:00",
+    "last_attempt": "2026-12-17T14:02:42.299772+00:00",
     "draft": {
       "id": "sun-linnett-kineograph-thumb-cinema",
       "topic_key": "linnett-kineograph-thumb-cinema",
@@ -374,7 +374,7 @@
       "digest": "6205bd2fea841d200debfa55d3151f0733af5f8eecb804094851962ee6fcf81e",
       "last_attempt": "2026-12-17T13:01:11.534607+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.568920+00:00",
+    "last_attempt": "2026-12-17T14:02:42.343639+00:00",
     "draft": {
       "id": "sun-gertie-live-stage-animation",
       "topic_key": "gertie-live-stage-animation",
@@ -437,7 +437,7 @@
       "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
       "last_attempt": "2026-12-17T14:00:41.426134+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.600236+00:00",
+    "last_attempt": "2026-12-17T14:02:42.387486+00:00",
     "draft": {
       "id": "sun-sandow-kinetoscope-souvenir",
       "topic_key": "sandow-kinetoscope-souvenir",
@@ -493,9 +493,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Animal_locomotion._Plate_716_%28Boston_Public_Library%29.jpg",
       "digest": "b3222a4510fbc9a0811a6234a3cdf0c07d679fd269c77a00268639d1f9c75f63",
-      "last_attempt": "2026-12-17T12:00:48.717065+00:00"
+      "last_attempt": "2026-12-17T14:02:41.923459+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.631400+00:00",
+    "last_attempt": "2026-12-17T14:02:42.432096+00:00",
     "draft": {
       "id": "sun-muybridge-cat-gait-transition",
       "topic_key": "muybridge-cat-gait-transition",
@@ -539,15 +539,57 @@
     }
   },
   "sun-paris-moving-boardwalk-camera": {
-    "digest": "9dc842504ba6f1145f13e43be970c6382356c70da3977df7bff6d022285ff105",
-    "status": "image_review_or_download_required",
+    "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
+    "status": "ready",
     "image": {
-      "status": "hold",
-      "reason": "Approved image currently unavailable",
-      "digest": "9dc842504ba6f1145f13e43be970c6382356c70da3977df7bff6d022285ff105",
-      "last_attempt": "2026-12-17T14:00:40.531789+00:00"
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg/1280px-Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg",
+      "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
+      "last_attempt": "2026-12-17T14:02:41.158151+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.662893+00:00"
+    "last_attempt": "2026-12-17T14:02:42.476787+00:00",
+    "draft": {
+      "id": "sun-paris-moving-boardwalk-camera",
+      "topic_key": "paris-moving-boardwalk-camera",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "動く歩道がカメラを運んだ",
+      "posts": [
+        "1900年のパリ万博。エジソン社は会場の動く歩道にカメラを載せて映画を撮った。歩道そのものが撮影機材を運ぶ仕組みになったのだ。#まこの映画小話",
+        "米国議会図書館が所蔵する『Panorama from the Moving Boardwalk』は1900年7月撮影。カタログには、カメラを動く歩道の中間の帯に置いたと記されている。",
+        "当時の写真図版を見ると、固定された通路と、異なる速度で動く二つの帯が並んでいる。映画はこの新しい交通設備を紹介する短い記録映像だった。",
+        "ここからは解釈。動くものを撮るだけでなく、撮る側も動けば、風景の見え方そのものが変わる。万博の乗り物は、観客に移動する視点を体験させる映画の装置にもなった。"
+      ],
+      "sources": [
+        {
+          "name": "Library of Congress: Panorama from the moving boardwalk",
+          "url": "https://www.loc.gov/item/00694265/",
+          "supports": "1900年7月撮影、動く歩道の中間の帯にカメラを設置、16fpsで1分46秒。エジソン社のカタログ記述。"
+        },
+        {
+          "name": "Brown University Library / Wikimedia Commons: Le trottoir roulant",
+          "url": "https://commons.wikimedia.org/wiki/File:Le_trottoir_roulant,_Exposition_Universelle_1900.jpg",
+          "supports": "1900年刊行の写真図版、速度の異なる二つの移動帯と固定帯、権利表示。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-17",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "Le trottoir roulant (1900)",
+        "relation": "映画の撮影対象となったパリ万博の動く歩道を示す同年刊行の写真図版。映画の場面写真ではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Le_trottoir_roulant,_Exposition_Universelle_1900.jpg",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg/1280px-Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Le_trottoir_roulant,_Exposition_Universelle_1900.jpg",
+        "rights_basis": "1900年刊行の写真図版。CommonsにPD-oldおよびPublic Domain Mark表示。日本でも旧著作権法の写真の保護期間は戦時加算を考慮しても満了。原画像JPEG直接表示確認済み。",
+        "credit": "Le panorama, Exposition universelle (1900) / Brown University Library / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-17"
+      }
+    }
   },
   "sun-alice-1903-family-cast": {
     "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
@@ -559,7 +601,7 @@
       "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
       "last_attempt": "2026-12-17T13:01:11.762278+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.663139+00:00",
+    "last_attempt": "2026-12-17T14:02:42.521068+00:00",
     "draft": {
       "id": "sun-alice-1903-family-cast",
       "topic_key": "alice-1903-family-cast",
@@ -617,7 +659,7 @@
       "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
       "last_attempt": "2026-12-17T14:00:42.262816+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.694752+00:00",
+    "last_attempt": "2026-12-17T14:02:42.565845+00:00",
     "draft": {
       "id": "sun-paris-cries-magic-lantern-1737",
       "topic_key": "paris-cries-magic-lantern-1737",
@@ -670,7 +712,7 @@
       "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
       "last_attempt": "2026-12-17T13:01:11.298331+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.725697+00:00",
+    "last_attempt": "2026-12-17T14:02:42.610215+00:00",
     "draft": {
       "id": "sun-eglinton-tournament-magic-lantern",
       "topic_key": "eglinton-tournament-magic-lantern",
@@ -728,7 +770,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-17T13:01:11.457676+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.757126+00:00",
+    "last_attempt": "2026-12-17T14:02:42.655386+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -776,7 +818,7 @@
       "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
       "last_attempt": "2026-12-17T12:00:48.750074+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.788129+00:00",
+    "last_attempt": "2026-12-17T14:02:42.699504+00:00",
     "draft": {
       "id": "sun-mary-stuart-stop-substitution",
       "topic_key": "mary-stuart-stop-substitution",
@@ -834,7 +876,7 @@
       "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
       "last_attempt": "2026-12-17T13:01:11.177068+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.819190+00:00",
+    "last_attempt": "2026-12-17T14:02:42.743208+00:00",
     "draft": {
       "id": "sun-marey-fremont-blacksmith-motion",
       "topic_key": "marey-fremont-blacksmith-motion",
@@ -887,7 +929,7 @@
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
       "last_attempt": "2026-12-17T14:00:40.874477+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.850426+00:00",
+    "last_attempt": "2026-12-17T14:02:42.787484+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -945,7 +987,7 @@
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
       "last_attempt": "2026-12-17T14:00:41.093776+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.881640+00:00",
+    "last_attempt": "2026-12-17T14:02:42.831873+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -1001,9 +1043,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-      "last_attempt": "2026-12-17T09:00:37.827202+00:00"
+      "last_attempt": "2026-12-17T14:02:41.503560+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.912923+00:00",
+    "last_attempt": "2026-12-17T14:02:42.875950+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -1059,9 +1101,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-      "last_attempt": "2026-12-17T09:00:37.860524+00:00"
+      "last_attempt": "2026-12-17T14:02:41.579759+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.943917+00:00",
+    "last_attempt": "2026-12-17T14:02:42.919932+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -1112,9 +1154,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-      "last_attempt": "2026-12-17T09:00:37.913471+00:00"
+      "last_attempt": "2026-12-17T14:02:41.783431+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:42.974835+00:00",
+    "last_attempt": "2026-12-17T14:02:42.964060+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -1167,7 +1209,7 @@
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
       "last_attempt": "2026-12-17T12:00:48.973755+00:00"
     },
-    "last_attempt": "2026-12-17T14:00:43.005647+00:00",
+    "last_attempt": "2026-12-17T14:02:43.009092+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
