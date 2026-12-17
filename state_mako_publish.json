@@ -333,8 +333,11 @@
       "story": {
         "kind": "story",
         "key": "thu-memento-anterograde",
-        "status": "reserved",
-        "reserved_at": "2026-12-17T22:00:12.536550+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-17T22:00:12.536550+09:00",
+        "buffer_id": "6b23dcf71e8362c51a42f90b",
+        "external_link": "https://twitter.com/_macobana/status/2133547931068219584",
+        "confirmed_at": "2026-12-17T22:00:47.319417+09:00"
       }
     }
   },
