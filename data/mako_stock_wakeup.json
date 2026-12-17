@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "bf5c9ad518a8dd756c08e06e05f5135801664b6d",
-  "requested_at_jst": "2026-12-17T18:00:10+09:00",
-  "reason": "Process source_checked and rights_checked sun-sandow-kinetoscope-souvenir added after stock run 50003188522. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "5f03b16fb5a8472890fdad97ab675e98994dec1c",
+  "requested_at_jst": "2026-12-17T21:00:28+09:00",
+  "reason": "Process source_checked and rights_checked sun-muybridge-cat-gait-transition added after stock run 50015754371. Preserve PR #212 CI requirements."
 }
