@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "5f03b16fb5a8472890fdad97ab675e98994dec1c",
-  "requested_at_jst": "2026-12-17T21:00:28+09:00",
-  "reason": "Process source_checked and rights_checked sun-muybridge-cat-gait-transition added after stock run 50015754371. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "ec12df976550a39d4db40ed6e1aba07778fccbc8",
+  "requested_at_jst": "2026-12-17T23:00:05+09:00",
+  "reason": "Process source_checked and rights_checked sun-paris-moving-boardwalk-camera added after stock run 50058781100. Preserve PR #212 CI requirements."
 }
