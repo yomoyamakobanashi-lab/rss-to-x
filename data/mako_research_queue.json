@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-17T16:31:07+09:00",
-  "completed_today": 4,
+  "updated_jst": "2026-12-17T17:31:10+09:00",
+  "completed_today": 5,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -3678,6 +3678,97 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-17T16:31:07+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-sandow-kinetoscope-souvenir",
+      "topic_key": "sandow-kinetoscope-souvenir",
+      "weekday": 6,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "sun-sandow-kinetoscope-souvenir",
+        "topic_key": "sandow-kinetoscope-souvenir",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "筋肉の動きを持ち帰れた時代",
+        "posts": [
+          "1894年、筋肉自慢の舞台芸人オイゲン・サンドウがエジソンの撮影所に登場した。米国議会図書館によれば、彼はエジソンに会うため、通常の出演料を辞退したという。#まこの映画小話",
+          "当時の映画は寄席や舞台の芸を題材にすることが多かった。サンドウもその一人。筋肉を見せるポーズの変化そのものが、動く写真の見せ場になった。",
+          "当時の記念カードには、サンドウの姿が二列の連続写真として印刷されている。映像の動きを構成する一枚一枚の写真を、紙の上でも眺められる資料だ。",
+          "ここからは解釈。映画の黎明期には、物語を語ることだけでなく、人間の身体を新しい方法で見せること自体が魅力だったのではないだろうか。"
+        ],
+        "sources": [
+          {
+            "name": "Library of Congress: Overview of the Edison Motion Pictures by Genre",
+            "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/overview-of-the-edison-motion-pictures-by-genre/",
+            "supports": "サンドウは1894年に撮影され、エジソンに会うため出演料を辞退した。初期映画と寄席芸の関係。"
+          },
+          {
+            "name": "Library of Congress: American Treasures",
+            "url": "https://wwws.loc.gov/exhibits/treasures/tr22c.html",
+            "supports": "1894年3月6日の記念カード、舞台芸人の撮影。"
+          },
+          {
+            "name": "Wikimedia Commons: Sandow souvenir strip",
+            "url": "https://commons.wikimedia.org/wiki/File:The_souvenir_strip_of_Edison_Kinetoscope_Eugene_(i.e._Eugen)_Sandow,_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
+            "supports": "1894年の記念カードの図像、作者、権利表示。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-17",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_illustration",
+          "asset_title": "Souvenir strip of Edison Kinetoscope: Eugen Sandow (1894)",
+          "relation": "サンドウの連続写真を印刷した当時の記念カード。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_souvenir_strip_of_Edison_Kinetoscope_Eugene_(i.e._Eugen)_Sandow,_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_souvenir_strip_of_Edison_Kinetoscope_Eugene_(i.e._Eugen)_Sandow,_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
+          "rights_basis": "1894年著作権登録、撮影者Dicksonは1935年没。米国PD、PD-old-70-expired、Public Domain Markを確認。日本でも戦時加算を考慮して保護期間満了。原画像JPEGの直接表示確認済み。",
+          "credit": "W.K.L. Dickson / Library of Congress / Wikimedia Commons (Public Domain)",
+          "checked_on": "2026-12-17"
+        }
+      },
+      "sources": [
+        {
+          "name": "Library of Congress: Overview of the Edison Motion Pictures by Genre",
+          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/overview-of-the-edison-motion-pictures-by-genre/",
+          "supports": "サンドウは1894年に撮影され、エジソンに会うため出演料を辞退した。初期映画と寄席芸の関係。"
+        },
+        {
+          "name": "Library of Congress: American Treasures",
+          "url": "https://wwws.loc.gov/exhibits/treasures/tr22c.html",
+          "supports": "1894年3月6日の記念カード、舞台芸人の撮影。"
+        },
+        {
+          "name": "Wikimedia Commons: Sandow souvenir strip",
+          "url": "https://commons.wikimedia.org/wiki/File:The_souvenir_strip_of_Edison_Kinetoscope_Eugene_(i.e._Eugen)_Sandow,_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
+          "supports": "1894年の記念カードの図像、作者、権利表示。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_illustration",
+        "asset_title": "Souvenir strip of Edison Kinetoscope: Eugen Sandow (1894)",
+        "relation": "サンドウの連続写真を印刷した当時の記念カード。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_souvenir_strip_of_Edison_Kinetoscope_Eugene_(i.e._Eugen)_Sandow,_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_souvenir_strip_of_Edison_Kinetoscope_Eugene_(i.e._Eugen)_Sandow,_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
+        "rights_basis": "1894年著作権登録、撮影者Dicksonは1935年没。米国PD、PD-old-70-expired、Public Domain Markを確認。日本でも戦時加算を考慮して保護期間満了。原画像JPEGの直接表示確認済み。",
+        "credit": "W.K.L. Dickson / Library of Congress / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-17"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-17T17:31:10+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
