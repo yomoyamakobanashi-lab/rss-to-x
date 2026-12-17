@@ -87,7 +87,7 @@
       "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
       "last_attempt": "2026-12-17T07:43:18.271753+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.295096+00:00",
+    "last_attempt": "2026-12-17T13:01:11.931426+00:00",
     "draft": {
       "id": "sun-muybridge-waltzing-disc",
       "topic_key": "muybridge-waltzing-disc",
@@ -140,7 +140,7 @@
       "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
       "last_attempt": "2026-12-17T12:00:49.045751+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.332610+00:00",
+    "last_attempt": "2026-12-17T13:01:11.969478+00:00",
     "draft": {
       "id": "sun-holmes-stereoscope-1859",
       "topic_key": "holmes-stereoscope-1859",
@@ -193,7 +193,7 @@
       "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
       "last_attempt": "2026-12-17T12:00:48.932128+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.369125+00:00",
+    "last_attempt": "2026-12-17T13:01:12.008026+00:00",
     "draft": {
       "id": "sun-thaumatrope-bird-cage",
       "topic_key": "thaumatrope-bird-cage",
@@ -246,7 +246,7 @@
     "digest": "48ef3b81cf0a30887aef986769a0fe39f395ddef5e76c1e4442fe513933a0db9",
     "status": "hold",
     "reason": "Invalid category",
-    "last_attempt": "2026-12-17T12:00:49.413559+00:00"
+    "last_attempt": "2026-12-17T13:01:12.047070+00:00"
   },
   "sun-robertson-phantasmagoria-rear-projection": {
     "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
@@ -256,9 +256,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/M%C3%A9moires_r%C3%A9cr%C3%A9atifs%2C_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_%28vol._1_frontispiece%29.jpg",
       "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
-      "last_attempt": "2026-12-17T07:43:17.661055+00:00"
+      "last_attempt": "2026-12-17T13:01:11.678587+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.413665+00:00",
+    "last_attempt": "2026-12-17T13:01:12.047217+00:00",
     "draft": {
       "id": "sun-robertson-phantasmagoria-rear-projection",
       "topic_key": "robertson-phantasmagoria-rear-projection",
@@ -316,7 +316,7 @@
       "digest": "8022e1a285e6903783391a711c87a4692c65443e4418447f65f98d55348b5e48",
       "last_attempt": "2026-12-17T09:00:37.780659+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.449608+00:00",
+    "last_attempt": "2026-12-17T13:01:12.085418+00:00",
     "draft": {
       "id": "sun-linnett-kineograph-thumb-cinema",
       "topic_key": "linnett-kineograph-thumb-cinema",
@@ -372,9 +372,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Gertie_et_McCay.JPG",
       "digest": "6205bd2fea841d200debfa55d3151f0733af5f8eecb804094851962ee6fcf81e",
-      "last_attempt": "2026-12-17T07:43:17.429786+00:00"
+      "last_attempt": "2026-12-17T13:01:11.534607+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.487182+00:00",
+    "last_attempt": "2026-12-17T13:01:12.123520+00:00",
     "draft": {
       "id": "sun-gertie-live-stage-animation",
       "topic_key": "gertie-live-stage-animation",
@@ -437,7 +437,7 @@
       "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
       "last_attempt": "2026-12-17T09:00:37.480684+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.523938+00:00",
+    "last_attempt": "2026-12-17T13:01:12.163209+00:00",
     "draft": {
       "id": "sun-sandow-kinetoscope-souvenir",
       "topic_key": "sandow-kinetoscope-souvenir",
@@ -495,7 +495,7 @@
       "digest": "b3222a4510fbc9a0811a6234a3cdf0c07d679fd269c77a00268639d1f9c75f63",
       "last_attempt": "2026-12-17T12:00:48.717065+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.561215+00:00",
+    "last_attempt": "2026-12-17T13:01:12.203096+00:00",
     "draft": {
       "id": "sun-muybridge-cat-gait-transition",
       "topic_key": "muybridge-cat-gait-transition",
@@ -546,9 +546,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Alice_in_Wonderland_1903_film_title.jpg",
       "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
-      "last_attempt": "2026-12-17T07:43:17.746721+00:00"
+      "last_attempt": "2026-12-17T13:01:11.762278+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.598536+00:00",
+    "last_attempt": "2026-12-17T13:01:12.242036+00:00",
     "draft": {
       "id": "sun-alice-1903-family-cast",
       "topic_key": "alice-1903-family-cast",
@@ -606,7 +606,7 @@
       "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
       "last_attempt": "2026-12-17T09:00:37.761018+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.635591+00:00",
+    "last_attempt": "2026-12-17T13:01:12.280633+00:00",
     "draft": {
       "id": "sun-paris-cries-magic-lantern-1737",
       "topic_key": "paris-cries-magic-lantern-1737",
@@ -657,9 +657,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg/960px-Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg",
       "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
-      "last_attempt": "2026-12-17T07:11:12.899784+00:00"
+      "last_attempt": "2026-12-17T13:01:11.298331+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.673086+00:00",
+    "last_attempt": "2026-12-17T13:01:12.318932+00:00",
     "draft": {
       "id": "sun-eglinton-tournament-magic-lantern",
       "topic_key": "eglinton-tournament-magic-lantern",
@@ -715,9 +715,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
-      "last_attempt": "2026-12-17T07:11:13.206420+00:00"
+      "last_attempt": "2026-12-17T13:01:11.457676+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.709792+00:00",
+    "last_attempt": "2026-12-17T13:01:12.357330+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -765,7 +765,7 @@
       "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
       "last_attempt": "2026-12-17T12:00:48.750074+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.747288+00:00",
+    "last_attempt": "2026-12-17T13:01:12.395455+00:00",
     "draft": {
       "id": "sun-mary-stuart-stop-substitution",
       "topic_key": "mary-stuart-stop-substitution",
@@ -821,9 +821,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
       "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
-      "last_attempt": "2026-12-17T07:11:12.657415+00:00"
+      "last_attempt": "2026-12-17T13:01:11.177068+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.784561+00:00",
+    "last_attempt": "2026-12-17T13:01:12.433832+00:00",
     "draft": {
       "id": "sun-marey-fremont-blacksmith-motion",
       "topic_key": "marey-fremont-blacksmith-motion",
@@ -876,7 +876,7 @@
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
       "last_attempt": "2026-12-17T07:43:18.008192+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.822318+00:00",
+    "last_attempt": "2026-12-17T13:01:12.472249+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -934,7 +934,7 @@
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
       "last_attempt": "2026-12-17T07:43:18.156477+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.859534+00:00",
+    "last_attempt": "2026-12-17T13:01:12.510233+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -992,7 +992,7 @@
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
       "last_attempt": "2026-12-17T09:00:37.827202+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.897567+00:00",
+    "last_attempt": "2026-12-17T13:01:12.548023+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -1050,7 +1050,7 @@
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
       "last_attempt": "2026-12-17T09:00:37.860524+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.935062+00:00",
+    "last_attempt": "2026-12-17T13:01:12.585809+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -1103,7 +1103,7 @@
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
       "last_attempt": "2026-12-17T09:00:37.913471+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:49.972534+00:00",
+    "last_attempt": "2026-12-17T13:01:12.623082+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -1156,7 +1156,7 @@
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
       "last_attempt": "2026-12-17T12:00:48.973755+00:00"
     },
-    "last_attempt": "2026-12-17T12:00:50.010359+00:00",
+    "last_attempt": "2026-12-17T13:01:12.660521+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
