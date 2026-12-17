@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "ec12df976550a39d4db40ed6e1aba07778fccbc8",
-  "requested_at_jst": "2026-12-17T23:00:05+09:00",
-  "reason": "Process source_checked and rights_checked sun-paris-moving-boardwalk-camera added after stock run 50058781100. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "4877b776dced2320f4456f10c99f29ed3fa1a8e2",
+  "requested_at_jst": "2026-12-18T02:00:08+09:00",
+  "reason": "Process source_checked and rights_checked sun-eiffel-elevator-film-length added after stock run 50078406254. Preserve PR #212 CI requirements."
 }
