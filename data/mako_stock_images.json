@@ -1,80 +1,44 @@
 {
-  "sun-marey-fremont-blacksmith-motion": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
-    "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
-    "last_attempt": "2026-12-17T13:01:11.177068+00:00"
-  },
-  "sun-eglinton-tournament-magic-lantern": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg/960px-Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg",
-    "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
-    "last_attempt": "2026-12-17T13:01:11.298331+00:00"
-  },
-  "tue-hayward-empire-camera-case": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
-    "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
-    "last_attempt": "2026-12-17T13:01:11.457676+00:00"
-  },
-  "sun-gertie-live-stage-animation": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Gertie_et_McCay.JPG",
-    "digest": "6205bd2fea841d200debfa55d3151f0733af5f8eecb804094851962ee6fcf81e",
-    "last_attempt": "2026-12-17T13:01:11.534607+00:00"
-  },
-  "sun-robertson-phantasmagoria-rear-projection": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/M%C3%A9moires_r%C3%A9cr%C3%A9atifs%2C_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_%28vol._1_frontispiece%29.jpg",
-    "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
-    "last_attempt": "2026-12-17T13:01:11.678587+00:00"
-  },
-  "sun-alice-1903-family-cast": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Alice_in_Wonderland_1903_film_title.jpg",
-    "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
-    "last_attempt": "2026-12-17T13:01:11.762278+00:00"
+  "sun-paris-moving-boardwalk-camera": {
+    "status": "hold",
+    "reason": "Approved image currently unavailable",
+    "digest": "9dc842504ba6f1145f13e43be970c6382356c70da3977df7bff6d022285ff105",
+    "last_attempt": "2026-12-17T14:00:40.531789+00:00"
   },
   "sun-reynaud-live-music": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
     "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
-    "last_attempt": "2026-12-17T07:43:18.008192+00:00"
+    "last_attempt": "2026-12-17T14:00:40.874477+00:00"
   },
   "sun-zoetrope-shared-animation": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
     "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-    "last_attempt": "2026-12-17T07:43:18.156477+00:00"
+    "last_attempt": "2026-12-17T14:00:41.093776+00:00"
   },
   "sun-muybridge-waltzing-disc": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
     "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
-    "last_attempt": "2026-12-17T07:43:18.271753+00:00"
+    "last_attempt": "2026-12-17T14:00:41.200783+00:00"
   },
   "sun-sandow-kinetoscope-souvenir": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
     "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
-    "last_attempt": "2026-12-17T09:00:37.480684+00:00"
+    "last_attempt": "2026-12-17T14:00:41.426134+00:00"
   },
   "sun-paris-cries-magic-lantern-1737": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
     "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
-    "last_attempt": "2026-12-17T09:00:37.761018+00:00"
+    "last_attempt": "2026-12-17T14:00:42.262816+00:00"
   },
   "sun-linnett-kineograph-thumb-cinema": {
     "status": "verified_existing_asset",
@@ -145,5 +109,47 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
     "digest": "48ef3b81cf0a30887aef986769a0fe39f395ddef5e76c1e4442fe513933a0db9",
     "last_attempt": "2026-12-17T12:00:49.133144+00:00"
+  },
+  "sun-marey-fremont-blacksmith-motion": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
+    "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
+    "last_attempt": "2026-12-17T13:01:11.177068+00:00"
+  },
+  "sun-eglinton-tournament-magic-lantern": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg/960px-Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg",
+    "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
+    "last_attempt": "2026-12-17T13:01:11.298331+00:00"
+  },
+  "tue-hayward-empire-camera-case": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
+    "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
+    "last_attempt": "2026-12-17T13:01:11.457676+00:00"
+  },
+  "sun-gertie-live-stage-animation": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Gertie_et_McCay.JPG",
+    "digest": "6205bd2fea841d200debfa55d3151f0733af5f8eecb804094851962ee6fcf81e",
+    "last_attempt": "2026-12-17T13:01:11.534607+00:00"
+  },
+  "sun-robertson-phantasmagoria-rear-projection": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/M%C3%A9moires_r%C3%A9cr%C3%A9atifs%2C_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_%28vol._1_frontispiece%29.jpg",
+    "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
+    "last_attempt": "2026-12-17T13:01:11.678587+00:00"
+  },
+  "sun-alice-1903-family-cast": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Alice_in_Wonderland_1903_film_title.jpg",
+    "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
+    "last_attempt": "2026-12-17T13:01:11.762278+00:00"
   }
 }
