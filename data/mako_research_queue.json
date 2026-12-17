@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-18T01:33:08+09:00",
-  "completed_today": 7,
+  "updated_jst": "2026-12-18T02:30:00+09:00",
+  "completed_today": 2,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -4012,6 +4012,97 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-18T01:33:08+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-buffalo-night-panorama-wait",
+      "topic_key": "buffalo-night-panorama-wait",
+      "weekday": 6,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "sun-buffalo-night-panorama-wait",
+        "topic_key": "buffalo-night-panorama-wait",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "夜になるまでカメラを止めた映画",
+        "posts": [
+          "1901年のバッファロー万博。昼の風景から夜の電飾へと移る映画が作られた。当時の販売カタログには、カメラを止めて夜を待ったという説明がある。#まこの映画小話",
+          "エジソン社の1902年のカタログによれば、昼間にカメラを旋回させ、電気塔を画面中央に捉えたところで停止。夜の点灯を待ち、再び撮影したという。",
+          "米国議会図書館は現存映像の昼夜の移行について、照明を使った特殊効果らしいとも記している。販売時の説明と現存映像の分析は区別したい。画像は同万博の別写真。",
+          "ここからは解釈。電飾そのものだけでなく、昼から夜への変化を見せ場にする発想が面白い。映画は空間を記録するだけでなく、時間の隔たりを演出に変えられる。"
+        ],
+        "sources": [
+          {
+            "name": "Library of Congress: Pan-American Exposition by night",
+            "url": "https://www.loc.gov/item/2024600549/",
+            "supports": "1901年10月撮影。1902年エジソン社カタログは昼の旋回撮影を塔で止め、夜の点灯を待って撮影を再開したと説明。現存版の映像については特殊効果らしいとの記述もある。"
+          },
+          {
+            "name": "Library of Congress: Electric Tower, etc., lighted",
+            "url": "https://www.loc.gov/item/2004676917/",
+            "supports": "1901年頃の同万博の写真、Underhillの著作権表記、公開に既知の制限なし。"
+          },
+          {
+            "name": "Wikimedia Commons: Electric Tower, etc., lighted",
+            "url": "https://commons.wikimedia.org/wiki/File:Electric_Tower,_etc.,_lighted_LCCN2004676917.jpg",
+            "supports": "1901年写真のPD-old-70-expired、米国保護期間満了、Public Domain Mark表示。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-18",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "archival_photo",
+          "asset_title": "Electric Tower, etc., lighted (1901)",
+          "relation": "映画が撮影したバッファロー万博の電気塔を示す同時代の別写真。映画の場面写真ではない。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Electric_Tower,_etc.,_lighted_LCCN2004676917.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Electric_Tower%2C_etc.%2C_lighted_LCCN2004676917.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Electric_Tower,_etc.,_lighted_LCCN2004676917.jpg",
+          "rights_basis": "1901年の米国写真。CommonsのPD-old-70-expiredと米国保護期間満了、Public Domain Mark、LOCの公開制限なしを照合。日本の旧法写真保護期間も戦時加算を含め満了。JPEG直接表示確認済み。",
+          "credit": "Underhill / Library of Congress, Prints and Photographs Division, cph.3b07387 / Wikimedia Commons (Public Domain)",
+          "checked_on": "2026-12-18"
+        }
+      },
+      "sources": [
+        {
+          "name": "Library of Congress: Pan-American Exposition by night",
+          "url": "https://www.loc.gov/item/2024600549/",
+          "supports": "1901年10月撮影。1902年エジソン社カタログは昼の旋回撮影を塔で止め、夜の点灯を待って撮影を再開したと説明。現存版の映像については特殊効果らしいとの記述もある。"
+        },
+        {
+          "name": "Library of Congress: Electric Tower, etc., lighted",
+          "url": "https://www.loc.gov/item/2004676917/",
+          "supports": "1901年頃の同万博の写真、Underhillの著作権表記、公開に既知の制限なし。"
+        },
+        {
+          "name": "Wikimedia Commons: Electric Tower, etc., lighted",
+          "url": "https://commons.wikimedia.org/wiki/File:Electric_Tower,_etc.,_lighted_LCCN2004676917.jpg",
+          "supports": "1901年写真のPD-old-70-expired、米国保護期間満了、Public Domain Mark表示。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Electric Tower, etc., lighted (1901)",
+        "relation": "映画が撮影したバッファロー万博の電気塔を示す同時代の別写真。映画の場面写真ではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Electric_Tower,_etc.,_lighted_LCCN2004676917.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Electric_Tower%2C_etc.%2C_lighted_LCCN2004676917.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Electric_Tower,_etc.,_lighted_LCCN2004676917.jpg",
+        "rights_basis": "1901年の米国写真。CommonsのPD-old-70-expiredと米国保護期間満了、Public Domain Mark、LOCの公開制限なしを照合。日本の旧法写真保護期間も戦時加算を含め満了。JPEG直接表示確認済み。",
+        "credit": "Underhill / Library of Congress, Prints and Photographs Division, cph.3b07387 / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-18"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-18T02:30:00+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
