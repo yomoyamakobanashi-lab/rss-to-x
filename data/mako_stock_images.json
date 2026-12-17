@@ -1,87 +1,45 @@
 {
-  "sun-linnett-kineograph-thumb-cinema": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/1868_linett_kineograph_patent_fig._III.jpg",
-    "digest": "8022e1a285e6903783391a711c87a4692c65443e4418447f65f98d55348b5e48",
-    "last_attempt": "2026-12-17T04:01:12.751481+00:00"
-  },
-  "sun-rarebit-fiend-dream-effects": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
-    "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-    "last_attempt": "2026-12-17T04:01:12.953864+00:00"
-  },
-  "sun-vitascope-edison-branding": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
-    "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-    "last_attempt": "2026-12-17T04:01:13.067365+00:00"
-  },
-  "sun-fred-ott-sneeze-paper-preservation": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
-    "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-    "last_attempt": "2026-12-17T04:01:13.365184+00:00"
-  },
-  "sun-mary-stuart-stop-substitution": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
-    "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
-    "last_attempt": "2026-12-17T04:01:13.488434+00:00"
-  },
-  "sun-thaumatrope-bird-cage": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
-    "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
-    "last_attempt": "2026-12-17T04:01:13.864748+00:00"
-  },
   "sun-kinetoscope-private-viewing": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
     "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-    "last_attempt": "2026-12-17T02:00:59.052578+00:00"
+    "last_attempt": "2026-12-17T07:11:11.938903+00:00"
   },
   "sun-holmes-stereoscope-1859": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Holmes_stereoscope.jpg",
     "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
-    "last_attempt": "2026-12-17T02:00:59.195426+00:00"
+    "last_attempt": "2026-12-17T07:11:12.158244+00:00"
   },
   "thu-kinetophone-1913-sync": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
     "digest": "48ef3b81cf0a30887aef986769a0fe39f395ddef5e76c1e4442fe513933a0db9",
-    "last_attempt": "2026-12-17T02:00:59.308641+00:00"
+    "last_attempt": "2026-12-17T07:11:12.383475+00:00"
   },
   "sun-marey-fremont-blacksmith-motion": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
     "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
-    "last_attempt": "2026-12-17T02:00:59.464152+00:00"
+    "last_attempt": "2026-12-17T07:11:12.657415+00:00"
   },
   "sun-eglinton-tournament-magic-lantern": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg/960px-Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg",
     "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
-    "last_attempt": "2026-12-17T02:00:59.639208+00:00"
+    "last_attempt": "2026-12-17T07:11:12.899784+00:00"
   },
   "tue-hayward-empire-camera-case": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
     "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
-    "last_attempt": "2026-12-17T02:00:59.868656+00:00"
+    "last_attempt": "2026-12-17T07:11:13.206420+00:00"
   },
   "sun-robertson-phantasmagoria-rear-projection": {
     "status": "verified_existing_asset",
@@ -124,5 +82,47 @@
     "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
     "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
     "last_attempt": "2026-12-17T02:02:39.563887+00:00"
+  },
+  "sun-linnett-kineograph-thumb-cinema": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/1868_linett_kineograph_patent_fig._III.jpg",
+    "digest": "8022e1a285e6903783391a711c87a4692c65443e4418447f65f98d55348b5e48",
+    "last_attempt": "2026-12-17T04:01:12.751481+00:00"
+  },
+  "sun-rarebit-fiend-dream-effects": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
+    "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
+    "last_attempt": "2026-12-17T04:01:12.953864+00:00"
+  },
+  "sun-vitascope-edison-branding": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
+    "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
+    "last_attempt": "2026-12-17T04:01:13.067365+00:00"
+  },
+  "sun-fred-ott-sneeze-paper-preservation": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
+    "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
+    "last_attempt": "2026-12-17T04:01:13.365184+00:00"
+  },
+  "sun-mary-stuart-stop-substitution": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
+    "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
+    "last_attempt": "2026-12-17T04:01:13.488434+00:00"
+  },
+  "sun-thaumatrope-bird-cage": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
+    "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
+    "last_attempt": "2026-12-17T04:01:13.864748+00:00"
   }
 }
