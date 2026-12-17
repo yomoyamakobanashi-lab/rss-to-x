@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-17T10:32:35+09:00",
-  "completed_today": 2,
+  "updated_jst": "2026-12-17T12:32:00+09:00",
+  "completed_today": 3,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -3486,6 +3486,97 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-17T10:32:35+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-linnett-kineograph-thumb-cinema",
+      "topic_key": "linnett-kineograph-thumb-cinema",
+      "weekday": 6,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "sun-linnett-kineograph-thumb-cinema",
+        "topic_key": "linnett-kineograph-thumb-cinema",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "映画より先に、親指で映像を動かした",
+        "posts": [
+          "映写機もスクリーンも使わず、親指で絵を動かす。1868年、英国のジョン・バーンズ・リネットはパラパラ漫画の仕組みを特許にした。#まこの映画小話",
+          "英国科学博物館には、その特許に基づく風車と踊る骸骨の冊子が残る。少しずつ異なる絵を素早くめくることで、動いているように見える。",
+          "シネマテーク・フランセーズには、剣士二人の決闘を描いた12枚綴りの冊子もある。風景だけでなく、人物の動作も小さな紙の束で表現できたのだ。",
+          "映画との違いを考えると面白い。パラパラ漫画では、観客自身がめくる速さを決める。映像を見る人が再生の速度を握るという点では、現代の動画操作にも通じる発想だ。"
+        ],
+        "sources": [
+          {
+            "name": "Science Museum Group: Two Kineograph Flicker Books",
+            "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8208814/two-kineograph-flicker-books",
+            "supports": "1868年の特許、風車と踊る骸骨の現存資料、連続したページによる動き。"
+          },
+          {
+            "name": "Cinémathèque française: Folioscope AP-94-1000",
+            "url": "https://www.cinematheque.fr/fr/catalogues/appareils/collection/folioscopeap-94-1000.html",
+            "supports": "特許番号925、1868年3月18日、12枚の図版を綴じた剣士の決闘の冊子。"
+          },
+          {
+            "name": "John Barnes Linnett: Letters Patent No. 925, Fig. III (Wikimedia Commons)",
+            "url": "https://commons.wikimedia.org/wiki/File:1868_linett_kineograph_patent_fig._III.jpg",
+            "supports": "風車を描いた特許図版、日付、権利表示。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-17",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_illustration",
+          "asset_title": "1868 Linnett kineograph patent Fig. III",
+          "relation": "風車の絵を指でめくる特許図版そのもの。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:1868_linett_kineograph_patent_fig._III.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/1868_linett_kineograph_patent_fig._III.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:1868_linett_kineograph_patent_fig._III.jpg",
+          "rights_basis": "1868年英国特許の平面図版の忠実な複製。CommonsのPD-old-70-expired、米国PD、Public Domain Markを確認。日本でも戦時加算を含め保護期間満了。原画像JPEGを直接表示し風車と手の図を確認。",
+          "credit": "John Barnes Linnett / Wikimedia Commons (Public Domain)",
+          "checked_on": "2026-12-17"
+        }
+      },
+      "sources": [
+        {
+          "name": "Science Museum Group: Two Kineograph Flicker Books",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8208814/two-kineograph-flicker-books",
+          "supports": "1868年の特許、風車と踊る骸骨の現存資料、連続したページによる動き。"
+        },
+        {
+          "name": "Cinémathèque française: Folioscope AP-94-1000",
+          "url": "https://www.cinematheque.fr/fr/catalogues/appareils/collection/folioscopeap-94-1000.html",
+          "supports": "特許番号925、1868年3月18日、12枚の図版を綴じた剣士の決闘の冊子。"
+        },
+        {
+          "name": "John Barnes Linnett: Letters Patent No. 925, Fig. III (Wikimedia Commons)",
+          "url": "https://commons.wikimedia.org/wiki/File:1868_linett_kineograph_patent_fig._III.jpg",
+          "supports": "風車を描いた特許図版、日付、権利表示。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_illustration",
+        "asset_title": "1868 Linnett kineograph patent Fig. III",
+        "relation": "風車の絵を指でめくる特許図版そのもの。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:1868_linett_kineograph_patent_fig._III.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/1868_linett_kineograph_patent_fig._III.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:1868_linett_kineograph_patent_fig._III.jpg",
+        "rights_basis": "1868年英国特許の平面図版の忠実な複製。CommonsのPD-old-70-expired、米国PD、Public Domain Markを確認。日本でも戦時加算を含め保護期間満了。原画像JPEGを直接表示し風車と手の図を確認。",
+        "credit": "John Barnes Linnett / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-17"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-17T12:32:00+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
