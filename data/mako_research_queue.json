@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-16T12:29:31+09:00",
-  "completed_today": 1,
+  "updated_jst": "2026-12-17T10:32:35+09:00",
+  "completed_today": 2,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -3395,6 +3395,97 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-17T00:32:10+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-robertson-phantasmagoria-rear-projection",
+      "topic_key": "robertson-phantasmagoria-rear-projection",
+      "weekday": 6,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "sun-robertson-phantasmagoria-rear-projection",
+        "topic_key": "robertson-phantasmagoria-rear-projection",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "映画以前、幽霊はスクリーンから迫ってきた",
+        "posts": [
+          "映画が誕生する約100年前、観客に幽霊が迫ってくる映像興行があった。ファンタスマゴリアと呼ばれる幻灯機の見世物だ。#まこの映画小話",
+          "ロベールソンらの興行では、半透明の幕の背後などから幽霊や骸骨を投影した。装置を隠し、幻灯機を移動させることで像の大きさを変えられた。",
+          "煙への投影や音響効果も用いられた。1831年刊行のロベールソンの回想録には、暗い会場で怪異の像に反応する観客を描いた版画が掲載されている。",
+          "ホラー映画の魅力を考えると、恐ろしいものを描くだけでなく、それが自分に迫ってくるように感じさせる演出も重要だ。この興行は、その発想が映画以前にも存在したことを示している。"
+        ],
+        "sources": [
+          {
+            "name": "Science Museum Group: Phantasmagoria magic lantern",
+            "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8001421/phantasmagoria-magic-lantern",
+            "supports": "背面投影、移動式幻灯機による像の拡大縮小、複数装置による切替。"
+          },
+          {
+            "name": "Museum of Cinema, Girona: Book of memories",
+            "url": "https://museudelcinema.girona.cat/eng/colleccio_objectes_fitxa.php?id=7621",
+            "supports": "ロベールソンの興行、煙への投影、音響効果、舞台装置。"
+          },
+          {
+            "name": "Wikimedia Commons: Robertson memoirs frontispiece (1831)",
+            "url": "https://commons.wikimedia.org/wiki/File:M%C3%A9moires_r%C3%A9cr%C3%A9atifs,_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_(vol._1_frontispiece).jpg",
+            "supports": "1831年刊行の口絵、作者・権利表示。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-17",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_illustration",
+          "asset_title": "Fantasmagorie de Robertson, 1831 frontispiece",
+          "relation": "ロベールソンの回想録に掲載された幽霊投影興行の版画。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9moires_r%C3%A9cr%C3%A9atifs,_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_(vol._1_frontispiece).jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/M%C3%A9moires_r%C3%A9cr%C3%A9atifs%2C_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_%28vol._1_frontispiece%29.jpg",
+          "license": "Public Domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9moires_r%C3%A9cr%C3%A9atifs,_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_(vol._1_frontispiece).jpg",
+          "rights_basis": "1831年刊行、CommonsのPD-old-70-expiredおよびPublic Domain Markを確認。日本でも19世紀前半の著作物で保護期間満了。画像検索で同一URLの版画を目視確認。原寸直接取得は未確認のため既存pipelineで実取得検証する。",
+          "credit": "Étienne-Gaspard Robert / Lejeune / Wikimedia Commons (Public Domain)",
+          "checked_on": "2026-12-17"
+        }
+      },
+      "sources": [
+        {
+          "name": "Science Museum Group: Phantasmagoria magic lantern",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8001421/phantasmagoria-magic-lantern",
+          "supports": "背面投影、移動式幻灯機による像の拡大縮小、複数装置による切替。"
+        },
+        {
+          "name": "Museum of Cinema, Girona: Book of memories",
+          "url": "https://museudelcinema.girona.cat/eng/colleccio_objectes_fitxa.php?id=7621",
+          "supports": "ロベールソンの興行、煙への投影、音響効果、舞台装置。"
+        },
+        {
+          "name": "Wikimedia Commons: Robertson memoirs frontispiece (1831)",
+          "url": "https://commons.wikimedia.org/wiki/File:M%C3%A9moires_r%C3%A9cr%C3%A9atifs,_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_(vol._1_frontispiece).jpg",
+          "supports": "1831年刊行の口絵、作者・権利表示。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_illustration",
+        "asset_title": "Fantasmagorie de Robertson, 1831 frontispiece",
+        "relation": "ロベールソンの回想録に掲載された幽霊投影興行の版画。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9moires_r%C3%A9cr%C3%A9atifs,_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_(vol._1_frontispiece).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/M%C3%A9moires_r%C3%A9cr%C3%A9atifs%2C_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_%28vol._1_frontispiece%29.jpg",
+        "license": "Public Domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9moires_r%C3%A9cr%C3%A9atifs,_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_(vol._1_frontispiece).jpg",
+        "rights_basis": "1831年刊行、CommonsのPD-old-70-expiredおよびPublic Domain Markを確認。日本でも19世紀前半の著作物で保護期間満了。画像検索で同一URLの版画を目視確認。原寸直接取得は未確認のため既存pipelineで実取得検証する。",
+        "credit": "Étienne-Gaspard Robert / Lejeune / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-17"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-17T10:32:35+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
