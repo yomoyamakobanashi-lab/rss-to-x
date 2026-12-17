@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-17T20:34:09+09:00",
-  "completed_today": 6,
+  "updated_jst": "2026-12-17T22:31:35+09:00",
+  "completed_today": 7,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -3850,6 +3850,87 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-17T20:34:09+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-paris-moving-boardwalk-camera",
+      "topic_key": "paris-moving-boardwalk-camera",
+      "weekday": 6,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "sun-paris-moving-boardwalk-camera",
+        "topic_key": "paris-moving-boardwalk-camera",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "動く歩道がカメラを運んだ",
+        "posts": [
+          "1900年のパリ万博。エジソン社は会場の動く歩道にカメラを載せて映画を撮った。歩道そのものが撮影機材を運ぶ仕組みになったのだ。#まこの映画小話",
+          "米国議会図書館が所蔵する『Panorama from the Moving Boardwalk』は1900年7月撮影。カタログには、カメラを動く歩道の中間の帯に置いたと記されている。",
+          "当時の写真図版を見ると、固定された通路と、異なる速度で動く二つの帯が並んでいる。映画はこの新しい交通設備を紹介する短い記録映像だった。",
+          "ここからは解釈。動くものを撮るだけでなく、撮る側も動けば、風景の見え方そのものが変わる。万博の乗り物は、観客に移動する視点を体験させる映画の装置にもなった。"
+        ],
+        "sources": [
+          {
+            "name": "Library of Congress: Panorama from the moving boardwalk",
+            "url": "https://www.loc.gov/item/00694265/",
+            "supports": "1900年7月撮影、動く歩道の中間の帯にカメラを設置、16fpsで1分46秒。エジソン社のカタログ記述。"
+          },
+          {
+            "name": "Brown University Library / Wikimedia Commons: Le trottoir roulant",
+            "url": "https://commons.wikimedia.org/wiki/File:Le_trottoir_roulant,_Exposition_Universelle_1900.jpg",
+            "supports": "1900年刊行の写真図版、速度の異なる二つの移動帯と固定帯、権利表示。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-17",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_illustration",
+          "asset_title": "Le trottoir roulant (1900)",
+          "relation": "映画の撮影対象となったパリ万博の動く歩道を示す同年刊行の写真図版。映画の場面写真ではない。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Le_trottoir_roulant,_Exposition_Universelle_1900.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Le_trottoir_roulant,_Exposition_Universelle_1900.jpg",
+          "rights_basis": "1900年刊行の写真図版。CommonsにPD-oldおよびPublic Domain Mark表示。日本でも旧著作権法の写真の保護期間は戦時加算を考慮しても満了。原画像JPEG直接表示確認済み。",
+          "credit": "Le panorama, Exposition universelle (1900) / Brown University Library / Wikimedia Commons (Public Domain)",
+          "checked_on": "2026-12-17"
+        }
+      },
+      "sources": [
+        {
+          "name": "Library of Congress: Panorama from the moving boardwalk",
+          "url": "https://www.loc.gov/item/00694265/",
+          "supports": "1900年7月撮影、動く歩道の中間の帯にカメラを設置、16fpsで1分46秒。エジソン社のカタログ記述。"
+        },
+        {
+          "name": "Brown University Library / Wikimedia Commons: Le trottoir roulant",
+          "url": "https://commons.wikimedia.org/wiki/File:Le_trottoir_roulant,_Exposition_Universelle_1900.jpg",
+          "supports": "1900年刊行の写真図版、速度の異なる二つの移動帯と固定帯、権利表示。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_illustration",
+        "asset_title": "Le trottoir roulant (1900)",
+        "relation": "映画の撮影対象となったパリ万博の動く歩道を示す同年刊行の写真図版。映画の場面写真ではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Le_trottoir_roulant,_Exposition_Universelle_1900.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Le_trottoir_roulant,_Exposition_Universelle_1900.jpg",
+        "rights_basis": "1900年刊行の写真図版。CommonsにPD-oldおよびPublic Domain Mark表示。日本でも旧著作権法の写真の保護期間は戦時加算を考慮しても満了。原画像JPEG直接表示確認済み。",
+        "credit": "Le panorama, Exposition universelle (1900) / Brown University Library / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-17"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-17T22:31:35+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
