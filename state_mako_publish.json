@@ -324,8 +324,11 @@
       "companion": {
         "kind": "survey",
         "key": "survey:2026-12-17:48",
-        "status": "reserved",
-        "reserved_at": "2026-12-17T13:00:44.664354+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-17T13:00:44.664354+09:00",
+        "buffer_id": "6b235e6ef2e4ce8c6e5b1fcb",
+        "external_link": "https://twitter.com/_macobana/status/2133412061140951180",
+        "confirmed_at": "2026-12-17T13:00:48.321303+09:00"
       }
     }
   },
