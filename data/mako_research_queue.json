@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-18T02:30:00+09:00",
-  "completed_today": 2,
+  "updated_jst": "2026-12-18T03:30:00+09:00",
+  "completed_today": 3,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -4103,6 +4103,87 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-18T02:30:00+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-luna-park-one-ski",
+      "topic_key": "luna-park-one-ski",
+      "weekday": 6,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "sun-luna-park-one-ski",
+        "topic_key": "luna-park-one-ski",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "遊園地の見せ場を映画に持ち帰る",
+        "posts": [
+          "1903年のニューヨーク。遊園地の水滑り台を撮影した映画には、水着の男性が一本のスキーで滑り降りるという見せ場があった。#まこの映画小話",
+          "米国議会図書館の資料によれば、撮影は7月3日。カメラを担当したのはG・W・ビッツァー。遊具を見渡せる位置から撮影した記録映画だ。",
+          "同館の目録では毎秒16コマ換算で1分32秒。添付画像は同じ遊園地の水滑り台を写した別の歴史写真で、映画の場面写真ではない。",
+          "ここからは解釈。遊園地でしか見られない曲芸を、別の場所でも楽しめるようにする。初期映画には、娯楽施設の見せ場を持ち運ぶメディアとしての面白さもある。"
+        ],
+        "sources": [
+          {
+            "name": "Library of Congress: Shooting the Chutes, Luna Park, Coney Island",
+            "url": "https://www.loc.gov/item/00563608/",
+            "supports": "1903年7月3日撮影、G.W. Bitzer撮影、遊具を見渡す位置にカメラを置き、水着の男性が一本のスキーで滑降する見せ場があったとの資料記述。16fps換算1分32秒。"
+          },
+          {
+            "name": "Library of Congress: Shoot the Chutes, Luna Park, Coney Island",
+            "url": "https://www.loc.gov/resource/det.4a16334/",
+            "supports": "1903〜1910年頃の同遊園地の写真。公開に既知の制限なし。Detroit Publishing Company collection."
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-18",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "archival_photo",
+          "asset_title": "Shoot the Chutes, Luna Park, Coney Island",
+          "relation": "映画と同じ遊園地・遊具を写した別の歴史写真。映画の場面写真ではない。",
+          "source_url": "https://www.loc.gov/resource/det.4a16334/",
+          "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a16000/4a16300/4a16334v.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://www.loc.gov/resource/det.4a16334/",
+          "rights_basis": "1903〜1910年頃の米国写真。LOCの公開に既知の制限なしとの表示およびコレクションの権利説明を確認。日本の旧法写真保護期間は戦時加算を含め満了。原画像JPEG直接表示確認済み。",
+          "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-DIG-det-4a16334",
+          "checked_on": "2026-12-18"
+        }
+      },
+      "sources": [
+        {
+          "name": "Library of Congress: Shooting the Chutes, Luna Park, Coney Island",
+          "url": "https://www.loc.gov/item/00563608/",
+          "supports": "1903年7月3日撮影、G.W. Bitzer撮影、遊具を見渡す位置にカメラを置き、水着の男性が一本のスキーで滑降する見せ場があったとの資料記述。16fps換算1分32秒。"
+        },
+        {
+          "name": "Library of Congress: Shoot the Chutes, Luna Park, Coney Island",
+          "url": "https://www.loc.gov/resource/det.4a16334/",
+          "supports": "1903〜1910年頃の同遊園地の写真。公開に既知の制限なし。Detroit Publishing Company collection."
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Shoot the Chutes, Luna Park, Coney Island",
+        "relation": "映画と同じ遊園地・遊具を写した別の歴史写真。映画の場面写真ではない。",
+        "source_url": "https://www.loc.gov/resource/det.4a16334/",
+        "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a16000/4a16300/4a16334v.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://www.loc.gov/resource/det.4a16334/",
+        "rights_basis": "1903〜1910年頃の米国写真。LOCの公開に既知の制限なしとの表示およびコレクションの権利説明を確認。日本の旧法写真保護期間は戦時加算を含め満了。原画像JPEG直接表示確認済み。",
+        "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-DIG-det-4a16334",
+        "checked_on": "2026-12-18"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-18T03:30:00+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
