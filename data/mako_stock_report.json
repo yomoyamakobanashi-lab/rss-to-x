@@ -87,7 +87,7 @@
       "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
       "last_attempt": "2026-12-17T02:02:39.070819+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:39.733300+00:00",
+    "last_attempt": "2026-12-17T04:01:14.071505+00:00",
     "draft": {
       "id": "sun-muybridge-waltzing-disc",
       "topic_key": "muybridge-waltzing-disc",
@@ -140,7 +140,7 @@
       "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
       "last_attempt": "2026-12-17T02:00:59.195426+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:39.772426+00:00",
+    "last_attempt": "2026-12-17T04:01:14.121066+00:00",
     "draft": {
       "id": "sun-holmes-stereoscope-1859",
       "topic_key": "holmes-stereoscope-1859",
@@ -191,9 +191,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
       "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
-      "last_attempt": "2026-12-17T01:24:02.246545+00:00"
+      "last_attempt": "2026-12-17T04:01:13.864748+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:39.811124+00:00",
+    "last_attempt": "2026-12-17T04:01:14.169458+00:00",
     "draft": {
       "id": "sun-thaumatrope-bird-cage",
       "topic_key": "thaumatrope-bird-cage",
@@ -246,7 +246,7 @@
     "digest": "48ef3b81cf0a30887aef986769a0fe39f395ddef5e76c1e4442fe513933a0db9",
     "status": "hold",
     "reason": "Invalid category",
-    "last_attempt": "2026-12-17T02:02:39.850253+00:00"
+    "last_attempt": "2026-12-17T04:01:14.218524+00:00"
   },
   "sun-robertson-phantasmagoria-rear-projection": {
     "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
@@ -258,7 +258,7 @@
       "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
       "last_attempt": "2026-12-17T02:02:37.889668+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:39.850363+00:00",
+    "last_attempt": "2026-12-17T04:01:14.218698+00:00",
     "draft": {
       "id": "sun-robertson-phantasmagoria-rear-projection",
       "topic_key": "robertson-phantasmagoria-rear-projection",
@@ -306,6 +306,64 @@
       }
     }
   },
+  "sun-linnett-kineograph-thumb-cinema": {
+    "digest": "8022e1a285e6903783391a711c87a4692c65443e4418447f65f98d55348b5e48",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/1868_linett_kineograph_patent_fig._III.jpg",
+      "digest": "8022e1a285e6903783391a711c87a4692c65443e4418447f65f98d55348b5e48",
+      "last_attempt": "2026-12-17T04:01:12.751481+00:00"
+    },
+    "last_attempt": "2026-12-17T04:01:14.267363+00:00",
+    "draft": {
+      "id": "sun-linnett-kineograph-thumb-cinema",
+      "topic_key": "linnett-kineograph-thumb-cinema",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "映画より先に、親指で映像を動かした",
+      "posts": [
+        "映写機もスクリーンも使わず、親指で絵を動かす。1868年、英国のジョン・バーンズ・リネットはパラパラ漫画の仕組みを特許にした。#まこの映画小話",
+        "英国科学博物館には、その特許に基づく風車と踊る骸骨の冊子が残る。少しずつ異なる絵を素早くめくることで、動いているように見える。",
+        "シネマテーク・フランセーズには、剣士二人の決闘を描いた12枚綴りの冊子もある。風景だけでなく、人物の動作も小さな紙の束で表現できたのだ。",
+        "映画との違いを考えると面白い。パラパラ漫画では、観客自身がめくる速さを決める。映像を見る人が再生の速度を握るという点では、現代の動画操作にも通じる発想だ。"
+      ],
+      "sources": [
+        {
+          "name": "Science Museum Group: Two Kineograph Flicker Books",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8208814/two-kineograph-flicker-books",
+          "supports": "1868年の特許、風車と踊る骸骨の現存資料、連続したページによる動き。"
+        },
+        {
+          "name": "Cinémathèque française: Folioscope AP-94-1000",
+          "url": "https://www.cinematheque.fr/fr/catalogues/appareils/collection/folioscopeap-94-1000.html",
+          "supports": "特許番号925、1868年3月18日、12枚の図版を綴じた剣士の決闘の冊子。"
+        },
+        {
+          "name": "John Barnes Linnett: Letters Patent No. 925, Fig. III (Wikimedia Commons)",
+          "url": "https://commons.wikimedia.org/wiki/File:1868_linett_kineograph_patent_fig._III.jpg",
+          "supports": "風車を描いた特許図版、日付、権利表示。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-17",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "1868 Linnett kineograph patent Fig. III",
+        "relation": "風車の絵を指でめくる特許図版そのもの。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:1868_linett_kineograph_patent_fig._III.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/1868_linett_kineograph_patent_fig._III.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:1868_linett_kineograph_patent_fig._III.jpg",
+        "rights_basis": "1868年英国特許の平面図版の忠実な複製。CommonsのPD-old-70-expired、米国PD、Public Domain Markを確認。日本でも戦時加算を含め保護期間満了。原画像JPEGを直接表示し風車と手の図を確認。",
+        "credit": "John Barnes Linnett / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-17"
+      }
+    }
+  },
   "sun-alice-1903-family-cast": {
     "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
     "status": "ready",
@@ -316,7 +374,7 @@
       "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
       "last_attempt": "2026-12-17T02:02:37.967540+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:39.889562+00:00",
+    "last_attempt": "2026-12-17T04:01:14.316174+00:00",
     "draft": {
       "id": "sun-alice-1903-family-cast",
       "topic_key": "alice-1903-family-cast",
@@ -374,7 +432,7 @@
       "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
       "last_attempt": "2026-12-17T02:02:39.563887+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:39.929462+00:00",
+    "last_attempt": "2026-12-17T04:01:14.364667+00:00",
     "draft": {
       "id": "sun-paris-cries-magic-lantern-1737",
       "topic_key": "paris-cries-magic-lantern-1737",
@@ -427,7 +485,7 @@
       "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
       "last_attempt": "2026-12-17T02:00:59.639208+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:39.969137+00:00",
+    "last_attempt": "2026-12-17T04:01:14.413665+00:00",
     "draft": {
       "id": "sun-eglinton-tournament-magic-lantern",
       "topic_key": "eglinton-tournament-magic-lantern",
@@ -485,7 +543,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-17T02:00:59.868656+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:40.008703+00:00",
+    "last_attempt": "2026-12-17T04:01:14.463497+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -531,9 +589,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
       "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
-      "last_attempt": "2026-12-17T01:24:02.064288+00:00"
+      "last_attempt": "2026-12-17T04:01:13.488434+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:40.049047+00:00",
+    "last_attempt": "2026-12-17T04:01:14.512884+00:00",
     "draft": {
       "id": "sun-mary-stuart-stop-substitution",
       "topic_key": "mary-stuart-stop-substitution",
@@ -591,7 +649,7 @@
       "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
       "last_attempt": "2026-12-17T02:00:59.464152+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:40.089072+00:00",
+    "last_attempt": "2026-12-17T04:01:14.561841+00:00",
     "draft": {
       "id": "sun-marey-fremont-blacksmith-motion",
       "topic_key": "marey-fremont-blacksmith-motion",
@@ -644,7 +702,7 @@
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
       "last_attempt": "2026-12-17T02:02:38.231414+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:40.128676+00:00",
+    "last_attempt": "2026-12-17T04:01:14.610105+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -702,7 +760,7 @@
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
       "last_attempt": "2026-12-17T02:02:38.375837+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:40.168126+00:00",
+    "last_attempt": "2026-12-17T04:01:14.659258+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -758,9 +816,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-      "last_attempt": "2026-12-17T01:24:01.855401+00:00"
+      "last_attempt": "2026-12-17T04:01:12.953864+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:40.207949+00:00",
+    "last_attempt": "2026-12-17T04:01:14.708287+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -816,9 +874,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-      "last_attempt": "2026-12-17T01:24:01.918936+00:00"
+      "last_attempt": "2026-12-17T04:01:13.067365+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:40.247249+00:00",
+    "last_attempt": "2026-12-17T04:01:14.757494+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -869,9 +927,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-      "last_attempt": "2026-12-17T01:24:02.030461+00:00"
+      "last_attempt": "2026-12-17T04:01:13.365184+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:40.285852+00:00",
+    "last_attempt": "2026-12-17T04:01:14.806588+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -924,7 +982,7 @@
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
       "last_attempt": "2026-12-17T02:00:59.052578+00:00"
     },
-    "last_attempt": "2026-12-17T02:02:40.324941+00:00",
+    "last_attempt": "2026-12-17T04:01:14.854732+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
