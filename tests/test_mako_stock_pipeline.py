@@ -32,6 +32,31 @@ class StockPipelineTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 materialize({"draft": {"id": "ad", "related_image": invalid}})
 
+    def test_historical_illustration_is_historical_art(self):
+        asset = {
+            "status": "rights_checked",
+            "asset_kind": "historical_illustration",
+            "asset_title": "Fantasmagorie de Robertson, 1831 frontispiece",
+            "relation": "ロベールソンの回想録に掲載された幽霊投影興行の版画。",
+            "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9moires_r%C3%A9cr%C3%A9atifs,_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_(vol._1_frontispiece).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/M%C3%A9moires_r%C3%A9cr%C3%A9atifs%2C_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_%28vol._1_frontispiece%29.jpg",
+            "license": "Public Domain",
+            "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9moires_r%C3%A9cr%C3%A9atifs,_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_(vol._1_frontispiece).jpg",
+            "rights_basis": "1831年刊行、CommonsのPD-old-70-expiredおよびPublic Domain Markを確認。日本でも19世紀前半の著作物で保護期間満了。画像検索で同一URLの版画を目視確認。原寸直接取得は未確認のため既存pipelineで実取得検証する。",
+            "credit": "Étienne-Gaspard Robert / Lejeune / Wikimedia Commons (Public Domain)",
+            "checked_on": "2026-12-17"
+        }
+        for entry in ({"draft": {"id": "print", "related_image": asset}},
+                      {"draft": {"id": "print"}, "image": asset}):
+            row = materialize(entry)
+            self.assertEqual(row["related_image"], dict(asset, asset_kind="historical_art"))
+            self.assertEqual(approved_asset(row), ("related_image", asset["image_url"]))
+            self.assertEqual(asset["asset_kind"], "historical_illustration")
+        for invalid in (dict(asset, asset_kind="unknown"), dict(asset, rights_basis=""),
+                        dict(asset, status="candidate_only"), dict(asset, license="unknown")):
+            with self.assertRaises(ValueError):
+                materialize({"draft": {"id": "print", "related_image": invalid}})
+
     def test_historical_device_is_a_related_object(self):
         asset = {
             "status": "rights_checked",
