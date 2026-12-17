@@ -85,9 +85,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
       "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
-      "last_attempt": "2026-12-17T02:02:39.070819+00:00"
+      "last_attempt": "2026-12-17T07:43:18.271753+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.352086+00:00",
+    "last_attempt": "2026-12-17T07:43:18.445873+00:00",
     "draft": {
       "id": "sun-muybridge-waltzing-disc",
       "topic_key": "muybridge-waltzing-disc",
@@ -140,7 +140,7 @@
       "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
       "last_attempt": "2026-12-17T07:11:12.158244+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.383599+00:00",
+    "last_attempt": "2026-12-17T07:43:18.486697+00:00",
     "draft": {
       "id": "sun-holmes-stereoscope-1859",
       "topic_key": "holmes-stereoscope-1859",
@@ -193,7 +193,7 @@
       "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
       "last_attempt": "2026-12-17T04:01:13.864748+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.414881+00:00",
+    "last_attempt": "2026-12-17T07:43:18.526158+00:00",
     "draft": {
       "id": "sun-thaumatrope-bird-cage",
       "topic_key": "thaumatrope-bird-cage",
@@ -246,7 +246,7 @@
     "digest": "48ef3b81cf0a30887aef986769a0fe39f395ddef5e76c1e4442fe513933a0db9",
     "status": "hold",
     "reason": "Invalid category",
-    "last_attempt": "2026-12-17T07:11:13.446180+00:00"
+    "last_attempt": "2026-12-17T07:43:18.565740+00:00"
   },
   "sun-robertson-phantasmagoria-rear-projection": {
     "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
@@ -256,9 +256,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/M%C3%A9moires_r%C3%A9cr%C3%A9atifs%2C_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_%28vol._1_frontispiece%29.jpg",
       "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
-      "last_attempt": "2026-12-17T02:02:37.889668+00:00"
+      "last_attempt": "2026-12-17T07:43:17.661055+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.446262+00:00",
+    "last_attempt": "2026-12-17T07:43:18.565891+00:00",
     "draft": {
       "id": "sun-robertson-phantasmagoria-rear-projection",
       "topic_key": "robertson-phantasmagoria-rear-projection",
@@ -316,7 +316,7 @@
       "digest": "8022e1a285e6903783391a711c87a4692c65443e4418447f65f98d55348b5e48",
       "last_attempt": "2026-12-17T04:01:12.751481+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.477350+00:00",
+    "last_attempt": "2026-12-17T07:43:18.605422+00:00",
     "draft": {
       "id": "sun-linnett-kineograph-thumb-cinema",
       "topic_key": "linnett-kineograph-thumb-cinema",
@@ -364,6 +364,69 @@
       }
     }
   },
+  "sun-gertie-live-stage-animation": {
+    "digest": "6205bd2fea841d200debfa55d3151f0733af5f8eecb804094851962ee6fcf81e",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Gertie_et_McCay.JPG",
+      "digest": "6205bd2fea841d200debfa55d3151f0733af5f8eecb804094851962ee6fcf81e",
+      "last_attempt": "2026-12-17T07:43:17.429786+00:00"
+    },
+    "last_attempt": "2026-12-17T07:43:18.644064+00:00",
+    "draft": {
+      "id": "sun-gertie-live-stage-animation",
+      "topic_key": "gertie-live-stage-animation",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "恐竜と共演したアニメーション作家",
+      "posts": [
+        "1914年、アニメーション作家が舞台で恐竜と共演した。ウィンザー・マッケイの『恐竜ガーティ』は、もともと映像と生身の人間を組み合わせた見世物だった。#まこの映画小話",
+        "マッケイは調教師のように振る舞い、スクリーンの恐竜に指示を出した。あらかじめ描かれた動きと舞台上の演技を合わせることで、恐竜がその場で反応しているように見せた。",
+        "同年の映画館向けの版では、実写の導入部が加えられ、舞台での掛け合いは字幕に置き換えられた。米国議会図書館の収蔵記録にも実写とアニメの混合作品として登録されている。",
+        "面白いのは、絵を動かす技術だけでなく、人間との関係によって恐竜に性格を感じさせたことだ。アニメーションの生命感は、動きそのものだけでなく演技の間にも宿るのではないだろうか。"
+      ],
+      "sources": [
+        {
+          "name": "AFI Catalog: Gertie",
+          "url": "https://catalog.afi.com/Film/83852-GERTIE",
+          "supports": "1914年の舞台興行と映画版、調教師のように映像と掛け合う演出。 "
+        },
+        {
+          "name": "Library of Congress: Gertie the dinosaur",
+          "url": "https://www.loc.gov/item/2006640653/",
+          "supports": "1914年の映画版の収蔵記録、実写とアニメーションの併用、作者が画面に登場する結末。 "
+        },
+        {
+          "name": "Animation Studies: Out of the Cave",
+          "url": "https://blog.animationstudies.org/out-of-the-cave-the-vaudeville-version-of-winsor-mccays-gertie-1914/",
+          "supports": "舞台での掛け合いを映画版では字幕に置き換えたこと。 "
+        },
+        {
+          "name": "Wikimedia Commons: Gertie et McCay",
+          "url": "https://commons.wikimedia.org/wiki/File:Gertie_et_McCay.JPG",
+          "supports": "1914年の作品における作者と恐竜の図像、権利表示。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-17",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "Gertie et McCay (1914)",
+        "relation": "恐竜とアニメーション化された作者が同じ画面にいる図像。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gertie_et_McCay.JPG",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Gertie_et_McCay.JPG",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Gertie_et_McCay.JPG",
+        "rights_basis": "1914年公表作品、作者1934年没。CommonsのPD-old-80-expired、米国PD、Public Domain Markを確認。日本でも戦時加算を含め保護期間満了。原画像JPEGを直接表示し確認。",
+        "credit": "Winsor McCay / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-17"
+      }
+    }
+  },
   "sun-alice-1903-family-cast": {
     "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
     "status": "ready",
@@ -372,9 +435,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Alice_in_Wonderland_1903_film_title.jpg",
       "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
-      "last_attempt": "2026-12-17T02:02:37.967540+00:00"
+      "last_attempt": "2026-12-17T07:43:17.746721+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.508513+00:00",
+    "last_attempt": "2026-12-17T07:43:18.684055+00:00",
     "draft": {
       "id": "sun-alice-1903-family-cast",
       "topic_key": "alice-1903-family-cast",
@@ -432,7 +495,7 @@
       "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
       "last_attempt": "2026-12-17T02:02:39.563887+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.539606+00:00",
+    "last_attempt": "2026-12-17T07:43:18.722954+00:00",
     "draft": {
       "id": "sun-paris-cries-magic-lantern-1737",
       "topic_key": "paris-cries-magic-lantern-1737",
@@ -485,7 +548,7 @@
       "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
       "last_attempt": "2026-12-17T07:11:12.899784+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.570911+00:00",
+    "last_attempt": "2026-12-17T07:43:18.763229+00:00",
     "draft": {
       "id": "sun-eglinton-tournament-magic-lantern",
       "topic_key": "eglinton-tournament-magic-lantern",
@@ -543,7 +606,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-17T07:11:13.206420+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.602576+00:00",
+    "last_attempt": "2026-12-17T07:43:18.802930+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -591,7 +654,7 @@
       "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
       "last_attempt": "2026-12-17T04:01:13.488434+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.633877+00:00",
+    "last_attempt": "2026-12-17T07:43:18.842697+00:00",
     "draft": {
       "id": "sun-mary-stuart-stop-substitution",
       "topic_key": "mary-stuart-stop-substitution",
@@ -649,7 +712,7 @@
       "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
       "last_attempt": "2026-12-17T07:11:12.657415+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.665216+00:00",
+    "last_attempt": "2026-12-17T07:43:18.883053+00:00",
     "draft": {
       "id": "sun-marey-fremont-blacksmith-motion",
       "topic_key": "marey-fremont-blacksmith-motion",
@@ -700,9 +763,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
-      "last_attempt": "2026-12-17T02:02:38.231414+00:00"
+      "last_attempt": "2026-12-17T07:43:18.008192+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.696419+00:00",
+    "last_attempt": "2026-12-17T07:43:18.922159+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -758,9 +821,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-      "last_attempt": "2026-12-17T02:02:38.375837+00:00"
+      "last_attempt": "2026-12-17T07:43:18.156477+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.727467+00:00",
+    "last_attempt": "2026-12-17T07:43:18.962493+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -818,7 +881,7 @@
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
       "last_attempt": "2026-12-17T04:01:12.953864+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.758515+00:00",
+    "last_attempt": "2026-12-17T07:43:19.001653+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -876,7 +939,7 @@
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
       "last_attempt": "2026-12-17T04:01:13.067365+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.789577+00:00",
+    "last_attempt": "2026-12-17T07:43:19.042084+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -929,7 +992,7 @@
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
       "last_attempt": "2026-12-17T04:01:13.365184+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.820703+00:00",
+    "last_attempt": "2026-12-17T07:43:19.085050+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -982,7 +1045,7 @@
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
       "last_attempt": "2026-12-17T07:11:11.938903+00:00"
     },
-    "last_attempt": "2026-12-17T07:11:13.851752+00:00",
+    "last_attempt": "2026-12-17T07:43:19.125492+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
