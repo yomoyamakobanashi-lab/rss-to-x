@@ -85,9 +85,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
       "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
-      "last_attempt": "2026-12-17T14:00:41.200783+00:00"
+      "last_attempt": "2026-12-17T17:00:59.723418+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:39.500783+00:00",
+    "last_attempt": "2026-12-17T17:01:12.264998+00:00",
     "draft": {
       "id": "sun-muybridge-waltzing-disc",
       "topic_key": "muybridge-waltzing-disc",
@@ -140,7 +140,7 @@
       "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
       "last_attempt": "2026-12-17T14:17:41.375254+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:39.550576+00:00",
+    "last_attempt": "2026-12-17T17:01:12.316881+00:00",
     "draft": {
       "id": "sun-holmes-stereoscope-1859",
       "topic_key": "holmes-stereoscope-1859",
@@ -193,7 +193,7 @@
       "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
       "last_attempt": "2026-12-17T14:17:41.069275+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:39.598720+00:00",
+    "last_attempt": "2026-12-17T17:01:12.367090+00:00",
     "draft": {
       "id": "sun-thaumatrope-bird-cage",
       "topic_key": "thaumatrope-bird-cage",
@@ -246,7 +246,7 @@
     "digest": "48ef3b81cf0a30887aef986769a0fe39f395ddef5e76c1e4442fe513933a0db9",
     "status": "hold",
     "reason": "Invalid category",
-    "last_attempt": "2026-12-17T14:40:39.647203+00:00"
+    "last_attempt": "2026-12-17T17:01:12.416457+00:00"
   },
   "sun-robertson-phantasmagoria-rear-projection": {
     "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
@@ -258,7 +258,7 @@
       "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
       "last_attempt": "2026-12-17T14:40:38.850032+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:39.647336+00:00",
+    "last_attempt": "2026-12-17T17:01:12.416610+00:00",
     "draft": {
       "id": "sun-robertson-phantasmagoria-rear-projection",
       "topic_key": "robertson-phantasmagoria-rear-projection",
@@ -316,7 +316,7 @@
       "digest": "8022e1a285e6903783391a711c87a4692c65443e4418447f65f98d55348b5e48",
       "last_attempt": "2026-12-17T14:02:41.297404+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:39.695914+00:00",
+    "last_attempt": "2026-12-17T17:01:12.466773+00:00",
     "draft": {
       "id": "sun-linnett-kineograph-thumb-cinema",
       "topic_key": "linnett-kineograph-thumb-cinema",
@@ -374,7 +374,7 @@
       "digest": "6205bd2fea841d200debfa55d3151f0733af5f8eecb804094851962ee6fcf81e",
       "last_attempt": "2026-12-17T14:40:38.363562+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:39.745010+00:00",
+    "last_attempt": "2026-12-17T17:01:12.516514+00:00",
     "draft": {
       "id": "sun-gertie-live-stage-animation",
       "topic_key": "gertie-live-stage-animation",
@@ -435,9 +435,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
       "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
-      "last_attempt": "2026-12-17T14:00:41.426134+00:00"
+      "last_attempt": "2026-12-17T17:00:59.798393+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:39.796332+00:00",
+    "last_attempt": "2026-12-17T17:01:12.567303+00:00",
     "draft": {
       "id": "sun-sandow-kinetoscope-souvenir",
       "topic_key": "sandow-kinetoscope-souvenir",
@@ -495,7 +495,7 @@
       "digest": "b3222a4510fbc9a0811a6234a3cdf0c07d679fd269c77a00268639d1f9c75f63",
       "last_attempt": "2026-12-17T14:02:41.923459+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:39.844981+00:00",
+    "last_attempt": "2026-12-17T17:01:12.617371+00:00",
     "draft": {
       "id": "sun-muybridge-cat-gait-transition",
       "topic_key": "muybridge-cat-gait-transition",
@@ -546,9 +546,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg/1280px-Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg",
       "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
-      "last_attempt": "2026-12-17T14:02:41.158151+00:00"
+      "last_attempt": "2026-12-17T17:01:12.057385+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:39.894346+00:00",
+    "last_attempt": "2026-12-17T17:01:12.669108+00:00",
     "draft": {
       "id": "sun-paris-moving-boardwalk-camera",
       "topic_key": "paris-moving-boardwalk-camera",
@@ -591,6 +591,59 @@
       }
     }
   },
+  "sun-eiffel-elevator-film-length": {
+    "digest": "5f3377f91b1d036acca5b2791b7ff444e82961b14d7514e27be88fda76b1feed",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Eiffel_Tower_machinery_with_man_beside_wheel_that_raises_elevator%2C_during_Paris_Exposition.jpg",
+      "digest": "5f3377f91b1d036acca5b2791b7ff444e82961b14d7514e27be88fda76b1feed",
+      "last_attempt": "2026-12-17T17:00:59.604886+00:00"
+    },
+    "last_attempt": "2026-12-17T17:01:12.721277+00:00",
+    "draft": {
+      "id": "sun-eiffel-elevator-film-length",
+      "topic_key": "eiffel-elevator-film-length",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "エッフェル塔の映画には片道版があった",
+      "posts": [
+        "1900年、エッフェル塔の昇降機から撮った映画には、上昇と下降を収めた版と、上昇だけの版が用意されていた。#まこの映画小話",
+        "米国議会図書館が紹介する1901年のエジソン社カタログによれば、カメラは昇降機の上部に置かれた。上昇するにつれて万博会場の景色が広がる。",
+        "カタログでは往復版は200フィートで30ドル。上昇だけなら125フィートの版も注文できた。掲載画像は1889年の塔の昇降機機構を写した別資料。",
+        "ここからは解釈。映画の長さは作品の固定的な属性ではなく、上映者が購入時に選べる商品仕様でもあった。観客が体験する仮想の旅にも、片道と往復があったわけだ。"
+      ],
+      "sources": [
+        {
+          "name": "Library of Congress: Scene from the elevator ascending Eiffel Tower",
+          "url": "https://www.loc.gov/item/00694299?embed=resources",
+          "supports": "1900年7月撮影。1901年のエジソン社カタログには昇降機上部から撮影、全行程200フィート30ドル、上昇のみ125フィートと記載。"
+        },
+        {
+          "name": "Library of Congress / Wikimedia Commons: Eiffel Tower machinery",
+          "url": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_machinery_with_man_beside_wheel_that_raises_elevator,_during_Paris_Exposition.jpg",
+          "supports": "1889年の昇降機機構の写真、作者不詳、Public Domain Mark。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-18",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Eiffel Tower machinery with man beside wheel that raises elevator (1889)",
+        "relation": "撮影対象であるエッフェル塔の昇降機機構を示す1889年の写真。1900年の映画の場面写真ではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_machinery_with_man_beside_wheel_that_raises_elevator,_during_Paris_Exposition.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Eiffel_Tower_machinery_with_man_beside_wheel_that_raises_elevator%2C_during_Paris_Exposition.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_machinery_with_man_beside_wheel_that_raises_elevator,_during_Paris_Exposition.jpg",
+        "rights_basis": "1889年の作者不詳の写真。CommonsのPD-oldおよびPublic Domain Mark表示。日本の旧法写真保護期間は戦時加算を考慮しても満了。原画像JPEG直接表示確認済み。",
+        "credit": "Library of Congress, Prints and Photographs Division, cph.3b51520 / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-18"
+      }
+    }
+  },
   "sun-alice-1903-family-cast": {
     "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
     "status": "ready",
@@ -601,7 +654,7 @@
       "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
       "last_attempt": "2026-12-17T14:40:38.975830+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:39.942658+00:00",
+    "last_attempt": "2026-12-17T17:01:12.771576+00:00",
     "draft": {
       "id": "sun-alice-1903-family-cast",
       "topic_key": "alice-1903-family-cast",
@@ -651,56 +704,14 @@
   },
   "sun-paris-cries-magic-lantern-1737": {
     "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
-    "status": "ready",
+    "status": "image_review_or_download_required",
     "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
+      "status": "hold",
+      "reason": "Approved image currently unavailable",
       "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
-      "last_attempt": "2026-12-17T14:00:42.262816+00:00"
+      "last_attempt": "2026-12-17T17:01:12.016814+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:39.991055+00:00",
-    "draft": {
-      "id": "sun-paris-cries-magic-lantern-1737",
-      "topic_key": "paris-cries-magic-lantern-1737",
-      "weekday": 6,
-      "episode_guid": "",
-      "category": "映画トリビア研究所",
-      "title": "映画以前、幻灯機はパリの風俗画に登場した",
-      "posts": [
-        "映画館が生まれるより150年以上前、幻灯機はすでにパリの風俗を描く版画の題材になっていた。1737年の一枚がメトロポリタン美術館に残る。#まこの映画小話",
-        "版画はブーシャルドンの原画をもとにカイリュスが制作したもの。「パリの物売りの声」というシリーズに属し、箱型の装置と、その傍らに立つ人物が描かれている。",
-        "興味深いのは、幻灯機が発明家の肖像や科学の図解ではなく、都市の生活を扱うシリーズに収められていることだ。これは映像文化を技術だけでなく風俗から考える手掛かりになる。",
-        "映画史をカメラの発明からだけ考えると、映像を見せる人と見る人の歴史が見えにくい。この版画からは、映画以前の映像文化にも目を向けたくなる。"
-      ],
-      "sources": [
-        {
-          "name": "The Metropolitan Museum of Art: The Magic Lantern",
-          "url": "https://www.metmuseum.org/art/collection/search/398287",
-          "supports": "1737年、カイリュスによるブーシャルドン原画の版画、パリの物売りの声シリーズ、作品番号53.600.588(9)、画像のPublic Domain表示。画像には装置と人物が描かれる。"
-        },
-        {
-          "name": "The Metropolitan Museum of Art: Open Access",
-          "url": "https://www.metmuseum.org/hubs/open-access",
-          "supports": "パブリックドメイン作品画像をCC0で無制限に利用できる方針。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-16",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "historical_art",
-        "asset_title": "The Magic Lantern (1737), 53.600.588(9)",
-        "relation": "映画以前の幻灯機を扱う人物を描いたパリの風俗版画。",
-        "source_url": "https://www.metmuseum.org/art/collection/search/398287",
-        "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
-        "license": "CC0",
-        "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
-        "rights_basis": "作品ページのPublic Domain表示と所蔵館のCC0方針を確認。日本を含む商用利用可。作者1765年没、原画作者1762年没。作品ページの画像リンクを直接開き表示確認済み。",
-        "credit": "Anne Claude Philippe de Tubières, comte de Caylus, after Edme Bouchardon / The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1953 (CC0)",
-        "checked_on": "2026-12-16"
-      }
-    }
+    "last_attempt": "2026-12-17T17:01:12.821921+00:00"
   },
   "sun-eglinton-tournament-magic-lantern": {
     "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
@@ -712,7 +723,7 @@
       "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
       "last_attempt": "2026-12-17T14:40:37.803898+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:40.039669+00:00",
+    "last_attempt": "2026-12-17T17:01:12.822418+00:00",
     "draft": {
       "id": "sun-eglinton-tournament-magic-lantern",
       "topic_key": "eglinton-tournament-magic-lantern",
@@ -770,7 +781,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-17T14:40:38.098969+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:40.088074+00:00",
+    "last_attempt": "2026-12-17T17:01:12.873518+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -818,7 +829,7 @@
       "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
       "last_attempt": "2026-12-17T14:17:40.774584+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:40.136246+00:00",
+    "last_attempt": "2026-12-17T17:01:12.925495+00:00",
     "draft": {
       "id": "sun-mary-stuart-stop-substitution",
       "topic_key": "mary-stuart-stop-substitution",
@@ -876,7 +887,7 @@
       "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
       "last_attempt": "2026-12-17T14:17:41.856150+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:40.184615+00:00",
+    "last_attempt": "2026-12-17T17:01:12.977211+00:00",
     "draft": {
       "id": "sun-marey-fremont-blacksmith-motion",
       "topic_key": "marey-fremont-blacksmith-motion",
@@ -929,7 +940,7 @@
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
       "last_attempt": "2026-12-17T14:40:39.286911+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:40.233184+00:00",
+    "last_attempt": "2026-12-17T17:01:13.028922+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -985,9 +996,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-      "last_attempt": "2026-12-17T14:00:41.093776+00:00"
+      "last_attempt": "2026-12-17T17:00:59.628143+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:40.281667+00:00",
+    "last_attempt": "2026-12-17T17:01:13.081364+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -1045,7 +1056,7 @@
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
       "last_attempt": "2026-12-17T14:02:41.503560+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:40.330176+00:00",
+    "last_attempt": "2026-12-17T17:01:13.131703+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -1103,7 +1114,7 @@
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
       "last_attempt": "2026-12-17T14:02:41.579759+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:40.378549+00:00",
+    "last_attempt": "2026-12-17T17:01:13.181309+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -1156,7 +1167,7 @@
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
       "last_attempt": "2026-12-17T14:02:41.783431+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:40.426966+00:00",
+    "last_attempt": "2026-12-17T17:01:13.230672+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -1209,7 +1220,7 @@
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
       "last_attempt": "2026-12-17T14:17:41.209706+00:00"
     },
-    "last_attempt": "2026-12-17T14:40:40.475297+00:00",
+    "last_attempt": "2026-12-17T17:01:13.280284+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
