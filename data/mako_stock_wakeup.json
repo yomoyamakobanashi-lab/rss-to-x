@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "c1baf7e9c6bc9d220074aa8886fa8ded633708ff",
-  "requested_at_jst": "2026-12-17T11:00:14+09:00",
-  "reason": "Process source_checked and rights_checked sun-robertson-phantasmagoria-rear-projection added after stock run 49950189526. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "bf5c9ad518a8dd756c08e06e05f5135801664b6d",
+  "requested_at_jst": "2026-12-17T18:00:10+09:00",
+  "reason": "Process source_checked and rights_checked sun-sandow-kinetoscope-souvenir added after stock run 50003188522. Preserve PR #212 CI requirements."
 }
