@@ -84,6 +84,13 @@ def normalize_stock_asset(field, asset):
     normalize_loc_jpeg(asset)
     if (field == "related_image" and isinstance(asset, dict)
             and asset.get("status") == "rights_checked"):
+        # The cleared Paris plate exceeds 5 MiB. Use its own Commons rendition.
+        if asset.get("image_url") == "https://upload.wikimedia.org/wikipedia/commons/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg":
+            asset["image_url"] = (
+                "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/"
+                "Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg/"
+                "1280px-Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg"
+            )
         kind = asset.get("asset_kind")
         if kind in ("historical_device", "historical_advertisement"):
             asset["asset_kind"] = "related_object"

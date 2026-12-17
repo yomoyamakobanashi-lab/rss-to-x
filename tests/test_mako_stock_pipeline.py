@@ -7,6 +7,34 @@ from scripts.mako_image_enricher import materialize, collect
 from unittest.mock import patch
 
 class StockPipelineTest(unittest.TestCase):
+    def test_large_paris_plate_uses_same_commons_rendition(self):
+        asset = {
+            "status": "rights_checked",
+            "asset_kind": "historical_illustration",
+            "asset_title": "Le trottoir roulant (1900)",
+            "relation": "映画の撮影対象となったパリ万博の動く歩道を示す同年刊行の写真図版。映画の場面写真ではない。",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Le_trottoir_roulant,_Exposition_Universelle_1900.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg",
+            "license": "public_domain",
+            "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Le_trottoir_roulant,_Exposition_Universelle_1900.jpg",
+            "rights_basis": "1900年刊行の写真図版。CommonsにPD-oldおよびPublic Domain Mark表示。日本でも旧著作権法の写真の保護期間は戦時加算を考慮しても満了。原画像JPEG直接表示確認済み。",
+            "credit": "Le panorama, Exposition universelle (1900) / Brown University Library / Wikimedia Commons (Public Domain)",
+            "checked_on": "2026-12-17"
+        }
+        original = asset["image_url"]
+        thumb = "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg/1280px-Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg"
+        for entry in ({"draft": {"id": "paris"}, "image": asset},
+                      {"draft": {"id": "paris", "related_image": asset}}):
+            row = materialize(entry)
+            self.assertEqual(row["related_image"], dict(asset, image_url=thumb, asset_kind="historical_art"))
+            self.assertEqual(approved_asset(row), ("related_image", thumb))
+            self.assertEqual(asset["image_url"], original)
+        other = dict(asset, image_url=original.replace("1900", "1901"))
+        self.assertEqual(materialize({"draft": {"id": "other"}, "image": other})["related_image"]["image_url"], other["image_url"])
+        for invalid in (dict(asset, status="candidate_only"), dict(asset, rights_basis="")):
+            with self.assertRaises(ValueError):
+                materialize({"draft": {"id": "paris", "related_image": invalid}})
+
     def test_historical_advertisement_is_a_related_object(self):
         asset = {
             "status": "rights_checked",
