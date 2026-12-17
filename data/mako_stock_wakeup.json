@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "67849f771a3ca9460298f65955df694cbcc38f1b",
-  "requested_at_jst": "2026-12-18T03:00:01+09:00",
-  "reason": "Process source_checked and rights_checked sun-buffalo-night-panorama-wait added after stock run 50108052280. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "7ee635afc0f2afd89d90a4cb37c6772b2e18b9b5",
+  "requested_at_jst": "2026-12-18T04:00:04+09:00",
+  "reason": "Process source_checked and rights_checked sun-luna-park-one-ski added after stock run 50120538921. Preserve PR #212 CI requirements."
 }
