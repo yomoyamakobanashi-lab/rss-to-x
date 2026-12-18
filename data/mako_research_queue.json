@@ -4550,6 +4550,87 @@
       "updated_at": "2026-12-18T20:34:20+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
+    },
+    {
+      "id": "wed-scorsese-flatiron-paper-print",
+      "topic_key": "scorsese-flatiron-paper-print",
+      "weekday": 2,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "wed-scorsese-flatiron-paper-print",
+        "topic_key": "scorsese-flatiron-paper-print",
+        "weekday": 2,
+        "episode_guid": "",
+        "category": "シネフィルの処方箋",
+        "title": "帽子を押さえる仕草を保存した映画",
+        "posts": [
+          "時代劇のリアリティは衣装だけではない。スコセッシは、昔のニューヨークで人々が帽子を押さえる仕草まで古い映画から学んだ。#まこの映画小話",
+          "米国議会図書館の2026年8月28日付広報によると、監督は『エイジ・オブ・イノセンス』（1993年）の準備中に、1903年の短編『At the Foot of the Flatiron』を調査した。",
+          "強風で帽子が飛ばないよう手で押さえる通行人。その仕草を監督は劇映画にも取り入れた。短編が残った背景には、著作権登録のために納められた紙焼きの保存がある。",
+          "ここからは解釈。古い映画は街の姿だけでなく、そこで暮らす人の身体の使い方も伝える史料になる。映画を保存することは、次の映画が過去を描くための手がかりを残すことでもある。"
+        ],
+        "sources": [
+          {
+            "name": "Library of Congress Gazette, August 28, 2026, p.4",
+            "url": "https://www.loc.gov/static/portals/about/documents/gazette/Gazette_33_082826_web.pdf#page=4",
+            "supports": "281–325行：1993年作品の調査、1903年の映像、帽子を押さえる仕草の再現、著作権登録用紙焼きからの保存。"
+          },
+          {
+            "name": "Rijksmuseum / Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Flat_Iron_Building,_RP-F-2017-206-26.jpg",
+            "supports": "116–143行：1903年のStieglitz撮影、資料番号、CC0。500px画像直接表示確認。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-19",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "archival_photo",
+          "asset_title": "Flat Iron Building, RP-F-2017-206-26 (1903)",
+          "relation": "調査対象の1903年映画と同じ建物の同年の別写真。映画の場面写真ではない。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Flat_Iron_Building,_RP-F-2017-206-26.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Flat_Iron_Building,_RP-F-2017-206-26.jpg",
+          "rights_basis": "Rijksmuseum由来の個別ファイルにCC0 1.0 Universal明記。日本を含む全世界で商用利用可能。1903年の写真、作者1946年没。500px JPEGを直接表示確認。",
+          "credit": "Alfred Stieglitz / Rijksmuseum, RP-F-2017-206-26 (CC0)",
+          "checked_on": "2026-12-19"
+        }
+      },
+      "sources": [
+        {
+          "name": "Library of Congress Gazette, August 28, 2026, p.4",
+          "url": "https://www.loc.gov/static/portals/about/documents/gazette/Gazette_33_082826_web.pdf#page=4",
+          "supports": "281–325行：1993年作品の調査、1903年の映像、帽子を押さえる仕草の再現、著作権登録用紙焼きからの保存。"
+        },
+        {
+          "name": "Rijksmuseum / Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Flat_Iron_Building,_RP-F-2017-206-26.jpg",
+          "supports": "116–143行：1903年のStieglitz撮影、資料番号、CC0。500px画像直接表示確認。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Flat Iron Building, RP-F-2017-206-26 (1903)",
+        "relation": "調査対象の1903年映画と同じ建物の同年の別写真。映画の場面写真ではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flat_Iron_Building,_RP-F-2017-206-26.jpg",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Flat_Iron_Building,_RP-F-2017-206-26.jpg",
+        "rights_basis": "Rijksmuseum由来の個別ファイルにCC0 1.0 Universal明記。日本を含む全世界で商用利用可能。1903年の写真、作者1946年没。500px JPEGを直接表示確認。",
+        "credit": "Alfred Stieglitz / Rijksmuseum, RP-F-2017-206-26 (CC0)",
+        "checked_on": "2026-12-19"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-19T00:40:43+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
     }
   ],
   "schema_version": 2,
