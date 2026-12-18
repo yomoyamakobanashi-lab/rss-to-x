@@ -353,8 +353,11 @@
       "story": {
         "kind": "story",
         "key": "fri-silence-hidden-christians",
-        "status": "reserved",
-        "reserved_at": "2026-12-18T22:00:40.506752+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-18T22:00:40.506752+09:00",
+        "buffer_id": "6b252e7f860507697de91237",
+        "external_link": "https://twitter.com/_macobana/status/2133910354518294695",
+        "confirmed_at": "2026-12-18T22:00:52.605064+09:00"
       }
     }
   },
