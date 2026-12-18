@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "84c2a90abbc95aae02de18756188220013516a86",
-  "requested_at_jst": "2026-12-18T14:00:11+09:00",
-  "reason": "Process source_checked and rights_checked sun-muybridge-ostrich-walk-run added after stock run 50221367426. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "5da598dfc2d67826df3441ec4ac60457313bc8cc",
+  "requested_at_jst": "2026-12-18T19:00:03+09:00",
+  "reason": "Process source_checked and rights_checked sun-muybridge-stairs-sequence-editing added after stock run 50256273757. Preserve PR #212 CI requirements."
 }
