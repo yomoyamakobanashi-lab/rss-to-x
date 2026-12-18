@@ -85,9 +85,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
       "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
-      "last_attempt": "2026-12-18T02:07:14.562299+00:00"
+      "last_attempt": "2026-12-18T10:01:14.150280+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.365200+00:00",
+    "last_attempt": "2026-12-18T10:01:15.155652+00:00",
     "draft": {
       "id": "sun-muybridge-waltzing-disc",
       "topic_key": "muybridge-waltzing-disc",
@@ -140,7 +140,7 @@
       "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
       "last_attempt": "2026-12-18T05:08:56.684123+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.404295+00:00",
+    "last_attempt": "2026-12-18T10:01:15.188391+00:00",
     "draft": {
       "id": "sun-holmes-stereoscope-1859",
       "topic_key": "holmes-stereoscope-1859",
@@ -193,7 +193,7 @@
       "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
       "last_attempt": "2026-12-18T05:08:56.463210+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.447202+00:00",
+    "last_attempt": "2026-12-18T10:01:15.221539+00:00",
     "draft": {
       "id": "sun-thaumatrope-bird-cage",
       "topic_key": "thaumatrope-bird-cage",
@@ -246,7 +246,7 @@
     "digest": "48ef3b81cf0a30887aef986769a0fe39f395ddef5e76c1e4442fe513933a0db9",
     "status": "hold",
     "reason": "Invalid category",
-    "last_attempt": "2026-12-18T08:23:28.486414+00:00"
+    "last_attempt": "2026-12-18T10:01:15.253049+00:00"
   },
   "sun-robertson-phantasmagoria-rear-projection": {
     "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
@@ -258,7 +258,7 @@
       "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
       "last_attempt": "2026-12-18T08:23:27.749073+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.486525+00:00",
+    "last_attempt": "2026-12-18T10:01:15.253135+00:00",
     "draft": {
       "id": "sun-robertson-phantasmagoria-rear-projection",
       "topic_key": "robertson-phantasmagoria-rear-projection",
@@ -316,7 +316,7 @@
       "digest": "8022e1a285e6903783391a711c87a4692c65443e4418447f65f98d55348b5e48",
       "last_attempt": "2026-12-18T04:01:02.545143+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.525515+00:00",
+    "last_attempt": "2026-12-18T10:01:15.285068+00:00",
     "draft": {
       "id": "sun-linnett-kineograph-thumb-cinema",
       "topic_key": "linnett-kineograph-thumb-cinema",
@@ -374,7 +374,7 @@
       "digest": "6205bd2fea841d200debfa55d3151f0733af5f8eecb804094851962ee6fcf81e",
       "last_attempt": "2026-12-18T08:23:27.494129+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.562804+00:00",
+    "last_attempt": "2026-12-18T10:01:15.316509+00:00",
     "draft": {
       "id": "sun-gertie-live-stage-animation",
       "topic_key": "gertie-live-stage-animation",
@@ -435,9 +435,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
       "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
-      "last_attempt": "2026-12-18T04:01:01.837993+00:00"
+      "last_attempt": "2026-12-18T10:01:14.367979+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.600596+00:00",
+    "last_attempt": "2026-12-18T10:01:15.348238+00:00",
     "draft": {
       "id": "sun-sandow-kinetoscope-souvenir",
       "topic_key": "sandow-kinetoscope-souvenir",
@@ -495,7 +495,7 @@
       "digest": "b3222a4510fbc9a0811a6234a3cdf0c07d679fd269c77a00268639d1f9c75f63",
       "last_attempt": "2026-12-18T05:00:43.205840+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.638815+00:00",
+    "last_attempt": "2026-12-18T10:01:15.379764+00:00",
     "draft": {
       "id": "sun-muybridge-cat-gait-transition",
       "topic_key": "muybridge-cat-gait-transition",
@@ -548,7 +548,7 @@
       "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
       "last_attempt": "2026-12-18T04:01:02.191177+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.680257+00:00",
+    "last_attempt": "2026-12-18T10:01:15.411540+00:00",
     "draft": {
       "id": "sun-paris-moving-boardwalk-camera",
       "topic_key": "paris-moving-boardwalk-camera",
@@ -591,6 +591,64 @@
       }
     }
   },
+  "sun-muybridge-stairs-sequence-editing": {
+    "digest": "063e2f87fcfdd3a74e6af48f7b889cd05e0013159af6692f45c811263c0ff745",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Eadweard_Muybridge%2C_Plate_Number_504._Ascending_and_descending_stairs%2C_1887%2C_NGA_166941.jpg/960px-Eadweard_Muybridge%2C_Plate_Number_504._Ascending_and_descending_stairs%2C_1887%2C_NGA_166941.jpg",
+      "digest": "063e2f87fcfdd3a74e6af48f7b889cd05e0013159af6692f45c811263c0ff745",
+      "last_attempt": "2026-12-18T10:01:13.581743+00:00"
+    },
+    "last_attempt": "2026-12-18T10:01:15.443099+00:00",
+    "draft": {
+      "id": "sun-muybridge-stairs-sequence-editing",
+      "topic_key": "muybridge-stairs-sequence-editing",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "映画以前の写真にも編集があった",
+      "posts": [
+        "1887年のマイブリッジの連続写真には、ひと続きの動作を記録しただけではない図版がある。階段を上り下りする人物を写した第504号だ。#まこの映画小話",
+        "米国ナショナル・ギャラリーの展覧会解説によると、この図版は水を入れた容器や壺を運ぶ複数の動作系列から断片を選び、組み合わせたものだ。",
+        "添付の図版には30枚の写真が3行に並ぶ。同館は、この構成を時間や順序を操作する視覚的な実験として、初期映画との接点から論じている。",
+        "ここからは解釈。撮影した順番と見せる順番は必ずしも同じでなくてよい。映画編集の面白さは、時間を記録するだけでなく、時間を組み立て直せるところにもある。"
+      ],
+      "sources": [
+        {
+          "name": "National Gallery of Art: Plate Number 504",
+          "url": "https://www.nga.gov/artworks/166941-plate-number-504-ascending-and-descending-stairs",
+          "supports": "1887年、コロタイプ、シリーズ名、同年の購入記録。"
+        },
+        {
+          "name": "National Gallery of Art: Intersections 展覧会解説",
+          "url": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/press/exh/4745/intersections-walltext.pdf#page=17",
+          "supports": "水を入れた容器と壺を運ぶ複数の動作系列の断片を組み合わせた図版であり、時間と順序の操作として初期映画との接点を論じる。"
+        },
+        {
+          "name": "Wikimedia Commons / National Gallery of Art",
+          "url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Plate_Number_504._Ascending_and_descending_stairs,_1887,_NGA_166941.jpg",
+          "supports": "同館提供画像、CC0、960px JPEGを直接表示し3行10列の図版を確認。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-18",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Plate Number 504. Ascending and descending stairs (1887)",
+        "relation": "複数の動作系列を組み合わせた連続写真の図版そのもの。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Plate_Number_504._Ascending_and_descending_stairs,_1887,_NGA_166941.jpg",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Eadweard_Muybridge%2C_Plate_Number_504._Ascending_and_descending_stairs%2C_1887%2C_NGA_166941.jpg/960px-Eadweard_Muybridge%2C_Plate_Number_504._Ascending_and_descending_stairs%2C_1887%2C_NGA_166941.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Plate_Number_504._Ascending_and_descending_stairs,_1887,_NGA_166941.jpg",
+        "rights_basis": "NGA提供画像のCC0 1.0 Universalを確認。日本を含む世界で商用利用可。1887年刊行、作者1904年没。960px JPEG直接表示確認済み。",
+        "credit": "Eadweard Muybridge / National Gallery of Art, Corcoran Collection, 2014.79.490 (CC0)",
+        "checked_on": "2026-12-18"
+      }
+    }
+  },
   "sun-muybridge-ostrich-walk-run": {
     "digest": "b12ba9e4d6bdee00ef690ccd50dc6474dd9baf1bf2531a4952a0af0d009d8e32",
     "status": "ready",
@@ -601,7 +659,7 @@
       "digest": "b12ba9e4d6bdee00ef690ccd50dc6474dd9baf1bf2531a4952a0af0d009d8e32",
       "last_attempt": "2026-12-18T05:00:42.994317+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.720954+00:00",
+    "last_attempt": "2026-12-18T10:01:15.474570+00:00",
     "draft": {
       "id": "sun-muybridge-ostrich-walk-run",
       "topic_key": "muybridge-ostrich-walk-run",
@@ -659,7 +717,7 @@
       "digest": "16accd06e6ef026f83e909876771872ccfa96ab46f8301f99280c4648a497ebb",
       "last_attempt": "2026-12-18T05:08:56.964937+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.761429+00:00",
+    "last_attempt": "2026-12-18T10:01:15.506240+00:00",
     "draft": {
       "id": "sun-muybridge-elephant-plate-733",
       "topic_key": "muybridge-elephant-plate-733",
@@ -717,7 +775,7 @@
       "digest": "70cc185baeed2338cece872fcd8c0baef3088fb4f701cba80db3d14b01cbee09",
       "last_attempt": "2026-12-18T05:00:43.254610+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.801089+00:00",
+    "last_attempt": "2026-12-18T10:01:15.537870+00:00",
     "draft": {
       "id": "sun-luna-park-one-ski",
       "topic_key": "luna-park-one-ski",
@@ -770,7 +828,7 @@
       "digest": "6240fa86005f10cab909c914e71c0a78c15e52b86e13d6a083fff2ad610de382",
       "last_attempt": "2026-12-18T04:01:02.394124+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.841396+00:00",
+    "last_attempt": "2026-12-18T10:01:15.569403+00:00",
     "draft": {
       "id": "sun-buffalo-night-panorama-wait",
       "topic_key": "buffalo-night-panorama-wait",
@@ -826,9 +884,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Eiffel_Tower_machinery_with_man_beside_wheel_that_raises_elevator%2C_during_Paris_Exposition.jpg",
       "digest": "5f3377f91b1d036acca5b2791b7ff444e82961b14d7514e27be88fda76b1feed",
-      "last_attempt": "2026-12-18T02:07:14.325905+00:00"
+      "last_attempt": "2026-12-18T10:01:13.865986+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.882188+00:00",
+    "last_attempt": "2026-12-18T10:01:15.601034+00:00",
     "draft": {
       "id": "sun-eiffel-elevator-film-length",
       "topic_key": "eiffel-elevator-film-length",
@@ -881,7 +939,7 @@
       "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
       "last_attempt": "2026-12-18T08:23:27.865824+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.920269+00:00",
+    "last_attempt": "2026-12-18T10:01:15.632956+00:00",
     "draft": {
       "id": "sun-alice-1903-family-cast",
       "topic_key": "alice-1903-family-cast",
@@ -931,14 +989,56 @@
   },
   "sun-paris-cries-magic-lantern-1737": {
     "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
-    "status": "image_review_or_download_required",
+    "status": "ready",
     "image": {
-      "status": "hold",
-      "reason": "Approved image currently unavailable",
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
       "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
-      "last_attempt": "2026-12-18T04:01:01.937702+00:00"
+      "last_attempt": "2026-12-18T10:01:15.007065+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.958935+00:00"
+    "last_attempt": "2026-12-18T10:01:15.664771+00:00",
+    "draft": {
+      "id": "sun-paris-cries-magic-lantern-1737",
+      "topic_key": "paris-cries-magic-lantern-1737",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "映画以前、幻灯機はパリの風俗画に登場した",
+      "posts": [
+        "映画館が生まれるより150年以上前、幻灯機はすでにパリの風俗を描く版画の題材になっていた。1737年の一枚がメトロポリタン美術館に残る。#まこの映画小話",
+        "版画はブーシャルドンの原画をもとにカイリュスが制作したもの。「パリの物売りの声」というシリーズに属し、箱型の装置と、その傍らに立つ人物が描かれている。",
+        "興味深いのは、幻灯機が発明家の肖像や科学の図解ではなく、都市の生活を扱うシリーズに収められていることだ。これは映像文化を技術だけでなく風俗から考える手掛かりになる。",
+        "映画史をカメラの発明からだけ考えると、映像を見せる人と見る人の歴史が見えにくい。この版画からは、映画以前の映像文化にも目を向けたくなる。"
+      ],
+      "sources": [
+        {
+          "name": "The Metropolitan Museum of Art: The Magic Lantern",
+          "url": "https://www.metmuseum.org/art/collection/search/398287",
+          "supports": "1737年、カイリュスによるブーシャルドン原画の版画、パリの物売りの声シリーズ、作品番号53.600.588(9)、画像のPublic Domain表示。画像には装置と人物が描かれる。"
+        },
+        {
+          "name": "The Metropolitan Museum of Art: Open Access",
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "supports": "パブリックドメイン作品画像をCC0で無制限に利用できる方針。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-16",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "The Magic Lantern (1737), 53.600.588(9)",
+        "relation": "映画以前の幻灯機を扱う人物を描いたパリの風俗版画。",
+        "source_url": "https://www.metmuseum.org/art/collection/search/398287",
+        "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
+        "license": "CC0",
+        "rights_evidence_url": "https://www.metmuseum.org/hubs/open-access",
+        "rights_basis": "作品ページのPublic Domain表示と所蔵館のCC0方針を確認。日本を含む商用利用可。作者1765年没、原画作者1762年没。作品ページの画像リンクを直接開き表示確認済み。",
+        "credit": "Anne Claude Philippe de Tubières, comte de Caylus, after Edme Bouchardon / The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1953 (CC0)",
+        "checked_on": "2026-12-16"
+      }
+    }
   },
   "sun-eglinton-tournament-magic-lantern": {
     "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
@@ -950,7 +1050,7 @@
       "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
       "last_attempt": "2026-12-18T08:23:27.051297+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.959212+00:00",
+    "last_attempt": "2026-12-18T10:01:15.696797+00:00",
     "draft": {
       "id": "sun-eglinton-tournament-magic-lantern",
       "topic_key": "eglinton-tournament-magic-lantern",
@@ -1008,7 +1108,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-18T08:23:27.338315+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:28.997321+00:00",
+    "last_attempt": "2026-12-18T10:01:15.728523+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -1056,7 +1156,7 @@
       "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
       "last_attempt": "2026-12-18T05:00:43.288824+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:29.035408+00:00",
+    "last_attempt": "2026-12-18T10:01:15.760201+00:00",
     "draft": {
       "id": "sun-mary-stuart-stop-substitution",
       "topic_key": "mary-stuart-stop-substitution",
@@ -1114,7 +1214,7 @@
       "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
       "last_attempt": "2026-12-18T05:08:57.272198+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:29.075900+00:00",
+    "last_attempt": "2026-12-18T10:01:15.791912+00:00",
     "draft": {
       "id": "sun-marey-fremont-blacksmith-motion",
       "topic_key": "marey-fremont-blacksmith-motion",
@@ -1167,7 +1267,7 @@
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
       "last_attempt": "2026-12-18T08:23:28.191864+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:29.113904+00:00",
+    "last_attempt": "2026-12-18T10:01:15.823650+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -1223,9 +1323,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-      "last_attempt": "2026-12-18T02:07:14.460838+00:00"
+      "last_attempt": "2026-12-18T10:01:14.095812+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:29.152745+00:00",
+    "last_attempt": "2026-12-18T10:01:15.855312+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -1283,7 +1383,7 @@
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
       "last_attempt": "2026-12-18T04:01:02.661916+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:29.192630+00:00",
+    "last_attempt": "2026-12-18T10:01:15.887187+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -1341,7 +1441,7 @@
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
       "last_attempt": "2026-12-18T05:00:43.068636+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:29.231074+00:00",
+    "last_attempt": "2026-12-18T10:01:15.918880+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -1394,7 +1494,7 @@
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
       "last_attempt": "2026-12-18T05:00:43.158316+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:29.270583+00:00",
+    "last_attempt": "2026-12-18T10:01:15.950787+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -1447,7 +1547,7 @@
       "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
       "last_attempt": "2026-12-18T05:08:56.557148+00:00"
     },
-    "last_attempt": "2026-12-18T08:23:29.307958+00:00",
+    "last_attempt": "2026-12-18T10:01:15.982322+00:00",
     "draft": {
       "id": "sun-kinetoscope-private-viewing",
       "topic_key": "kinetoscope-private-viewing",
