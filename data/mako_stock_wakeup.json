@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "6f4079fb200ec3f08b35c186dd13c6e01f6480b5",
-  "requested_at_jst": "2026-12-18T21:00:02+09:00",
-  "reason": "Process source_checked and rights_checked sun-muybridge-horse-rear-view-633 added after stock run 50283408124. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "c27a023fe893c42bdb5261aeebafcbd65d5b6889",
+  "requested_at_jst": "2026-12-19T01:00:05+09:00",
+  "reason": "Process source_checked and rights_checked wed-scorsese-flatiron-paper-print added after stock run 50324367360. Preserve PR #212 CI requirements."
 }
