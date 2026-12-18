@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-18T03:30:00+09:00",
-  "completed_today": 3,
+  "updated_jst": "2026-12-18T10:30:57+09:00",
+  "completed_today": 4,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -4184,6 +4184,97 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-18T03:30:00+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-muybridge-elephant-plate-733",
+      "topic_key": "muybridge-elephant-plate-733",
+      "weekday": 6,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "sun-muybridge-elephant-plate-733",
+        "topic_key": "muybridge-elephant-plate-733",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "象の歩き方を24枚で読む",
+        "posts": [
+          "映画以前の連続写真には、馬だけでなく象も登場する。1887年刊行のマイブリッジの図版第733号には、歩く象が24コマ並んでいる。#まこの映画小話",
+          "米国ナショナル・ギャラリー所蔵の図版はコロタイプという写真製版による印刷物。象の足や鼻の位置を、異なる瞬間の写真で比較できる。",
+          "同じ図版は1887年にコーコラン美術館にも購入されていた。動きの研究成果は、写真を並べた印刷物としても流通していたのだ。",
+          "映画との接点はここからの解釈。映像では流れて消える一瞬も、連続写真なら好きなだけ見比べられる。動きを見せることと、動きを読むことは、似ているようで違う。"
+        ],
+        "sources": [
+          {
+            "name": "National Gallery of Art: Plate Number 733. Elephant walking",
+            "url": "https://www.nga.gov/artworks/136541-plate-number-733-elephant-walking",
+            "supports": "1887年刊行、作者、コロタイプ、図版番号、著作権表記、パブリックドメイン表示。"
+          },
+          {
+            "name": "National Gallery of Art: Plate Number 733 (Corcoran Collection)",
+            "url": "https://www.nga.gov/artworks/167110-plate-number-733-elephant-walking",
+            "supports": "同図版の別所蔵品、動作の連続段階を研究するシリーズ名、1887年購入記録。"
+          },
+          {
+            "name": "Wikimedia Commons / National Gallery of Art",
+            "url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Animal_Locomotion,_Plate_733,_1887,_NGA_136541.jpg",
+            "supports": "NGA提供画像、CC0 1.0 Universal、24コマの図版、JPEG原画像。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-18",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "archival_photo",
+          "asset_title": "Animal Locomotion, Plate 733 (1887)",
+          "relation": "象の歩行を記録した映画前史の連続写真そのもの。映画の場面写真ではない。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Animal_Locomotion,_Plate_733,_1887,_NGA_136541.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Eadweard_Muybridge%2C_Animal_Locomotion%2C_Plate_733%2C_1887%2C_NGA_136541.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Animal_Locomotion,_Plate_733,_1887,_NGA_136541.jpg",
+          "rights_basis": "NGA公式のPD表示と同館提供のCommons画像のCC0 1.0 Universal（全世界・商用利用可）を確認。1887年刊行、作者1904年没、日本の保護期間も戦時加算を含め満了。原画像JPEGを直接表示し24コマを目視確認。",
+          "credit": "Eadweard Muybridge / National Gallery of Art, 2006.133.102 (CC0)",
+          "checked_on": "2026-12-18"
+        }
+      },
+      "sources": [
+        {
+          "name": "National Gallery of Art: Plate Number 733. Elephant walking",
+          "url": "https://www.nga.gov/artworks/136541-plate-number-733-elephant-walking",
+          "supports": "1887年刊行、作者、コロタイプ、図版番号、著作権表記、パブリックドメイン表示。"
+        },
+        {
+          "name": "National Gallery of Art: Plate Number 733 (Corcoran Collection)",
+          "url": "https://www.nga.gov/artworks/167110-plate-number-733-elephant-walking",
+          "supports": "同図版の別所蔵品、動作の連続段階を研究するシリーズ名、1887年購入記録。"
+        },
+        {
+          "name": "Wikimedia Commons / National Gallery of Art",
+          "url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Animal_Locomotion,_Plate_733,_1887,_NGA_136541.jpg",
+          "supports": "NGA提供画像、CC0 1.0 Universal、24コマの図版、JPEG原画像。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Animal Locomotion, Plate 733 (1887)",
+        "relation": "象の歩行を記録した映画前史の連続写真そのもの。映画の場面写真ではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Animal_Locomotion,_Plate_733,_1887,_NGA_136541.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Eadweard_Muybridge%2C_Animal_Locomotion%2C_Plate_733%2C_1887%2C_NGA_136541.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Animal_Locomotion,_Plate_733,_1887,_NGA_136541.jpg",
+        "rights_basis": "NGA公式のPD表示と同館提供のCommons画像のCC0 1.0 Universal（全世界・商用利用可）を確認。1887年刊行、作者1904年没、日本の保護期間も戦時加算を含め満了。原画像JPEGを直接表示し24コマを目視確認。",
+        "credit": "Eadweard Muybridge / National Gallery of Art, 2006.133.102 (CC0)",
+        "checked_on": "2026-12-18"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-18T10:30:57+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
