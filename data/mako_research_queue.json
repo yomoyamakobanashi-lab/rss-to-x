@@ -4368,6 +4368,97 @@
       "updated_at": "2026-12-18T13:28:01+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
+    },
+    {
+      "id": "sun-muybridge-stairs-sequence-editing",
+      "topic_key": "muybridge-stairs-sequence-editing",
+      "weekday": 6,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "sun-muybridge-stairs-sequence-editing",
+        "topic_key": "muybridge-stairs-sequence-editing",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "映画以前の写真にも編集があった",
+        "posts": [
+          "1887年のマイブリッジの連続写真には、ひと続きの動作を記録しただけではない図版がある。階段を上り下りする人物を写した第504号だ。#まこの映画小話",
+          "米国ナショナル・ギャラリーの展覧会解説によると、この図版は水を入れた容器や壺を運ぶ複数の動作系列から断片を選び、組み合わせたものだ。",
+          "添付の図版には30枚の写真が3行に並ぶ。同館は、この構成を時間や順序を操作する視覚的な実験として、初期映画との接点から論じている。",
+          "ここからは解釈。撮影した順番と見せる順番は必ずしも同じでなくてよい。映画編集の面白さは、時間を記録するだけでなく、時間を組み立て直せるところにもある。"
+        ],
+        "sources": [
+          {
+            "name": "National Gallery of Art: Plate Number 504",
+            "url": "https://www.nga.gov/artworks/166941-plate-number-504-ascending-and-descending-stairs",
+            "supports": "1887年、コロタイプ、シリーズ名、同年の購入記録。"
+          },
+          {
+            "name": "National Gallery of Art: Intersections 展覧会解説",
+            "url": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/press/exh/4745/intersections-walltext.pdf#page=17",
+            "supports": "水を入れた容器と壺を運ぶ複数の動作系列の断片を組み合わせた図版であり、時間と順序の操作として初期映画との接点を論じる。"
+          },
+          {
+            "name": "Wikimedia Commons / National Gallery of Art",
+            "url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Plate_Number_504._Ascending_and_descending_stairs,_1887,_NGA_166941.jpg",
+            "supports": "同館提供画像、CC0、960px JPEGを直接表示し3行10列の図版を確認。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-18",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "archival_photo",
+          "asset_title": "Plate Number 504. Ascending and descending stairs (1887)",
+          "relation": "複数の動作系列を組み合わせた連続写真の図版そのもの。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Plate_Number_504._Ascending_and_descending_stairs,_1887,_NGA_166941.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Eadweard_Muybridge%2C_Plate_Number_504._Ascending_and_descending_stairs%2C_1887%2C_NGA_166941.jpg/960px-Eadweard_Muybridge%2C_Plate_Number_504._Ascending_and_descending_stairs%2C_1887%2C_NGA_166941.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Plate_Number_504._Ascending_and_descending_stairs,_1887,_NGA_166941.jpg",
+          "rights_basis": "NGA提供画像のCC0 1.0 Universalを確認。日本を含む世界で商用利用可。1887年刊行、作者1904年没。960px JPEG直接表示確認済み。",
+          "credit": "Eadweard Muybridge / National Gallery of Art, Corcoran Collection, 2014.79.490 (CC0)",
+          "checked_on": "2026-12-18"
+        }
+      },
+      "sources": [
+        {
+          "name": "National Gallery of Art: Plate Number 504",
+          "url": "https://www.nga.gov/artworks/166941-plate-number-504-ascending-and-descending-stairs",
+          "supports": "1887年、コロタイプ、シリーズ名、同年の購入記録。"
+        },
+        {
+          "name": "National Gallery of Art: Intersections 展覧会解説",
+          "url": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/press/exh/4745/intersections-walltext.pdf#page=17",
+          "supports": "水を入れた容器と壺を運ぶ複数の動作系列の断片を組み合わせた図版であり、時間と順序の操作として初期映画との接点を論じる。"
+        },
+        {
+          "name": "Wikimedia Commons / National Gallery of Art",
+          "url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Plate_Number_504._Ascending_and_descending_stairs,_1887,_NGA_166941.jpg",
+          "supports": "同館提供画像、CC0、960px JPEGを直接表示し3行10列の図版を確認。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Plate Number 504. Ascending and descending stairs (1887)",
+        "relation": "複数の動作系列を組み合わせた連続写真の図版そのもの。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Plate_Number_504._Ascending_and_descending_stairs,_1887,_NGA_166941.jpg",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Eadweard_Muybridge%2C_Plate_Number_504._Ascending_and_descending_stairs%2C_1887%2C_NGA_166941.jpg/960px-Eadweard_Muybridge%2C_Plate_Number_504._Ascending_and_descending_stairs%2C_1887%2C_NGA_166941.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge,_Plate_Number_504._Ascending_and_descending_stairs,_1887,_NGA_166941.jpg",
+        "rights_basis": "NGA提供画像のCC0 1.0 Universalを確認。日本を含む世界で商用利用可。1887年刊行、作者1904年没。960px JPEG直接表示確認済み。",
+        "credit": "Eadweard Muybridge / National Gallery of Art, Corcoran Collection, 2014.79.490 (CC0)",
+        "checked_on": "2026-12-18"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-18T18:27:21+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
     }
   ],
   "schema_version": 2,
