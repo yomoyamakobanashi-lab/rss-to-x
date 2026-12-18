@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-18T10:30:57+09:00",
-  "completed_today": 4,
+  "updated_jst": "2026-12-18T13:28:01+09:00",
+  "completed_today": 5,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -4275,6 +4275,97 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-18T10:30:57+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-muybridge-ostrich-walk-run",
+      "topic_key": "muybridge-ostrich-walk-run",
+      "weekday": 6,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "sun-muybridge-ostrich-walk-run",
+        "topic_key": "muybridge-ostrich-walk-run",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "歩く鳥と走る鳥を撮り分ける",
+        "posts": [
+          "映画以前の写真家マイブリッジは、ダチョウの歩行と走行を別々の図版にまとめていた。1887年の連続写真集に残る記録だ。#まこの映画小話",
+          "第772号は歩行、第773号は走行。どちらも米国ナショナル・ギャラリーに所蔵され、同じ年に購入された記録が残っている。",
+          "歩行の図版には横から見た12枚と正面から見た12枚が並ぶ。足の運びだけでなく、身体の向きによって見える情報が違うこともわかる。",
+          "ここからは映画との接点についての解釈。動きを撮るだけでなく、どの方向から見せるかによって観客が読み取る情報も変わる。撮影の視点そのものが表現になるのだ。"
+        ],
+        "sources": [
+          {
+            "name": "National Gallery of Art: Plate Number 772. Ostrich walking",
+            "url": "https://www.nga.gov/artworks/167146-plate-number-772-ostrich-walking",
+            "supports": "1887年、歩行図版、コロタイプ、1887年購入記録、PD表示。"
+          },
+          {
+            "name": "National Gallery of Art: Plate Number 773. Ostrich running",
+            "url": "https://www.nga.gov/artworks/167147-plate-number-773-ostrich-running",
+            "supports": "同年の走行図版、同シリーズ、同じ印刷技法。"
+          },
+          {
+            "name": "Boston Public Library / Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion._Plate_772_(Boston_Public_Library).jpg",
+            "supports": "第772号の書誌、作者没年、原画像24コマ（横・正面各12）、米国PD表示。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-18",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "archival_photo",
+          "asset_title": "Animal locomotion. Plate 772 (1887)",
+          "relation": "ダチョウの歩行を横と正面から記録した連続写真の図版そのもの。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion._Plate_772_(Boston_Public_Library).jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Animal_locomotion._Plate_772_%28Boston_Public_Library%29.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion._Plate_772_(Boston_Public_Library).jpg",
+          "rights_basis": "1887年米国刊行、作者1904年没。米国PD表示、日本でも旧保護期間と戦時加算を含め満了。図書館による平面資料の忠実なデジタル複製。原画像JPEGを直接表示し24コマを確認。",
+          "credit": "Eadweard Muybridge / Boston Public Library, Rare Books Department / Wikimedia Commons",
+          "checked_on": "2026-12-18"
+        }
+      },
+      "sources": [
+        {
+          "name": "National Gallery of Art: Plate Number 772. Ostrich walking",
+          "url": "https://www.nga.gov/artworks/167146-plate-number-772-ostrich-walking",
+          "supports": "1887年、歩行図版、コロタイプ、1887年購入記録、PD表示。"
+        },
+        {
+          "name": "National Gallery of Art: Plate Number 773. Ostrich running",
+          "url": "https://www.nga.gov/artworks/167147-plate-number-773-ostrich-running",
+          "supports": "同年の走行図版、同シリーズ、同じ印刷技法。"
+        },
+        {
+          "name": "Boston Public Library / Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion._Plate_772_(Boston_Public_Library).jpg",
+          "supports": "第772号の書誌、作者没年、原画像24コマ（横・正面各12）、米国PD表示。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Animal locomotion. Plate 772 (1887)",
+        "relation": "ダチョウの歩行を横と正面から記録した連続写真の図版そのもの。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion._Plate_772_(Boston_Public_Library).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Animal_locomotion._Plate_772_%28Boston_Public_Library%29.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion._Plate_772_(Boston_Public_Library).jpg",
+        "rights_basis": "1887年米国刊行、作者1904年没。米国PD表示、日本でも旧保護期間と戦時加算を含め満了。図書館による平面資料の忠実なデジタル複製。原画像JPEGを直接表示し24コマを確認。",
+        "credit": "Eadweard Muybridge / Boston Public Library, Rare Books Department / Wikimedia Commons",
+        "checked_on": "2026-12-18"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-18T13:28:01+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
