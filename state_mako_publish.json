@@ -349,6 +349,12 @@
         "buffer_id": "6b24afd41944729d88a938aa",
         "external_link": "https://twitter.com/_macobana/status/2133774341410095335",
         "confirmed_at": "2026-12-18T13:00:23.750777+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "fri-silence-hidden-christians",
+        "status": "reserved",
+        "reserved_at": "2026-12-18T22:00:40.506752+09:00"
       }
     }
   },
@@ -368,7 +374,8 @@
     "mon-blair-witch-fiction",
     "tue-manchurian-mkultra",
     "wed-caligari-expressionism",
-    "thu-memento-anterograde"
+    "thu-memento-anterograde",
+    "fri-silence-hidden-christians"
   ],
   "start_jst": "2026-12-01"
 }
