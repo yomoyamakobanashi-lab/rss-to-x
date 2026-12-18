@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "7ee635afc0f2afd89d90a4cb37c6772b2e18b9b5",
-  "requested_at_jst": "2026-12-18T04:00:04+09:00",
-  "reason": "Process source_checked and rights_checked sun-luna-park-one-ski added after stock run 50120538921. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "ce89a1db731b19cfb494140be6481b0b795f1387",
+  "requested_at_jst": "2026-12-18T11:00:19+09:00",
+  "reason": "Process source_checked and rights_checked sun-muybridge-elephant-plate-733 added after stock run 50184322949. Preserve PR #212 CI requirements."
 }
