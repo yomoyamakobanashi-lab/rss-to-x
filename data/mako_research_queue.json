@@ -4459,6 +4459,97 @@
       "updated_at": "2026-12-18T18:27:21+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
+    },
+    {
+      "id": "sun-muybridge-horse-rear-view-633",
+      "topic_key": "muybridge-horse-rear-view-633",
+      "weekday": 6,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "sun-muybridge-horse-rear-view-633",
+        "topic_key": "muybridge-horse-rear-view-633",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "馬の疾走を後ろから見ると",
+        "posts": [
+          "映画のカメラは、どこから見るかで動きの印象を変える。1887年のマイブリッジの連続写真にも、視点の違いを比較できる図版がある。#まこの映画小話",
+          "第633号は、騎手を乗せた馬Bouquetの疾走を側面から12コマ、背面から12コマ記録したもの。米国議会図書館とナショナル・ギャラリーに所蔵されている。",
+          "図版の上2段では馬の脚が前後に伸び縮みする様子が見える。下段の背面写真では、馬と騎手の左右方向の姿勢の変化にも目が向く。",
+          "ここからは映画的な解釈。横から追う画面と背後から見送る画面では、同じ疾走でも観客が読み取る情報は異なる。カメラの位置は、動きをどう理解させるかという選択でもある。"
+        ],
+        "sources": [
+          {
+            "name": "Library of Congress: Animal locomotion, plate 633",
+            "url": "https://www.loc.gov/item/2012646125/",
+            "supports": "1887年刊行、第633号、騎手を乗せた馬の側面12コマと背面12コマ、公開制限なし。"
+          },
+          {
+            "name": "National Gallery of Art: Plate Number 633",
+            "url": "https://www.nga.gov/artworks/167051-plate-number-633-bouquet-galloping-saddled",
+            "supports": "馬の名前Bouquet、1887年、同年の購入記録、作者1904年没、画像PD。"
+          },
+          {
+            "name": "Wikimedia Commons / Library of Congress",
+            "url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion_LOC_13624672455.jpg",
+            "supports": "原画像JPEGを直接表示、上2段の側面12コマと下段の背面12コマ、権利表示を確認。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-18",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "archival_photo",
+          "asset_title": "Animal Locomotion, Plate 633 (1887)",
+          "relation": "騎手を乗せた馬を側面と背面から記録した図版そのもの。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion_LOC_13624672455.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Animal_locomotion_LOC_13624672455.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion_LOC_13624672455.jpg",
+          "rights_basis": "1887年米国刊行、作者1904年没。LOC公開制限なし、NGA同図版PD。日本の旧保護期間50年と英国・米国戦時加算を考慮しても満了。忠実な平面複製。原JPEG直接表示確認。",
+          "credit": "Eadweard Muybridge / Library of Congress, LC-DIG-ds-01299",
+          "checked_on": "2026-12-18"
+        }
+      },
+      "sources": [
+        {
+          "name": "Library of Congress: Animal locomotion, plate 633",
+          "url": "https://www.loc.gov/item/2012646125/",
+          "supports": "1887年刊行、第633号、騎手を乗せた馬の側面12コマと背面12コマ、公開制限なし。"
+        },
+        {
+          "name": "National Gallery of Art: Plate Number 633",
+          "url": "https://www.nga.gov/artworks/167051-plate-number-633-bouquet-galloping-saddled",
+          "supports": "馬の名前Bouquet、1887年、同年の購入記録、作者1904年没、画像PD。"
+        },
+        {
+          "name": "Wikimedia Commons / Library of Congress",
+          "url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion_LOC_13624672455.jpg",
+          "supports": "原画像JPEGを直接表示、上2段の側面12コマと下段の背面12コマ、権利表示を確認。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "archival_photo",
+        "asset_title": "Animal Locomotion, Plate 633 (1887)",
+        "relation": "騎手を乗せた馬を側面と背面から記録した図版そのもの。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion_LOC_13624672455.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Animal_locomotion_LOC_13624672455.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion_LOC_13624672455.jpg",
+        "rights_basis": "1887年米国刊行、作者1904年没。LOC公開制限なし、NGA同図版PD。日本の旧保護期間50年と英国・米国戦時加算を考慮しても満了。忠実な平面複製。原JPEG直接表示確認。",
+        "credit": "Eadweard Muybridge / Library of Congress, LC-DIG-ds-01299",
+        "checked_on": "2026-12-18"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-18T20:34:20+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
     }
   ],
   "schema_version": 2,
