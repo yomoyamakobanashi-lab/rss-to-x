@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "c27a023fe893c42bdb5261aeebafcbd65d5b6889",
-  "requested_at_jst": "2026-12-19T01:00:05+09:00",
-  "reason": "Process source_checked and rights_checked wed-scorsese-flatiron-paper-print added after stock run 50324367360. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "0cee3a3c33d423a5f3dc5ae0fd3b1fffb9d5be86",
+  "requested_at_jst": "2026-12-19T14:00:12+09:00",
+  "reason": "Process new source_checked and rights_checked Pompeii draft added after last stock run. Preserve PR #212 CI requirements."
 }
