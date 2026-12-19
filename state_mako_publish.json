@@ -373,8 +373,11 @@
       "story": {
         "kind": "story",
         "key": "sat-alien-giger-art",
-        "status": "reserved",
-        "reserved_at": "2026-12-19T23:43:00.274460+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-19T23:43:00.274460+09:00",
+        "buffer_id": "6b2697f671b6616dbb001174",
+        "external_link": "https://twitter.com/_macobana/status/2134298471129588094",
+        "confirmed_at": "2026-12-19T23:43:06.151066+09:00"
       }
     }
   },
