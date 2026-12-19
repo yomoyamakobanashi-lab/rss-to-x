@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "0cee3a3c33d423a5f3dc5ae0fd3b1fffb9d5be86",
-  "requested_at_jst": "2026-12-19T14:00:12+09:00",
-  "reason": "Process new source_checked and rights_checked Pompeii draft added after last stock run. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "f7a491c21a9221c84a7f246d502fc6e1e9723162",
+  "requested_at_jst": "2026-12-19T14:01:23+09:00",
+  "reason": "Verify Saturday category correction for Pompeii after Invalid category in 50446346606."
 }
