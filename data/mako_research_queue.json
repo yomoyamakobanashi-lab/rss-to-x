@@ -4631,6 +4631,96 @@
       "updated_at": "2026-12-19T00:40:43+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
+    },
+    {
+      "topic_key": "magic-lantern-dissolving-views-pompeii",
+      "weekday": 5,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "sat-magic-lantern-dissolving-views-pompeii",
+        "topic_key": "magic-lantern-dissolving-views-pompeii",
+        "weekday": 5,
+        "episode_guid": "",
+        "category": "映画トリビア研究所",
+        "title": "映画以前、火山を噴火させた映写技法",
+        "posts": [
+          "映画が誕生するより前に、観客の目の前で静かな風景を火山の噴火へ変える映像演出があった。#まこの映画小話",
+          "19世紀の幻灯機では、二台の投影機で同じスクリーンに絵を映し、一方を暗くしながらもう一方を明るくすることで、風景を徐々に変化させた。",
+          "英国科学博物館には、ポンペイとヴェスヴィオ火山の噴火を描いた一対のスライドが残っている。添付画像は1886年の別資料で、こうした演出用の三連幻灯機の広告だ。",
+          "ここからは解釈。映画のディゾルブを単なる編集技法ではなく、観客の目の前で時間や場所を変える演出として捉えると、映画以前の投影文化との共通点が見えてくる。"
+        ],
+        "sources": [
+          {
+            "name": "Science Museum Group: 36 hand painted magic lantern slides",
+            "url": "https://collection.sciencemuseumgroup.org.uk/objects/co18258/36-hand-painted-magic-lantern-slides",
+            "supports": "1820〜30年代のディゾルブ、二台の投影機、ポンペイと噴火の対のスライド（1951-312/15・16）。"
+          },
+          {
+            "name": "Museum of the Moving Image: Dissolving Views",
+            "url": "https://movingimage.org/event/dissolving-views-magic-lantern-performance/",
+            "supports": "19世紀の三連幻灯機とディゾルブの説明。"
+          },
+          {
+            "name": "Wikimedia Commons: Magiclantern.jpg",
+            "url": "https://commons.wikimedia.org/wiki/File:Magiclantern.jpg",
+            "supports": "1886年の広告、三連幻灯機の図、作者不詳、権利表示。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-19",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_art",
+          "asset_title": "Magic lanterns and dissolving view apparatus advertisement (1886)",
+          "relation": "ディゾルブ用三連幻灯機の同時代広告。ポンペイのスライドそのものではない。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Magiclantern.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Magiclantern.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Magiclantern.jpg",
+          "rights_basis": "1886年刊行の作者不詳の英国広告。CommonsにPD-oldとPublic Domain Mark表示。日本の匿名著作物の公表後保護期間および英国戦時加算を考慮しても満了。米国でも1886年公刊のため満了。原画像942×729 JPEGを直接表示し三連幻灯機の広告を確認。",
+          "credit": "Colonial and Indian Exhibition (1886) / Wikimedia Commons (Public Domain)",
+          "checked_on": "2026-12-19"
+        }
+      },
+      "sources": [
+        {
+          "name": "Science Museum Group: 36 hand painted magic lantern slides",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co18258/36-hand-painted-magic-lantern-slides",
+          "supports": "1820〜30年代のディゾルブ、二台の投影機、ポンペイと噴火の対のスライド（1951-312/15・16）。"
+        },
+        {
+          "name": "Museum of the Moving Image: Dissolving Views",
+          "url": "https://movingimage.org/event/dissolving-views-magic-lantern-performance/",
+          "supports": "19世紀の三連幻灯機とディゾルブの説明。"
+        },
+        {
+          "name": "Wikimedia Commons: Magiclantern.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Magiclantern.jpg",
+          "supports": "1886年の広告、三連幻灯機の図、作者不詳、権利表示。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "Magic lanterns and dissolving view apparatus advertisement (1886)",
+        "relation": "ディゾルブ用三連幻灯機の同時代広告。ポンペイのスライドそのものではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Magiclantern.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Magiclantern.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Magiclantern.jpg",
+        "rights_basis": "1886年刊行の作者不詳の英国広告。CommonsにPD-oldとPublic Domain Mark表示。日本の匿名著作物の公表後保護期間および英国戦時加算を考慮しても満了。米国でも1886年公刊のため満了。原画像942×729 JPEGを直接表示し三連幻灯機の広告を確認。",
+        "credit": "Colonial and Indian Exhibition (1886) / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-19"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-19T13:27:54+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
     }
   ],
   "schema_version": 2,
