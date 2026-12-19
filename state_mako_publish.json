@@ -369,6 +369,12 @@
         "buffer_id": "6b2601754d1fecd24a84c75b",
         "external_link": "https://twitter.com/_macobana/status/2134136864067952722",
         "confirmed_at": "2026-12-19T13:00:54.678446+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "sat-alien-giger-art",
+        "status": "reserved",
+        "reserved_at": "2026-12-19T23:43:00.274460+09:00"
       }
     }
   },
@@ -389,7 +395,8 @@
     "tue-manchurian-mkultra",
     "wed-caligari-expressionism",
     "thu-memento-anterograde",
-    "fri-silence-hidden-christians"
+    "fri-silence-hidden-christians",
+    "sat-alien-giger-art"
   ],
   "start_jst": "2026-12-01"
 }
