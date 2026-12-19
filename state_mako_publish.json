@@ -364,8 +364,11 @@
       "companion": {
         "kind": "funny",
         "key": "funny:1:extra-ep023-vomit-kiss",
-        "status": "reserved",
-        "reserved_at": "2026-12-19T13:00:51.177533+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-19T13:00:51.177533+09:00",
+        "buffer_id": "6b2601754d1fecd24a84c75b",
+        "external_link": "https://twitter.com/_macobana/status/2134136864067952722",
+        "confirmed_at": "2026-12-19T13:00:54.678446+09:00"
       }
     }
   },
