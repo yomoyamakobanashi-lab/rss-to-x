@@ -389,6 +389,12 @@
         "buffer_id": "6b2752d9425e7504c47c34f4",
         "external_link": "https://twitter.com/_macobana/status/2134499134648254854",
         "confirmed_at": "2026-12-20T13:00:26.632842+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "sun-wilhelm-scream",
+        "status": "reserved",
+        "reserved_at": "2026-12-20T22:00:35.614748+09:00"
       }
     }
   },
@@ -410,7 +416,8 @@
     "wed-caligari-expressionism",
     "thu-memento-anterograde",
     "fri-silence-hidden-christians",
-    "sat-alien-giger-art"
+    "sat-alien-giger-art",
+    "sun-wilhelm-scream"
   ],
   "start_jst": "2026-12-01"
 }
