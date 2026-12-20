@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-20T10:30:12+09:00",
+  "updated_jst": "2026-12-20T20:29:11+09:00",
   "completed_today": 5,
   "items": [
     {
@@ -4719,6 +4719,87 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-19T13:27:54+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "sun-muybridge-parasol-gesture",
+      "topic_key": "muybridge-parasol-gesture",
+      "weekday": 6,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "sun-muybridge-parasol-gesture",
+        "topic_key": "muybridge-parasol-gesture",
+        "weekday": 6,
+        "episode_guid": "",
+        "category": "映画の舞台裏",
+        "title": "日傘を開くだけで、映像になる",
+        "posts": [
+          "日傘を開く。ただそれだけの動作を、映画誕生以前の写真家は一枚ずつ分解していた。#まこの映画小話",
+          "マイブリッジの1887年刊行の連続写真、図版38。日傘を開く女性の動きが、横と背後からの写真で並べられている。",
+          "彼の動作研究は700点を超え、動物の運動だけでなく日常の仕草も対象にした。メトロポリタン美術館は、科学的観察と芸術的探究の両面を指摘している。",
+          "ここからは解釈。映画の演技は大げさな身振りだけではない。傘を開くような小さな動作にも、時間の流れや人物の存在感を表現する可能性がある。"
+        ],
+        "sources": [
+          {
+            "name": "The Metropolitan Museum of Art: Woman Opening Parasol",
+            "url": "https://www.metmuseum.org/art/collection/search/268623",
+            "supports": "撮影1883–86年、1887年印刷、図版38、日傘を開く動作の側面・背面の連続写真、Public Domain表示と商用利用条件。"
+          },
+          {
+            "name": "The Metropolitan Museum of Art: Boys Playing Leap Frog",
+            "url": "https://www.metmuseum.org/art/collection/search/268638",
+            "supports": "Animal Locomotionの700点超の動作研究、日常動作も対象、科学と芸術の双方を目的とし、視認性のため再構成された例がある。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-20",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_art",
+          "asset_title": "Woman Opening Parasol, Plate 38",
+          "relation": "日傘を開く動作を側面と背面から記録した実物の連続写真。",
+          "source_url": "https://www.metmuseum.org/art/collection/search/268623",
+          "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/268623/635256/main-image",
+          "license": "public_domain",
+          "rights_evidence_url": "https://www.metmuseum.org/art/collection/search/268623",
+          "rights_basis": "作品ページにPublic Domainと商用・非商用の無制限利用を明記。1887年刊行、作者1904年没、日本の旧保護期間と英国戦時加算を考慮しても満了。原画像を直接表示確認。",
+          "credit": "Eadweard Muybridge / The Metropolitan Museum of Art, Gift of the Philadelphia Commercial Museum, 1938",
+          "checked_on": "2026-12-20"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Metropolitan Museum of Art: Woman Opening Parasol",
+          "url": "https://www.metmuseum.org/art/collection/search/268623",
+          "supports": "撮影1883–86年、1887年印刷、図版38、日傘を開く動作の側面・背面の連続写真、Public Domain表示と商用利用条件。"
+        },
+        {
+          "name": "The Metropolitan Museum of Art: Boys Playing Leap Frog",
+          "url": "https://www.metmuseum.org/art/collection/search/268638",
+          "supports": "Animal Locomotionの700点超の動作研究、日常動作も対象、科学と芸術の双方を目的とし、視認性のため再構成された例がある。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "Woman Opening Parasol, Plate 38",
+        "relation": "日傘を開く動作を側面と背面から記録した実物の連続写真。",
+        "source_url": "https://www.metmuseum.org/art/collection/search/268623",
+        "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/268623/635256/main-image",
+        "license": "public_domain",
+        "rights_evidence_url": "https://www.metmuseum.org/art/collection/search/268623",
+        "rights_basis": "作品ページにPublic Domainと商用・非商用の無制限利用を明記。1887年刊行、作者1904年没、日本の旧保護期間と英国戦時加算を考慮しても満了。原画像を直接表示確認。",
+        "credit": "Eadweard Muybridge / The Metropolitan Museum of Art, Gift of the Philadelphia Commercial Museum, 1938",
+        "checked_on": "2026-12-20"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-20T20:29:11+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
