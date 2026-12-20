@@ -393,8 +393,11 @@
       "story": {
         "kind": "story",
         "key": "sun-wilhelm-scream",
-        "status": "reserved",
-        "reserved_at": "2026-12-20T22:00:35.614748+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-20T22:00:35.614748+09:00",
+        "buffer_id": "6b27d179544619e1600b5865",
+        "external_link": "https://twitter.com/_macobana/status/2134635111039525081",
+        "confirmed_at": "2026-12-20T22:00:48.160610+09:00"
       }
     }
   },
