@@ -379,6 +379,14 @@
         "external_link": "https://twitter.com/_macobana/status/2134298471129588094",
         "confirmed_at": "2026-12-19T23:43:06.151066+09:00"
       }
+    },
+    "2026-12-20": {
+      "companion": {
+        "kind": "podcast",
+        "key": "podcast:16e941d8699d90922477fdb396539a700379484ebf315e0b1f5a6ab6aea55ab8",
+        "status": "reserved",
+        "reserved_at": "2026-12-20T13:00:22.806657+09:00"
+      }
     }
   },
   "used_story_ids": [
