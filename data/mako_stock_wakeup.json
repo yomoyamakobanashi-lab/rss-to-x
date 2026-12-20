@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "496ab67e5f64aa9ff45e48488b6d99c6be7358e2",
-  "requested_at_jst": "2026-12-20T11:00:07+09:00",
-  "reason": "Process revised elephant motion study draft after last stock run. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "27760b3fb4dfd0854c09283c5c19fe9b9d6b3938",
+  "requested_at_jst": "2026-12-20T20:59:58+09:00",
+  "reason": "Process new source_checked and rights_checked Muybridge parasol draft added after last stock run. Preserve PR #212 CI requirements."
 }
