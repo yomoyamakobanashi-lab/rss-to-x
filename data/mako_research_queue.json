@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-20T20:29:11+09:00",
-  "completed_today": 5,
+  "updated_jst": "2026-12-21T13:26:26+09:00",
+  "completed_today": 1,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -4800,6 +4800,87 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-20T20:29:11+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "tue-rowlandson-state-magic-lantern-1783",
+      "topic_key": "rowlandson-state-magic-lantern-1783",
+      "weekday": 1,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "tue-rowlandson-state-magic-lantern-1783",
+        "topic_key": "rowlandson-state-magic-lantern-1783",
+        "weekday": 1,
+        "episode_guid": "",
+        "category": "銀幕陰謀論",
+        "title": "映画以前の政治風刺と幻灯",
+        "posts": [
+          "映画が誕生する百年以上前、英国では政治家の盛衰を幻灯になぞらえた風刺版画が刊行されていた。#まこの映画小話",
+          "1783年12月29日刊行のローランドソンの版画。英国王室コレクションによると、フォックスとノースの連立政権の盛衰を10場面で風刺している。",
+          "最後の場面では、政権が民衆に拒まれたことをギリシャ神話の登場人物に託して描く。題名には幻灯が登場するが、作品自体は投影用のガラス板ではなく紙の版画だ。",
+          "ここからは解釈。政治を場面の連なりとして見せる発想は、現代の政治風刺映画にも通じる。映像技術の誕生以前から、絵の配列は社会を批評する手段だった。"
+        ],
+        "sources": [
+          {
+            "name": "Royal Collection Trust, RCIN 810018",
+            "url": "https://www.rct.uk/collection/810018/two-new-sliders-for-the-state-magic-lanthern",
+            "supports": "132–134行：フォックスとノースの連立政権の盛衰を風刺する10場面、最終場面の神話的表現。"
+          },
+          {
+            "name": "The Metropolitan Museum of Art, 59.533.19",
+            "url": "https://www.metmuseum.org/art/collection/search/735229",
+            "supports": "1783年12月29日刊行、ローランドソン作、手彩色エッチング、作品名と公開利用条件。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-21",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_art",
+          "asset_title": "Two New Slides for the State Magic Lantern",
+          "relation": "幻灯を題名に用いた政治風刺版画そのもの。実際の投影用スライドではない。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
+          "rights_basis": "美術館提供画像のCC0 1.0 Universal明記。日本を含む世界で商用利用可。原作1783年刊、作者1827年没、戦時加算を含め保護期間満了。配信元記載JPEG 3362362 bytes。直接取得は閲覧ツール非対応のため既存stock pipelineで検証する。",
+          "credit": "Thomas Rowlandson / The Metropolitan Museum of Art, The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1959",
+          "checked_on": "2026-12-21"
+        }
+      },
+      "sources": [
+        {
+          "name": "Royal Collection Trust, RCIN 810018",
+          "url": "https://www.rct.uk/collection/810018/two-new-sliders-for-the-state-magic-lanthern",
+          "supports": "132–134行：フォックスとノースの連立政権の盛衰を風刺する10場面、最終場面の神話的表現。"
+        },
+        {
+          "name": "The Metropolitan Museum of Art, 59.533.19",
+          "url": "https://www.metmuseum.org/art/collection/search/735229",
+          "supports": "1783年12月29日刊行、ローランドソン作、手彩色エッチング、作品名と公開利用条件。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "Two New Slides for the State Magic Lantern",
+        "relation": "幻灯を題名に用いた政治風刺版画そのもの。実際の投影用スライドではない。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
+        "rights_basis": "美術館提供画像のCC0 1.0 Universal明記。日本を含む世界で商用利用可。原作1783年刊、作者1827年没、戦時加算を含め保護期間満了。配信元記載JPEG 3362362 bytes。直接取得は閲覧ツール非対応のため既存stock pipelineで検証する。",
+        "credit": "Thomas Rowlandson / The Metropolitan Museum of Art, The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1959",
+        "checked_on": "2026-12-21"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-21T13:26:26+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
