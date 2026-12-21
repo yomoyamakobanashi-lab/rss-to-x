@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-21T23:34:13+09:00",
-  "completed_today": 2,
+  "updated_jst": "2026-12-22T01:26:49+09:00",
+  "completed_today": 1,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -5033,6 +5033,87 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-21T23:34:13+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "tue-melies-four-heads-1898",
+      "topic_key": "melies-four-heads-1898",
+      "weekday": 1,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "tue-melies-four-heads-1898",
+        "topic_key": "melies-four-heads-1898",
+        "weekday": 1,
+        "episode_guid": "",
+        "category": "映画史",
+        "title": "一人の奇術師が四人分の合唱をする",
+        "posts": [
+          "1898年、ジョルジュ・メリエスは自分の頭を増やす映画を作った。『幾つもの頭を持つ男』では、奇術師の頭が身体から離れ、机の上に並ぶ。#まこの映画小話",
+          "オーストラリアの映像文化施設ACMIの解説によると、最後には身体のある奇術師と三つの頭が同時に歌う。無声映画なのに、合唱そのものが見せ場なのだ。",
+          "メリエスは映画以前から奇術師だった。ACMIは彼の映像技法として多重露光や画面分割などを挙げている。舞台では不可能な見せ方を、撮影によって実現した。",
+          "ここからは解釈。音が聞こえなくても、複数の顔の動きから合唱を想像できる。特殊効果は不可能な光景だけでなく、存在しない音まで観客に想像させるのだ。"
+        ],
+        "sources": [
+          {
+            "name": "ACMI – The Four Troublesome Heads",
+            "url": "https://www.acmi.net.au/works/68--the-four-troublesome-heads/",
+            "supports": "1898年のフランス映画、奇術師と三つの分離した頭が同時に歌う筋書き。"
+          },
+          {
+            "name": "ACMI – Georges Méliès in Un homme de têtes",
+            "url": "https://www.acmi.net.au/works/100601--georges-melies-in-un-homme-de-tetes-the-four-troublesome-heads/",
+            "supports": "メリエスの奇術師としての経歴と多重露光などの撮影技法、作品の位置づけ。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-22",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "film_still",
+          "asset_title": "Un homme de têtes (1898)",
+          "relation": "本作の画面から採取した静止画。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Un_homme_de_t%C3%AAtes_(Star_Film_167_1898).jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Un_homme_de_t%C3%AAtes_(Star_Film_167_1898).jpg",
+          "rights_basis": "1898年公開、作者メリエスは1938年没。Commonsは死後80年以下の国および米国で保護期間満了と表示。日本でも映画の保護期間は満了。原画像リンクは資料ページで確認、実取得はpipelineで検証。",
+          "credit": "Georges Méliès / Wikimedia Commons",
+          "checked_on": "2026-12-22"
+        }
+      },
+      "sources": [
+        {
+          "name": "ACMI – The Four Troublesome Heads",
+          "url": "https://www.acmi.net.au/works/68--the-four-troublesome-heads/",
+          "supports": "1898年のフランス映画、奇術師と三つの分離した頭が同時に歌う筋書き。"
+        },
+        {
+          "name": "ACMI – Georges Méliès in Un homme de têtes",
+          "url": "https://www.acmi.net.au/works/100601--georges-melies-in-un-homme-de-tetes-the-four-troublesome-heads/",
+          "supports": "メリエスの奇術師としての経歴と多重露光などの撮影技法、作品の位置づけ。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "film_still",
+        "asset_title": "Un homme de têtes (1898)",
+        "relation": "本作の画面から採取した静止画。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Un_homme_de_t%C3%AAtes_(Star_Film_167_1898).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Un_homme_de_t%C3%AAtes_(Star_Film_167_1898).jpg",
+        "rights_basis": "1898年公開、作者メリエスは1938年没。Commonsは死後80年以下の国および米国で保護期間満了と表示。日本でも映画の保護期間は満了。原画像リンクは資料ページで確認、実取得はpipelineで検証。",
+        "credit": "Georges Méliès / Wikimedia Commons",
+        "checked_on": "2026-12-22"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-22T01:26:49+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
