@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "f2a0f1493896c33e4944c87d3aa8489cf6254449",
-  "requested_at_jst": "2026-12-21T18:01:38+09:00",
-  "reason": "Verify corrected Wednesday category for Edouart after hold in run 50765310915. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "2479fb54d9dfbf0058b29b324581a62d9b62e06a",
+  "requested_at_jst": "2026-12-22T00:00:43+09:00",
+  "reason": "Verify corrected Commons URL for Talbot after unapproved host in 50828090285. Preserve category checks and PR #212 CI."
 }
