@@ -409,6 +409,12 @@
         "buffer_id": "6b28a4581ade8fa540e332d1",
         "external_link": "https://twitter.com/_macobana/status/2134861520710271179",
         "confirmed_at": "2026-12-21T13:00:26.360523+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "mon-war-of-worlds-radio-myth",
+        "status": "reserved",
+        "reserved_at": "2026-12-21T22:00:27.254543+09:00"
       }
     }
   },
@@ -431,7 +437,8 @@
     "thu-memento-anterograde",
     "fri-silence-hidden-christians",
     "sat-alien-giger-art",
-    "sun-wilhelm-scream"
+    "sun-wilhelm-scream",
+    "mon-war-of-worlds-radio-myth"
   ],
   "start_jst": "2026-12-01"
 }
