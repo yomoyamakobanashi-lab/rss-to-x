@@ -404,8 +404,11 @@
       "companion": {
         "kind": "funny",
         "key": "funny:1:extra-ep107-tomato-different",
-        "status": "reserved",
-        "reserved_at": "2026-12-21T13:00:22.461201+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-21T13:00:22.461201+09:00",
+        "buffer_id": "6b28a4581ade8fa540e332d1",
+        "external_link": "https://twitter.com/_macobana/status/2134861520710271179",
+        "confirmed_at": "2026-12-21T13:00:26.360523+09:00"
       }
     }
   },
