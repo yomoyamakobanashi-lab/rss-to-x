@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "bdbc38dccf5a1a5ca920bc5d172e8ebaa717d89d",
-  "requested_at_jst": "2026-12-21T18:00:05+09:00",
-  "reason": "Process source_checked and rights_checked Edouart draft added after stock run 50734831382. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "f2a0f1493896c33e4944c87d3aa8489cf6254449",
+  "requested_at_jst": "2026-12-21T18:01:38+09:00",
+  "reason": "Verify corrected Wednesday category for Edouart after hold in run 50765310915. Preserve PR #212 CI requirements."
 }
