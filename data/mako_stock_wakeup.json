@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "c3e4353719345753a7fd8bdba321efb4259d34a0",
-  "requested_at_jst": "2026-12-20T21:01:16+09:00",
-  "reason": "Verify corrected Sunday category for Muybridge parasol after hold in run 50622224033. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "c9d5484af88fd356cb350196ff1d263df39a0f78",
+  "requested_at_jst": "2026-12-21T14:00:04+09:00",
+  "reason": "Process source_checked and rights_checked Rowlandson draft added after stock run 50724988204. Preserve PR #212 CI requirements."
 }
