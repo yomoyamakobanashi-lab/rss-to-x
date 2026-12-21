@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-22T01:26:49+09:00",
-  "completed_today": 1,
+  "updated_jst": "2026-12-22T08:28:34+09:00",
+  "completed_today": 2,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -5114,6 +5114,77 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-22T01:26:49+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "tue-melies-devil-christmas-1896",
+      "topic_key": "melies-devil-christmas-1896",
+      "weekday": 1,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "tue-melies-devil-christmas-1896",
+        "topic_key": "melies-devil-christmas-1896",
+        "weekday": 1,
+        "episode_guid": "",
+        "category": "映画史",
+        "title": "クリスマスイブに公開された悪魔の映画",
+        "posts": [
+          "1896年のクリスマスイブ、パリで悪魔が登場する映画が公開された。ジョルジュ・メリエスの『悪魔の館』だ。#まこの映画小話",
+          "ニュージーランドの映像保存機関Ngā Taongaによると、コウモリが悪魔に変身し、骸骨や幽霊が現れるこの作品は、怖がらせるより楽しませることを意図していたという。",
+          "同機関によれば、現存するフィルムはニュージーランドの古物店で1930年代か40年代に購入され、1985年になって映像資料の専門家に同定された。",
+          "ここからは解釈。恐怖映画の歴史をたどると、恐怖と笑いは必ずしも対立しない。あり得ないものが突然現れる驚きは、どちらの感情にもつながるのだ。"
+        ],
+        "sources": [
+          {
+            "name": "Ngā Taonga Sound & Vision – LE MANOIR DU DIABLE (F4988)",
+            "url": "https://www.ngataonga.org.nz/search-use-collection/search/F4988/",
+            "supports": "1896年12月24日公開、喜劇と恐怖の要素、コウモリや悪魔の登場、ニュージーランドで購入されたフィルムが1985年に同定された経緯。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-22",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "film_still",
+          "asset_title": "Le Manoir du diable (1896)",
+          "relation": "本作の静止画",
+          "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Le_manoir_du_diable_(1896).jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Le_manoir_du_diable_(1896).jpg",
+          "rights_basis": "1896年公開、メリエス1938年没。CommonsのPD-old-80-expired、米国PDおよびPDM表示を確認。日本でも映画の保護期間は満了。原画像リンク確認済み、直接取得は今回の閲覧環境で失敗したためpipelineで検証。",
+          "credit": "Georges Méliès / Wikimedia Commons",
+          "checked_on": "2026-12-22"
+        }
+      },
+      "sources": [
+        {
+          "name": "Ngā Taonga Sound & Vision – LE MANOIR DU DIABLE (F4988)",
+          "url": "https://www.ngataonga.org.nz/search-use-collection/search/F4988/",
+          "supports": "1896年12月24日公開、喜劇と恐怖の要素、コウモリや悪魔の登場、ニュージーランドで購入されたフィルムが1985年に同定された経緯。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "film_still",
+        "asset_title": "Le Manoir du diable (1896)",
+        "relation": "本作の静止画",
+        "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Le_manoir_du_diable_(1896).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Le_manoir_du_diable_(1896).jpg",
+        "rights_basis": "1896年公開、メリエス1938年没。CommonsのPD-old-80-expired、米国PDおよびPDM表示を確認。日本でも映画の保護期間は満了。原画像リンク確認済み、直接取得は今回の閲覧環境で失敗したためpipelineで検証。",
+        "credit": "Georges Méliès / Wikimedia Commons",
+        "checked_on": "2026-12-22"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-22T08:28:34+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
