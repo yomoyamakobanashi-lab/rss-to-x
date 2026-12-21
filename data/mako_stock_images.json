@@ -1,80 +1,45 @@
 {
-  "mon-talbot-negative-multiplication": {
+  "tue-melies-four-heads-1898": {
     "status": "verified_existing_asset",
     "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
-    "digest": "1584ddfaea04bb8d12e7b5383f51b016b0615269cae8569cecd1816faf53b5d9",
-    "last_attempt": "2026-12-21T15:01:42.594584+00:00"
-  },
-  "sun-paris-moving-boardwalk-camera": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg/1280px-Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg",
-    "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
-    "last_attempt": "2026-12-21T15:01:42.977685+00:00"
-  },
-  "sun-buffalo-night-panorama-wait": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Electric_Tower%2C_etc.%2C_lighted_LCCN2004676917.jpg",
-    "digest": "6240fa86005f10cab909c914e71c0a78c15e52b86e13d6a083fff2ad610de382",
-    "last_attempt": "2026-12-21T15:01:43.211262+00:00"
-  },
-  "sun-linnett-kineograph-thumb-cinema": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/1868_linett_kineograph_patent_fig._III.jpg",
-    "digest": "8022e1a285e6903783391a711c87a4692c65443e4418447f65f98d55348b5e48",
-    "last_attempt": "2026-12-21T15:01:43.330468+00:00"
-  },
-  "sun-rarebit-fiend-dream-effects": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
-    "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-    "last_attempt": "2026-12-21T15:01:43.397728+00:00"
-  },
-  "sun-muybridge-ostrich-walk-run": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Animal_locomotion._Plate_772_%28Boston_Public_Library%29.jpg",
-    "digest": "b12ba9e4d6bdee00ef690ccd50dc6474dd9baf1bf2531a4952a0af0d009d8e32",
-    "last_attempt": "2026-12-21T15:01:43.636584+00:00"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
+    "digest": "bfd3a10e5cd47085c30955bd428a377f0d55bb5432e2cca5caa38dae055bb68f",
+    "last_attempt": "2026-12-21T17:01:14.342508+00:00"
   },
   "sun-vitascope-edison-branding": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
     "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-    "last_attempt": "2026-12-21T09:00:50.383538+00:00"
+    "last_attempt": "2026-12-21T17:01:14.485426+00:00"
   },
   "sun-muybridge-horse-rear-view-633": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Animal_locomotion_LOC_13624672455.jpg",
     "digest": "eaff943121d5f0273c44eb5f9fde2abe65e869ca2a37f4966fafbbfc4dd56b9e",
-    "last_attempt": "2026-12-21T09:00:50.618621+00:00"
+    "last_attempt": "2026-12-21T17:01:14.615783+00:00"
   },
   "sun-fred-ott-sneeze-paper-preservation": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
     "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-    "last_attempt": "2026-12-21T09:00:50.904043+00:00"
+    "last_attempt": "2026-12-21T17:01:14.781450+00:00"
   },
   "sun-muybridge-cat-gait-transition": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Animal_locomotion._Plate_716_%28Boston_Public_Library%29.jpg",
     "digest": "b3222a4510fbc9a0811a6234a3cdf0c07d679fd269c77a00268639d1f9c75f63",
-    "last_attempt": "2026-12-21T09:00:51.064046+00:00"
+    "last_attempt": "2026-12-21T17:01:14.976139+00:00"
   },
   "sun-luna-park-one-ski": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a16000/4a16300/4a16334v.jpg",
     "digest": "70cc185baeed2338cece872fcd8c0baef3088fb4f701cba80db3d14b01cbee09",
-    "last_attempt": "2026-12-21T09:00:51.155952+00:00"
+    "last_attempt": "2026-12-21T17:01:15.050491+00:00"
   },
   "wed-edouart-parlor-lantern-music": {
     "status": "verified_existing_asset",
@@ -243,5 +208,47 @@
     "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
     "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
     "last_attempt": "2026-12-21T14:58:46.228225+00:00"
+  },
+  "mon-talbot-negative-multiplication": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
+    "digest": "1584ddfaea04bb8d12e7b5383f51b016b0615269cae8569cecd1816faf53b5d9",
+    "last_attempt": "2026-12-21T15:01:42.594584+00:00"
+  },
+  "sun-paris-moving-boardwalk-camera": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg/1280px-Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg",
+    "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
+    "last_attempt": "2026-12-21T15:01:42.977685+00:00"
+  },
+  "sun-buffalo-night-panorama-wait": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Electric_Tower%2C_etc.%2C_lighted_LCCN2004676917.jpg",
+    "digest": "6240fa86005f10cab909c914e71c0a78c15e52b86e13d6a083fff2ad610de382",
+    "last_attempt": "2026-12-21T15:01:43.211262+00:00"
+  },
+  "sun-linnett-kineograph-thumb-cinema": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/1868_linett_kineograph_patent_fig._III.jpg",
+    "digest": "8022e1a285e6903783391a711c87a4692c65443e4418447f65f98d55348b5e48",
+    "last_attempt": "2026-12-21T15:01:43.330468+00:00"
+  },
+  "sun-rarebit-fiend-dream-effects": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
+    "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
+    "last_attempt": "2026-12-21T15:01:43.397728+00:00"
+  },
+  "sun-muybridge-ostrich-walk-run": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Animal_locomotion._Plate_772_%28Boston_Public_Library%29.jpg",
+    "digest": "b12ba9e4d6bdee00ef690ccd50dc6474dd9baf1bf2531a4952a0af0d009d8e32",
+    "last_attempt": "2026-12-21T15:01:43.636584+00:00"
   }
 }
