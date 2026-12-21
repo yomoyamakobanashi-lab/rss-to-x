@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-21T13:26:26+09:00",
-  "completed_today": 1,
+  "updated_jst": "2026-12-21T17:30:52+09:00",
+  "completed_today": 2,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -4881,6 +4881,87 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-21T13:26:26+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "wed-edouart-parlor-lantern-music",
+      "topic_key": "edouart-parlor-lantern-music",
+      "weekday": 2,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "wed-edouart-parlor-lantern-music",
+        "topic_key": "edouart-parlor-lantern-music",
+        "weekday": 2,
+        "episode_guid": "",
+        "category": "映画技術・演出",
+        "title": "映画以前、居間の上映会にも伴奏があった",
+        "posts": [
+          "映画館が生まれる前から、投影された絵を音楽と一緒に楽しむ光景があった。1835年頃の切り絵に、その家庭の上映会が描かれている。#まこの映画小話",
+          "オーギュスト・エドゥアールの《The Magic Lantern》。メトロポリタン美術館の解説によると、居間に集まった子どもたちが幻灯の映像に歓声を上げるような姿で描かれている。",
+          "画面左下の男性が演奏するのは、セリネットという小型の手回し式オルガン。投影機だけでなく、音楽を担当する人物まで描かれている。",
+          "ここからは解釈。映像と音楽を組み合わせて観客の感情を動かすという発想は、映画の発明だけから生まれたわけではない。この切り絵は、その前史を考える手掛かりになる。"
+        ],
+        "sources": [
+          {
+            "name": "The Metropolitan Museum of Art, 38.145.392",
+            "url": "https://www.metmuseum.org/art/collection/search/365307",
+            "supports": "作品解説：1835年頃の切り絵、家庭の居間での幻灯、興奮する子ども3人、手回し式オルガンによる伴奏。"
+          },
+          {
+            "name": "Wikimedia Commons / Metropolitan Museum of Art",
+            "url": "https://commons.wikimedia.org/wiki/File:The_Magic_Lantern_MET_DP141861.jpg",
+            "supports": "作品画像、作者、CC0による世界的な商用利用許諾。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-21",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_art",
+          "asset_title": "The Magic Lantern",
+          "relation": "家庭での幻灯上映と楽器による伴奏を描いた切り絵そのもの。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Magic_Lantern_MET_DP141861.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_Magic_Lantern_MET_DP141861.jpg",
+          "rights_basis": "美術館提供画像のCC0 1.0 Universal。日本を含む世界で商用利用可。作者1861年没。原画像の表示も確認済み。",
+          "credit": "Auguste Edouart / The Metropolitan Museum of Art, Bequest of Mary Martin, 1938",
+          "checked_on": "2026-12-21"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Metropolitan Museum of Art, 38.145.392",
+          "url": "https://www.metmuseum.org/art/collection/search/365307",
+          "supports": "作品解説：1835年頃の切り絵、家庭の居間での幻灯、興奮する子ども3人、手回し式オルガンによる伴奏。"
+        },
+        {
+          "name": "Wikimedia Commons / Metropolitan Museum of Art",
+          "url": "https://commons.wikimedia.org/wiki/File:The_Magic_Lantern_MET_DP141861.jpg",
+          "supports": "作品画像、作者、CC0による世界的な商用利用許諾。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "The Magic Lantern",
+        "relation": "家庭での幻灯上映と楽器による伴奏を描いた切り絵そのもの。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Magic_Lantern_MET_DP141861.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_Magic_Lantern_MET_DP141861.jpg",
+        "rights_basis": "美術館提供画像のCC0 1.0 Universal。日本を含む世界で商用利用可。作者1861年没。原画像の表示も確認済み。",
+        "credit": "Auguste Edouart / The Metropolitan Museum of Art, Bequest of Mary Martin, 1938",
+        "checked_on": "2026-12-21"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-21T17:30:52+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
