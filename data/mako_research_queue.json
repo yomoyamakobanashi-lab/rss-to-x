@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-21T17:30:52+09:00",
+  "updated_jst": "2026-12-21T23:34:13+09:00",
   "completed_today": 2,
   "items": [
     {
@@ -4962,6 +4962,77 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-21T17:30:52+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "mon-talbot-negative-multiplication",
+      "topic_key": "talbot-negative-multiplication",
+      "weekday": 0,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "mon-talbot-negative-multiplication",
+        "topic_key": "talbot-negative-multiplication",
+        "weekday": 0,
+        "episode_guid": "",
+        "category": "映画史",
+        "title": "一枚のネガから何枚も写真を作る",
+        "posts": [
+          "映画フィルムの複製を考えるとき、その前史にあるのが紙のネガだ。1840年、タルボットはメデューサの頭をあしらった壺を撮影している。#まこの映画小話",
+          "当時の感光紙は長い露光を必要とした。美術館の解説によれば、光を反射し、動かない彫刻は実験に適した被写体だった。",
+          "カメラで得た明暗の逆転した紙ネガを別の感光紙に密着させ、日光に当てると陽画ができる。多数の複製が可能な方式だったが、初期の陽画は実際には少数しか作られなかった。",
+          "ここからは解釈。撮影した像を別の媒体に複製できるという発想は、後の映画の流通を考えるうえでも重要だ。撮影と鑑賞の場所を切り離す技術の前史として、この写真を見てみたい。"
+        ],
+        "sources": [
+          {
+            "name": "Metropolitan Museum of Art / Wikimedia Commons（所蔵品解説転載）",
+            "url": "https://commons.wikimedia.org/wiki/File:Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
+            "supports": "1840年の作品、長時間露光に適した彫刻、紙ネガから陽画を作る方法、複製可能性と初期の少ない印画数。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-21",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "historical_art",
+          "asset_title": "Vase with Medusa's Head",
+          "relation": "タルボットが1840年に制作した紙ネガ由来の陽画そのもの。",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
+          "image_url": "https://archive.org/download/mma_vase_with_medusas_head_285743/285743.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
+          "rights_basis": "CommonsのPublic Domain Markおよび死後100年以下の国での保護期間満了表示。日本を含む。米国でも保護期間満了。",
+          "credit": "William Henry Fox Talbot / The Metropolitan Museum of Art / Internet Archive",
+          "checked_on": "2026-12-21"
+        }
+      },
+      "sources": [
+        {
+          "name": "Metropolitan Museum of Art / Wikimedia Commons（所蔵品解説転載）",
+          "url": "https://commons.wikimedia.org/wiki/File:Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
+          "supports": "1840年の作品、長時間露光に適した彫刻、紙ネガから陽画を作る方法、複製可能性と初期の少ない印画数。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "Vase with Medusa's Head",
+        "relation": "タルボットが1840年に制作した紙ネガ由来の陽画そのもの。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
+        "image_url": "https://archive.org/download/mma_vase_with_medusas_head_285743/285743.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
+        "rights_basis": "CommonsのPublic Domain Markおよび死後100年以下の国での保護期間満了表示。日本を含む。米国でも保護期間満了。",
+        "credit": "William Henry Fox Talbot / The Metropolitan Museum of Art / Internet Archive",
+        "checked_on": "2026-12-21"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-21T23:34:13+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
