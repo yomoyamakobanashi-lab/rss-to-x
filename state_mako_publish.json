@@ -413,8 +413,11 @@
       "story": {
         "kind": "story",
         "key": "mon-war-of-worlds-radio-myth",
-        "status": "reserved",
-        "reserved_at": "2026-12-21T22:00:27.254543+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-21T22:00:27.254543+09:00",
+        "buffer_id": "6b2922f7fecddc73fe9f2503",
+        "external_link": "https://twitter.com/_macobana/status/2134997492080976110",
+        "confirmed_at": "2026-12-21T22:00:51.343524+09:00"
       }
     }
   },
