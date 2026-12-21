@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "c9d5484af88fd356cb350196ff1d263df39a0f78",
-  "requested_at_jst": "2026-12-21T14:00:04+09:00",
-  "reason": "Process source_checked and rights_checked Rowlandson draft added after stock run 50724988204. Preserve PR #212 CI requirements."
+  "queue_commit_sha": "bdbc38dccf5a1a5ca920bc5d172e8ebaa717d89d",
+  "requested_at_jst": "2026-12-21T18:00:05+09:00",
+  "reason": "Process source_checked and rights_checked Edouart draft added after stock run 50734831382. Preserve PR #212 CI requirements."
 }
