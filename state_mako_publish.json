@@ -429,6 +429,12 @@
         "buffer_id": "6b29f5d863db521ce11eaf97",
         "external_link": "https://twitter.com/_macobana/status/2135223920647180647",
         "confirmed_at": "2026-12-22T13:00:28.963699+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "tue-watergate-evidence",
+        "status": "reserved",
+        "reserved_at": "2026-12-22T22:00:13.855075+09:00"
       }
     }
   },
@@ -452,7 +458,8 @@
     "fri-silence-hidden-christians",
     "sat-alien-giger-art",
     "sun-wilhelm-scream",
-    "mon-war-of-worlds-radio-myth"
+    "mon-war-of-worlds-radio-myth",
+    "tue-watergate-evidence"
   ],
   "start_jst": "2026-12-01"
 }
