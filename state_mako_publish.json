@@ -424,8 +424,11 @@
       "companion": {
         "kind": "archive",
         "key": "archive:3872d763-6498-4dd2-8db1-a04e92217725",
-        "status": "reserved",
-        "reserved_at": "2026-12-22T13:00:19.158867+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-22T13:00:19.158867+09:00",
+        "buffer_id": "6b29f5d863db521ce11eaf97",
+        "external_link": "https://twitter.com/_macobana/status/2135223920647180647",
+        "confirmed_at": "2026-12-22T13:00:28.963699+09:00"
       }
     }
   },
