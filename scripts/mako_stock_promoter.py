@@ -39,12 +39,14 @@ def append_rows(raw, rows):
 
 def ci_runs(ref, sha):
     repo = os.environ["GITHUB_REPOSITORY"]
-    data = gh("api", f"repos/{repo}/actions/workflows/{CI}/runs?branch={ref}&head_sha={sha}&per_page=20")
+    data = gh("api", f"repos/{repo}/actions/runs?head_sha={sha}&per_page=100")
+    if data.get("total_count",0) > 100:
+        raise RuntimeError("Too many exact-head runs; refusing incomplete CI evaluation")
     return [r for r in data["workflow_runs"] if r["head_sha"] == sha]
 
 def legacy_active():
     repo = os.environ["GITHUB_REPOSITORY"]
-    legacy = {"audiogram_posts","daily_content_posts","discussion_posts","funny_clip_posts","post-note","post-podcast","quick_reply_posts","random_episode_share","receive-dispatch","rotate_survey","social_pack_posts","trend-episode-tiein","weekly_digest_thread"}
+    legacy = {"mako-film-stories","audiogram_posts","daily_content_posts","discussion_posts","funny_clip_posts","post-note","post-podcast","quick_reply_posts","random_episode_share","receive-dispatch","rotate_survey","social_pack_posts","trend-episode-tiein","weekly_digest_thread"}
     for status in ("queued","in_progress","waiting","pending","requested"):
         data = gh("api", f"repos/{repo}/actions/runs?branch=main&status={status}&per_page=100")
         if data.get("total_count", 0) > 100:
@@ -53,11 +55,29 @@ def legacy_active():
             return True
     return False
 
+def ci_success(runs):
+    """Never hide a failed PR check behind a successful workflow_dispatch."""
+    latest = {}
+    for run in runs:
+        key = (run.get("workflow_id", run.get("path")), run["event"])
+        if key not in latest or run["id"] > latest[key]["id"]:
+            latest[key] = run
+    return bool(latest) and any(
+        r.get("path","").split("@")[0].endswith("/"+CI) and r["conclusion"] == "success"
+        for r in latest.values()
+    ) and all(r["status"] == "completed" and r["conclusion"] == "success" for r in latest.values())
+
+def write_handoff(path, ids, **details):
+    if path:
+        path.write_text(json.dumps(dict(details,ids=ids),ensure_ascii=False)+"\n")
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("queue", type=Path)
     p.add_argument("report", type=Path)
     p.add_argument("--apply", action="store_true")
+    p.add_argument("--handoff",type=Path)
+    p.add_argument("--ledger",type=Path)
     args = p.parse_args()
     if not args.apply:
         print("Dry run; no PR or merge")
@@ -82,6 +102,7 @@ def main():
         except (ValueError, KeyError, TypeError):
             continue
     report = json.loads(args.report.read_text())
+    progress = json.loads(args.ledger.read_text()) if args.ledger and args.ledger.exists() else {}
     if managed:
         pr = managed[0]
         head, sha, number = pr["headRefName"], pr["headRefOid"], pr["number"]
@@ -104,6 +125,9 @@ def main():
                 return
             if report.get(row["id"],{}).get("status") != "ready":
                 print("Hold: current technical image check not ready", row["id"])
+                write_handoff(args.handoff,[r["id"] for r in candidate[len(current):]],
+                              pr=number,head=sha,error="Candidate technical image check not ready",
+                              repair="connector_handoff_or_isolate")
                 return
         runs = ci_runs(head,sha)
         if not runs:
@@ -111,18 +135,30 @@ def main():
             print("Dispatched existing CI; merge only after success")
             return
         latest = max(runs,key=lambda r:r["id"])
-        if latest["conclusion"] != "success":
-            print("Hold: existing CI", latest["id"], latest["status"], latest["conclusion"])
+        if not ci_success(runs):
+            statuses = sorted({(r.get("event"),r.get("status"),r.get("conclusion")) for r in runs},key=str)
+            print("Hold: exact-head CI", number, sha, statuses)
+            if all(r["status"] == "completed" for r in runs):
+                write_handoff(args.handoff,[r["id"] for r in candidate[len(current):]],
+                              pr=number,head=sha,error="CI blocked: "+str(statuses),
+                              repair="connector_handoff_or_isolate")
             return
         if legacy_active():
             print("Hold: active legacy publication workflow")
             return
+        # Recheck main bank and active publication immediately before merge.
+        cmd("git","fetch","origin","main")
+        if json.loads(cmd("git","show","origin/main:"+BANK)) != current or legacy_active():
+            return
         cmd("gh","pr","merge",str(number),"--merge","--match-head-commit",sha)
+        write_handoff(args.handoff,[r["id"] for r in candidate[len(current):]],pr=number,head=sha,merged=True)
         cmd("gh","workflow","run",CI,"--ref","main")
         print("Merged PR",number,"CI run",latest["id"],"; dispatched main CI")
         return
     rows = []
-    for identity, result in report.items():
+    # Oldest verified unmerged entries first; one failed image/CI cannot poison a batch.
+    for identity, result in sorted(report.items(), key=lambda pair: (
+        progress.get("items",{}).get(pair[0],{}).get("ready_since") or "9999",pair[0])):
         row = queue.get(identity)
         if result.get("status") != "ready" or row is None or fingerprint(row) != result.get("digest"):
             continue
@@ -132,7 +168,7 @@ def main():
         except Exception as exc:
             print("Hold individual candidate",identity,str(exc)[:300])
             continue
-        if len(rows) >= 4:
+        if len(rows) >= 1:
             break
     if not rows:
         print("No source-confirmed image-backed new stories")
@@ -157,3 +193,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

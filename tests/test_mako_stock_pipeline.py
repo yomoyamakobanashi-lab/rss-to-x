@@ -191,3 +191,38 @@ class StockPipelineTest(unittest.TestCase):
             result=collect(q,{},[],1)
         self.assertIn("ready",result)
         self.assertNotIn("old",result)
+
+
+class StockProgressTest(unittest.TestCase):
+    def test_exact_head_dispatch_does_not_hide_failed_pr(self):
+        from scripts.mako_stock_promoter import ci_success
+        base = dict(path=".github/workflows/mako-visual-audit.yml",workflow_id=7,status="completed")
+        pr = dict(base,id=2,event="pull_request",conclusion="action_required")
+        dispatch = dict(base,id=3,event="workflow_dispatch",conclusion="success")
+        self.assertFalse(ci_success([pr,dispatch]))
+        self.assertTrue(ci_success([dispatch,dict(pr,id=4,conclusion="success")]))
+        self.assertFalse(ci_success([dispatch,dict(pr,status="queued",conclusion=None)]))
+        self.assertFalse(ci_success([]))
+
+    def test_quota_counts_only_main_and_carries(self):
+        from scripts.mako_stock_progress import JST,quota
+        from datetime import datetime
+        q=quota({"2026-12-23":1,"2026-12-24":0},datetime(2026,12,25,tzinfo=JST))
+        self.assertEqual(q["shortfall"],5)
+        self.assertEqual(q["weekly_added"],1)
+
+    def test_item_failure_escalation_and_handoff_stall(self):
+        from scripts.mako_stock_progress import JST, update
+        from datetime import datetime,timedelta
+        now=datetime(2026,12,23,9,tzinfo=JST)
+        queue={"items":[{"draft":{"id":"a","topic_key":"a"}},{"draft":{"id":"b","topic_key":"b"}}]}
+        report={"a":{"status":"hold","reason":"Invalid category"},"b":{"status":"ready"}}
+        prev={}
+        for n,level in enumerate(("local_fix","review_logic","redesign"),1):
+            prev=update(prev,queue,report,[],{},now+timedelta(hours=n),str(n))
+            self.assertEqual(prev["items"]["a"]["incident"]["repair_level"],level)
+        result=update(prev,queue,report,[],{},now+timedelta(hours=4),"4")
+        self.assertTrue(result["items"]["b"]["stalled"])
+        done=update(result,queue,report,[{"id":"b","topic_key":"b"}],{},now+timedelta(hours=5),"5")
+        self.assertEqual(done["items"]["b"]["status"],"merged")
+        self.assertFalse(done["items"]["b"]["stalled"])
