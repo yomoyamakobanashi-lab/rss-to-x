@@ -1,6 +1,6 @@
 {
-  "updated_jst": "2026-12-22T18:29:20+09:00",
-  "completed_today": 2,
+  "updated_jst": "2026-12-23T01:32:00+09:00",
+  "completed_today": 1,
   "items": [
     {
       "topic_key": "alice-cheshire-cat-idiom",
@@ -5266,6 +5266,87 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-22T18:29:20+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "wed-edison-boxing-cats-1894",
+      "topic_key": "edison-boxing-cats-1894",
+      "weekday": 2,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "wed-edison-boxing-cats-1894",
+        "topic_key": "edison-boxing-cats-1894",
+        "weekday": 2,
+        "episode_guid": "",
+        "category": "映画史",
+        "title": "130年以上前にも猫の短尺動画があった",
+        "posts": [
+          "1894年、エジソン社はボクシンググローブを着けた二匹の猫を撮影した。『The Boxing Cats』という短い無声映画だ。#まこの映画小話",
+          "米国議会図書館の記録では、撮影は1894年7月頃。毎秒27コマで約20秒という短さで、撮影を担当したのはウィリアム・ハイズだった。",
+          "同図書館の映画史解説によれば、初期の映像装置の人気を維持するには、新しい題材を絶えず供給する必要があった。猫の芸もその一つだった。",
+          "ここからは解釈。動物の意外な動作を短い映像で見せる形式は、現代の短尺動画にも通じる。ただし動物を演技させることの倫理は、娯楽性とは別に考える必要がある。"
+        ],
+        "sources": [
+          {
+            "name": "Library of Congress – The boxing cats (Prof. Welton's)",
+            "url": "https://www.loc.gov/item/00694112/",
+            "supports": "1894年7月頃の撮影、猫二匹の演技、上映速度27fpsで約20秒、撮影者と製作会社、著作権登録なし。 "
+          },
+          {
+            "name": "Library of Congress – Early Motion Picture Productions",
+            "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/early-motion-picture-productions/",
+            "supports": "新しい映像題材を継続的に供給する必要があった初期映画製作の背景。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-23",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "film_still",
+          "asset_title": "Boxing Cats Dickson (1894)",
+          "relation": "本作の静止画",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Boxing_Cats_Dickson.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Boxing_Cats_Dickson.jpg",
+          "rights_basis": "Commonsで1894年作品の静止画と米国PD表示を確認。日本でも1894年公表の映画の保護期間は戦時加算を考慮しても満了。原画像リンクとJPEGの寸法・容量は確認済み、直接取得は閲覧ツールで失敗したためpipelineで検証。",
+          "credit": "William K. L. Dickson / Wikimedia Commons",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "sources": [
+        {
+          "name": "Library of Congress – The boxing cats (Prof. Welton's)",
+          "url": "https://www.loc.gov/item/00694112/",
+          "supports": "1894年7月頃の撮影、猫二匹の演技、上映速度27fpsで約20秒、撮影者と製作会社、著作権登録なし。 "
+        },
+        {
+          "name": "Library of Congress – Early Motion Picture Productions",
+          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/early-motion-picture-productions/",
+          "supports": "新しい映像題材を継続的に供給する必要があった初期映画製作の背景。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "film_still",
+        "asset_title": "Boxing Cats Dickson (1894)",
+        "relation": "本作の静止画",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boxing_Cats_Dickson.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Boxing_Cats_Dickson.jpg",
+        "rights_basis": "Commonsで1894年作品の静止画と米国PD表示を確認。日本でも1894年公表の映画の保護期間は戦時加算を考慮しても満了。原画像リンクとJPEGの寸法・容量は確認済み、直接取得は閲覧ツールで失敗したためpipelineで検証。",
+        "credit": "William K. L. Dickson / Wikimedia Commons",
+        "checked_on": "2026-12-23"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-23T01:32:00+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
