@@ -1,45 +1,45 @@
 {
-  "sun-thaumatrope-bird-cage": {
+  "tue-melies-devil-christmas-1896": {
     "status": "verified_existing_asset",
     "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
-    "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
-    "last_attempt": "2026-12-22T21:33:38.398025+00:00"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
+    "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
+    "last_attempt": "2026-12-22T23:36:02.483191+00:00"
   },
-  "sun-kinetoscope-private-viewing": {
+  "mon-talbot-negative-multiplication": {
     "status": "verified_existing_asset",
     "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
-    "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-    "last_attempt": "2026-12-22T21:33:38.421060+00:00"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
+    "digest": "b7684cec8437683f1d5b5e050c93f58a7d4f147d6716dfa73d7b47340d0b9fda",
+    "last_attempt": "2026-12-22T23:36:02.687736+00:00"
   },
-  "sun-holmes-stereoscope-1859": {
+  "wed-edison-boxing-cats-1894": {
     "status": "verified_existing_asset",
     "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Holmes_stereoscope.jpg",
-    "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
-    "last_attempt": "2026-12-22T21:33:38.517780+00:00"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
+    "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
+    "last_attempt": "2026-12-22T23:36:02.756239+00:00"
+  },
+  "tue-melies-four-heads-1898": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
+    "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
+    "last_attempt": "2026-12-22T23:36:02.878204+00:00"
   },
   "tue-melies-rubber-head-1901": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
-    "digest": "a20b7a937f79e9e397795050b06f7c7fecca92ea4ea52f8e9ecd3cd3df4d4da9",
-    "last_attempt": "2026-12-22T21:33:38.650963+00:00"
+    "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
+    "last_attempt": "2026-12-22T23:36:03.023811+00:00"
   },
   "thu-kinetophone-1913-sync": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
-    "digest": "48ef3b81cf0a30887aef986769a0fe39f395ddef5e76c1e4442fe513933a0db9",
-    "last_attempt": "2026-12-22T21:33:38.764460+00:00"
-  },
-  "sun-marey-fremont-blacksmith-motion": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
-    "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
-    "last_attempt": "2026-12-22T21:33:38.891308+00:00"
+    "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
+    "last_attempt": "2026-12-22T23:36:03.164620+00:00"
   },
   "sat-magic-lantern-dissolving-views-pompeii": {
     "status": "verified_existing_asset",
@@ -75,13 +75,6 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Eadweard_Muybridge%2C_Animal_Locomotion%2C_Plate_733%2C_1887%2C_NGA_136541.jpg",
     "digest": "83b5fa03c85b96a48951af668165272060f924d9fa04e7846cd10e4441e99ba5",
     "last_attempt": "2026-12-22T11:26:29.129130+00:00"
-  },
-  "tue-melies-devil-christmas-1896": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
-    "digest": "a0e9926a73db99c202142f475a25c621c2cd04cdf24214e09cfba55f9565bced",
-    "last_attempt": "2026-12-22T11:26:29.175076+00:00"
   },
   "sun-robertson-phantasmagoria-rear-projection": {
     "status": "verified_existing_asset",
@@ -167,13 +160,6 @@
     "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
     "last_attempt": "2026-12-22T16:14:42.193677+00:00"
   },
-  "mon-talbot-negative-multiplication": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
-    "digest": "1584ddfaea04bb8d12e7b5383f51b016b0615269cae8569cecd1816faf53b5d9",
-    "last_attempt": "2026-12-22T16:14:42.455630+00:00"
-  },
   "sun-paris-moving-boardwalk-camera": {
     "status": "verified_existing_asset",
     "field": "related_image",
@@ -187,13 +173,6 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Electric_Tower%2C_etc.%2C_lighted_LCCN2004676917.jpg",
     "digest": "6240fa86005f10cab909c914e71c0a78c15e52b86e13d6a083fff2ad610de382",
     "last_attempt": "2026-12-22T16:14:43.042626+00:00"
-  },
-  "wed-edison-boxing-cats-1894": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
-    "digest": "15c3e19797bf8bc9e307eb0de4ebe9f3fdf1b5f95f3d0b942b36521205eaed98",
-    "last_attempt": "2026-12-22T17:00:38.433023+00:00"
   },
   "sun-linnett-kineograph-thumb-cinema": {
     "status": "verified_existing_asset",
@@ -215,13 +194,6 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Animal_locomotion._Plate_772_%28Boston_Public_Library%29.jpg",
     "digest": "b12ba9e4d6bdee00ef690ccd50dc6474dd9baf1bf2531a4952a0af0d009d8e32",
     "last_attempt": "2026-12-22T17:00:38.928179+00:00"
-  },
-  "tue-melies-four-heads-1898": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
-    "digest": "bfd3a10e5cd47085c30955bd428a377f0d55bb5432e2cca5caa38dae055bb68f",
-    "last_attempt": "2026-12-22T17:00:39.087375+00:00"
   },
   "sun-vitascope-edison-branding": {
     "status": "verified_existing_asset",
@@ -271,5 +243,26 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
     "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
     "last_attempt": "2026-12-22T19:14:32.306443+00:00"
+  },
+  "sun-thaumatrope-bird-cage": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
+    "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
+    "last_attempt": "2026-12-22T21:33:38.398025+00:00"
+  },
+  "sun-holmes-stereoscope-1859": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Holmes_stereoscope.jpg",
+    "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
+    "last_attempt": "2026-12-22T21:33:38.517780+00:00"
+  },
+  "sun-marey-fremont-blacksmith-motion": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
+    "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
+    "last_attempt": "2026-12-22T21:33:38.891308+00:00"
   }
 }

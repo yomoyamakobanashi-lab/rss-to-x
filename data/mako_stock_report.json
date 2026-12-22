@@ -87,7 +87,7 @@
       "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
       "last_attempt": "2026-12-22T13:01:33.128572+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.082091+00:00",
+    "last_attempt": "2026-12-22T23:36:03.328028+00:00",
     "draft": {
       "id": "sun-muybridge-waltzing-disc",
       "topic_key": "muybridge-waltzing-disc",
@@ -140,7 +140,7 @@
       "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
       "last_attempt": "2026-12-22T21:33:38.517780+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.127271+00:00",
+    "last_attempt": "2026-12-22T23:36:03.365104+00:00",
     "draft": {
       "id": "sun-holmes-stereoscope-1859",
       "topic_key": "holmes-stereoscope-1859",
@@ -193,7 +193,7 @@
       "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
       "last_attempt": "2026-12-22T21:33:38.398025+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.172103+00:00",
+    "last_attempt": "2026-12-22T23:36:03.401937+00:00",
     "draft": {
       "id": "sun-thaumatrope-bird-cage",
       "topic_key": "thaumatrope-bird-cage",
@@ -243,10 +243,62 @@
     }
   },
   "thu-kinetophone-1913-sync": {
-    "digest": "48ef3b81cf0a30887aef986769a0fe39f395ddef5e76c1e4442fe513933a0db9",
-    "status": "hold",
-    "reason": "Invalid category",
-    "last_attempt": "2026-12-22T21:33:39.217230+00:00"
+    "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
+      "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
+      "last_attempt": "2026-12-22T23:36:03.164620+00:00"
+    },
+    "last_attempt": "2026-12-22T23:36:03.438728+00:00",
+    "draft": {
+      "id": "thu-kinetophone-1913-sync",
+      "topic_key": "kinetophone-1913-sync",
+      "weekday": 5,
+      "episode_guid": "",
+      "category": "映画の舞台裏",
+      "title": "完璧な音声同期を宣伝したエジソンの失敗",
+      "posts": [
+        "映画の音と口の動きがズレる。1913年、エジソンはその問題を解決したと宣伝していた。ところが、わずか2年後には音声映画から撤退する。#まこの映画小話",
+        "キネトフォンは劇場の映写機と蓄音機を長い滑車機構で連結し、映像と音を合わせる装置だった。1913年には19本の音声映画が製作された。",
+        "ところがフィルムが切れると、蓄音機の音との同期が崩れる。操作に不慣れな映写技師もいて、観客の不満につながったと米国議会図書館は説明している。",
+        "当時の広告は完全な同期と操作の容易さを強調している。現実との落差が面白い。発明が成立することと、劇場で毎回安定して上映できることは別問題だったのだ。"
+      ],
+      "sources": [
+        {
+          "name": "Library of Congress: Early Edison Experiments with Sight and Sound",
+          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/early-edison-experiments-with-sight-and-sound/",
+          "supports": "1913年の映写機と蓄音機の連結、19作品、同期不良、1915年の撤退。"
+        },
+        {
+          "name": "Library of Congress: Decline of the Edison Company",
+          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/decline-of-the-edison-company/",
+          "supports": "同期の困難と題材への反応が不振の要因。"
+        },
+        {
+          "name": "The Moving Picture World, 1913-01-25, p.372 (Wikimedia Commons)",
+          "url": "https://commons.wikimedia.org/wiki/File:Ad_for_Thomas_Edison%27s_Kinetophone,_1913.jpeg",
+          "supports": "完全な同期と操作の容易さを宣伝した当時の広告。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-17",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "related_object",
+        "asset_title": "Ad for Thomas Edison's Kinetophone, 1913",
+        "relation": "1913年のキネトフォンの販売広告そのもの。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ad_for_Thomas_Edison%27s_Kinetophone,_1913.jpeg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
+        "license": "Public Domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Ad_for_Thomas_Edison%27s_Kinetophone,_1913.jpeg",
+        "rights_basis": "1913年1月25日米国公表の団体名義広告。米国PD表示、原画像表示確認。日本でも団体名義の公表後70年に米国戦時加算約10年を加える保守的計算でも満了。文化庁 https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html を参照。忠実な複製・切り抜き。",
+        "credit": "American Talking Picture Company / The Moving Picture World / Wikimedia Commons (Public Domain)",
+        "checked_on": "2026-12-17"
+      }
+    }
   },
   "sun-robertson-phantasmagoria-rear-projection": {
     "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
@@ -258,7 +310,7 @@
       "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
       "last_attempt": "2026-12-22T11:26:29.268880+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.217356+00:00",
+    "last_attempt": "2026-12-22T23:36:03.475366+00:00",
     "draft": {
       "id": "sun-robertson-phantasmagoria-rear-projection",
       "topic_key": "robertson-phantasmagoria-rear-projection",
@@ -316,7 +368,7 @@
       "digest": "8022e1a285e6903783391a711c87a4692c65443e4418447f65f98d55348b5e48",
       "last_attempt": "2026-12-22T17:00:38.536142+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.262010+00:00",
+    "last_attempt": "2026-12-22T23:36:03.511981+00:00",
     "draft": {
       "id": "sun-linnett-kineograph-thumb-cinema",
       "topic_key": "linnett-kineograph-thumb-cinema",
@@ -374,7 +426,7 @@
       "digest": "6205bd2fea841d200debfa55d3151f0733af5f8eecb804094851962ee6fcf81e",
       "last_attempt": "2026-12-22T11:26:28.959951+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.306900+00:00",
+    "last_attempt": "2026-12-22T23:36:03.548760+00:00",
     "draft": {
       "id": "sun-gertie-live-stage-animation",
       "topic_key": "gertie-live-stage-animation",
@@ -437,7 +489,7 @@
       "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
       "last_attempt": "2026-12-22T16:14:40.588004+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.352191+00:00",
+    "last_attempt": "2026-12-22T23:36:03.585272+00:00",
     "draft": {
       "id": "sun-sandow-kinetoscope-souvenir",
       "topic_key": "sandow-kinetoscope-souvenir",
@@ -495,7 +547,7 @@
       "digest": "b3222a4510fbc9a0811a6234a3cdf0c07d679fd269c77a00268639d1f9c75f63",
       "last_attempt": "2026-12-22T19:14:31.623367+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.397051+00:00",
+    "last_attempt": "2026-12-22T23:36:03.622834+00:00",
     "draft": {
       "id": "sun-muybridge-cat-gait-transition",
       "topic_key": "muybridge-cat-gait-transition",
@@ -548,7 +600,7 @@
       "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
       "last_attempt": "2026-12-22T16:14:42.837744+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.442030+00:00",
+    "last_attempt": "2026-12-22T23:36:03.659622+00:00",
     "draft": {
       "id": "sun-paris-moving-boardwalk-camera",
       "topic_key": "paris-moving-boardwalk-camera",
@@ -591,35 +643,260 @@
       }
     }
   },
-  "wed-edison-boxing-cats-1894": {
-    "digest": "15c3e19797bf8bc9e307eb0de4ebe9f3fdf1b5f95f3d0b942b36521205eaed98",
-    "status": "hold",
-    "reason": "Invalid category",
-    "last_attempt": "2026-12-22T21:33:39.486719+00:00"
-  },
-  "tue-melies-rubber-head-1901": {
-    "digest": "a20b7a937f79e9e397795050b06f7c7fecca92ea4ea52f8e9ecd3cd3df4d4da9",
-    "status": "hold",
-    "reason": "Invalid category",
-    "last_attempt": "2026-12-22T21:33:39.486866+00:00"
-  },
-  "tue-melies-devil-christmas-1896": {
-    "digest": "a0e9926a73db99c202142f475a25c621c2cd04cdf24214e09cfba55f9565bced",
-    "status": "hold",
-    "reason": "Invalid category",
-    "last_attempt": "2026-12-22T21:33:39.486963+00:00"
+  "mon-talbot-negative-multiplication": {
+    "digest": "b7684cec8437683f1d5b5e050c93f58a7d4f147d6716dfa73d7b47340d0b9fda",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
+      "digest": "b7684cec8437683f1d5b5e050c93f58a7d4f147d6716dfa73d7b47340d0b9fda",
+      "last_attempt": "2026-12-22T23:36:02.687736+00:00"
+    },
+    "last_attempt": "2026-12-22T23:36:03.696913+00:00",
+    "draft": {
+      "id": "mon-talbot-negative-multiplication",
+      "topic_key": "talbot-negative-multiplication",
+      "weekday": 5,
+      "episode_guid": "",
+      "category": "映画の舞台裏",
+      "title": "一枚のネガから何枚も写真を作る",
+      "posts": [
+        "映画フィルムの複製を考えるとき、その前史にあるのが紙のネガだ。1840年、タルボットはメデューサの頭をあしらった壺を撮影している。#まこの映画小話",
+        "当時の感光紙は長い露光を必要とした。美術館の解説によれば、光を反射し、動かない彫刻は実験に適した被写体だった。",
+        "カメラで得た明暗の逆転した紙ネガを別の感光紙に密着させ、日光に当てると陽画ができる。多数の複製が可能な方式だったが、初期の陽画は実際には少数しか作られなかった。",
+        "ここからは解釈。撮影した像を別の媒体に複製できるという発想は、後の映画の流通を考えるうえでも重要だ。撮影と鑑賞の場所を切り離す技術の前史として、この写真を見てみたい。"
+      ],
+      "sources": [
+        {
+          "name": "Metropolitan Museum of Art / Wikimedia Commons（所蔵品解説転載）",
+          "url": "https://commons.wikimedia.org/wiki/File:Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
+          "supports": "1840年の作品、長時間露光に適した彫刻、紙ネガから陽画を作る方法、複製可能性と初期の少ない印画数。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-21",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "Vase with Medusa's Head",
+        "relation": "タルボットが1840年に制作した紙ネガ由来の陽画そのもの。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Vase_with_Medusa%27s_Head_(IA_mma_vase_with_medusas_head_285743).jpg",
+        "rights_basis": "CommonsのPublic Domain Markおよび死後100年以下の国での保護期間満了表示。日本を含む。米国でも保護期間満了。",
+        "credit": "William Henry Fox Talbot / The Metropolitan Museum of Art / Internet Archive",
+        "checked_on": "2026-12-21"
+      }
+    }
   },
   "tue-melies-four-heads-1898": {
-    "digest": "bfd3a10e5cd47085c30955bd428a377f0d55bb5432e2cca5caa38dae055bb68f",
-    "status": "hold",
-    "reason": "Invalid category",
-    "last_attempt": "2026-12-22T21:33:39.487058+00:00"
+    "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
+      "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
+      "last_attempt": "2026-12-22T23:36:02.878204+00:00"
+    },
+    "last_attempt": "2026-12-22T23:36:03.733397+00:00",
+    "draft": {
+      "id": "tue-melies-four-heads-1898",
+      "topic_key": "melies-four-heads-1898",
+      "weekday": 5,
+      "episode_guid": "",
+      "category": "映画の舞台裏",
+      "title": "一人の奇術師が四人分の合唱をする",
+      "posts": [
+        "1898年、ジョルジュ・メリエスは自分の頭を増やす映画を作った。『幾つもの頭を持つ男』では、奇術師の頭が身体から離れ、机の上に並ぶ。#まこの映画小話",
+        "オーストラリアの映像文化施設ACMIの解説によると、最後には身体のある奇術師と三つの頭が同時に歌う。無声映画なのに、合唱そのものが見せ場なのだ。",
+        "メリエスは映画以前から奇術師だった。ACMIは彼の映像技法として多重露光や画面分割などを挙げている。舞台では不可能な見せ方を、撮影によって実現した。",
+        "ここからは解釈。音が聞こえなくても、複数の顔の動きから合唱を想像できる。特殊効果は不可能な光景だけでなく、存在しない音まで観客に想像させるのだ。"
+      ],
+      "sources": [
+        {
+          "name": "ACMI – The Four Troublesome Heads",
+          "url": "https://www.acmi.net.au/works/68--the-four-troublesome-heads/",
+          "supports": "1898年のフランス映画、奇術師と三つの分離した頭が同時に歌う筋書き。"
+        },
+        {
+          "name": "ACMI – Georges Méliès in Un homme de têtes",
+          "url": "https://www.acmi.net.au/works/100601--georges-melies-in-un-homme-de-tetes-the-four-troublesome-heads/",
+          "supports": "メリエスの奇術師としての経歴と多重露光などの撮影技法、作品の位置づけ。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-22",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "film_still",
+        "asset_title": "Un homme de têtes (1898)",
+        "relation": "本作の画面から採取した静止画。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Un_homme_de_t%C3%AAtes_(Star_Film_167_1898).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Un_homme_de_t%C3%AAtes_(Star_Film_167_1898).jpg",
+        "rights_basis": "1898年公開、作者メリエスは1938年没。Commonsは死後80年以下の国および米国で保護期間満了と表示。日本でも映画の保護期間は満了。原画像リンクは資料ページで確認、実取得はpipelineで検証。",
+        "credit": "Georges Méliès / Wikimedia Commons",
+        "checked_on": "2026-12-22"
+      }
+    }
   },
-  "mon-talbot-negative-multiplication": {
-    "digest": "1584ddfaea04bb8d12e7b5383f51b016b0615269cae8569cecd1816faf53b5d9",
-    "status": "hold",
-    "reason": "Invalid category",
-    "last_attempt": "2026-12-22T21:33:39.487146+00:00"
+  "tue-melies-devil-christmas-1896": {
+    "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
+      "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
+      "last_attempt": "2026-12-22T23:36:02.483191+00:00"
+    },
+    "last_attempt": "2026-12-22T23:36:03.769797+00:00",
+    "draft": {
+      "id": "tue-melies-devil-christmas-1896",
+      "topic_key": "melies-devil-christmas-1896",
+      "weekday": 0,
+      "episode_guid": "",
+      "category": "映画怪異録",
+      "title": "クリスマスイブに公開された悪魔の映画",
+      "posts": [
+        "1896年のクリスマスイブ、パリで悪魔が登場する映画が公開された。ジョルジュ・メリエスの『悪魔の館』だ。#まこの映画小話",
+        "ニュージーランドの映像保存機関Ngā Taongaによると、コウモリが悪魔に変身し、骸骨や幽霊が現れるこの作品は、怖がらせるより楽しませることを意図していたという。",
+        "同機関によれば、現存するフィルムはニュージーランドの古物店で1930年代か40年代に購入され、1985年になって映像資料の専門家に同定された。",
+        "ここからは解釈。恐怖映画の歴史をたどると、恐怖と笑いは必ずしも対立しない。あり得ないものが突然現れる驚きは、どちらの感情にもつながるのだ。"
+      ],
+      "sources": [
+        {
+          "name": "Ngā Taonga Sound & Vision – LE MANOIR DU DIABLE (F4988)",
+          "url": "https://www.ngataonga.org.nz/search-use-collection/search/F4988/",
+          "supports": "1896年12月24日公開、喜劇と恐怖の要素、コウモリや悪魔の登場、ニュージーランドで購入されたフィルムが1985年に同定された経緯。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-22",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "film_still",
+        "asset_title": "Le Manoir du diable (1896)",
+        "relation": "本作の静止画",
+        "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Le_manoir_du_diable_(1896).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Le_manoir_du_diable_(1896).jpg",
+        "rights_basis": "1896年公開、メリエス1938年没。CommonsのPD-old-80-expired、米国PDおよびPDM表示を確認。日本でも映画の保護期間は満了。原画像リンク確認済み、直接取得は今回の閲覧環境で失敗したためpipelineで検証。",
+        "credit": "Georges Méliès / Wikimedia Commons",
+        "checked_on": "2026-12-22"
+      }
+    }
+  },
+  "tue-melies-rubber-head-1901": {
+    "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
+      "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
+      "last_attempt": "2026-12-22T23:36:03.023811+00:00"
+    },
+    "last_attempt": "2026-12-22T23:36:03.806618+00:00",
+    "draft": {
+      "id": "tue-melies-rubber-head-1901",
+      "topic_key": "melies-rubber-head-1901",
+      "weekday": 5,
+      "episode_guid": "",
+      "category": "映画の舞台裏",
+      "title": "頭を膨らませたのは空気ではなかった",
+      "posts": [
+        "1901年のメリエス作品『ゴム頭の男』では、実験室の机に置かれた人間の頭が巨大化する。ふいごで空気を送り込むという奇妙な見せ場だ。#まこの映画小話",
+        "フランスの映像教育機関ENS Louis-Lumièreの研究資料によれば、まず頭が現れる部分を黒く残して、ふいごを操作する人物を撮影した。",
+        "次にフィルムを巻き戻し、黒い背景の前で頭を別撮りする。カメラを近づけることで頭が大きく映り、二つの映像が重なる。",
+        "ここからは解釈。画面の中では空気が頭を膨らませるが、実際には撮影距離が大きさを変えている。映画は異なる原因を一つの出来事に見せることができる。"
+      ],
+      "sources": [
+        {
+          "name": "Cinémathèque française / Google Arts & Culture",
+          "url": "https://artsandculture.google.com/asset/the-man-with-the-rubber-head-0025/7AFNOSnvmeA0iQ",
+          "supports": "1901年の作品、実験室の巨大な頭とふいご。"
+        },
+        {
+          "name": "ENS Louis-Lumière, 2023, p.31",
+          "url": "https://www.ens-louis-lumiere.fr/wp-content/uploads/2024/04/ENSLL_CINEMA_AMEN_2023.pdf#page=31",
+          "supports": "黒い領域を残す二重撮影とカメラの接近による拡大効果。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-22",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "film_still",
+        "asset_title": "L'homme à la tête en caoutchouc (1901)",
+        "relation": "本作の静止画",
+        "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_(Star_Film_382-383,_1901).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_(Star_Film_382-383,_1901).jpg",
+        "rights_basis": "CommonsのPD-ArtおよびPDM表示。1901年公開の映画、メリエス1938年没、日本の映画著作権保護期間は戦時加算を考慮しても満了。原画像リンク確認済み、直接取得は閲覧ツールで失敗したためpipelineで検証。",
+        "credit": "Georges Méliès / Wikimedia Commons",
+        "checked_on": "2026-12-22"
+      }
+    }
+  },
+  "wed-edison-boxing-cats-1894": {
+    "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
+    "status": "ready",
+    "image": {
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
+      "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
+      "last_attempt": "2026-12-22T23:36:02.756239+00:00"
+    },
+    "last_attempt": "2026-12-22T23:36:03.843096+00:00",
+    "draft": {
+      "id": "wed-edison-boxing-cats-1894",
+      "topic_key": "edison-boxing-cats-1894",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "130年以上前にも猫の短尺動画があった",
+      "posts": [
+        "1894年、エジソン社はボクシンググローブを着けた二匹の猫を撮影した。『The Boxing Cats』という短い無声映画だ。#まこの映画小話",
+        "米国議会図書館の記録では、撮影は1894年7月頃。毎秒27コマで約20秒という短さで、撮影を担当したのはウィリアム・ハイズだった。",
+        "同図書館の映画史解説によれば、初期の映像装置の人気を維持するには、新しい題材を絶えず供給する必要があった。猫の芸もその一つだった。",
+        "ここからは解釈。動物の意外な動作を短い映像で見せる形式は、現代の短尺動画にも通じる。ただし動物を演技させることの倫理は、娯楽性とは別に考える必要がある。"
+      ],
+      "sources": [
+        {
+          "name": "Library of Congress – The boxing cats (Prof. Welton's)",
+          "url": "https://www.loc.gov/item/00694112/",
+          "supports": "1894年7月頃の撮影、猫二匹の演技、上映速度27fpsで約20秒、撮影者と製作会社、著作権登録なし。 "
+        },
+        {
+          "name": "Library of Congress – Early Motion Picture Productions",
+          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/early-motion-picture-productions/",
+          "supports": "新しい映像題材を継続的に供給する必要があった初期映画製作の背景。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-23",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "film_still",
+        "asset_title": "Boxing Cats Dickson (1894)",
+        "relation": "本作の静止画",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boxing_Cats_Dickson.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Boxing_Cats_Dickson.jpg",
+        "rights_basis": "Commonsで1894年作品の静止画と米国PD表示を確認。日本でも1894年公表の映画の保護期間は戦時加算を考慮しても満了。原画像リンクとJPEGの寸法・容量は確認済み、直接取得は閲覧ツールで失敗したためpipelineで検証。",
+        "credit": "William K. L. Dickson / Wikimedia Commons",
+        "checked_on": "2026-12-23"
+      }
+    }
   },
   "wed-edouart-parlor-lantern-music": {
     "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
@@ -631,7 +908,7 @@
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
       "last_attempt": "2026-12-22T19:14:32.214841+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.487238+00:00",
+    "last_attempt": "2026-12-22T23:36:03.880072+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -684,7 +961,7 @@
       "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
       "last_attempt": "2026-12-22T13:01:32.389776+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.532037+00:00",
+    "last_attempt": "2026-12-22T23:36:03.916512+00:00",
     "draft": {
       "id": "tue-rowlandson-state-magic-lantern-1783",
       "topic_key": "rowlandson-state-magic-lantern-1783",
@@ -737,7 +1014,7 @@
       "digest": "3ae330c2bbe9252158ea15fc9bd5760b55b821e3cccd409228e4f90bcd464214",
       "last_attempt": "2026-12-22T16:14:40.984519+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.580460+00:00",
+    "last_attempt": "2026-12-22T23:36:03.952974+00:00",
     "draft": {
       "id": "sun-muybridge-parasol-gesture",
       "topic_key": "muybridge-parasol-gesture",
@@ -790,7 +1067,7 @@
       "digest": "83b5fa03c85b96a48951af668165272060f924d9fa04e7846cd10e4441e99ba5",
       "last_attempt": "2026-12-22T11:26:29.129130+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.625427+00:00",
+    "last_attempt": "2026-12-22T23:36:03.989415+00:00",
     "draft": {
       "id": "sun-muybridge-elephant-plate-733",
       "topic_key": "muybridge-elephant-plate-733",
@@ -848,7 +1125,7 @@
       "digest": "62e0d4cab6dec0853d6809ef40ed80f5e52636869014413444fbf30a123fe99a",
       "last_attempt": "2026-12-22T10:01:07.255635+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.670216+00:00",
+    "last_attempt": "2026-12-22T23:36:04.025939+00:00",
     "draft": {
       "id": "sat-magic-lantern-dissolving-views-pompeii",
       "topic_key": "magic-lantern-dissolving-views-pompeii",
@@ -906,7 +1183,7 @@
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
       "last_attempt": "2026-12-22T13:01:32.110405+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.715005+00:00",
+    "last_attempt": "2026-12-22T23:36:04.062799+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
@@ -959,7 +1236,7 @@
       "digest": "eaff943121d5f0273c44eb5f9fde2abe65e869ca2a37f4966fafbbfc4dd56b9e",
       "last_attempt": "2026-12-22T19:14:31.025992+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.759940+00:00",
+    "last_attempt": "2026-12-22T23:36:04.099299+00:00",
     "draft": {
       "id": "sun-muybridge-horse-rear-view-633",
       "topic_key": "muybridge-horse-rear-view-633",
@@ -1017,7 +1294,7 @@
       "digest": "063e2f87fcfdd3a74e6af48f7b889cd05e0013159af6692f45c811263c0ff745",
       "last_attempt": "2026-12-22T13:01:31.937606+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.804965+00:00",
+    "last_attempt": "2026-12-22T23:36:04.135774+00:00",
     "draft": {
       "id": "sun-muybridge-stairs-sequence-editing",
       "topic_key": "muybridge-stairs-sequence-editing",
@@ -1075,7 +1352,7 @@
       "digest": "b12ba9e4d6bdee00ef690ccd50dc6474dd9baf1bf2531a4952a0af0d009d8e32",
       "last_attempt": "2026-12-22T17:00:38.928179+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.851491+00:00",
+    "last_attempt": "2026-12-22T23:36:04.172376+00:00",
     "draft": {
       "id": "sun-muybridge-ostrich-walk-run",
       "topic_key": "muybridge-ostrich-walk-run",
@@ -1133,7 +1410,7 @@
       "digest": "70cc185baeed2338cece872fcd8c0baef3088fb4f701cba80db3d14b01cbee09",
       "last_attempt": "2026-12-22T19:14:31.883141+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.896526+00:00",
+    "last_attempt": "2026-12-22T23:36:04.208728+00:00",
     "draft": {
       "id": "sun-luna-park-one-ski",
       "topic_key": "luna-park-one-ski",
@@ -1186,7 +1463,7 @@
       "digest": "6240fa86005f10cab909c914e71c0a78c15e52b86e13d6a083fff2ad610de382",
       "last_attempt": "2026-12-22T16:14:43.042626+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.941449+00:00",
+    "last_attempt": "2026-12-22T23:36:04.245415+00:00",
     "draft": {
       "id": "sun-buffalo-night-panorama-wait",
       "topic_key": "buffalo-night-panorama-wait",
@@ -1244,7 +1521,7 @@
       "digest": "5f3377f91b1d036acca5b2791b7ff444e82961b14d7514e27be88fda76b1feed",
       "last_attempt": "2026-12-22T13:01:32.587705+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:39.986546+00:00",
+    "last_attempt": "2026-12-22T23:36:04.282117+00:00",
     "draft": {
       "id": "sun-eiffel-elevator-film-length",
       "topic_key": "eiffel-elevator-film-length",
@@ -1297,7 +1574,7 @@
       "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
       "last_attempt": "2026-12-22T11:26:29.288723+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:40.031584+00:00",
+    "last_attempt": "2026-12-22T23:36:04.318618+00:00",
     "draft": {
       "id": "sun-alice-1903-family-cast",
       "topic_key": "alice-1903-family-cast",
@@ -1355,7 +1632,7 @@
       "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
       "last_attempt": "2026-12-22T16:14:42.193677+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:40.076178+00:00",
+    "last_attempt": "2026-12-22T23:36:04.354960+00:00",
     "draft": {
       "id": "sun-paris-cries-magic-lantern-1737",
       "topic_key": "paris-cries-magic-lantern-1737",
@@ -1408,7 +1685,7 @@
       "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
       "last_attempt": "2026-12-22T10:01:07.547978+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:40.121582+00:00",
+    "last_attempt": "2026-12-22T23:36:04.391741+00:00",
     "draft": {
       "id": "sun-eglinton-tournament-magic-lantern",
       "topic_key": "eglinton-tournament-magic-lantern",
@@ -1466,7 +1743,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-22T10:01:07.720522+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:40.166546+00:00",
+    "last_attempt": "2026-12-22T23:36:04.428621+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -1514,7 +1791,7 @@
       "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
       "last_attempt": "2026-12-22T19:14:32.306443+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:40.212104+00:00",
+    "last_attempt": "2026-12-22T23:36:04.465284+00:00",
     "draft": {
       "id": "sun-mary-stuart-stop-substitution",
       "topic_key": "mary-stuart-stop-substitution",
@@ -1572,7 +1849,7 @@
       "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
       "last_attempt": "2026-12-22T21:33:38.891308+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:40.257102+00:00",
+    "last_attempt": "2026-12-22T23:36:04.502104+00:00",
     "draft": {
       "id": "sun-marey-fremont-blacksmith-motion",
       "topic_key": "marey-fremont-blacksmith-motion",
@@ -1625,7 +1902,7 @@
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
       "last_attempt": "2026-12-22T11:26:29.415212+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:40.301897+00:00",
+    "last_attempt": "2026-12-22T23:36:04.538735+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -1683,7 +1960,7 @@
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
       "last_attempt": "2026-12-22T13:01:32.862257+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:40.347471+00:00",
+    "last_attempt": "2026-12-22T23:36:04.575399+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -1741,7 +2018,7 @@
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
       "last_attempt": "2026-12-22T17:00:38.726962+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:40.392921+00:00",
+    "last_attempt": "2026-12-22T23:36:04.612064+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -1799,7 +2076,7 @@
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
       "last_attempt": "2026-12-22T17:00:39.207645+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:40.438131+00:00",
+    "last_attempt": "2026-12-22T23:36:04.648621+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
@@ -1852,7 +2129,7 @@
       "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
       "last_attempt": "2026-12-22T19:14:31.423442+00:00"
     },
-    "last_attempt": "2026-12-22T21:33:40.483171+00:00",
+    "last_attempt": "2026-12-22T23:36:04.685393+00:00",
     "draft": {
       "id": "sun-fred-ott-sneeze-paper-preservation",
       "topic_key": "fred-ott-sneeze-paper-preservation",
@@ -1896,56 +2173,6 @@
     }
   },
   "sun-kinetoscope-private-viewing": {
-    "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
-      "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-      "last_attempt": "2026-12-22T21:33:38.421060+00:00"
-    },
-    "last_attempt": "2026-12-22T21:33:40.528984+00:00",
-    "draft": {
-      "id": "sun-kinetoscope-private-viewing",
-      "topic_key": "kinetoscope-private-viewing",
-      "weekday": 6,
-      "episode_guid": "",
-      "category": "映画トリビア研究所",
-      "title": "映画はかつて、一人で箱を覗くものだった",
-      "posts": [
-        "映画を観るために、スクリーンではなく木箱を覗き込む。1890年代のキネトスコープは、そんな一人用の映像鑑賞装置だった。#まこの映画小話",
-        "エジソンの研究所では、ディクソンが実験の中心を担った。撮影するキネトグラフと、撮影済みの映像を鑑賞するキネトスコープは別の装置だった。",
-        "箱の中ではフィルムが連続して走り、電灯と回転シャッターによって一コマずつ短時間だけ照らされる。1893年には公開実演が行われた。図版を見ると、箱の中に長いフィルムを収める工夫がよくわかる。",
-        "大勢でスクリーンを見つめる映画館と、一人で映像を楽しむスマートフォン。映画史を鑑賞体験の歴史として捉えると、後者にも意外な先祖がいたと考えられる。"
-      ],
-      "sources": [
-        {
-          "name": "Library of Congress: Origins of Motion Pictures",
-          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/origins-of-motion-pictures/",
-          "supports": "ディクソンの実験への貢献、上部の覗き穴、連続フィルムと電灯・回転シャッター、1893年の公開実演。"
-        },
-        {
-          "name": "George Eastman Museum: Kinetoscope",
-          "url": "https://collections.eastman.org/objects/78087/kinetoscope",
-          "supports": "1894年製の現存装置、35mmフィルム、撮影機と鑑賞機の区別。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-13",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "archival_photo",
-        "asset_title": "Kinetoscope interior illustration, La Nature (1894)",
-        "relation": "覗き穴と内部のフィルム経路を示す同時代の図版。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Kinetoscope.jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
-        "license": "public_domain",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Kinetoscope.jpg",
-        "rights_basis": "Commonsは1894年刊行、作者1906年没、PD-old-100-expiredおよび米国PD、Public Domain Markを表示。日本でも死後70年と戦時加算を考慮して満了。原JPEGを直接表示し図版を確認。",
-        "credit": "La Nature (1894) / Wikimedia Commons (Public Domain)",
-        "checked_on": "2026-12-13"
-      }
-    }
+    "status": "duplicate_or_published"
   }
 }

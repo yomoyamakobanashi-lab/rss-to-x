@@ -1,0 +1,670 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-23T08:36:11.142773+09:00",
+  "quota": {
+    "day_jst": "2026-12-23",
+    "daily_added": 1,
+    "weekly_added": 1,
+    "daily_target": 2,
+    "weekly_target": 14,
+    "cumulative_target": 2,
+    "cumulative_added": 1,
+    "shortfall": 1,
+    "daily_additions": {
+      "2026-12-23": 1
+    }
+  },
+  "items": {
+    "fri-alice-cheshire-cat-idiom": {
+      "topic_key": "alice-cheshire-cat-idiom",
+      "weekday": 4,
+      "digest": "5a5b50db75f2d4c2684f26cd7d642a36b9c95b4238b583c62fe6e24398c497dd",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "wed-cinderella-1899-dore-dissolve": {
+      "topic_key": "cinderella-1899-dore-dissolve",
+      "weekday": 2,
+      "digest": "cc7b796009b121e06a7a6aed500aede93c31954ceeb9333c98c87f69fb0fdf1c",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "thu-toy-story-object-identity": {
+      "topic_key": "toy-story-object-identity",
+      "weekday": 3,
+      "digest": "fba61d986003b7f92ce02f7690a8dd7f78203514b9e31ab08c2ec4b9d30ee597",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "fri-babe-language-boundaries": {
+      "topic_key": "babe-language-boundaries",
+      "weekday": 4,
+      "digest": "aeb3875f9f408d0e6074f99670d588afe56dcb9ec9d53faf25d498b1527cc02b",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "wed-james-peach-fifty-models": {
+      "topic_key": "james-peach-fifty-models",
+      "weekday": 2,
+      "digest": "0048bf953f841ccf4744f7871110ffa4e8f0b38f863e5ff3f788774d18ac5dc0",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "thu-witch-uncertainty-faith": {
+      "topic_key": "witch-uncertainty-faith",
+      "weekday": 3,
+      "digest": "acc7ba45ad6ce7627689015a7d635a4533496566d626b7732000cdedde2cbfee",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "wed-aladdin-throne-room-shapes": {
+      "topic_key": "aladdin-throne-room-shapes",
+      "weekday": 2,
+      "digest": "2132c01f0659f39e0baec6061283baa08406d13623863a291b5893698346eb1f",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "fri-mummy-curse-newspapers": {
+      "topic_key": "mummy-curse-newspapers",
+      "weekday": 4,
+      "digest": "6a4c37185eb7f2094da0ab210b1697470ad817163696a4b7e007627375155b1e",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "fri-home-alone-cultural-preservation": {
+      "topic_key": "home-alone-cultural-preservation",
+      "weekday": 4,
+      "digest": "b22a71616baba5edef5c37397f6da56366975b9f4772c5865a570aceccf6f60c",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "wed-home-alone-musical-counterpoint": {
+      "topic_key": "home-alone-musical-counterpoint",
+      "weekday": 2,
+      "digest": "3a8c862ccee1cf74f3c56ded8651af2fde8787be6ed0f4b146e6ca79555af516",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "wed-thief-bagdad-many-directors": {
+      "topic_key": "thief-bagdad-many-directors",
+      "weekday": 2,
+      "digest": "9d86ab9fd216db6aa3085e89251a4ef91ce003a91f736aeb7856f41a610db002",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "fri-spy-kids-tuxedo-origin": {
+      "topic_key": "spy-kids-tuxedo-origin",
+      "weekday": 4,
+      "digest": "ad819289a1ea17b039c9f82f8148cb9fb7cf9d911023a15cad80e93861546cb2",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "wed-reservoir-dogs-absent-heist": {
+      "topic_key": "reservoir-dogs-absent-heist",
+      "weekday": 2,
+      "digest": "f75abfa481762edea63c4e8ca0b92203e6df74e706fadfc7a0e3db9a8e810a9b",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "fri-sacred-deer-revenge-justice": {
+      "topic_key": "sacred-deer-revenge-justice",
+      "weekday": 4,
+      "digest": "cda5207c1c646716afd69829b55e09f17ba466506ad9c5794dec1da6584d5d58",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "fri-matrix-mediated-reality": {
+      "topic_key": "matrix-mediated-reality",
+      "weekday": 4,
+      "digest": "25ba0f257bb262d7edb25f84e96088c368ba7a1262d744208c0d54bc4033fcc1",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-bttf-archive-reels": {
+      "topic_key": "bttf-archive-reels",
+      "weekday": 6,
+      "digest": "8ff774b15d8f177d6dbd01ad309d0ddc403b09c20b8f04bda6fd88aec41470ea",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "fri-alien-workplace-contract": {
+      "topic_key": "alien-workplace-contract",
+      "weekday": 4,
+      "digest": "1b7e5171e4de276e27c96c911fc9721f840ce106683a6b9378c545743d096587",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "thu-prometheus-invitation-inference": {
+      "topic_key": "prometheus-invitation-inference",
+      "weekday": 3,
+      "digest": "7aa2e9de8846b516acfd002c39d5f74e1f57090d684f7cf784c7d851481034af",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-tora-san-television-revival": {
+      "topic_key": "tora-san-television-revival",
+      "weekday": 6,
+      "digest": "b2c6f626efa5df7c6cf7140b4fa6801ac9cb13efa2e16cd7b18f44f3ab796b01",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "fri-call-me-by-your-name-scholarship": {
+      "topic_key": "call-me-by-your-name-scholarship",
+      "weekday": 4,
+      "digest": "e40589abe0feacb0b8fa652f8ca30c323efad7b569f3fe869b3702a3567f6156",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-kiss-1896-stage-screen": {
+      "topic_key": "kiss-1896-stage-screen",
+      "weekday": 6,
+      "digest": "e821daf290bbc236a0121d1cf24ce00f15ab04111813cf42f4f59fb2d4438d83",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-great-train-robbery-variable-ending": {
+      "topic_key": "great-train-robbery-variable-ending",
+      "weekday": 6,
+      "digest": "9c6030e0d61e9c3404a690b5b8964b83d98a39677ca84a9e08231d987e638f9b",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-annabelle-hand-colored-film": {
+      "topic_key": "annabelle-hand-colored-film",
+      "weekday": 6,
+      "digest": "c640743886a66d41d82a07c6d5e74c07c603ca06075551887db04f75f04392ee",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-muybridge-horse-motion-analysis": {
+      "topic_key": "muybridge-horse-motion-analysis",
+      "weekday": 6,
+      "digest": "7645f30aa218a63f5d1dd2da15a2d57e3cfd1152aa9982c166bd9b5113cd5217",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-phenakistoscope-loop-animation": {
+      "topic_key": "phenakistoscope-loop-animation",
+      "weekday": 6,
+      "digest": "e38e5b4bfdd12a0a0af4aca74ba52597c931c63b665efc4df7f03eb3c03664e2",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-reynaud-praxinoscope-mirrors": {
+      "topic_key": "reynaud-praxinoscope-mirrors",
+      "weekday": 6,
+      "digest": "a799374135a1e44cddc8e79631e1def136b5849c2fb1d7e61507b38837974296",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-kinetoscope-private-viewing": {
+      "topic_key": "kinetoscope-private-viewing",
+      "weekday": 6,
+      "digest": "0209b0aef49feceb4dd1c1e66daf9d1404ea4629027925188cc6e7be2ef0d230",
+      "status": "merged",
+      "ready_since": null,
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-fred-ott-sneeze-paper-preservation": {
+      "topic_key": "fred-ott-sneeze-paper-preservation",
+      "weekday": 6,
+      "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-vitascope-edison-branding": {
+      "topic_key": "vitascope-edison-branding",
+      "weekday": 6,
+      "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-rarebit-fiend-dream-effects": {
+      "topic_key": "rarebit-fiend-dream-effects",
+      "weekday": 6,
+      "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-zoetrope-shared-animation": {
+      "topic_key": "zoetrope-shared-animation",
+      "weekday": 6,
+      "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-reynaud-live-music": {
+      "topic_key": "reynaud-live-music",
+      "weekday": 6,
+      "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-marey-fremont-blacksmith-motion": {
+      "topic_key": "marey-fremont-blacksmith-motion",
+      "weekday": 6,
+      "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-mary-stuart-stop-substitution": {
+      "topic_key": "mary-stuart-stop-substitution",
+      "weekday": 6,
+      "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "tue-hayward-empire-camera-case": {
+      "topic_key": "hayward-empire-camera-case",
+      "weekday": 6,
+      "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-eglinton-tournament-magic-lantern": {
+      "topic_key": "eglinton-tournament-magic-lantern",
+      "weekday": 6,
+      "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-muybridge-waltzing-disc": {
+      "topic_key": "muybridge-waltzing-disc",
+      "weekday": 6,
+      "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-paris-cries-magic-lantern-1737": {
+      "topic_key": "paris-cries-magic-lantern-1737",
+      "weekday": 6,
+      "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-holmes-stereoscope-1859": {
+      "topic_key": "holmes-stereoscope-1859",
+      "weekday": 6,
+      "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-thaumatrope-bird-cage": {
+      "topic_key": "thaumatrope-bird-cage",
+      "weekday": 6,
+      "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-alice-1903-family-cast": {
+      "topic_key": "alice-1903-family-cast",
+      "weekday": 6,
+      "digest": "86010ca7c5524c1832fc45a9e5766aae9e8d1127c6ad04517814631c4cd7e002",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "thu-kinetophone-1913-sync": {
+      "topic_key": "kinetophone-1913-sync",
+      "weekday": 5,
+      "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-robertson-phantasmagoria-rear-projection": {
+      "topic_key": "robertson-phantasmagoria-rear-projection",
+      "weekday": 6,
+      "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-linnett-kineograph-thumb-cinema": {
+      "topic_key": "linnett-kineograph-thumb-cinema",
+      "weekday": 6,
+      "digest": "8022e1a285e6903783391a711c87a4692c65443e4418447f65f98d55348b5e48",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-gertie-live-stage-animation": {
+      "topic_key": "gertie-live-stage-animation",
+      "weekday": 6,
+      "digest": "6205bd2fea841d200debfa55d3151f0733af5f8eecb804094851962ee6fcf81e",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-sandow-kinetoscope-souvenir": {
+      "topic_key": "sandow-kinetoscope-souvenir",
+      "weekday": 6,
+      "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-muybridge-cat-gait-transition": {
+      "topic_key": "muybridge-cat-gait-transition",
+      "weekday": 6,
+      "digest": "b3222a4510fbc9a0811a6234a3cdf0c07d679fd269c77a00268639d1f9c75f63",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-paris-moving-boardwalk-camera": {
+      "topic_key": "paris-moving-boardwalk-camera",
+      "weekday": 6,
+      "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-eiffel-elevator-film-length": {
+      "topic_key": "eiffel-elevator-film-length",
+      "weekday": 6,
+      "digest": "5f3377f91b1d036acca5b2791b7ff444e82961b14d7514e27be88fda76b1feed",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-buffalo-night-panorama-wait": {
+      "topic_key": "buffalo-night-panorama-wait",
+      "weekday": 6,
+      "digest": "6240fa86005f10cab909c914e71c0a78c15e52b86e13d6a083fff2ad610de382",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-luna-park-one-ski": {
+      "topic_key": "luna-park-one-ski",
+      "weekday": 6,
+      "digest": "70cc185baeed2338cece872fcd8c0baef3088fb4f701cba80db3d14b01cbee09",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-muybridge-elephant-plate-733": {
+      "topic_key": "muybridge-elephant-plate-733",
+      "weekday": 6,
+      "digest": "83b5fa03c85b96a48951af668165272060f924d9fa04e7846cd10e4441e99ba5",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-muybridge-ostrich-walk-run": {
+      "topic_key": "muybridge-ostrich-walk-run",
+      "weekday": 6,
+      "digest": "b12ba9e4d6bdee00ef690ccd50dc6474dd9baf1bf2531a4952a0af0d009d8e32",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-muybridge-stairs-sequence-editing": {
+      "topic_key": "muybridge-stairs-sequence-editing",
+      "weekday": 6,
+      "digest": "063e2f87fcfdd3a74e6af48f7b889cd05e0013159af6692f45c811263c0ff745",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-muybridge-horse-rear-view-633": {
+      "topic_key": "muybridge-horse-rear-view-633",
+      "weekday": 6,
+      "digest": "eaff943121d5f0273c44eb5f9fde2abe65e869ca2a37f4966fafbbfc4dd56b9e",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "wed-scorsese-flatiron-paper-print": {
+      "topic_key": "scorsese-flatiron-paper-print",
+      "weekday": 2,
+      "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sat-magic-lantern-dissolving-views-pompeii": {
+      "topic_key": "magic-lantern-dissolving-views-pompeii",
+      "weekday": 5,
+      "digest": "62e0d4cab6dec0853d6809ef40ed80f5e52636869014413444fbf30a123fe99a",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "sun-muybridge-parasol-gesture": {
+      "topic_key": "muybridge-parasol-gesture",
+      "weekday": 6,
+      "digest": "3ae330c2bbe9252158ea15fc9bd5760b55b821e3cccd409228e4f90bcd464214",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "tue-rowlandson-state-magic-lantern-1783": {
+      "topic_key": "rowlandson-state-magic-lantern-1783",
+      "weekday": 1,
+      "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "wed-edouart-parlor-lantern-music": {
+      "topic_key": "edouart-parlor-lantern-music",
+      "weekday": 2,
+      "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "mon-talbot-negative-multiplication": {
+      "topic_key": "talbot-negative-multiplication",
+      "weekday": 5,
+      "digest": "b7684cec8437683f1d5b5e050c93f58a7d4f147d6716dfa73d7b47340d0b9fda",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "tue-melies-four-heads-1898": {
+      "topic_key": "melies-four-heads-1898",
+      "weekday": 5,
+      "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "tue-melies-devil-christmas-1896": {
+      "topic_key": "melies-devil-christmas-1896",
+      "weekday": 0,
+      "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "tue-melies-rubber-head-1901": {
+      "topic_key": "melies-rubber-head-1901",
+      "weekday": 5,
+      "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    },
+    "wed-edison-boxing-cats-1894": {
+      "topic_key": "edison-boxing-cats-1894",
+      "weekday": 6,
+      "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
+      "status": "ready",
+      "ready_since": "2026-12-23T08:36:11.142773+09:00",
+      "stalled": false,
+      "incident": {},
+      "last_observed": "2026-12-23T08:36:11.142773+09:00"
+    }
+  },
+  "handoff": {}
+}
