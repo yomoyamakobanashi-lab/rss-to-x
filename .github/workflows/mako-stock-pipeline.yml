@@ -14,11 +14,15 @@ on:
       - 'scripts/mako_image_enricher.py'
       - 'scripts/mako_stock_auditor.py'
       - 'scripts/mako_stock_promoter.py'
+      - 'scripts/mako_stock_progress.py'
+      - 'scripts/mako_film_stories.py'
   pull_request:
     paths:
       - 'scripts/mako_image_enricher.py'
       - 'scripts/mako_stock_auditor.py'
       - 'scripts/mako_stock_promoter.py'
+      - 'scripts/mako_stock_progress.py'
+      - 'scripts/mako_film_stories.py'
       - 'tests/test_mako_stock_pipeline.py'
       - '.github/workflows/mako-stock-pipeline.yml'
 permissions:
@@ -75,10 +79,23 @@ jobs:
         run: python -m scripts.mako_image_enricher "$RUNNER_TEMP/mako-research/data/mako_research_queue.json" "$RUNNER_TEMP/mako-research/data/mako_stock_images.json"
       - name: Independently audit stock structure and approved records
         run: python -m scripts.mako_stock_auditor "$RUNNER_TEMP/mako-research/data/mako_research_queue.json" "$RUNNER_TEMP/mako-research/data/mako_stock_report.json" --images "$RUNNER_TEMP/mako-research/data/mako_stock_images.json"
-      - name: Persist separate report without overwriting production drafts
+      - name: Refresh writer queue before promotion
+        run: |
+          git fetch origin mako-research
+          git show origin/mako-research:data/mako_research_queue.json > "$RUNNER_TEMP/mako-latest-queue.json"
+      - name: Promote source-confirmed image-backed stock
+        run: python -m scripts.mako_stock_promoter "$RUNNER_TEMP/mako-latest-queue.json" "$RUNNER_TEMP/mako-research/data/mako_stock_report.json" --apply --ledger "$RUNNER_TEMP/mako-research/data/mako_stock_progress.json" --handoff "$RUNNER_TEMP/mako-handoff.json"
+
+      - name: Reconcile actual main additions and per-item repair ledger
+        if: always()
+        run: |
+          test -f "$RUNNER_TEMP/mako-latest-queue.json"
+          python -m scripts.mako_stock_progress "$RUNNER_TEMP/mako-latest-queue.json" "$RUNNER_TEMP/mako-research/data/mako_stock_report.json" "$RUNNER_TEMP/mako-research/data/mako_stock_progress.json" "$RUNNER_TEMP/mako-handoff.json"
+      - name: Persist separate reports and unified progress ledger without overwriting production drafts
+        if: always()
         run: |
           cd "$RUNNER_TEMP/mako-research"
-          git add data/mako_stock_report.json data/mako_stock_images.json
+          git add data/mako_stock_report.json data/mako_stock_images.json data/mako_stock_progress.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Record independent stock checks [skip ci]"
           # Reports are separate from producer files. Retry non-fast-forward conflicts
@@ -89,9 +106,3 @@ jobs:
             git rebase origin/mako-research || { git rebase --abort; exit 1; }
           done
           exit 1
-      - name: Refresh writer queue before promotion
-        run: |
-          git fetch origin mako-research
-          git show origin/mako-research:data/mako_research_queue.json > "$RUNNER_TEMP/mako-latest-queue.json"
-      - name: Promote source-confirmed image-backed stock
-        run: python -m scripts.mako_stock_promoter "$RUNNER_TEMP/mako-latest-queue.json" "$RUNNER_TEMP/mako-research/data/mako_stock_report.json" --apply
