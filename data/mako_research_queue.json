@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-23T01:32:00+09:00",
+  "updated_jst": "2026-12-23T08:34:00+09:00",
   "completed_today": 1,
   "items": [
     {
@@ -3310,16 +3310,16 @@
     {
       "id": "thu-kinetophone-1913-sync",
       "topic_key": "kinetophone-1913-sync",
-      "weekday": 3,
+      "weekday": 5,
       "episode_guid": "",
       "stage": "drafted",
       "status": "source_checked",
       "draft": {
         "id": "thu-kinetophone-1913-sync",
         "topic_key": "kinetophone-1913-sync",
-        "weekday": 3,
+        "weekday": 5,
         "episode_guid": "",
-        "category": "映画トリビア研究所",
+        "category": "映画の舞台裏",
         "title": "完璧な音声同期を宣伝したエジソンの失敗",
         "posts": [
           "映画の音と口の動きがズレる。1913年、エジソンはその問題を解決したと宣伝していた。ところが、わずか2年後には音声映画から撤退する。#まこの映画小話",
@@ -3394,7 +3394,7 @@
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-17T00:32:10+09:00",
+      "updated_at": "2026-12-23T08:34:00+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     },
@@ -4968,16 +4968,16 @@
     {
       "id": "mon-talbot-negative-multiplication",
       "topic_key": "talbot-negative-multiplication",
-      "weekday": 0,
+      "weekday": 5,
       "episode_guid": "",
       "stage": "drafted",
       "status": "source_checked",
       "draft": {
         "id": "mon-talbot-negative-multiplication",
         "topic_key": "talbot-negative-multiplication",
-        "weekday": 0,
+        "weekday": 5,
         "episode_guid": "",
-        "category": "映画史",
+        "category": "映画の舞台裏",
         "title": "一枚のネガから何枚も写真を作る",
         "posts": [
           "映画フィルムの複製を考えるとき、その前史にあるのが紙のネガだ。1840年、タルボットはメデューサの頭をあしらった壺を撮影している。#まこの映画小話",
@@ -5032,23 +5032,23 @@
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-21T23:34:13+09:00",
+      "updated_at": "2026-12-23T08:34:00+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     },
     {
       "id": "tue-melies-four-heads-1898",
       "topic_key": "melies-four-heads-1898",
-      "weekday": 1,
+      "weekday": 5,
       "episode_guid": "",
       "stage": "drafted",
       "status": "source_checked",
       "draft": {
         "id": "tue-melies-four-heads-1898",
         "topic_key": "melies-four-heads-1898",
-        "weekday": 1,
+        "weekday": 5,
         "episode_guid": "",
-        "category": "映画史",
+        "category": "映画の舞台裏",
         "title": "一人の奇術師が四人分の合唱をする",
         "posts": [
           "1898年、ジョルジュ・メリエスは自分の頭を増やす映画を作った。『幾つもの頭を持つ男』では、奇術師の頭が身体から離れ、机の上に並ぶ。#まこの映画小話",
@@ -5113,23 +5113,23 @@
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-22T01:26:49+09:00",
+      "updated_at": "2026-12-23T08:34:00+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     },
     {
       "id": "tue-melies-devil-christmas-1896",
       "topic_key": "melies-devil-christmas-1896",
-      "weekday": 1,
+      "weekday": 0,
       "episode_guid": "",
       "stage": "drafted",
       "status": "source_checked",
       "draft": {
         "id": "tue-melies-devil-christmas-1896",
         "topic_key": "melies-devil-christmas-1896",
-        "weekday": 1,
+        "weekday": 0,
         "episode_guid": "",
-        "category": "映画史",
+        "category": "映画怪異録",
         "title": "クリスマスイブに公開された悪魔の映画",
         "posts": [
           "1896年のクリスマスイブ、パリで悪魔が登場する映画が公開された。ジョルジュ・メリエスの『悪魔の館』だ。#まこの映画小話",
@@ -5184,23 +5184,23 @@
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-22T08:28:34+09:00",
+      "updated_at": "2026-12-23T08:34:00+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     },
     {
       "id": "tue-melies-rubber-head-1901",
       "topic_key": "melies-rubber-head-1901",
-      "weekday": 1,
+      "weekday": 5,
       "episode_guid": "",
       "stage": "drafted",
       "status": "source_checked",
       "draft": {
         "id": "tue-melies-rubber-head-1901",
         "topic_key": "melies-rubber-head-1901",
-        "weekday": 1,
+        "weekday": 5,
         "episode_guid": "",
-        "category": "映画史",
+        "category": "映画の舞台裏",
         "title": "頭を膨らませたのは空気ではなかった",
         "posts": [
           "1901年のメリエス作品『ゴム頭の男』では、実験室の机に置かれた人間の頭が巨大化する。ふいごで空気を送り込むという奇妙な見せ場だ。#まこの映画小話",
@@ -5265,23 +5265,23 @@
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-22T18:29:20+09:00",
+      "updated_at": "2026-12-23T08:34:00+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     },
     {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
-      "weekday": 2,
+      "weekday": 6,
       "episode_guid": "",
       "stage": "drafted",
       "status": "source_checked",
       "draft": {
         "id": "wed-edison-boxing-cats-1894",
         "topic_key": "edison-boxing-cats-1894",
-        "weekday": 2,
+        "weekday": 6,
         "episode_guid": "",
-        "category": "映画史",
+        "category": "映画トリビア研究所",
         "title": "130年以上前にも猫の短尺動画があった",
         "posts": [
           "1894年、エジソン社はボクシンググローブを着けた二匹の猫を撮影した。『The Boxing Cats』という短い無声映画だ。#まこの映画小話",
@@ -5346,7 +5346,7 @@
         "status": "pending"
       },
       "branch": "mako-research",
-      "updated_at": "2026-12-23T01:32:00+09:00",
+      "updated_at": "2026-12-23T08:34:00+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
