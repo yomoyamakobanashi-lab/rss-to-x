@@ -1,5 +1,5 @@
 {
-  "updated_jst": "2026-12-22T08:28:34+09:00",
+  "updated_jst": "2026-12-22T18:29:20+09:00",
   "completed_today": 2,
   "items": [
     {
@@ -5185,6 +5185,87 @@
       },
       "branch": "mako-research",
       "updated_at": "2026-12-22T08:28:34+09:00",
+      "next_action": "既存stock pipelineで画像実取得・本番反映",
+      "blocker": null
+    },
+    {
+      "id": "tue-melies-rubber-head-1901",
+      "topic_key": "melies-rubber-head-1901",
+      "weekday": 1,
+      "episode_guid": "",
+      "stage": "drafted",
+      "status": "source_checked",
+      "draft": {
+        "id": "tue-melies-rubber-head-1901",
+        "topic_key": "melies-rubber-head-1901",
+        "weekday": 1,
+        "episode_guid": "",
+        "category": "映画史",
+        "title": "頭を膨らませたのは空気ではなかった",
+        "posts": [
+          "1901年のメリエス作品『ゴム頭の男』では、実験室の机に置かれた人間の頭が巨大化する。ふいごで空気を送り込むという奇妙な見せ場だ。#まこの映画小話",
+          "フランスの映像教育機関ENS Louis-Lumièreの研究資料によれば、まず頭が現れる部分を黒く残して、ふいごを操作する人物を撮影した。",
+          "次にフィルムを巻き戻し、黒い背景の前で頭を別撮りする。カメラを近づけることで頭が大きく映り、二つの映像が重なる。",
+          "ここからは解釈。画面の中では空気が頭を膨らませるが、実際には撮影距離が大きさを変えている。映画は異なる原因を一つの出来事に見せることができる。"
+        ],
+        "sources": [
+          {
+            "name": "Cinémathèque française / Google Arts & Culture",
+            "url": "https://artsandculture.google.com/asset/the-man-with-the-rubber-head-0025/7AFNOSnvmeA0iQ",
+            "supports": "1901年の作品、実験室の巨大な頭とふいご。"
+          },
+          {
+            "name": "ENS Louis-Lumière, 2023, p.31",
+            "url": "https://www.ens-louis-lumiere.fr/wp-content/uploads/2024/04/ENSLL_CINEMA_AMEN_2023.pdf#page=31",
+            "supports": "黒い領域を残す二重撮影とカメラの接近による拡大効果。"
+          }
+        ],
+        "review_status": "source_checked",
+        "checked_on": "2026-12-22",
+        "related_image": {
+          "status": "rights_checked",
+          "asset_kind": "film_still",
+          "asset_title": "L'homme à la tête en caoutchouc (1901)",
+          "relation": "本作の静止画",
+          "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_(Star_Film_382-383,_1901).jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
+          "license": "public_domain",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_(Star_Film_382-383,_1901).jpg",
+          "rights_basis": "CommonsのPD-ArtおよびPDM表示。1901年公開の映画、メリエス1938年没、日本の映画著作権保護期間は戦時加算を考慮しても満了。原画像リンク確認済み、直接取得は閲覧ツールで失敗したためpipelineで検証。",
+          "credit": "Georges Méliès / Wikimedia Commons",
+          "checked_on": "2026-12-22"
+        }
+      },
+      "sources": [
+        {
+          "name": "Cinémathèque française / Google Arts & Culture",
+          "url": "https://artsandculture.google.com/asset/the-man-with-the-rubber-head-0025/7AFNOSnvmeA0iQ",
+          "supports": "1901年の作品、実験室の巨大な頭とふいご。"
+        },
+        {
+          "name": "ENS Louis-Lumière, 2023, p.31",
+          "url": "https://www.ens-louis-lumiere.fr/wp-content/uploads/2024/04/ENSLL_CINEMA_AMEN_2023.pdf#page=31",
+          "supports": "黒い領域を残す二重撮影とカメラの接近による拡大効果。"
+        }
+      ],
+      "image": {
+        "status": "rights_checked",
+        "asset_kind": "film_still",
+        "asset_title": "L'homme à la tête en caoutchouc (1901)",
+        "relation": "本作の静止画",
+        "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_(Star_Film_382-383,_1901).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_(Star_Film_382-383,_1901).jpg",
+        "rights_basis": "CommonsのPD-ArtおよびPDM表示。1901年公開の映画、メリエス1938年没、日本の映画著作権保護期間は戦時加算を考慮しても満了。原画像リンク確認済み、直接取得は閲覧ツールで失敗したためpipelineで検証。",
+        "credit": "Georges Méliès / Wikimedia Commons",
+        "checked_on": "2026-12-22"
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "branch": "mako-research",
+      "updated_at": "2026-12-22T18:29:20+09:00",
       "next_action": "既存stock pipelineで画像実取得・本番反映",
       "blocker": null
     }
