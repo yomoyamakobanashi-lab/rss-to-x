@@ -1,5 +1,5 @@
 {
-  "queue_commit_sha": "056fe6b8edc5e2c3afce0539ab8d94d3672f40d7",
-  "requested_at_jst": "2026-12-22T09:00:04+09:00",
-  "reason": "Process source_checked and rights_checked Méliès 1896 entry after last stock run. Preserve PR #212 CI."
+  "queue_commit_sha": "b11db835c4cd2e6fc616fcb91c0c1bdf002e35d6",
+  "requested_at_jst": "2026-12-22T19:00:15+09:00",
+  "reason": "Process new source_checked and rights_checked Méliès 1901 draft after last stock run. Preserve PR #212 CI requirements."
 }
