@@ -433,8 +433,11 @@
       "story": {
         "kind": "story",
         "key": "tue-watergate-evidence",
-        "status": "reserved",
-        "reserved_at": "2026-12-22T22:00:13.855075+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-22T22:00:13.855075+09:00",
+        "buffer_id": "6b2a7478567320170e7a4258",
+        "external_link": "https://twitter.com/_macobana/status/2135359889308303404",
+        "confirmed_at": "2026-12-22T22:00:53.577792+09:00"
       }
     }
   },
