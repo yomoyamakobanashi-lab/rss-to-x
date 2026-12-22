@@ -1,80 +1,45 @@
 {
-  "sun-luna-park-one-ski": {
+  "tue-melies-rubber-head-1901": {
     "status": "verified_existing_asset",
     "field": "related_image",
-    "url": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a16000/4a16300/4a16334v.jpg",
-    "digest": "70cc185baeed2338cece872fcd8c0baef3088fb4f701cba80db3d14b01cbee09",
-    "last_attempt": "2026-12-22T08:43:24.694169+00:00"
-  },
-  "wed-edouart-parlor-lantern-music": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
-    "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
-    "last_attempt": "2026-12-22T08:43:24.828660+00:00"
-  },
-  "sun-mary-stuart-stop-substitution": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
-    "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
-    "last_attempt": "2026-12-22T08:43:24.851624+00:00"
-  },
-  "sun-thaumatrope-bird-cage": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
-    "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
-    "last_attempt": "2026-12-22T08:43:25.018709+00:00"
-  },
-  "sun-kinetoscope-private-viewing": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
-    "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
-    "last_attempt": "2026-12-22T08:43:25.046645+00:00"
-  },
-  "sun-holmes-stereoscope-1859": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Holmes_stereoscope.jpg",
-    "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
-    "last_attempt": "2026-12-22T08:43:25.155308+00:00"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
+    "digest": "a20b7a937f79e9e397795050b06f7c7fecca92ea4ea52f8e9ecd3cd3df4d4da9",
+    "last_attempt": "2026-12-22T10:01:06.830886+00:00"
   },
   "thu-kinetophone-1913-sync": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
     "digest": "48ef3b81cf0a30887aef986769a0fe39f395ddef5e76c1e4442fe513933a0db9",
-    "last_attempt": "2026-12-21T19:33:00.147077+00:00"
+    "last_attempt": "2026-12-22T10:01:06.973426+00:00"
   },
   "sun-marey-fremont-blacksmith-motion": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
     "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
-    "last_attempt": "2026-12-21T22:33:45.401422+00:00"
+    "last_attempt": "2026-12-22T10:01:07.114977+00:00"
   },
   "sat-magic-lantern-dissolving-views-pompeii": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Magiclantern.jpg",
     "digest": "62e0d4cab6dec0853d6809ef40ed80f5e52636869014413444fbf30a123fe99a",
-    "last_attempt": "2026-12-21T22:33:45.469636+00:00"
+    "last_attempt": "2026-12-22T10:01:07.255635+00:00"
   },
   "sun-eglinton-tournament-magic-lantern": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg/960px-Eglinton_Tournament_Magic_Lantern_Slide_MET_DP701312.jpg",
     "digest": "3083eaec5c9a4e4df96fcb07b42ca2cbdf433794af391ae615a24735cbde8934",
-    "last_attempt": "2026-12-21T22:33:45.627596+00:00"
+    "last_attempt": "2026-12-22T10:01:07.547978+00:00"
   },
   "tue-hayward-empire-camera-case": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
     "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
-    "last_attempt": "2026-12-21T22:33:45.809218+00:00"
+    "last_attempt": "2026-12-22T10:01:07.720522+00:00"
   },
   "sun-gertie-live-stage-animation": {
     "status": "verified_existing_asset",
@@ -257,5 +222,47 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Animal_locomotion._Plate_716_%28Boston_Public_Library%29.jpg",
     "digest": "b3222a4510fbc9a0811a6234a3cdf0c07d679fd269c77a00268639d1f9c75f63",
     "last_attempt": "2026-12-22T04:01:19.738167+00:00"
+  },
+  "sun-luna-park-one-ski": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a16000/4a16300/4a16334v.jpg",
+    "digest": "70cc185baeed2338cece872fcd8c0baef3088fb4f701cba80db3d14b01cbee09",
+    "last_attempt": "2026-12-22T08:43:24.694169+00:00"
+  },
+  "wed-edouart-parlor-lantern-music": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
+    "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
+    "last_attempt": "2026-12-22T08:43:24.828660+00:00"
+  },
+  "sun-mary-stuart-stop-substitution": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
+    "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
+    "last_attempt": "2026-12-22T08:43:24.851624+00:00"
+  },
+  "sun-thaumatrope-bird-cage": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
+    "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
+    "last_attempt": "2026-12-22T08:43:25.018709+00:00"
+  },
+  "sun-kinetoscope-private-viewing": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kinetoscope.jpg",
+    "digest": "36427ba14a1204ac7898758d7a6ac8dcaffda0cbee87a8bb98bb385f4a74f305",
+    "last_attempt": "2026-12-22T08:43:25.046645+00:00"
+  },
+  "sun-holmes-stereoscope-1859": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Holmes_stereoscope.jpg",
+    "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
+    "last_attempt": "2026-12-22T08:43:25.155308+00:00"
   }
 }
