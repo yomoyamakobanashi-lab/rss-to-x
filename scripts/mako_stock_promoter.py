@@ -63,7 +63,7 @@ def ci_success(runs):
         if key not in latest or run["id"] > latest[key]["id"]:
             latest[key] = run
     return bool(latest) and any(
-        r.get("path","").split("@")[0].endswith("/"+CI) and r["conclusion"] == "success"
+        r.get("path","").split("@")[0].endswith("/"+CI) and r["event"] == "pull_request" and r["conclusion"] == "success"
         for r in latest.values()
     ) and all(r["status"] == "completed" and r["conclusion"] == "success" for r in latest.values())
 
@@ -131,8 +131,9 @@ def main():
                 return
         runs = ci_runs(head,sha)
         if not runs:
-            cmd("gh","workflow","run",CI,"--ref",head)
-            print("Dispatched existing CI; merge only after success")
+            write_handoff(args.handoff,[r["id"] for r in candidate[len(current):]],
+                          pr=number,head=sha,error="No exact-head PR CI",
+                          repair="connector_handoff_or_isolate")
             return
         latest = max(runs,key=lambda r:r["id"])
         if not ci_success(runs):
@@ -141,7 +142,15 @@ def main():
             if all(r["status"] == "completed" for r in runs):
                 write_handoff(args.handoff,[r["id"] for r in candidate[len(current):]],
                               pr=number,head=sha,error="CI blocked: "+str(statuses),
-                              repair="connector_handoff_or_isolate")
+                              repair="connector_handoff_or_isolate",
+                              failure_token=sha+":"+",".join(str(r["id"]) for r in sorted(runs,key=lambda r:r["id"])))
+                # The connector must recreate approval-blocked PRs. Actual failing
+                # technical checks are isolated without losing the source queue.
+                if any(r["conclusion"] == "failure" for r in runs) and not any(r["conclusion"] == "action_required" for r in runs):
+                    cmd("gh","pr","close",str(number),"--comment","Technical CI failed. Draft is preserved in research queue; isolate this digest for repair.")
+                    write_handoff(args.handoff,[r["id"] for r in candidate[len(current):]],
+                                  pr=number,head=sha,error="CI blocked: "+str(statuses),isolated=True,
+                                  failure_token=sha+":"+",".join(str(r["id"]) for r in sorted(runs,key=lambda r:r["id"])))
             return
         if legacy_active():
             print("Hold: active legacy publication workflow")
@@ -162,6 +171,9 @@ def main():
         row = queue.get(identity)
         if result.get("status") != "ready" or row is None or fingerprint(row) != result.get("digest"):
             continue
+        prior = progress.get("items",{}).get(identity,{})
+        if prior.get("isolated_digest") == result.get("digest"):
+            continue
         try:
             if validate(row,current+rows,enrich(row)) == "ready":
                 rows.append(row)
@@ -173,23 +185,14 @@ def main():
     if not rows:
         print("No source-confirmed image-backed new stories")
         return
-    raw = cmd("git","show","origin/main:"+BANK)+"\n"
-    name = PREFIX+hashlib.sha256((cmd("git","rev-parse","origin/main")+json.dumps(rows,sort_keys=True)).encode()).hexdigest()[:16]
-    cmd("git","switch","-c",name,"origin/main")
-    Path(BANK).write_text(append_rows(raw,rows),encoding="utf-8")
-    bank.load_bank(require_full=True)
-    cmd("git","add",BANK)
-    cmd("git","commit","-m","Append source-confirmed film stories")
-    # If PR creation previously failed after pushing, reuse only the identical remote bank.
-    remote = cmd("git","ls-remote","--heads","origin",name)
-    if remote:
-        cmd("git","fetch","origin",name)
-        if json.loads(cmd("git","show","FETCH_HEAD:"+BANK)) != current+rows:
-            raise RuntimeError("Existing candidate branch has unexpected bank")
-    else:
-        cmd("git","push","origin",name)
-    print(cmd("gh","pr","create","--base","main","--head",name,"--title","Append source-confirmed film stories","--body","Append-only automated stock promotion. Existing visual audit required before merge."))
-    cmd("gh","workflow","run",CI,"--ref",name)
+    # GITHUB_TOKEN-authored PRs repeatedly require approval; the already
+    # authorized external monitor opens the PR, never bypassing its real CI.
+    # Persist a digest-bound handoff only. It is safe to rerun and never
+    # modifies main or creates a publication.
+    write_handoff(args.handoff,[row["id"] for row in rows],action="create_connector_pr",
+                  main_sha=cmd("git","rev-parse","origin/main"),
+                  digests={row["id"]:fingerprint(row) for row in rows})
+    print("Ready for connector PR handoff:",rows[0]["id"])
 
 if __name__ == "__main__":
     main()

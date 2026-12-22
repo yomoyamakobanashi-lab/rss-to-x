@@ -200,6 +200,7 @@ class StockProgressTest(unittest.TestCase):
         pr = dict(base,id=2,event="pull_request",conclusion="action_required")
         dispatch = dict(base,id=3,event="workflow_dispatch",conclusion="success")
         self.assertFalse(ci_success([pr,dispatch]))
+        self.assertFalse(ci_success([dispatch]))
         self.assertTrue(ci_success([dispatch,dict(pr,id=4,conclusion="success")]))
         self.assertFalse(ci_success([dispatch,dict(pr,status="queued",conclusion=None)]))
         self.assertFalse(ci_success([]))
@@ -226,3 +227,19 @@ class StockProgressTest(unittest.TestCase):
         done=update(result,queue,report,[{"id":"b","topic_key":"b"}],{},now+timedelta(hours=5),"5")
         self.assertEqual(done["items"]["b"]["status"],"merged")
         self.assertFalse(done["items"]["b"]["stalled"])
+
+    def test_isolation_persists_until_draft_changes(self):
+        from scripts.mako_stock_progress import JST,update
+        from datetime import datetime
+        now=datetime(2026,12,23,9,tzinfo=JST)
+        queue={"items":[{"draft":{"id":"a","topic_key":"a"},"updated_at":"2026-12-23T01:00:00+09:00"}]}
+        report={"a":{"status":"ready","digest":"d1"}}
+        handoff={"ids":["a"],"isolated":True,"error":"CI fails","failure_token":"head:run"}
+        first=update({},queue,report,[],{},now,"1",handoff)
+        second=update(first,queue,report,[],{},now,"2",handoff)
+        self.assertEqual(second["items"]["a"]["incident"]["count"],1)
+        self.assertTrue(second["items"]["a"]["stalled"])
+        third=update(second,queue,report,[],{},now,"3")
+        self.assertEqual(third["items"]["a"]["isolated_digest"],"d1")
+        fourth=update(third,queue,{"a":{"status":"ready","digest":"d2"}},[],{},now,"4")
+        self.assertIsNone(fourth["items"]["a"]["isolated_digest"])

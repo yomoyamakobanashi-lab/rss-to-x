@@ -58,7 +58,11 @@ def update(previous, queue, report, bank, daily, now, run_id, handoff=None):
         digest = result.get("digest") or hashlib.sha256(json.dumps(row,sort_keys=True).encode()).hexdigest()
         ready_since = old.get("ready_since") if old.get("digest") == digest else None
         if status == "ready" and not ready_since:
-            ready_since = stamp
+            try:
+                recorded = datetime.fromisoformat(item.get("updated_at",""))
+                ready_since = min(recorded,now).isoformat() if recorded.tzinfo else stamp
+            except (ValueError,TypeError):
+                ready_since = stamp
         if status == "merged":
             ready_since = None
         error = (result.get("reason") or result.get("image",{}).get("reason") or "") if status not in ("ready","merged","duplicate_or_published") else ""
@@ -69,15 +73,20 @@ def update(previous, queue, report, bank, daily, now, run_id, handoff=None):
             signature = hashlib.sha256(error.encode()).hexdigest()[:16]
             if signature != incident.get("fingerprint") or digest != old.get("digest"):
                 incident = {"fingerprint":signature,"count":0,"first_seen":stamp}
-            if incident.get("last_run") != run_id:
-                incident = dict(incident,count=incident["count"]+1,last_run=run_id,last_seen=stamp,reason=error)
+            attempt = (handoff or {}).get("failure_token") if identity in (handoff or {}).get("ids",[]) else None
+            attempt = attempt or run_id
+            if incident.get("last_run") != attempt:
+                incident = dict(incident,count=incident["count"]+1,last_run=attempt,last_seen=stamp,reason=error)
             count = incident["count"]
             incident["repair_level"] = "local_fix" if count == 1 else "review_logic" if count == 2 else "redesign"
-        else:
+        elif old.get("digest") != digest or status == "merged":
             incident = {}
+        isolated = old.get("isolated_digest") if old.get("digest") == digest and status != "merged" else None
+        if (handoff or {}).get("isolated") and identity in handoff.get("ids",[]):
+            isolated = digest
         stalled = bool(ready_since and status != "merged" and now-datetime.fromisoformat(ready_since) >= timedelta(hours=3))
         entries[identity] = dict(old,topic_key=row.get("topic_key"),weekday=row.get("weekday"),digest=digest,status=status,
-                                 ready_since=ready_since,stalled=stalled,incident=incident,last_observed=stamp)
+                                 ready_since=ready_since,stalled=stalled,incident=incident,isolated_digest=isolated,last_observed=stamp)
     return {"schema_version":1,"updated_at":stamp,"quota":quota(daily,now),"items":entries,"handoff":handoff or {}}
 
 def main():
