@@ -453,8 +453,11 @@
       "story": {
         "kind": "story",
         "key": "wed-bicycle-thieves-street",
-        "status": "reserved",
-        "reserved_at": "2026-12-23T22:00:53.884033+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-23T22:00:53.884033+09:00",
+        "buffer_id": "6b2bc60f4433b48641eafd44",
+        "external_link": "https://twitter.com/_macobana/status/2135722365451407813",
+        "confirmed_at": "2026-12-23T22:01:13.160209+09:00"
       }
     }
   },
