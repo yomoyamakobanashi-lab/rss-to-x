@@ -9650,5 +9650,56 @@
       "credit": "W. K. L. Dickson / Library of Congress / Wikimedia Commons (Public Domain)",
       "checked_on": "2026-12-13"
     }
+  },
+  {
+    "id": "sun-gertie-live-stage-animation",
+    "topic_key": "gertie-live-stage-animation",
+    "weekday": 6,
+    "episode_guid": "",
+    "category": "映画トリビア研究所",
+    "title": "恐竜と共演したアニメーション作家",
+    "posts": [
+      "1914年、アニメーション作家が舞台で恐竜と共演した。ウィンザー・マッケイの『恐竜ガーティ』は、もともと映像と生身の人間を組み合わせた見世物だった。#まこの映画小話",
+      "マッケイは調教師のように振る舞い、スクリーンの恐竜に指示を出した。あらかじめ描かれた動きと舞台上の演技を合わせることで、恐竜がその場で反応しているように見せた。",
+      "同年の映画館向けの版では、実写の導入部が加えられ、舞台での掛け合いは字幕に置き換えられた。米国議会図書館の収蔵記録にも実写とアニメの混合作品として登録されている。",
+      "面白いのは、絵を動かす技術だけでなく、人間との関係によって恐竜に性格を感じさせたことだ。アニメーションの生命感は、動きそのものだけでなく演技の間にも宿るのではないだろうか。"
+    ],
+    "sources": [
+      {
+        "name": "AFI Catalog: Gertie",
+        "url": "https://catalog.afi.com/Film/83852-GERTIE",
+        "supports": "1914年の舞台興行と映画版、調教師のように映像と掛け合う演出。 "
+      },
+      {
+        "name": "Library of Congress: Gertie the dinosaur",
+        "url": "https://www.loc.gov/item/2006640653/",
+        "supports": "1914年の映画版の収蔵記録、実写とアニメーションの併用、作者が画面に登場する結末。 "
+      },
+      {
+        "name": "Animation Studies: Out of the Cave",
+        "url": "https://blog.animationstudies.org/out-of-the-cave-the-vaudeville-version-of-winsor-mccays-gertie-1914/",
+        "supports": "舞台での掛け合いを映画版では字幕に置き換えたこと。 "
+      },
+      {
+        "name": "Wikimedia Commons: Gertie et McCay",
+        "url": "https://commons.wikimedia.org/wiki/File:Gertie_et_McCay.JPG",
+        "supports": "1914年の作品における作者と恐竜の図像、権利表示。"
+      }
+    ],
+    "review_status": "source_checked",
+    "checked_on": "2026-12-17",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "historical_art",
+      "asset_title": "Gertie et McCay (1914)",
+      "relation": "恐竜とアニメーション化された作者が同じ画面にいる図像。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gertie_et_McCay.JPG",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Gertie_et_McCay.JPG",
+      "license": "public_domain",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Gertie_et_McCay.JPG",
+      "rights_basis": "1914年公表作品、作者1934年没。CommonsのPD-old-80-expired、米国PD、Public Domain Markを確認。日本でも戦時加算を含め保護期間満了。原画像JPEGを直接表示し確認。",
+      "credit": "Winsor McCay / Wikimedia Commons (Public Domain)",
+      "checked_on": "2026-12-17"
+    }
   }
 ]
