@@ -1,5 +1,5 @@
 {
   "queue_commit_sha": "26a0072ac41f069f1bb3a8d305501dd5ea74af8f",
-  "requested_at_jst": "2026-12-23T14:59:00+09:00",
-  "reason": "Oldest ready stock item has remained unreflected for over 3 hours and hourly stock schedule has not produced a new handoff; Actions idle and no managed stock PR is open."
+  "requested_at_jst": "2026-12-23T19:59:00+09:00",
+  "reason": "30 source-checked and rights-checked stock items remain ready for over 3 hours; the latest handoff is already merged, Actions are idle, and no managed stock PR is open. Re-trigger the existing hourly stock handoff without touching posting paths."
 }
