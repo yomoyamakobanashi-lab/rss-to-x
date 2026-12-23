@@ -1,87 +1,45 @@
 {
-  "sun-muybridge-cat-gait-transition": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Animal_locomotion._Plate_716_%28Boston_Public_Library%29.jpg",
-    "digest": "b3222a4510fbc9a0811a6234a3cdf0c07d679fd269c77a00268639d1f9c75f63",
-    "last_attempt": "2026-12-23T11:02:27.952200+00:00"
-  },
-  "sun-luna-park-one-ski": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a16000/4a16300/4a16334v.jpg",
-    "digest": "70cc185baeed2338cece872fcd8c0baef3088fb4f701cba80db3d14b01cbee09",
-    "last_attempt": "2026-12-23T11:02:28.007007+00:00"
-  },
-  "wed-edouart-parlor-lantern-music": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
-    "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
-    "last_attempt": "2026-12-23T11:02:28.260711+00:00"
-  },
-  "sun-mary-stuart-stop-substitution": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
-    "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
-    "last_attempt": "2026-12-23T11:02:28.367359+00:00"
-  },
-  "sun-thaumatrope-bird-cage": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
-    "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
-    "last_attempt": "2026-12-23T11:02:28.647016+00:00"
-  },
-  "sun-holmes-stereoscope-1859": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Holmes_stereoscope.jpg",
-    "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
-    "last_attempt": "2026-12-23T11:02:28.785417+00:00"
-  },
   "sun-marey-fremont-blacksmith-motion": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chronophotograph_MET_DP156448.jpg",
     "digest": "e39595e493870c57f16be6209dcdffba7413df3a874c8dd43130f7ba5bf9d756",
-    "last_attempt": "2026-12-23T06:02:30.471951+00:00"
+    "last_attempt": "2026-12-23T11:04:43.214450+00:00"
   },
   "tue-melies-devil-christmas-1896": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
     "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
-    "last_attempt": "2026-12-23T07:10:23.906820+00:00"
+    "last_attempt": "2026-12-23T11:04:43.293892+00:00"
   },
   "wed-edison-boxing-cats-1894": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
     "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
-    "last_attempt": "2026-12-23T07:10:24.045122+00:00"
+    "last_attempt": "2026-12-23T11:04:43.327410+00:00"
   },
   "tue-melies-four-heads-1898": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
     "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
-    "last_attempt": "2026-12-23T07:10:24.130418+00:00"
+    "last_attempt": "2026-12-23T11:04:43.362867+00:00"
   },
   "tue-melies-rubber-head-1901": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
     "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
-    "last_attempt": "2026-12-23T07:10:24.364663+00:00"
+    "last_attempt": "2026-12-23T11:04:43.454386+00:00"
   },
   "thu-kinetophone-1913-sync": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
     "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
-    "last_attempt": "2026-12-23T07:10:24.664473+00:00"
+    "last_attempt": "2026-12-23T11:04:43.545848+00:00"
   },
   "tue-hayward-empire-camera-case": {
     "status": "verified_existing_asset",
@@ -208,5 +166,47 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Animal_locomotion_LOC_13624672455.jpg",
     "digest": "eaff943121d5f0273c44eb5f9fde2abe65e869ca2a37f4966fafbbfc4dd56b9e",
     "last_attempt": "2026-12-23T09:01:05.451174+00:00"
+  },
+  "sun-muybridge-cat-gait-transition": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Animal_locomotion._Plate_716_%28Boston_Public_Library%29.jpg",
+    "digest": "b3222a4510fbc9a0811a6234a3cdf0c07d679fd269c77a00268639d1f9c75f63",
+    "last_attempt": "2026-12-23T11:02:27.952200+00:00"
+  },
+  "sun-luna-park-one-ski": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a16000/4a16300/4a16334v.jpg",
+    "digest": "70cc185baeed2338cece872fcd8c0baef3088fb4f701cba80db3d14b01cbee09",
+    "last_attempt": "2026-12-23T11:02:28.007007+00:00"
+  },
+  "wed-edouart-parlor-lantern-music": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
+    "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
+    "last_attempt": "2026-12-23T11:02:28.260711+00:00"
+  },
+  "sun-mary-stuart-stop-substitution": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
+    "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
+    "last_attempt": "2026-12-23T11:02:28.367359+00:00"
+  },
+  "sun-thaumatrope-bird-cage": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
+    "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
+    "last_attempt": "2026-12-23T11:02:28.647016+00:00"
+  },
+  "sun-holmes-stereoscope-1859": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Holmes_stereoscope.jpg",
+    "digest": "bac459b2ba7d33127051f142bdad9088cb95bf8d808f7750c660eb8e062936f2",
+    "last_attempt": "2026-12-23T11:02:28.785417+00:00"
   }
 }
