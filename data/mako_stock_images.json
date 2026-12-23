@@ -1,94 +1,45 @@
 {
-  "tue-rowlandson-state-magic-lantern-1783": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
-    "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
-    "last_attempt": "2026-12-23T12:02:40.325050+00:00"
-  },
-  "sun-zoetrope-shared-animation": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
-    "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-    "last_attempt": "2026-12-23T12:02:40.518499+00:00"
-  },
-  "sun-muybridge-waltzing-disc": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
-    "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
-    "last_attempt": "2026-12-23T12:02:40.618954+00:00"
-  },
-  "sun-sandow-kinetoscope-souvenir": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
-    "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
-    "last_attempt": "2026-12-23T12:02:40.844174+00:00"
-  },
-  "sun-muybridge-parasol-gesture": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/268623/635256/main-image",
-    "digest": "3ae330c2bbe9252158ea15fc9bd5760b55b821e3cccd409228e4f90bcd464214",
-    "last_attempt": "2026-12-23T12:02:41.352897+00:00"
-  },
-  "sun-paris-cries-magic-lantern-1737": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
-    "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
-    "last_attempt": "2026-12-23T12:02:41.759554+00:00"
-  },
   "sun-paris-moving-boardwalk-camera": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg/1280px-Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg",
     "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
-    "last_attempt": "2026-12-23T09:01:04.881230+00:00"
-  },
-  "sun-linnett-kineograph-thumb-cinema": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/1868_linett_kineograph_patent_fig._III.jpg",
-    "digest": "8022e1a285e6903783391a711c87a4692c65443e4418447f65f98d55348b5e48",
-    "last_attempt": "2026-12-23T09:01:05.012120+00:00"
+    "last_attempt": "2026-12-23T13:02:07.231347+00:00"
   },
   "sun-rarebit-fiend-dream-effects": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
     "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-    "last_attempt": "2026-12-23T09:01:05.075532+00:00"
+    "last_attempt": "2026-12-23T13:02:07.295195+00:00"
   },
   "sun-muybridge-ostrich-walk-run": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Animal_locomotion._Plate_772_%28Boston_Public_Library%29.jpg",
     "digest": "b12ba9e4d6bdee00ef690ccd50dc6474dd9baf1bf2531a4952a0af0d009d8e32",
-    "last_attempt": "2026-12-23T09:01:05.216176+00:00"
+    "last_attempt": "2026-12-23T13:02:07.517549+00:00"
   },
   "sun-vitascope-edison-branding": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
     "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-    "last_attempt": "2026-12-23T09:01:05.286043+00:00"
+    "last_attempt": "2026-12-23T13:02:07.569726+00:00"
   },
   "sun-muybridge-horse-rear-view-633": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Animal_locomotion_LOC_13624672455.jpg",
     "digest": "eaff943121d5f0273c44eb5f9fde2abe65e869ca2a37f4966fafbbfc4dd56b9e",
-    "last_attempt": "2026-12-23T09:01:05.451174+00:00"
+    "last_attempt": "2026-12-23T13:02:07.731762+00:00"
   },
   "sun-muybridge-cat-gait-transition": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Animal_locomotion._Plate_716_%28Boston_Public_Library%29.jpg",
     "digest": "b3222a4510fbc9a0811a6234a3cdf0c07d679fd269c77a00268639d1f9c75f63",
-    "last_attempt": "2026-12-23T11:02:27.952200+00:00"
+    "last_attempt": "2026-12-23T13:02:07.901013+00:00"
   },
   "sun-luna-park-one-ski": {
     "status": "verified_existing_asset",
@@ -201,5 +152,47 @@
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
     "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
     "last_attempt": "2026-12-23T12:00:39.556032+00:00"
+  },
+  "tue-rowlandson-state-magic-lantern-1783": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
+    "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
+    "last_attempt": "2026-12-23T12:02:40.325050+00:00"
+  },
+  "sun-zoetrope-shared-animation": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+    "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
+    "last_attempt": "2026-12-23T12:02:40.518499+00:00"
+  },
+  "sun-muybridge-waltzing-disc": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
+    "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
+    "last_attempt": "2026-12-23T12:02:40.618954+00:00"
+  },
+  "sun-sandow-kinetoscope-souvenir": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
+    "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
+    "last_attempt": "2026-12-23T12:02:40.844174+00:00"
+  },
+  "sun-muybridge-parasol-gesture": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/268623/635256/main-image",
+    "digest": "3ae330c2bbe9252158ea15fc9bd5760b55b821e3cccd409228e4f90bcd464214",
+    "last_attempt": "2026-12-23T12:02:41.352897+00:00"
+  },
+  "sun-paris-cries-magic-lantern-1737": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
+    "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
+    "last_attempt": "2026-12-23T12:02:41.759554+00:00"
   }
 }
