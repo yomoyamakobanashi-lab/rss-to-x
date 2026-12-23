@@ -1,5 +1,5 @@
 {
   "queue_commit_sha": "26a0072ac41f069f1bb3a8d305501dd5ea74af8f",
-  "requested_at_jst": "2026-12-23T22:02:00+09:00",
-  "reason": "28 source-checked and rights-checked stock items remain ready for over 3 hours; the 21:13 JST hourly stock schedule did not run. The story recovery is root-confirmed and all posting plus stock Actions are idle; no managed stock PR is open. Re-trigger the existing single-item stock handoff only."
+  "requested_at_jst": "2026-12-23T22:59:00+09:00",
+  "reason": "27 source-checked and rights-checked stock items remain ready for over 3 hours; hourly stock schedule has repeatedly been absent, Actions are idle, all production posting slots are root-confirmed, and no managed stock PR is open. Re-trigger the existing single-item stock handoff without weakening validation."
 }
