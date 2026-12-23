@@ -1,5 +1,5 @@
 {
   "queue_commit_sha": "26a0072ac41f069f1bb3a8d305501dd5ea74af8f",
-  "requested_at_jst": "2026-12-23T19:59:00+09:00",
-  "reason": "30 source-checked and rights-checked stock items remain ready for over 3 hours; the latest handoff is already merged, Actions are idle, and no managed stock PR is open. Re-trigger the existing hourly stock handoff without touching posting paths."
+  "requested_at_jst": "2026-12-23T20:59:00+09:00",
+  "reason": "29 source-checked and rights-checked stock items remain ready for over 3 hours; the 20:13 JST hourly stock schedule did not run, Actions are idle, and no managed stock PR is open. Re-trigger the existing single-item handoff without touching posting paths."
 }
