@@ -102,7 +102,7 @@
       "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
       "last_attempt": "2026-12-23T16:02:05.976537+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:05.699310+00:00",
+    "last_attempt": "2026-12-23T17:00:43.364726+00:00",
     "draft": {
       "id": "sun-muybridge-waltzing-disc",
       "topic_key": "muybridge-waltzing-disc",
@@ -156,9 +156,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
       "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
-      "last_attempt": "2026-12-23T15:01:07.872743+00:00"
+      "last_attempt": "2026-12-23T17:00:42.847579+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:05.741157+00:00",
+    "last_attempt": "2026-12-23T17:00:43.413653+00:00",
     "draft": {
       "id": "sun-thaumatrope-bird-cage",
       "topic_key": "thaumatrope-bird-cage",
@@ -220,7 +220,7 @@
       "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
       "last_attempt": "2026-12-23T15:01:08.405951+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:05.785865+00:00",
+    "last_attempt": "2026-12-23T17:00:43.462688+00:00",
     "draft": {
       "id": "thu-kinetophone-1913-sync",
       "topic_key": "kinetophone-1913-sync",
@@ -278,7 +278,7 @@
       "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
       "last_attempt": "2026-12-23T16:00:46.043042+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:05.831114+00:00",
+    "last_attempt": "2026-12-23T17:00:43.511523+00:00",
     "draft": {
       "id": "sun-robertson-phantasmagoria-rear-projection",
       "topic_key": "robertson-phantasmagoria-rear-projection",
@@ -342,7 +342,7 @@
       "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
       "last_attempt": "2026-12-23T16:02:06.065745+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:05.875338+00:00",
+    "last_attempt": "2026-12-23T17:00:43.561607+00:00",
     "draft": {
       "id": "sun-sandow-kinetoscope-souvenir",
       "topic_key": "sandow-kinetoscope-souvenir",
@@ -391,57 +391,7 @@
     }
   },
   "sun-muybridge-cat-gait-transition": {
-    "digest": "b3222a4510fbc9a0811a6234a3cdf0c07d679fd269c77a00268639d1f9c75f63",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Animal_locomotion._Plate_716_%28Boston_Public_Library%29.jpg",
-      "digest": "b3222a4510fbc9a0811a6234a3cdf0c07d679fd269c77a00268639d1f9c75f63",
-      "last_attempt": "2026-12-23T16:04:05.521209+00:00"
-    },
-    "last_attempt": "2026-12-23T16:04:05.917367+00:00",
-    "draft": {
-      "id": "sun-muybridge-cat-gait-transition",
-      "topic_key": "muybridge-cat-gait-transition",
-      "weekday": 6,
-      "episode_guid": "",
-      "category": "映画トリビア研究所",
-      "title": "猫が走り出す瞬間を24枚に分ける",
-      "posts": [
-        "猫が歩く姿と走る姿。その間にはどんな動きがあるのか。1887年刊行のマイブリッジの連続写真には、歩行から疾走へ移る猫を記録した図版がある。#まこの映画小話",
-        "第716図版には24枚の写真が並ぶ。最初は脚を交互に運んでいる猫が、次第に姿勢を低くし、胴体を伸ばしたり縮めたりする姿へと変わっていく。",
-        "同じ写真集には速歩から疾走に移る第718図版や、疾走を記録した第720図版もある。単に猫の姿を写すのではなく、動き方の違いを比較できる資料になっている。",
-        "ここからは解釈。アニメーションで動物らしい動きを描くには、姿形だけでなく、動きが切り替わる瞬間を観察することも大切だ。この写真集は、その観察の面白さを教えてくれる。"
-      ],
-      "sources": [
-        {
-          "name": "Boston Public Library / Wikimedia Commons: Animal locomotion, Plate 716",
-          "url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion._Plate_716_(Boston_Public_Library).jpg",
-          "supports": "1887年刊行の第716図版、歩行から疾走への移行、24コマの図像、作者と権利表示。"
-        },
-        {
-          "name": "National Gallery of Art: Huxley-Parlour Gallery collection",
-          "url": "https://www.nga.gov/artworks/provenance/50675-huxley-parlour-gallery/artworks",
-          "supports": "第716・718・720図版の題名と動作の違い。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-17",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "historical_art",
-        "asset_title": "Animal locomotion, Plate 716 (1887)",
-        "relation": "歩行から疾走へ移る猫を24コマで記録した原図版。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion._Plate_716_(Boston_Public_Library).jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Animal_locomotion._Plate_716_%28Boston_Public_Library%29.jpg",
-        "license": "public_domain",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion._Plate_716_(Boston_Public_Library).jpg",
-        "rights_basis": "1887年刊行、作者1904年没。米国PD表示、日本でも戦時加算を含め保護期間満了。原画像JPEG直接表示確認済み。",
-        "credit": "Eadweard Muybridge / Boston Public Library / Wikimedia Commons (Public Domain)",
-        "checked_on": "2026-12-17"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "sun-paris-moving-boardwalk-camera": {
     "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
@@ -453,7 +403,7 @@
       "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
       "last_attempt": "2026-12-23T16:04:04.881297+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:05.961691+00:00",
+    "last_attempt": "2026-12-23T17:00:43.611449+00:00",
     "draft": {
       "id": "sun-paris-moving-boardwalk-camera",
       "topic_key": "paris-moving-boardwalk-camera",
@@ -519,9 +469,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
       "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
-      "last_attempt": "2026-12-23T15:01:08.122847+00:00"
+      "last_attempt": "2026-12-23T17:00:43.140505+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.005096+00:00",
+    "last_attempt": "2026-12-23T17:00:43.660922+00:00",
     "draft": {
       "id": "tue-melies-four-heads-1898",
       "topic_key": "melies-four-heads-1898",
@@ -572,9 +522,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
       "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
-      "last_attempt": "2026-12-23T15:01:07.970270+00:00"
+      "last_attempt": "2026-12-23T17:00:42.931824+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.048593+00:00",
+    "last_attempt": "2026-12-23T17:00:43.710805+00:00",
     "draft": {
       "id": "tue-melies-devil-christmas-1896",
       "topic_key": "melies-devil-christmas-1896",
@@ -620,9 +570,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
       "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
-      "last_attempt": "2026-12-23T15:01:08.261519+00:00"
+      "last_attempt": "2026-12-23T17:00:43.165622+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.092547+00:00",
+    "last_attempt": "2026-12-23T17:00:43.760690+00:00",
     "draft": {
       "id": "tue-melies-rubber-head-1901",
       "topic_key": "melies-rubber-head-1901",
@@ -673,9 +623,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
       "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
-      "last_attempt": "2026-12-23T15:01:08.042384+00:00"
+      "last_attempt": "2026-12-23T17:00:43.044058+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.136776+00:00",
+    "last_attempt": "2026-12-23T17:00:43.809522+00:00",
     "draft": {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
@@ -726,9 +676,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
-      "last_attempt": "2026-12-23T14:51:01.537149+00:00"
+      "last_attempt": "2026-12-23T17:00:42.726247+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.180701+00:00",
+    "last_attempt": "2026-12-23T17:00:43.858714+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -781,7 +731,7 @@
       "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
       "last_attempt": "2026-12-23T16:02:04.375416+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.222752+00:00",
+    "last_attempt": "2026-12-23T17:00:43.907289+00:00",
     "draft": {
       "id": "tue-rowlandson-state-magic-lantern-1783",
       "topic_key": "rowlandson-state-magic-lantern-1783",
@@ -834,7 +784,7 @@
       "digest": "3ae330c2bbe9252158ea15fc9bd5760b55b821e3cccd409228e4f90bcd464214",
       "last_attempt": "2026-12-23T16:02:06.322711+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.264184+00:00",
+    "last_attempt": "2026-12-23T17:00:43.956090+00:00",
     "draft": {
       "id": "sun-muybridge-parasol-gesture",
       "topic_key": "muybridge-parasol-gesture",
@@ -887,7 +837,7 @@
       "digest": "83b5fa03c85b96a48951af668165272060f924d9fa04e7846cd10e4441e99ba5",
       "last_attempt": "2026-12-23T16:00:45.814614+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.306919+00:00",
+    "last_attempt": "2026-12-23T17:00:44.005082+00:00",
     "draft": {
       "id": "sun-muybridge-elephant-plate-733",
       "topic_key": "muybridge-elephant-plate-733",
@@ -945,7 +895,7 @@
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
       "last_attempt": "2026-12-23T16:00:46.692808+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.349938+00:00",
+    "last_attempt": "2026-12-23T17:00:44.053637+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
@@ -998,7 +948,7 @@
       "digest": "eaff943121d5f0273c44eb5f9fde2abe65e869ca2a37f4966fafbbfc4dd56b9e",
       "last_attempt": "2026-12-23T16:04:05.441935+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.392399+00:00",
+    "last_attempt": "2026-12-23T17:00:44.103141+00:00",
     "draft": {
       "id": "sun-muybridge-horse-rear-view-633",
       "topic_key": "muybridge-horse-rear-view-633",
@@ -1056,7 +1006,7 @@
       "digest": "063e2f87fcfdd3a74e6af48f7b889cd05e0013159af6692f45c811263c0ff745",
       "last_attempt": "2026-12-23T16:00:46.540704+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.433308+00:00",
+    "last_attempt": "2026-12-23T17:00:44.152167+00:00",
     "draft": {
       "id": "sun-muybridge-stairs-sequence-editing",
       "topic_key": "muybridge-stairs-sequence-editing",
@@ -1114,7 +1064,7 @@
       "digest": "b12ba9e4d6bdee00ef690ccd50dc6474dd9baf1bf2531a4952a0af0d009d8e32",
       "last_attempt": "2026-12-23T16:04:05.213296+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.476732+00:00",
+    "last_attempt": "2026-12-23T17:00:44.201500+00:00",
     "draft": {
       "id": "sun-muybridge-ostrich-walk-run",
       "topic_key": "muybridge-ostrich-walk-run",
@@ -1172,7 +1122,7 @@
       "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
       "last_attempt": "2026-12-23T16:02:06.459062+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.522573+00:00",
+    "last_attempt": "2026-12-23T17:00:44.252348+00:00",
     "draft": {
       "id": "sun-paris-cries-magic-lantern-1737",
       "topic_key": "paris-cries-magic-lantern-1737",
@@ -1225,7 +1175,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-23T16:00:45.534801+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.568963+00:00",
+    "last_attempt": "2026-12-23T17:00:44.302859+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -1273,7 +1223,7 @@
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
       "last_attempt": "2026-12-23T16:00:46.315368+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.611693+00:00",
+    "last_attempt": "2026-12-23T17:00:44.351939+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -1331,7 +1281,7 @@
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
       "last_attempt": "2026-12-23T16:02:05.889169+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.653059+00:00",
+    "last_attempt": "2026-12-23T17:00:44.401143+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -1389,7 +1339,7 @@
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
       "last_attempt": "2026-12-23T16:04:05.081516+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.697928+00:00",
+    "last_attempt": "2026-12-23T17:00:44.450351+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -1447,7 +1397,7 @@
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
       "last_attempt": "2026-12-23T16:04:05.327070+00:00"
     },
-    "last_attempt": "2026-12-23T16:04:06.739643+00:00",
+    "last_attempt": "2026-12-23T17:00:44.499725+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
