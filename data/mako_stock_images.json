@@ -1,87 +1,45 @@
 {
-  "sun-gertie-live-stage-animation": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Gertie_et_McCay.JPG",
-    "digest": "6205bd2fea841d200debfa55d3151f0733af5f8eecb804094851962ee6fcf81e",
-    "last_attempt": "2026-12-23T08:01:25.508988+00:00"
-  },
-  "sun-muybridge-elephant-plate-733": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Eadweard_Muybridge%2C_Animal_Locomotion%2C_Plate_733%2C_1887%2C_NGA_136541.jpg",
-    "digest": "83b5fa03c85b96a48951af668165272060f924d9fa04e7846cd10e4441e99ba5",
-    "last_attempt": "2026-12-23T08:01:25.807654+00:00"
-  },
-  "sun-robertson-phantasmagoria-rear-projection": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/M%C3%A9moires_r%C3%A9cr%C3%A9atifs%2C_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_%28vol._1_frontispiece%29.jpg",
-    "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
-    "last_attempt": "2026-12-23T08:01:26.071212+00:00"
-  },
-  "sun-reynaud-live-music": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
-    "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
-    "last_attempt": "2026-12-23T08:01:26.325804+00:00"
-  },
-  "sun-muybridge-stairs-sequence-editing": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Eadweard_Muybridge%2C_Plate_Number_504._Ascending_and_descending_stairs%2C_1887%2C_NGA_166941.jpg/960px-Eadweard_Muybridge%2C_Plate_Number_504._Ascending_and_descending_stairs%2C_1887%2C_NGA_166941.jpg",
-    "digest": "063e2f87fcfdd3a74e6af48f7b889cd05e0013159af6692f45c811263c0ff745",
-    "last_attempt": "2026-12-23T08:01:26.510374+00:00"
-  },
-  "wed-scorsese-flatiron-paper-print": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
-    "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
-    "last_attempt": "2026-12-23T08:01:26.652092+00:00"
-  },
   "tue-rowlandson-state-magic-lantern-1783": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
     "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
-    "last_attempt": "2026-12-23T04:00:58.299656+00:00"
+    "last_attempt": "2026-12-23T08:39:40.766491+00:00"
   },
   "sun-zoetrope-shared-animation": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
     "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-    "last_attempt": "2026-12-23T04:00:58.734025+00:00"
+    "last_attempt": "2026-12-23T08:39:41.012805+00:00"
   },
   "sun-muybridge-waltzing-disc": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
     "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
-    "last_attempt": "2026-12-23T04:02:50.458664+00:00"
+    "last_attempt": "2026-12-23T08:39:41.239092+00:00"
   },
   "sun-sandow-kinetoscope-souvenir": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
     "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
-    "last_attempt": "2026-12-23T04:02:50.564881+00:00"
+    "last_attempt": "2026-12-23T08:39:41.465394+00:00"
   },
   "sun-muybridge-parasol-gesture": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/268623/635256/main-image",
     "digest": "3ae330c2bbe9252158ea15fc9bd5760b55b821e3cccd409228e4f90bcd464214",
-    "last_attempt": "2026-12-23T04:02:50.908143+00:00"
+    "last_attempt": "2026-12-23T08:39:42.475427+00:00"
   },
   "sun-paris-cries-magic-lantern-1737": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
     "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
-    "last_attempt": "2026-12-23T04:02:51.119035+00:00"
+    "last_attempt": "2026-12-23T08:39:44.027069+00:00"
   },
   "sun-paris-moving-boardwalk-camera": {
     "status": "verified_existing_asset",
@@ -124,13 +82,6 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Animal_locomotion_LOC_13624672455.jpg",
     "digest": "eaff943121d5f0273c44eb5f9fde2abe65e869ca2a37f4966fafbbfc4dd56b9e",
     "last_attempt": "2026-12-23T06:00:45.351762+00:00"
-  },
-  "sun-fred-ott-sneeze-paper-preservation": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fred_Ott%27s_Sneeze.jpg",
-    "digest": "32a9f1cee57cc0d052d51b176ea10f5b4e67b2e211c27d8db932a0ebf59e883b",
-    "last_attempt": "2026-12-23T06:00:45.535152+00:00"
   },
   "sun-muybridge-cat-gait-transition": {
     "status": "verified_existing_asset",
@@ -222,5 +173,47 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
     "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
     "last_attempt": "2026-12-23T07:10:24.960275+00:00"
+  },
+  "sun-gertie-live-stage-animation": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Gertie_et_McCay.JPG",
+    "digest": "6205bd2fea841d200debfa55d3151f0733af5f8eecb804094851962ee6fcf81e",
+    "last_attempt": "2026-12-23T08:01:25.508988+00:00"
+  },
+  "sun-muybridge-elephant-plate-733": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Eadweard_Muybridge%2C_Animal_Locomotion%2C_Plate_733%2C_1887%2C_NGA_136541.jpg",
+    "digest": "83b5fa03c85b96a48951af668165272060f924d9fa04e7846cd10e4441e99ba5",
+    "last_attempt": "2026-12-23T08:01:25.807654+00:00"
+  },
+  "sun-robertson-phantasmagoria-rear-projection": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/M%C3%A9moires_r%C3%A9cr%C3%A9atifs%2C_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_%28vol._1_frontispiece%29.jpg",
+    "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
+    "last_attempt": "2026-12-23T08:01:26.071212+00:00"
+  },
+  "sun-reynaud-live-music": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
+    "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
+    "last_attempt": "2026-12-23T08:01:26.325804+00:00"
+  },
+  "sun-muybridge-stairs-sequence-editing": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Eadweard_Muybridge%2C_Plate_Number_504._Ascending_and_descending_stairs%2C_1887%2C_NGA_166941.jpg/960px-Eadweard_Muybridge%2C_Plate_Number_504._Ascending_and_descending_stairs%2C_1887%2C_NGA_166941.jpg",
+    "digest": "063e2f87fcfdd3a74e6af48f7b889cd05e0013159af6692f45c811263c0ff745",
+    "last_attempt": "2026-12-23T08:01:26.510374+00:00"
+  },
+  "wed-scorsese-flatiron-paper-print": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
+    "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
+    "last_attempt": "2026-12-23T08:01:26.652092+00:00"
   }
 }
