@@ -9701,5 +9701,46 @@
       "credit": "Winsor McCay / Wikimedia Commons (Public Domain)",
       "checked_on": "2026-12-17"
     }
+  },
+  {
+    "id": "sun-holmes-stereoscope-1859",
+    "topic_key": "holmes-stereoscope-1859",
+    "weekday": 6,
+    "episode_guid": "",
+    "category": "映画トリビア研究所",
+    "title": "映画以前、家庭で楽しまれた3D写真",
+    "posts": [
+      "3D映像を家庭で楽しむ文化は、映画の誕生よりも古い。1859年、医師で詩人のオリバー・ウェンデル・ホームズは手持ち式の立体写真鑑賞器を考案した。#まこの映画小話",
+      "左右の目に少し異なる写真を見せることで、平面の写真が奥行きを持って見える。掲載画像はホームズ式立体鏡の復刻品だ。",
+      "19世紀後半には立体写真が家庭に普及し、観光地などの写真カードが通信販売や店頭で売られた。学校でも教材として使われたという。",
+      "動く映像ではないが、遠い場所を目の前に感じさせる娯楽だった。映画史を鑑賞体験の歴史として考えるなら、こうした家庭の光学玩具にも注目したい。"
+    ],
+    "sources": [
+      {
+        "name": "Library of Congress: Stereograph Cards — About this Collection",
+        "url": "https://www.loc.gov/collections/stereograph-cards/about-this-collection/",
+        "supports": "左右の写真による立体視、1859年のホームズの手持ち式鑑賞器、19世紀末の家庭での普及、通信販売や教育利用。 "
+      },
+      {
+        "name": "Wikimedia Commons: Holmes stereoscope.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Holmes_stereoscope.jpg",
+        "supports": "2006年撮影の復刻器具の写真、作者Davepape、世界的なPD宣言とCC0。"
+      }
+    ],
+    "review_status": "source_checked",
+    "checked_on": "2026-12-16",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "related_object",
+      "asset_title": "Holmes stereoscope (reproduction), photograph 2006",
+      "relation": "1859年に考案された形式の復刻立体鏡と写真カード。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Holmes_stereoscope.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Holmes_stereoscope.jpg",
+      "license": "CC0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Holmes_stereoscope.jpg",
+      "rights_basis": "作者による世界的PD宣言とCC0、商用利用可の明記を確認。日本を含む。原画像リンクを開き表示確認。",
+      "credit": "Davepape / Wikimedia Commons (CC0)",
+      "checked_on": "2026-12-16"
+    }
   }
 ]
