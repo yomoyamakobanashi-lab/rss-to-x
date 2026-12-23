@@ -449,6 +449,12 @@
         "buffer_id": "6b2b475a26d3a0dbe562eed5",
         "external_link": "https://twitter.com/_macobana/status/2135586304339460515",
         "confirmed_at": "2026-12-23T13:00:27.995778+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "wed-bicycle-thieves-street",
+        "status": "reserved",
+        "reserved_at": "2026-12-23T22:00:53.884033+09:00"
       }
     }
   },
@@ -473,7 +479,8 @@
     "sat-alien-giger-art",
     "sun-wilhelm-scream",
     "mon-war-of-worlds-radio-myth",
-    "tue-watergate-evidence"
+    "tue-watergate-evidence",
+    "wed-bicycle-thieves-street"
   ],
   "start_jst": "2026-12-01"
 }
