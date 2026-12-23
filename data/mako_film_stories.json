@@ -9568,5 +9568,46 @@
       "credit": "The Metropolitan Museum of Art, Gift of Ed and Pieper Dittus, 2013 (2013.136), CC0 1.0",
       "checked_on": "2026-12-15"
     }
+  },
+  {
+    "id": "sun-eiffel-elevator-film-length",
+    "topic_key": "eiffel-elevator-film-length",
+    "weekday": 6,
+    "episode_guid": "",
+    "category": "映画トリビア研究所",
+    "title": "エッフェル塔の映画には片道版があった",
+    "posts": [
+      "1900年、エッフェル塔の昇降機から撮った映画には、上昇と下降を収めた版と、上昇だけの版が用意されていた。#まこの映画小話",
+      "米国議会図書館が紹介する1901年のエジソン社カタログによれば、カメラは昇降機の上部に置かれた。上昇するにつれて万博会場の景色が広がる。",
+      "カタログでは往復版は200フィートで30ドル。上昇だけなら125フィートの版も注文できた。掲載画像は1889年の塔の昇降機機構を写した別資料。",
+      "ここからは解釈。映画の長さは作品の固定的な属性ではなく、上映者が購入時に選べる商品仕様でもあった。観客が体験する仮想の旅にも、片道と往復があったわけだ。"
+    ],
+    "sources": [
+      {
+        "name": "Library of Congress: Scene from the elevator ascending Eiffel Tower",
+        "url": "https://www.loc.gov/item/00694299?embed=resources",
+        "supports": "1900年7月撮影。1901年のエジソン社カタログには昇降機上部から撮影、全行程200フィート30ドル、上昇のみ125フィートと記載。"
+      },
+      {
+        "name": "Library of Congress / Wikimedia Commons: Eiffel Tower machinery",
+        "url": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_machinery_with_man_beside_wheel_that_raises_elevator,_during_Paris_Exposition.jpg",
+        "supports": "1889年の昇降機機構の写真、作者不詳、Public Domain Mark。"
+      }
+    ],
+    "review_status": "source_checked",
+    "checked_on": "2026-12-18",
+    "related_image": {
+      "status": "rights_checked",
+      "asset_kind": "archival_photo",
+      "asset_title": "Eiffel Tower machinery with man beside wheel that raises elevator (1889)",
+      "relation": "撮影対象であるエッフェル塔の昇降機機構を示す1889年の写真。1900年の映画の場面写真ではない。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_machinery_with_man_beside_wheel_that_raises_elevator,_during_Paris_Exposition.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Eiffel_Tower_machinery_with_man_beside_wheel_that_raises_elevator%2C_during_Paris_Exposition.jpg",
+      "license": "public_domain",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_machinery_with_man_beside_wheel_that_raises_elevator,_during_Paris_Exposition.jpg",
+      "rights_basis": "1889年の作者不詳の写真。CommonsのPD-oldおよびPublic Domain Mark表示。日本の旧法写真保護期間は戦時加算を考慮しても満了。原画像JPEG直接表示確認済み。",
+      "credit": "Library of Congress, Prints and Photographs Division, cph.3b51520 / Wikimedia Commons (Public Domain)",
+      "checked_on": "2026-12-18"
+    }
   }
 ]
