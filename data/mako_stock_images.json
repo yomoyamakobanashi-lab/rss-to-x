@@ -1,87 +1,45 @@
 {
-  "sun-thaumatrope-bird-cage": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
-    "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
-    "last_attempt": "2026-12-23T15:01:07.872743+00:00"
-  },
-  "tue-melies-devil-christmas-1896": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
-    "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
-    "last_attempt": "2026-12-23T15:01:07.970270+00:00"
-  },
-  "wed-edison-boxing-cats-1894": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
-    "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
-    "last_attempt": "2026-12-23T15:01:08.042384+00:00"
-  },
-  "tue-melies-four-heads-1898": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
-    "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
-    "last_attempt": "2026-12-23T15:01:08.122847+00:00"
-  },
-  "tue-melies-rubber-head-1901": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
-    "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
-    "last_attempt": "2026-12-23T15:01:08.261519+00:00"
-  },
-  "thu-kinetophone-1913-sync": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
-    "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
-    "last_attempt": "2026-12-23T15:01:08.405951+00:00"
-  },
   "tue-hayward-empire-camera-case": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
     "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
-    "last_attempt": "2026-12-23T13:04:50.652618+00:00"
+    "last_attempt": "2026-12-23T16:00:45.534801+00:00"
   },
   "sun-muybridge-elephant-plate-733": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Eadweard_Muybridge%2C_Animal_Locomotion%2C_Plate_733%2C_1887%2C_NGA_136541.jpg",
     "digest": "83b5fa03c85b96a48951af668165272060f924d9fa04e7846cd10e4441e99ba5",
-    "last_attempt": "2026-12-23T13:05:00.940473+00:00"
+    "last_attempt": "2026-12-23T16:00:45.814614+00:00"
   },
   "sun-robertson-phantasmagoria-rear-projection": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/M%C3%A9moires_r%C3%A9cr%C3%A9atifs%2C_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_%28vol._1_frontispiece%29.jpg",
     "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
-    "last_attempt": "2026-12-23T14:01:04.299512+00:00"
+    "last_attempt": "2026-12-23T16:00:46.043042+00:00"
   },
   "sun-reynaud-live-music": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
     "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
-    "last_attempt": "2026-12-23T14:01:04.670273+00:00"
+    "last_attempt": "2026-12-23T16:00:46.315368+00:00"
   },
   "sun-muybridge-stairs-sequence-editing": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Eadweard_Muybridge%2C_Plate_Number_504._Ascending_and_descending_stairs%2C_1887%2C_NGA_166941.jpg/960px-Eadweard_Muybridge%2C_Plate_Number_504._Ascending_and_descending_stairs%2C_1887%2C_NGA_166941.jpg",
     "digest": "063e2f87fcfdd3a74e6af48f7b889cd05e0013159af6692f45c811263c0ff745",
-    "last_attempt": "2026-12-23T14:01:05.049136+00:00"
+    "last_attempt": "2026-12-23T16:00:46.540704+00:00"
   },
   "wed-scorsese-flatiron-paper-print": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
     "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
-    "last_attempt": "2026-12-23T14:01:05.245055+00:00"
+    "last_attempt": "2026-12-23T16:00:46.692808+00:00"
   },
   "tue-rowlandson-state-magic-lantern-1783": {
     "status": "verified_existing_asset",
@@ -174,11 +132,46 @@
     "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
     "last_attempt": "2026-12-23T14:51:01.537149+00:00"
   },
-  "sun-mary-stuart-stop-substitution": {
+  "sun-thaumatrope-bird-cage": {
     "status": "verified_existing_asset",
     "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/MaryExecution.jpg",
-    "digest": "fb91ccc03c480d71d7fa6751d68d0f3ec88faf8d27dfb59d9599f7df2d59a960",
-    "last_attempt": "2026-12-23T14:51:01.553186+00:00"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
+    "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
+    "last_attempt": "2026-12-23T15:01:07.872743+00:00"
+  },
+  "tue-melies-devil-christmas-1896": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
+    "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
+    "last_attempt": "2026-12-23T15:01:07.970270+00:00"
+  },
+  "wed-edison-boxing-cats-1894": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
+    "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
+    "last_attempt": "2026-12-23T15:01:08.042384+00:00"
+  },
+  "tue-melies-four-heads-1898": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
+    "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
+    "last_attempt": "2026-12-23T15:01:08.122847+00:00"
+  },
+  "tue-melies-rubber-head-1901": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
+    "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
+    "last_attempt": "2026-12-23T15:01:08.261519+00:00"
+  },
+  "thu-kinetophone-1913-sync": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
+    "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
+    "last_attempt": "2026-12-23T15:01:08.405951+00:00"
   }
 }
