@@ -464,8 +464,11 @@
       "companion": {
         "kind": "podcast",
         "key": "podcast:ee9cf80884a30dee74356c4f4210860f14a3fb89c0e3679f5468b64bb7cad8e5",
-        "status": "reserved",
-        "reserved_at": "2026-12-24T16:55:01.234147+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-24T16:55:01.234147+09:00",
+        "buffer_id": "6b2ccfd7a67e7d5caa7ba2a3",
+        "external_link": "https://twitter.com/_macobana/status/2136007733916619079",
+        "confirmed_at": "2026-12-24T16:55:04.562136+09:00"
       }
     }
   },
