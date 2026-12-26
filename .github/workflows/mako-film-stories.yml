@@ -2,7 +2,8 @@ name: Mako film stories and daily companion
 
 on:
   schedule:
-    - cron: '2,17,32,47 * * * *'
+    # JST 12:02/12:17/12:32 and 21:02/21:17/21:32; retain retries for delayed slots.
+    - cron: '2,17,32 3,12 * * *'
   push:
     branches: [main]
     paths: [state_mako_recovery_request.json]
