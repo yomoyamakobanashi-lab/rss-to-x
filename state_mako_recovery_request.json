@@ -1,6 +1,6 @@
 {
-  "date_jst": "2026-12-23",
+  "date_jst": "2026-12-26",
   "slot": "story",
-  "reason": "Missed evening schedule. Story unreserved after 21:30 JST, all prior sends resolved, and unified plus legacy posting Actions are idle.",
-  "requested_at_jst": "2026-12-23T21:59:00+09:00"
+  "reason": "Evening schedule not observed after 21:30 JST. Story slot unreserved and prior submissions resolved; posting workflows idle.",
+  "requested_at_jst": "2026-12-26T22:15:07+09:00"
 }
