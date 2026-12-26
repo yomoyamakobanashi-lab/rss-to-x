@@ -491,6 +491,12 @@
         "buffer_id": "6b2f62b99150bd720a90d87b",
         "external_link": "https://twitter.com/_macobana/status/2136715204008329609",
         "confirmed_at": "2026-12-26T15:46:18.619444+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "sat-safety-last-glasses",
+        "status": "reserved",
+        "reserved_at": "2026-12-26T22:17:08.007008+09:00"
       }
     }
   },
@@ -516,7 +522,8 @@
     "sun-wilhelm-scream",
     "mon-war-of-worlds-radio-myth",
     "tue-watergate-evidence",
-    "wed-bicycle-thieves-street"
+    "wed-bicycle-thieves-street",
+    "sat-safety-last-glasses"
   ],
   "start_jst": "2026-12-01"
 }
