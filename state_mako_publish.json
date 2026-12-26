@@ -495,8 +495,11 @@
       "story": {
         "kind": "story",
         "key": "sat-safety-last-glasses",
-        "status": "reserved",
-        "reserved_at": "2026-12-26T22:17:08.007008+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-26T22:17:08.007008+09:00",
+        "buffer_id": "6b2fbe56b240e18b87f2c0c7",
+        "external_link": "https://twitter.com/_macobana/status/2136813575167492104",
+        "confirmed_at": "2026-12-26T22:17:13.572195+09:00"
       }
     }
   },
