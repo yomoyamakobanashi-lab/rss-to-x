@@ -515,8 +515,11 @@
       "story": {
         "kind": "story",
         "key": "sun-toy-story-pizza-planet",
-        "status": "reserved",
-        "reserved_at": "2026-12-27T22:16:35.655158+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-27T22:16:35.655158+09:00",
+        "buffer_id": "6b310fb57b4f623d926ec9c9",
+        "external_link": "https://twitter.com/_macobana/status/2137175825480814771",
+        "confirmed_at": "2026-12-27T22:16:40.742786+09:00"
       }
     }
   },
