@@ -511,6 +511,12 @@
         "buffer_id": "6b30ce187c55a0d32589e0ab",
         "external_link": "https://twitter.com/_macobana/status/2137105370136907973",
         "confirmed_at": "2026-12-27T17:36:41.783638+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "sun-toy-story-pizza-planet",
+        "status": "reserved",
+        "reserved_at": "2026-12-27T22:16:35.655158+09:00"
       }
     }
   },
@@ -537,7 +543,8 @@
     "mon-war-of-worlds-radio-myth",
     "tue-watergate-evidence",
     "wed-bicycle-thieves-street",
-    "sat-safety-last-glasses"
+    "sat-safety-last-glasses",
+    "sun-toy-story-pizza-planet"
   ],
   "start_jst": "2026-12-01"
 }
