@@ -506,8 +506,11 @@
       "companion": {
         "kind": "archive",
         "key": "archive:55722a7d-c230-420a-bee5-8a52a85f2500",
-        "status": "reserved",
-        "reserved_at": "2026-12-27T17:36:38.505762+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-27T17:36:38.505762+09:00",
+        "buffer_id": "6b30ce187c55a0d32589e0ab",
+        "external_link": "https://twitter.com/_macobana/status/2137105370136907973",
+        "confirmed_at": "2026-12-27T17:36:41.783638+09:00"
       }
     }
   },
