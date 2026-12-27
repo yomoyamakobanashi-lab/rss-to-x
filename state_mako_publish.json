@@ -501,6 +501,14 @@
         "external_link": "https://twitter.com/_macobana/status/2136813575167492104",
         "confirmed_at": "2026-12-26T22:17:13.572195+09:00"
       }
+    },
+    "2026-12-27": {
+      "companion": {
+        "kind": "archive",
+        "key": "archive:55722a7d-c230-420a-bee5-8a52a85f2500",
+        "status": "reserved",
+        "reserved_at": "2026-12-27T17:36:38.505762+09:00"
+      }
     }
   },
   "used_story_ids": [
