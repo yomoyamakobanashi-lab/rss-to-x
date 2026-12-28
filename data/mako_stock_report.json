@@ -94,14 +94,56 @@
   },
   "sun-muybridge-waltzing-disc": {
     "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
-    "status": "image_review_or_download_required",
+    "status": "ready",
     "image": {
-      "status": "hold",
-      "reason": "Approved image currently unavailable",
+      "status": "verified_existing_asset",
+      "field": "related_image",
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
       "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
-      "last_attempt": "2026-12-28T05:59:11.557608+00:00"
+      "last_attempt": "2026-12-28T16:16:52.322909+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:02.461018+00:00"
+    "last_attempt": "2026-12-28T16:16:53.845217+00:00",
+    "draft": {
+      "id": "sun-muybridge-waltzing-disc",
+      "topic_key": "muybridge-waltzing-disc",
+      "weekday": 6,
+      "episode_guid": "",
+      "category": "映画トリビア研究所",
+      "title": "動きを描く写真家が作った踊る円盤",
+      "posts": [
+        "馬の連続写真で知られるマイブリッジは、踊る二人を描いた彩色石版画も残している。1893年頃の回転円盤だ。#まこの映画小話",
+        "米国議会図書館の目録によれば、円盤を回すことで二人が踊っているような錯視を生む。資料には35番という番号も記されている。",
+        "この資料の媒体は写真ではなく彩色石版画。動きを記録する写真家が、印刷された絵によって動きの感覚を作り出した点が興味深い。",
+        "映画の魅力は現実の動きを保存することだけではない。静止した絵から存在しない動きを生み出すこともできる。この円盤は、その二つの営みの接点として読める。"
+      ],
+      "sources": [
+        {
+          "name": "Library of Congress: The zoopraxiscope - a couple waltzing",
+          "url": "https://www.loc.gov/item/00650865/",
+          "supports": "1893年頃、作者、彩色石版画、回転による舞踊の錯視、資料番号35、原資料からのデジタル複製。"
+        },
+        {
+          "name": "Wikimedia Commons: The zoopraxiscope - a couple waltzing",
+          "url": "https://commons.wikimedia.org/wiki/File:The_zoopraxiscope_-_a_couple_waltzing_LCCN00650865.jpg",
+          "supports": "作者没年1904年、米国および死後70年以下の国でPD、原資料の配布JPEG URL。"
+        }
+      ],
+      "review_status": "source_checked",
+      "checked_on": "2026-12-16",
+      "related_image": {
+        "status": "rights_checked",
+        "asset_kind": "historical_art",
+        "asset_title": "The zoopraxiscope - a couple waltzing (c.1893)",
+        "relation": "回転によって踊る二人の動きを表現する彩色石版画の円盤。",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_zoopraxiscope_-_a_couple_waltzing_LCCN00650865.jpg",
+        "image_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
+        "license": "public_domain",
+        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_zoopraxiscope_-_a_couple_waltzing_LCCN00650865.jpg",
+        "rights_basis": "1893年頃制作・米国登録、作者1904年没。CommonsのPD表示およびLOCの公開制限なしを確認。日本の旧保護期間と戦時加算を含め満了。原資料の忠実なデジタル複製。配布JPEG URLは資料本文で確認済み、実取得は既存pipelineで検証する。",
+        "credit": "Eadweard Muybridge / Library of Congress, LC-DIG-ppmsca-05949 (Public Domain)",
+        "checked_on": "2026-12-16"
+      }
+    }
   },
   "sun-holmes-stereoscope-1859": {
     "status": "duplicate_or_published"
@@ -116,7 +158,7 @@
       "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
       "last_attempt": "2026-12-28T06:07:19.064100+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:02.461523+00:00",
+    "last_attempt": "2026-12-28T16:16:53.900096+00:00",
     "draft": {
       "id": "sun-thaumatrope-bird-cage",
       "topic_key": "thaumatrope-bird-cage",
@@ -178,7 +220,7 @@
       "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
       "last_attempt": "2026-12-28T13:18:07.799727+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:02.517183+00:00",
+    "last_attempt": "2026-12-28T16:16:53.955184+00:00",
     "draft": {
       "id": "thu-kinetophone-1913-sync",
       "topic_key": "kinetophone-1913-sync",
@@ -236,7 +278,7 @@
       "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
       "last_attempt": "2026-12-28T13:20:01.451219+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:02.572478+00:00",
+    "last_attempt": "2026-12-28T16:16:54.009646+00:00",
     "draft": {
       "id": "sun-robertson-phantasmagoria-rear-projection",
       "topic_key": "robertson-phantasmagoria-rear-projection",
@@ -298,9 +340,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
       "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
-      "last_attempt": "2026-12-28T05:59:11.680400+00:00"
+      "last_attempt": "2026-12-28T16:16:52.461414+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:02.628792+00:00",
+    "last_attempt": "2026-12-28T16:16:54.063952+00:00",
     "draft": {
       "id": "sun-sandow-kinetoscope-souvenir",
       "topic_key": "sandow-kinetoscope-souvenir",
@@ -359,9 +401,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg/1280px-Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg",
       "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
-      "last_attempt": "2026-12-28T06:07:18.403974+00:00"
+      "last_attempt": "2026-12-28T16:16:53.519770+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:02.684108+00:00",
+    "last_attempt": "2026-12-28T16:16:54.128764+00:00",
     "draft": {
       "id": "sun-paris-moving-boardwalk-camera",
       "topic_key": "paris-moving-boardwalk-camera",
@@ -438,7 +480,7 @@
       "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
       "last_attempt": "2026-12-28T13:18:07.598863+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:02.740806+00:00",
+    "last_attempt": "2026-12-28T16:16:54.184259+00:00",
     "draft": {
       "id": "tue-melies-four-heads-1898",
       "topic_key": "melies-four-heads-1898",
@@ -491,7 +533,7 @@
       "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
       "last_attempt": "2026-12-28T13:18:07.487543+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:02.797115+00:00",
+    "last_attempt": "2026-12-28T16:16:54.238607+00:00",
     "draft": {
       "id": "tue-melies-devil-christmas-1896",
       "topic_key": "melies-devil-christmas-1896",
@@ -539,7 +581,7 @@
       "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
       "last_attempt": "2026-12-28T13:18:07.621371+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:02.852402+00:00",
+    "last_attempt": "2026-12-28T16:16:54.292818+00:00",
     "draft": {
       "id": "tue-melies-rubber-head-1901",
       "topic_key": "melies-rubber-head-1901",
@@ -592,7 +634,7 @@
       "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
       "last_attempt": "2026-12-28T13:18:07.578320+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:02.908913+00:00",
+    "last_attempt": "2026-12-28T16:16:54.354123+00:00",
     "draft": {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
@@ -645,7 +687,7 @@
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
       "last_attempt": "2026-12-28T06:07:18.896025+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:02.964301+00:00",
+    "last_attempt": "2026-12-28T16:16:54.408215+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -698,7 +740,7 @@
       "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
       "last_attempt": "2026-12-28T13:20:02.110962+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:03.019832+00:00",
+    "last_attempt": "2026-12-28T16:16:54.462826+00:00",
     "draft": {
       "id": "tue-rowlandson-state-magic-lantern-1783",
       "topic_key": "rowlandson-state-magic-lantern-1783",
@@ -742,57 +784,7 @@
     }
   },
   "sun-muybridge-parasol-gesture": {
-    "digest": "3ae330c2bbe9252158ea15fc9bd5760b55b821e3cccd409228e4f90bcd464214",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/268623/635256/main-image",
-      "digest": "3ae330c2bbe9252158ea15fc9bd5760b55b821e3cccd409228e4f90bcd464214",
-      "last_attempt": "2026-12-28T05:59:12.630567+00:00"
-    },
-    "last_attempt": "2026-12-28T13:20:03.075728+00:00",
-    "draft": {
-      "id": "sun-muybridge-parasol-gesture",
-      "topic_key": "muybridge-parasol-gesture",
-      "weekday": 6,
-      "episode_guid": "",
-      "category": "映画トリビア研究所",
-      "title": "日傘を開くだけで、映像になる",
-      "posts": [
-        "日傘を開く。ただそれだけの動作を、映画誕生以前の写真家は一枚ずつ分解していた。#まこの映画小話",
-        "マイブリッジの1887年刊行の連続写真、図版38。日傘を開く女性の動きが、横と背後からの写真で並べられている。",
-        "彼の動作研究は700点を超え、動物の運動だけでなく日常の仕草も対象にした。メトロポリタン美術館は、科学的観察と芸術的探究の両面を指摘している。",
-        "ここからは解釈。映画の演技は大げさな身振りだけではない。傘を開くような小さな動作にも、時間の流れや人物の存在感を表現する可能性がある。"
-      ],
-      "sources": [
-        {
-          "name": "The Metropolitan Museum of Art: Woman Opening Parasol",
-          "url": "https://www.metmuseum.org/art/collection/search/268623",
-          "supports": "撮影1883–86年、1887年印刷、図版38、日傘を開く動作の側面・背面の連続写真、Public Domain表示と商用利用条件。"
-        },
-        {
-          "name": "The Metropolitan Museum of Art: Boys Playing Leap Frog",
-          "url": "https://www.metmuseum.org/art/collection/search/268638",
-          "supports": "Animal Locomotionの700点超の動作研究、日常動作も対象、科学と芸術の双方を目的とし、視認性のため再構成された例がある。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-20",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "historical_art",
-        "asset_title": "Woman Opening Parasol, Plate 38",
-        "relation": "日傘を開く動作を側面と背面から記録した実物の連続写真。",
-        "source_url": "https://www.metmuseum.org/art/collection/search/268623",
-        "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/268623/635256/main-image",
-        "license": "public_domain",
-        "rights_evidence_url": "https://www.metmuseum.org/art/collection/search/268623",
-        "rights_basis": "作品ページにPublic Domainと商用・非商用の無制限利用を明記。1887年刊行、作者1904年没、日本の旧保護期間と英国戦時加算を考慮しても満了。原画像を直接表示確認。",
-        "credit": "Eadweard Muybridge / The Metropolitan Museum of Art, Gift of the Philadelphia Commercial Museum, 1938",
-        "checked_on": "2026-12-20"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "wed-scorsese-flatiron-paper-print": {
     "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
@@ -804,7 +796,7 @@
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
       "last_attempt": "2026-12-28T13:20:01.893212+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:03.130956+00:00",
+    "last_attempt": "2026-12-28T16:16:54.518027+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
@@ -857,7 +849,7 @@
       "digest": "063e2f87fcfdd3a74e6af48f7b889cd05e0013159af6692f45c811263c0ff745",
       "last_attempt": "2026-12-28T13:20:01.791919+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:03.186807+00:00",
+    "last_attempt": "2026-12-28T16:16:54.572294+00:00",
     "draft": {
       "id": "sun-muybridge-stairs-sequence-editing",
       "topic_key": "muybridge-stairs-sequence-editing",
@@ -913,9 +905,9 @@
       "field": "related_image",
       "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
       "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
-      "last_attempt": "2026-12-28T06:07:18.319673+00:00"
+      "last_attempt": "2026-12-28T16:16:53.359040+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:03.242339+00:00",
+    "last_attempt": "2026-12-28T16:16:54.626617+00:00",
     "draft": {
       "id": "sun-paris-cries-magic-lantern-1737",
       "topic_key": "paris-cries-magic-lantern-1737",
@@ -968,7 +960,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-28T13:18:08.068755+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:03.297959+00:00",
+    "last_attempt": "2026-12-28T16:16:54.680970+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -1016,7 +1008,7 @@
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
       "last_attempt": "2026-12-28T13:20:01.682894+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:03.353457+00:00",
+    "last_attempt": "2026-12-28T16:16:54.735676+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -1074,7 +1066,7 @@
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
       "last_attempt": "2026-12-28T13:20:02.248400+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:03.409912+00:00",
+    "last_attempt": "2026-12-28T16:16:54.789804+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -1130,9 +1122,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-      "last_attempt": "2026-12-28T06:07:18.457505+00:00"
+      "last_attempt": "2026-12-28T16:16:53.581995+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:03.470488+00:00",
+    "last_attempt": "2026-12-28T16:16:54.844755+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -1188,9 +1180,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-      "last_attempt": "2026-12-28T06:07:18.502293+00:00"
+      "last_attempt": "2026-12-28T16:16:53.638913+00:00"
     },
-    "last_attempt": "2026-12-28T13:20:03.525673+00:00",
+    "last_attempt": "2026-12-28T16:16:54.899538+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
