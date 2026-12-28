@@ -535,8 +535,11 @@
       "story": {
         "kind": "story",
         "key": "mon-frankenstein-galvanism",
-        "status": "reserved",
-        "reserved_at": "2026-12-28T22:17:06.461813+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-28T22:17:06.461813+09:00",
+        "buffer_id": "6b32616308cb2b40c115cb21",
+        "external_link": "https://twitter.com/_macobana/status/2137538408595550313",
+        "confirmed_at": "2026-12-28T22:17:29.852121+09:00"
       }
     }
   },
