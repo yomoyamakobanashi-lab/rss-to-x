@@ -555,8 +555,11 @@
       "story": {
         "kind": "story",
         "key": "tue-v-vendetta-fawkes-symbol",
-        "status": "reserved",
-        "reserved_at": "2026-12-29T22:16:56.723306+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-29T22:16:56.723306+09:00",
+        "buffer_id": "6b33b2caee76f8b08ef36a47",
+        "external_link": "https://twitter.com/_macobana/status/2137900690471051689",
+        "confirmed_at": "2026-12-29T22:17:02.198306+09:00"
       }
     }
   },
