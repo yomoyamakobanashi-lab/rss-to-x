@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T02:10:51.623666+09:00",
+  "updated_at": "2026-12-30T07:08:33.317813+09:00",
   "quota": {
     "day_jst": "2026-12-30",
     "daily_added": 0,
@@ -28,7 +28,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "wed-cinderella-1899-dore-dissolve": {
@@ -39,7 +39,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "thu-toy-story-object-identity": {
@@ -50,7 +50,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "fri-babe-language-boundaries": {
@@ -61,7 +61,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "wed-james-peach-fifty-models": {
@@ -72,7 +72,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "thu-witch-uncertainty-faith": {
@@ -83,7 +83,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "wed-aladdin-throne-room-shapes": {
@@ -94,7 +94,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "fri-mummy-curse-newspapers": {
@@ -105,7 +105,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "fri-home-alone-cultural-preservation": {
@@ -116,7 +116,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "wed-home-alone-musical-counterpoint": {
@@ -127,7 +127,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "wed-thief-bagdad-many-directors": {
@@ -138,7 +138,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "fri-spy-kids-tuxedo-origin": {
@@ -149,7 +149,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "wed-reservoir-dogs-absent-heist": {
@@ -160,7 +160,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "fri-sacred-deer-revenge-justice": {
@@ -171,7 +171,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "fri-matrix-mediated-reality": {
@@ -182,7 +182,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-bttf-archive-reels": {
@@ -193,7 +193,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "fri-alien-workplace-contract": {
@@ -204,7 +204,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "thu-prometheus-invitation-inference": {
@@ -215,7 +215,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-tora-san-television-revival": {
@@ -226,7 +226,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "fri-call-me-by-your-name-scholarship": {
@@ -237,7 +237,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-kiss-1896-stage-screen": {
@@ -248,7 +248,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-great-train-robbery-variable-ending": {
@@ -259,7 +259,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-annabelle-hand-colored-film": {
@@ -270,7 +270,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-muybridge-horse-motion-analysis": {
@@ -281,7 +281,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-phenakistoscope-loop-animation": {
@@ -292,7 +292,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-reynaud-praxinoscope-mirrors": {
@@ -303,7 +303,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-kinetoscope-private-viewing": {
@@ -314,7 +314,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-fred-ott-sneeze-paper-preservation": {
@@ -325,7 +325,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-vitascope-edison-branding": {
@@ -336,7 +336,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-rarebit-fiend-dream-effects": {
@@ -347,7 +347,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-zoetrope-shared-animation": {
@@ -358,7 +358,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-reynaud-live-music": {
@@ -369,7 +369,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-marey-fremont-blacksmith-motion": {
@@ -380,7 +380,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-mary-stuart-stop-substitution": {
@@ -391,7 +391,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "tue-hayward-empire-camera-case": {
@@ -402,7 +402,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-eglinton-tournament-magic-lantern": {
@@ -413,7 +413,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-muybridge-waltzing-disc": {
@@ -432,7 +432,7 @@
         "reason": "Approved image currently unavailable",
         "repair_level": "redesign"
       },
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-paris-cries-magic-lantern-1737": {
@@ -443,7 +443,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-holmes-stereoscope-1859": {
@@ -454,7 +454,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-thaumatrope-bird-cage": {
@@ -465,7 +465,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-alice-1903-family-cast": {
@@ -476,7 +476,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "thu-kinetophone-1913-sync": {
@@ -487,7 +487,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-robertson-phantasmagoria-rear-projection": {
@@ -498,7 +498,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-linnett-kineograph-thumb-cinema": {
@@ -509,7 +509,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-gertie-live-stage-animation": {
@@ -520,7 +520,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-sandow-kinetoscope-souvenir": {
@@ -531,7 +531,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-muybridge-cat-gait-transition": {
@@ -542,7 +542,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-paris-moving-boardwalk-camera": {
@@ -553,7 +553,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-eiffel-elevator-film-length": {
@@ -564,7 +564,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-buffalo-night-panorama-wait": {
@@ -575,7 +575,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-luna-park-one-ski": {
@@ -586,7 +586,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-muybridge-elephant-plate-733": {
@@ -597,7 +597,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-muybridge-ostrich-walk-run": {
@@ -608,7 +608,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-muybridge-stairs-sequence-editing": {
@@ -619,7 +619,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-muybridge-horse-rear-view-633": {
@@ -630,7 +630,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "wed-scorsese-flatiron-paper-print": {
@@ -641,7 +641,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sat-magic-lantern-dissolving-views-pompeii": {
@@ -652,7 +652,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "sun-muybridge-parasol-gesture": {
@@ -663,7 +663,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "tue-rowlandson-state-magic-lantern-1783": {
@@ -674,7 +674,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "wed-edouart-parlor-lantern-music": {
@@ -685,7 +685,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "mon-talbot-negative-multiplication": {
@@ -696,7 +696,7 @@
       "ready_since": null,
       "stalled": false,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "tue-melies-four-heads-1898": {
@@ -707,7 +707,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "tue-melies-devil-christmas-1896": {
@@ -718,7 +718,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "tue-melies-rubber-head-1901": {
@@ -729,7 +729,7 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     },
     "wed-edison-boxing-cats-1894": {
@@ -740,13 +740,13 @@
       "ready_since": "2026-12-23T08:36:11.142773+09:00",
       "stalled": true,
       "incident": {},
-      "last_observed": "2026-12-30T02:10:51.623666+09:00",
+      "last_observed": "2026-12-30T07:08:33.317813+09:00",
       "isolated_digest": null
     }
   },
   "handoff": {
     "action": "create_connector_pr",
-    "main_sha": "a551ea9a5ac8a5373647f793a75bad7297d2a687",
+    "main_sha": "4c65206ddbabbb268e5119d30501c05689a6d539",
     "digests": {
       "sun-muybridge-waltzing-disc": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03"
     },
