@@ -551,6 +551,12 @@
         "buffer_id": "6b33648f540cfa94438dca51",
         "external_link": "https://twitter.com/_macobana/status/2137816687772655631",
         "confirmed_at": "2026-12-29T16:43:12.838040+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "tue-v-vendetta-fawkes-symbol",
+        "status": "reserved",
+        "reserved_at": "2026-12-29T22:16:56.723306+09:00"
       }
     }
   },
@@ -579,7 +585,8 @@
     "wed-bicycle-thieves-street",
     "sat-safety-last-glasses",
     "sun-toy-story-pizza-planet",
-    "mon-frankenstein-galvanism"
+    "mon-frankenstein-galvanism",
+    "tue-v-vendetta-fawkes-symbol"
   ],
   "start_jst": "2026-12-01"
 }
