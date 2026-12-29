@@ -1,10 +1,11 @@
 name: Mako independent stock pipeline
 on:
   schedule:
-    - cron: '13 * * * *'
+    # Daily fallback; normal stock handoff uses the existing wakeup push trigger.
+    - cron: '13 1 * * *'
   workflow_dispatch:
   workflow_run:
-    workflows: ["Mako visual accessibility audit", "Mako film stories and daily companion"]
+    workflows: ["Mako visual accessibility audit"]
     types: [completed]
   push:
     branches: [main]
