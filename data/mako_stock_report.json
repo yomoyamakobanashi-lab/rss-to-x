@@ -108,63 +108,7 @@
     "status": "duplicate_or_published"
   },
   "sun-thaumatrope-bird-cage": {
-    "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
-      "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
-      "last_attempt": "2026-12-30T21:43:34.254047+00:00"
-    },
-    "last_attempt": "2026-12-30T21:45:08.392574+00:00",
-    "draft": {
-      "id": "sun-thaumatrope-bird-cage",
-      "topic_key": "thaumatrope-bird-cage",
-      "weekday": 6,
-      "episode_guid": "",
-      "category": "映画トリビア研究所",
-      "title": "鳥を捕まえる、映画以前の視覚トリック",
-      "posts": [
-        "鳥の絵と空の鳥籠。別々の絵なのに、紙を回すだけで鳥が籠に入って見える。19世紀の光学玩具、ソーマトロープだ。#まこの映画小話",
-        "円盤の表裏に別々の絵を描き、左右の紐を使って高速で回転させる。英国科学博物館はこの玩具を1825年の医師ジョン・エアトン・パリスの発明として紹介している。",
-        "この玩具は二つの絵を重ねて見せるもの。映画の連続した動きとは区別したい。映像の運動知覚を単純に残像だけで説明する説にも、後の研究は疑問を投げかけている。",
-        "絵そのものではなく、見る人の知覚に仕掛けを施す。映画以前の玩具をそう捉えると、映像表現の歴史が少し違って見えてくる。",
-        "写真：Marcin Wichary, Humble beginnings, pt. 1（CC BY 2.0） https://creativecommons.org/licenses/by/2.0/"
-      ],
-      "sources": [
-        {
-          "name": "Museum of the Moving Image: Thaumatrope",
-          "url": "https://movingimage.org/collections/descriptions-for-gallery-objects/thaumatrope/",
-          "supports": "鳥と籠の両面図、回転による融合、19世紀の光学玩具と視覚理論の再検討。"
-        },
-        {
-          "name": "Science Museum Group: Movie-Pictures The Latest Novelty",
-          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8085499",
-          "supports": "1825年のParisへの帰属、両面の絵を回転させる玩具の構造。"
-        },
-        {
-          "name": "Wikimedia Commons: Humble beginnings, pt. 1",
-          "url": "https://commons.wikimedia.org/wiki/File:Humble_beginnings,_pt._1_(2150574179)_(2).jpg",
-          "supports": "2007年撮影、作者、CC BY 2.0とFlickrライセンス確認記録。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-16",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "related_object",
-        "asset_title": "Humble beginnings, pt. 1 (2150574179) (2).jpg",
-        "relation": "鳥籠の絵を備えたソーマトロープの展示写真。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Humble_beginnings,_pt._1_(2150574179)_(2).jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
-        "license": "CC BY 2.0",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Humble_beginnings,_pt._1_(2150574179)_(2).jpg",
-        "rights_basis": "CommonsのFlickr確認済みCC BY 2.0 Generic。日本を含む商用利用可、作者・題名・出典・ライセンス明示、改変時は明示。原画像表示確認。",
-        "credit": "Marcin Wichary, Humble beginnings, pt. 1 / Wikimedia Commons / CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
-        "checked_on": "2026-12-16"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "sun-alice-1903-family-cast": {
     "status": "duplicate_or_published"
@@ -177,9 +121,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
       "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
-      "last_attempt": "2026-12-30T21:45:06.570446+00:00"
+      "last_attempt": "2026-12-30T22:59:26.604686+00:00"
     },
-    "last_attempt": "2026-12-30T21:45:08.424606+00:00",
+    "last_attempt": "2026-12-30T22:59:26.735301+00:00",
     "draft": {
       "id": "thu-kinetophone-1913-sync",
       "topic_key": "kinetophone-1913-sync",
@@ -283,9 +227,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
       "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
-      "last_attempt": "2026-12-30T21:43:34.828344+00:00"
+      "last_attempt": "2026-12-30T22:59:26.446637+00:00"
     },
-    "last_attempt": "2026-12-30T21:45:08.455766+00:00",
+    "last_attempt": "2026-12-30T22:59:26.765837+00:00",
     "draft": {
       "id": "tue-melies-four-heads-1898",
       "topic_key": "melies-four-heads-1898",
@@ -336,9 +280,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
       "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
-      "last_attempt": "2026-12-30T21:43:34.464739+00:00"
+      "last_attempt": "2026-12-30T22:59:26.385973+00:00"
     },
-    "last_attempt": "2026-12-30T21:45:08.487533+00:00",
+    "last_attempt": "2026-12-30T22:59:26.794963+00:00",
     "draft": {
       "id": "tue-melies-devil-christmas-1896",
       "topic_key": "melies-devil-christmas-1896",
@@ -384,9 +328,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
       "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
-      "last_attempt": "2026-12-30T21:43:35.036282+00:00"
+      "last_attempt": "2026-12-30T22:59:26.501697+00:00"
     },
-    "last_attempt": "2026-12-30T21:45:08.518994+00:00",
+    "last_attempt": "2026-12-30T22:59:26.823960+00:00",
     "draft": {
       "id": "tue-melies-rubber-head-1901",
       "topic_key": "melies-rubber-head-1901",
@@ -437,9 +381,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
       "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
-      "last_attempt": "2026-12-30T21:43:34.634558+00:00"
+      "last_attempt": "2026-12-30T22:59:26.416335+00:00"
     },
-    "last_attempt": "2026-12-30T21:45:08.550483+00:00",
+    "last_attempt": "2026-12-30T22:59:26.852500+00:00",
     "draft": {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
@@ -490,9 +434,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
-      "last_attempt": "2026-12-30T21:43:33.866773+00:00"
+      "last_attempt": "2026-12-30T22:59:26.305800+00:00"
     },
-    "last_attempt": "2026-12-30T21:45:08.581106+00:00",
+    "last_attempt": "2026-12-30T22:59:26.883611+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -545,7 +489,7 @@
       "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
       "last_attempt": "2026-12-30T21:45:07.551056+00:00"
     },
-    "last_attempt": "2026-12-30T21:45:08.611885+00:00",
+    "last_attempt": "2026-12-30T22:59:26.919945+00:00",
     "draft": {
       "id": "tue-rowlandson-state-magic-lantern-1783",
       "topic_key": "rowlandson-state-magic-lantern-1783",
@@ -598,7 +542,7 @@
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
       "last_attempt": "2026-12-30T21:45:07.131519+00:00"
     },
-    "last_attempt": "2026-12-30T21:45:08.642819+00:00",
+    "last_attempt": "2026-12-30T22:59:26.948288+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
@@ -651,7 +595,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-30T21:45:06.911374+00:00"
     },
-    "last_attempt": "2026-12-30T21:45:08.674165+00:00",
+    "last_attempt": "2026-12-30T22:59:26.977437+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -699,7 +643,7 @@
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
       "last_attempt": "2026-12-30T21:45:07.891520+00:00"
     },
-    "last_attempt": "2026-12-30T21:45:08.705199+00:00",
+    "last_attempt": "2026-12-30T22:59:27.007319+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -757,7 +701,7 @@
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
       "last_attempt": "2026-12-30T21:45:08.042413+00:00"
     },
-    "last_attempt": "2026-12-30T21:45:08.736176+00:00",
+    "last_attempt": "2026-12-30T22:59:27.036262+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
