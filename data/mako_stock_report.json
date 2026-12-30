@@ -111,7 +111,7 @@
       "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
       "last_attempt": "2026-12-30T09:42:09.859079+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:14.236081+00:00",
+    "last_attempt": "2026-12-30T09:58:02.068830+00:00",
     "draft": {
       "id": "sun-thaumatrope-bird-cage",
       "topic_key": "thaumatrope-bird-cage",
@@ -173,7 +173,7 @@
       "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
       "last_attempt": "2026-12-30T09:44:13.844486+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:14.295369+00:00",
+    "last_attempt": "2026-12-30T09:58:02.114032+00:00",
     "draft": {
       "id": "thu-kinetophone-1913-sync",
       "topic_key": "kinetophone-1913-sync",
@@ -231,7 +231,7 @@
       "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
       "last_attempt": "2026-12-30T09:44:14.025948+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:14.350669+00:00",
+    "last_attempt": "2026-12-30T09:58:02.159075+00:00",
     "draft": {
       "id": "sun-robertson-phantasmagoria-rear-projection",
       "topic_key": "robertson-phantasmagoria-rear-projection",
@@ -293,9 +293,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
       "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
-      "last_attempt": "2026-12-30T09:42:08.584696+00:00"
+      "last_attempt": "2026-12-30T09:58:01.690801+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:14.405976+00:00",
+    "last_attempt": "2026-12-30T09:58:02.203181+00:00",
     "draft": {
       "id": "sun-sandow-kinetoscope-souvenir",
       "topic_key": "sandow-kinetoscope-souvenir",
@@ -389,7 +389,7 @@
       "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
       "last_attempt": "2026-12-30T09:44:13.752215+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:14.462311+00:00",
+    "last_attempt": "2026-12-30T09:58:02.247815+00:00",
     "draft": {
       "id": "tue-melies-four-heads-1898",
       "topic_key": "melies-four-heads-1898",
@@ -442,7 +442,7 @@
       "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
       "last_attempt": "2026-12-30T09:42:10.060554+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:14.517845+00:00",
+    "last_attempt": "2026-12-30T09:58:02.294394+00:00",
     "draft": {
       "id": "tue-melies-devil-christmas-1896",
       "topic_key": "melies-devil-christmas-1896",
@@ -490,7 +490,7 @@
       "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
       "last_attempt": "2026-12-30T09:44:13.783961+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:14.573196+00:00",
+    "last_attempt": "2026-12-30T09:58:02.348074+00:00",
     "draft": {
       "id": "tue-melies-rubber-head-1901",
       "topic_key": "melies-rubber-head-1901",
@@ -543,7 +543,7 @@
       "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
       "last_attempt": "2026-12-30T09:44:13.682652+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:14.627876+00:00",
+    "last_attempt": "2026-12-30T09:58:02.400356+00:00",
     "draft": {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
@@ -596,7 +596,7 @@
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
       "last_attempt": "2026-12-30T09:42:09.402301+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:14.682761+00:00",
+    "last_attempt": "2026-12-30T09:58:02.447378+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -647,9 +647,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
       "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
-      "last_attempt": "2026-12-30T06:40:06.355344+00:00"
+      "last_attempt": "2026-12-30T09:58:01.535248+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:14.737129+00:00",
+    "last_attempt": "2026-12-30T09:58:02.509294+00:00",
     "draft": {
       "id": "tue-rowlandson-state-magic-lantern-1783",
       "topic_key": "rowlandson-state-magic-lantern-1783",
@@ -700,9 +700,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
-      "last_attempt": "2026-12-30T06:40:06.177971+00:00"
+      "last_attempt": "2026-12-30T09:58:01.366473+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:14.792400+00:00",
+    "last_attempt": "2026-12-30T09:58:02.554300+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
@@ -755,7 +755,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-30T09:44:13.933068+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:14.846981+00:00",
+    "last_attempt": "2026-12-30T09:58:02.599157+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -801,9 +801,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mus%C3%A9e_Gr%C3%A9vin%2C_Pantomimes_Lumineuses%2C_Th%C3%A9%C3%A2tre_optique_de_E._Reynaud%2C_musique_de_Gaston_Paulin_MET_DP358281.jpg",
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
-      "last_attempt": "2026-12-30T06:40:06.110456+00:00"
+      "last_attempt": "2026-12-30T09:58:01.234802+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:14.902081+00:00",
+    "last_attempt": "2026-12-30T09:58:02.643203+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -859,9 +859,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-      "last_attempt": "2026-12-30T06:40:06.411789+00:00"
+      "last_attempt": "2026-12-30T09:58:01.605064+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:14.957428+00:00",
+    "last_attempt": "2026-12-30T09:58:02.688875+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -910,62 +910,7 @@
     }
   },
   "sun-rarebit-fiend-dream-effects": {
-    "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
-      "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-      "last_attempt": "2026-12-30T09:42:08.736855+00:00"
-    },
-    "last_attempt": "2026-12-30T09:44:15.012582+00:00",
-    "draft": {
-      "id": "sun-rarebit-fiend-dream-effects",
-      "topic_key": "rarebit-fiend-dream-effects",
-      "weekday": 6,
-      "episode_guid": "",
-      "category": "映画トリビア研究所",
-      "title": "チーズの悪夢が映画の特殊効果を育てた",
-      "posts": [
-        "チーズを食べすぎた男の悪夢を描くため、1906年の映画は当時の特殊効果を総動員した。CGがない時代、夢はどう撮られたのか。#まこの映画小話",
-        "『Dream of a Rarebit Fiend』はウィンザー・マッケイの新聞漫画に着想を得た作品。チーズを使った料理を食べた人物が奇妙な悪夢を見るという設定を借りている。",
-        "映画では二重露光で街を揺らし、コマ撮りで靴を動かし、画面を分割して眠る男と小さな悪魔を同時に映した。特殊効果の制作には約二か月を要したという。",
-        "掲載画像は同じ漫画シリーズの1906年の別エピソード。路面電車が傾く悪夢が描かれる。漫画も映画も、日常の風景を変形させて主観的な体験を伝える表現として読める。"
-      ],
-      "sources": [
-        {
-          "name": "Library of Congress: Lauren Rabinovitz, Dream of a Rarebit Fiend",
-          "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/dream_rarebit.pdf",
-          "supports": "漫画の設定を借りた映画、二重露光・分割画面・ストップモーション、約二か月の制作期間。"
-        },
-        {
-          "name": "AFI Catalog: Dream of a Rarebit Fiend",
-          "url": "https://catalog.afi.com/Catalog/moviedetails/29091",
-          "supports": "1906年2月公開、エジソン社製作、ポーター監督、漫画に着想。"
-        },
-        {
-          "name": "Library of Congress: Dream of a rarebit fiend",
-          "url": "https://www.loc.gov/pictures/item/2005680624/",
-          "supports": "1906年の同シリーズ漫画原画、路面電車が傾く悪夢、作者と権利情報。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-13",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "historical_art",
-        "asset_title": "Winsor McCay, Dream of a rarebit fiend (1906)",
-        "relation": "映画の着想源となった漫画シリーズの同年の別エピソード。映画の直接の原作回ではない。",
-        "source_url": "https://www.loc.gov/pictures/item/2005680624/",
-        "image_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
-        "license": "public_domain",
-        "rights_evidence_url": "https://www.loc.gov/pictures/item/2005680624/",
-        "rights_basis": "LOCは1906年の原画、作者McCay（1934年没）、出版制限なし、原画からのデジタル複製と記載。日本でも死後70年と米国戦時加算を考慮して満了。JPEGを直接表示し確認。",
-        "credit": "Winsor McCay (Silas) / Library of Congress, LC-DIG-ppmsca-07860",
-        "checked_on": "2026-12-13"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "sun-vitascope-edison-branding": {
     "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
@@ -975,9 +920,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-      "last_attempt": "2026-12-30T09:42:08.837588+00:00"
+      "last_attempt": "2026-12-30T09:58:01.747491+00:00"
     },
-    "last_attempt": "2026-12-30T09:44:15.068068+00:00",
+    "last_attempt": "2026-12-30T09:58:02.734022+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
