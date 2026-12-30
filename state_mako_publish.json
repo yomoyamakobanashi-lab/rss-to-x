@@ -571,6 +571,12 @@
         "buffer_id": "6b347cf057756705bf93042f",
         "external_link": "https://twitter.com/_macobana/status/2138117743006167123",
         "confirmed_at": "2026-12-30T12:39:30.202290+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "wed-third-man-city",
+        "status": "reserved",
+        "reserved_at": "2026-12-30T21:38:54.895968+09:00"
       }
     }
   },
@@ -600,7 +606,8 @@
     "sat-safety-last-glasses",
     "sun-toy-story-pizza-planet",
     "mon-frankenstein-galvanism",
-    "tue-v-vendetta-fawkes-symbol"
+    "tue-v-vendetta-fawkes-symbol",
+    "wed-third-man-city"
   ],
   "start_jst": "2026-12-01"
 }
