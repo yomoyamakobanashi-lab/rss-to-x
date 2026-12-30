@@ -1,6 +1,6 @@
 {
   "date_jst": "2026-12-30",
-  "slot": "companion",
-  "reason": "No noon schedule observed after 12:30 JST; companion unreserved, prior submissions resolved, and no active posting jobs.",
-  "requested_at_jst": "2026-12-30T12:39:03+09:00"
+  "slot": "story",
+  "reason": "No evening schedule observed after 21:30 JST; story unreserved, companion confirmed, prior submissions resolved, and no active posting jobs.",
+  "requested_at_jst": "2026-12-30T21:38:35+09:00"
 }
