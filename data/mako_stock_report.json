@@ -109,9 +109,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Humble_beginnings%2C_pt._1_%282150574179%29_%282%29.jpg",
       "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
-      "last_attempt": "2026-12-30T06:37:54.764310+00:00"
+      "last_attempt": "2026-12-30T09:42:09.859079+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:06.625524+00:00",
+    "last_attempt": "2026-12-30T09:42:10.229139+00:00",
     "draft": {
       "id": "sun-thaumatrope-bird-cage",
       "topic_key": "thaumatrope-bird-cage",
@@ -173,7 +173,7 @@
       "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
       "last_attempt": "2026-12-30T06:37:55.809302+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:06.679262+00:00",
+    "last_attempt": "2026-12-30T09:42:10.271912+00:00",
     "draft": {
       "id": "thu-kinetophone-1913-sync",
       "topic_key": "kinetophone-1913-sync",
@@ -231,7 +231,7 @@
       "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
       "last_attempt": "2026-12-30T06:40:05.833785+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:06.733145+00:00",
+    "last_attempt": "2026-12-30T09:42:10.314346+00:00",
     "draft": {
       "id": "sun-robertson-phantasmagoria-rear-projection",
       "topic_key": "robertson-phantasmagoria-rear-projection",
@@ -293,9 +293,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
       "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
-      "last_attempt": "2026-12-30T03:42:03.556788+00:00"
+      "last_attempt": "2026-12-30T09:42:08.584696+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:06.785574+00:00",
+    "last_attempt": "2026-12-30T09:42:10.357556+00:00",
     "draft": {
       "id": "sun-sandow-kinetoscope-souvenir",
       "topic_key": "sandow-kinetoscope-souvenir",
@@ -347,57 +347,7 @@
     "status": "duplicate_or_published"
   },
   "sun-paris-moving-boardwalk-camera": {
-    "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg/1280px-Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg",
-      "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
-      "last_attempt": "2026-12-30T03:42:04.032783+00:00"
-    },
-    "last_attempt": "2026-12-30T06:40:06.838384+00:00",
-    "draft": {
-      "id": "sun-paris-moving-boardwalk-camera",
-      "topic_key": "paris-moving-boardwalk-camera",
-      "weekday": 6,
-      "episode_guid": "",
-      "category": "映画トリビア研究所",
-      "title": "動く歩道がカメラを運んだ",
-      "posts": [
-        "1900年のパリ万博。エジソン社は会場の動く歩道にカメラを載せて映画を撮った。歩道そのものが撮影機材を運ぶ仕組みになったのだ。#まこの映画小話",
-        "米国議会図書館が所蔵する『Panorama from the Moving Boardwalk』は1900年7月撮影。カタログには、カメラを動く歩道の中間の帯に置いたと記されている。",
-        "当時の写真図版を見ると、固定された通路と、異なる速度で動く二つの帯が並んでいる。映画はこの新しい交通設備を紹介する短い記録映像だった。",
-        "ここからは解釈。動くものを撮るだけでなく、撮る側も動けば、風景の見え方そのものが変わる。万博の乗り物は、観客に移動する視点を体験させる映画の装置にもなった。"
-      ],
-      "sources": [
-        {
-          "name": "Library of Congress: Panorama from the moving boardwalk",
-          "url": "https://www.loc.gov/item/00694265/",
-          "supports": "1900年7月撮影、動く歩道の中間の帯にカメラを設置、16fpsで1分46秒。エジソン社のカタログ記述。"
-        },
-        {
-          "name": "Brown University Library / Wikimedia Commons: Le trottoir roulant",
-          "url": "https://commons.wikimedia.org/wiki/File:Le_trottoir_roulant,_Exposition_Universelle_1900.jpg",
-          "supports": "1900年刊行の写真図版、速度の異なる二つの移動帯と固定帯、権利表示。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-17",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "historical_art",
-        "asset_title": "Le trottoir roulant (1900)",
-        "relation": "映画の撮影対象となったパリ万博の動く歩道を示す同年刊行の写真図版。映画の場面写真ではない。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Le_trottoir_roulant,_Exposition_Universelle_1900.jpg",
-        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg/1280px-Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg",
-        "license": "public_domain",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Le_trottoir_roulant,_Exposition_Universelle_1900.jpg",
-        "rights_basis": "1900年刊行の写真図版。CommonsにPD-oldおよびPublic Domain Mark表示。日本でも旧著作権法の写真の保護期間は戦時加算を考慮しても満了。原画像JPEG直接表示確認済み。",
-        "credit": "Le panorama, Exposition universelle (1900) / Brown University Library / Wikimedia Commons (Public Domain)",
-        "checked_on": "2026-12-17"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "sun-eiffel-elevator-film-length": {
     "status": "duplicate_or_published"
@@ -439,7 +389,7 @@
       "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
       "last_attempt": "2026-12-30T06:37:55.223292+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:06.890511+00:00",
+    "last_attempt": "2026-12-30T09:42:10.400944+00:00",
     "draft": {
       "id": "tue-melies-four-heads-1898",
       "topic_key": "melies-four-heads-1898",
@@ -490,9 +440,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
       "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
-      "last_attempt": "2026-12-30T06:37:54.953552+00:00"
+      "last_attempt": "2026-12-30T09:42:10.060554+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:06.944871+00:00",
+    "last_attempt": "2026-12-30T09:42:10.443867+00:00",
     "draft": {
       "id": "tue-melies-devil-christmas-1896",
       "topic_key": "melies-devil-christmas-1896",
@@ -540,7 +490,7 @@
       "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
       "last_attempt": "2026-12-30T06:37:55.563224+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:06.997296+00:00",
+    "last_attempt": "2026-12-30T09:42:10.487025+00:00",
     "draft": {
       "id": "tue-melies-rubber-head-1901",
       "topic_key": "melies-rubber-head-1901",
@@ -593,7 +543,7 @@
       "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
       "last_attempt": "2026-12-30T06:37:55.122734+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:07.051577+00:00",
+    "last_attempt": "2026-12-30T09:42:10.530341+00:00",
     "draft": {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
@@ -644,9 +594,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
-      "last_attempt": "2026-12-30T03:42:04.661990+00:00"
+      "last_attempt": "2026-12-30T09:42:09.402301+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:07.105527+00:00",
+    "last_attempt": "2026-12-30T09:42:10.573581+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -699,7 +649,7 @@
       "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
       "last_attempt": "2026-12-30T06:40:06.355344+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:07.158344+00:00",
+    "last_attempt": "2026-12-30T09:42:10.616062+00:00",
     "draft": {
       "id": "tue-rowlandson-state-magic-lantern-1783",
       "topic_key": "rowlandson-state-magic-lantern-1783",
@@ -752,7 +702,7 @@
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
       "last_attempt": "2026-12-30T06:40:06.177971+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:07.213531+00:00",
+    "last_attempt": "2026-12-30T09:42:10.659316+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
@@ -805,7 +755,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-30T06:40:05.697914+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:07.265789+00:00",
+    "last_attempt": "2026-12-30T09:42:10.702648+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -853,7 +803,7 @@
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
       "last_attempt": "2026-12-30T06:40:06.110456+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:07.318611+00:00",
+    "last_attempt": "2026-12-30T09:42:10.746968+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -911,7 +861,7 @@
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
       "last_attempt": "2026-12-30T06:40:06.411789+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:07.371306+00:00",
+    "last_attempt": "2026-12-30T09:42:10.790529+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -967,9 +917,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-      "last_attempt": "2026-12-30T03:42:04.287002+00:00"
+      "last_attempt": "2026-12-30T09:42:08.736855+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:07.424166+00:00",
+    "last_attempt": "2026-12-30T09:42:10.833925+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -1025,9 +975,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-      "last_attempt": "2026-12-30T03:42:04.467728+00:00"
+      "last_attempt": "2026-12-30T09:42:08.837588+00:00"
     },
-    "last_attempt": "2026-12-30T06:40:07.478095+00:00",
+    "last_attempt": "2026-12-30T09:42:10.877263+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
