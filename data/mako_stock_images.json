@@ -1,4 +1,46 @@
 {
+  "thu-kinetophone-1913-sync": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
+    "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
+    "last_attempt": "2026-12-30T19:26:42.282106+00:00"
+  },
+  "tue-hayward-empire-camera-case": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
+    "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
+    "last_attempt": "2026-12-30T19:26:42.466935+00:00"
+  },
+  "wed-scorsese-flatiron-paper-print": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
+    "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
+    "last_attempt": "2026-12-30T19:26:42.596508+00:00"
+  },
+  "tue-rowlandson-state-magic-lantern-1783": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
+    "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
+    "last_attempt": "2026-12-30T19:26:42.832385+00:00"
+  },
+  "sun-zoetrope-shared-animation": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
+    "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
+    "last_attempt": "2026-12-30T19:26:42.956566+00:00"
+  },
+  "sun-vitascope-edison-branding": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
+    "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
+    "last_attempt": "2026-12-30T19:26:43.071935+00:00"
+  },
   "wed-edouart-parlor-lantern-music": {
     "status": "verified_existing_asset",
     "field": "related_image",
@@ -40,54 +82,5 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
     "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
     "last_attempt": "2026-12-30T18:44:35.726602+00:00"
-  },
-  "thu-kinetophone-1913-sync": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
-    "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
-    "last_attempt": "2026-12-30T15:43:51.334951+00:00"
-  },
-  "tue-hayward-empire-camera-case": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
-    "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
-    "last_attempt": "2026-12-30T17:35:07.838333+00:00"
-  },
-  "wed-scorsese-flatiron-paper-print": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
-    "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
-    "last_attempt": "2026-12-30T17:35:08.041273+00:00"
-  },
-  "tue-rowlandson-state-magic-lantern-1783": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
-    "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
-    "last_attempt": "2026-12-30T17:35:08.263497+00:00"
-  },
-  "sun-zoetrope-shared-animation": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
-    "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-    "last_attempt": "2026-12-30T17:35:08.361652+00:00"
-  },
-  "sun-sandow-kinetoscope-souvenir": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
-    "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
-    "last_attempt": "2026-12-30T17:35:08.462162+00:00"
-  },
-  "sun-vitascope-edison-branding": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
-    "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-    "last_attempt": "2026-12-30T17:35:08.550557+00:00"
   }
 }

@@ -117,7 +117,7 @@
       "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
       "last_attempt": "2026-12-30T18:44:35.409872+00:00"
     },
-    "last_attempt": "2026-12-30T18:44:35.898792+00:00",
+    "last_attempt": "2026-12-30T19:26:43.271127+00:00",
     "draft": {
       "id": "sun-thaumatrope-bird-cage",
       "topic_key": "thaumatrope-bird-cage",
@@ -177,9 +177,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
       "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
-      "last_attempt": "2026-12-30T15:43:51.334951+00:00"
+      "last_attempt": "2026-12-30T19:26:42.282106+00:00"
     },
-    "last_attempt": "2026-12-30T18:44:35.942038+00:00",
+    "last_attempt": "2026-12-30T19:26:43.316895+00:00",
     "draft": {
       "id": "thu-kinetophone-1913-sync",
       "topic_key": "kinetophone-1913-sync",
@@ -237,62 +237,7 @@
     "status": "duplicate_or_published"
   },
   "sun-sandow-kinetoscope-souvenir": {
-    "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
-      "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
-      "last_attempt": "2026-12-30T17:35:08.462162+00:00"
-    },
-    "last_attempt": "2026-12-30T18:44:35.985380+00:00",
-    "draft": {
-      "id": "sun-sandow-kinetoscope-souvenir",
-      "topic_key": "sandow-kinetoscope-souvenir",
-      "weekday": 6,
-      "episode_guid": "",
-      "category": "映画トリビア研究所",
-      "title": "筋肉の動きを持ち帰れた時代",
-      "posts": [
-        "1894年、筋肉自慢の舞台芸人オイゲン・サンドウがエジソンの撮影所に登場した。米国議会図書館によれば、彼はエジソンに会うため、通常の出演料を辞退したという。#まこの映画小話",
-        "当時の映画は寄席や舞台の芸を題材にすることが多かった。サンドウもその一人。筋肉を見せるポーズの変化そのものが、動く写真の見せ場になった。",
-        "当時の記念カードには、サンドウの姿が二列の連続写真として印刷されている。映像の動きを構成する一枚一枚の写真を、紙の上でも眺められる資料だ。",
-        "ここからは解釈。映画の黎明期には、物語を語ることだけでなく、人間の身体を新しい方法で見せること自体が魅力だったのではないだろうか。"
-      ],
-      "sources": [
-        {
-          "name": "Library of Congress: Overview of the Edison Motion Pictures by Genre",
-          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/overview-of-the-edison-motion-pictures-by-genre/",
-          "supports": "サンドウは1894年に撮影され、エジソンに会うため出演料を辞退した。初期映画と寄席芸の関係。"
-        },
-        {
-          "name": "Library of Congress: American Treasures",
-          "url": "https://wwws.loc.gov/exhibits/treasures/tr22c.html",
-          "supports": "1894年3月6日の記念カード、舞台芸人の撮影。"
-        },
-        {
-          "name": "Wikimedia Commons: Sandow souvenir strip",
-          "url": "https://commons.wikimedia.org/wiki/File:The_souvenir_strip_of_Edison_Kinetoscope_Eugene_(i.e._Eugen)_Sandow,_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
-          "supports": "1894年の記念カードの図像、作者、権利表示。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-17",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "historical_art",
-        "asset_title": "Souvenir strip of Edison Kinetoscope: Eugen Sandow (1894)",
-        "relation": "サンドウの連続写真を印刷した当時の記念カード。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:The_souvenir_strip_of_Edison_Kinetoscope_Eugene_(i.e._Eugen)_Sandow,_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
-        "license": "public_domain",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_souvenir_strip_of_Edison_Kinetoscope_Eugene_(i.e._Eugen)_Sandow,_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
-        "rights_basis": "1894年著作権登録、撮影者Dicksonは1935年没。米国PD、PD-old-70-expired、Public Domain Markを確認。日本でも戦時加算を考慮して保護期間満了。原画像JPEGの直接表示確認済み。",
-        "credit": "W.K.L. Dickson / Library of Congress / Wikimedia Commons (Public Domain)",
-        "checked_on": "2026-12-17"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "sun-muybridge-cat-gait-transition": {
     "status": "duplicate_or_published"
@@ -340,7 +285,7 @@
       "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
       "last_attempt": "2026-12-30T18:44:35.619241+00:00"
     },
-    "last_attempt": "2026-12-30T18:44:36.033342+00:00",
+    "last_attempt": "2026-12-30T19:26:43.362232+00:00",
     "draft": {
       "id": "tue-melies-four-heads-1898",
       "topic_key": "melies-four-heads-1898",
@@ -393,7 +338,7 @@
       "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
       "last_attempt": "2026-12-30T18:44:35.443311+00:00"
     },
-    "last_attempt": "2026-12-30T18:44:36.079745+00:00",
+    "last_attempt": "2026-12-30T19:26:43.407633+00:00",
     "draft": {
       "id": "tue-melies-devil-christmas-1896",
       "topic_key": "melies-devil-christmas-1896",
@@ -441,7 +386,7 @@
       "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
       "last_attempt": "2026-12-30T18:44:35.726602+00:00"
     },
-    "last_attempt": "2026-12-30T18:44:36.122929+00:00",
+    "last_attempt": "2026-12-30T19:26:43.453458+00:00",
     "draft": {
       "id": "tue-melies-rubber-head-1901",
       "topic_key": "melies-rubber-head-1901",
@@ -494,7 +439,7 @@
       "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
       "last_attempt": "2026-12-30T18:44:35.522558+00:00"
     },
-    "last_attempt": "2026-12-30T18:44:36.165789+00:00",
+    "last_attempt": "2026-12-30T19:26:43.499216+00:00",
     "draft": {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
@@ -547,7 +492,7 @@
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
       "last_attempt": "2026-12-30T18:44:35.213850+00:00"
     },
-    "last_attempt": "2026-12-30T18:44:36.209013+00:00",
+    "last_attempt": "2026-12-30T19:26:43.548911+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -598,9 +543,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
       "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
-      "last_attempt": "2026-12-30T17:35:08.263497+00:00"
+      "last_attempt": "2026-12-30T19:26:42.832385+00:00"
     },
-    "last_attempt": "2026-12-30T18:44:36.252599+00:00",
+    "last_attempt": "2026-12-30T19:26:43.594258+00:00",
     "draft": {
       "id": "tue-rowlandson-state-magic-lantern-1783",
       "topic_key": "rowlandson-state-magic-lantern-1783",
@@ -651,9 +596,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
-      "last_attempt": "2026-12-30T17:35:08.041273+00:00"
+      "last_attempt": "2026-12-30T19:26:42.596508+00:00"
     },
-    "last_attempt": "2026-12-30T18:44:36.295848+00:00",
+    "last_attempt": "2026-12-30T19:26:43.639771+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
@@ -704,9 +649,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
-      "last_attempt": "2026-12-30T17:35:07.838333+00:00"
+      "last_attempt": "2026-12-30T19:26:42.466935+00:00"
     },
-    "last_attempt": "2026-12-30T18:44:36.338492+00:00",
+    "last_attempt": "2026-12-30T19:26:43.685324+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -752,9 +697,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_zo%C3%B3tropo_2.jpg",
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
-      "last_attempt": "2026-12-30T17:35:08.361652+00:00"
+      "last_attempt": "2026-12-30T19:26:42.956566+00:00"
     },
-    "last_attempt": "2026-12-30T18:44:36.381931+00:00",
+    "last_attempt": "2026-12-30T19:26:43.730952+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -810,9 +755,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-      "last_attempt": "2026-12-30T17:35:08.550557+00:00"
+      "last_attempt": "2026-12-30T19:26:43.071935+00:00"
     },
-    "last_attempt": "2026-12-30T18:44:36.425434+00:00",
+    "last_attempt": "2026-12-30T19:26:43.776941+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
