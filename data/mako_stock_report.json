@@ -93,57 +93,7 @@
     "status": "duplicate_or_published"
   },
   "sun-muybridge-waltzing-disc": {
-    "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
-      "digest": "9786bdc9899e2ba011af1f3c1e8480f3a1b8d8891544d702e49640d9993dbc03",
-      "last_attempt": "2026-12-29T17:10:47.851289+00:00"
-    },
-    "last_attempt": "2026-12-30T00:42:59.028585+00:00",
-    "draft": {
-      "id": "sun-muybridge-waltzing-disc",
-      "topic_key": "muybridge-waltzing-disc",
-      "weekday": 6,
-      "episode_guid": "",
-      "category": "映画トリビア研究所",
-      "title": "動きを描く写真家が作った踊る円盤",
-      "posts": [
-        "馬の連続写真で知られるマイブリッジは、踊る二人を描いた彩色石版画も残している。1893年頃の回転円盤だ。#まこの映画小話",
-        "米国議会図書館の目録によれば、円盤を回すことで二人が踊っているような錯視を生む。資料には35番という番号も記されている。",
-        "この資料の媒体は写真ではなく彩色石版画。動きを記録する写真家が、印刷された絵によって動きの感覚を作り出した点が興味深い。",
-        "映画の魅力は現実の動きを保存することだけではない。静止した絵から存在しない動きを生み出すこともできる。この円盤は、その二つの営みの接点として読める。"
-      ],
-      "sources": [
-        {
-          "name": "Library of Congress: The zoopraxiscope - a couple waltzing",
-          "url": "https://www.loc.gov/item/00650865/",
-          "supports": "1893年頃、作者、彩色石版画、回転による舞踊の錯視、資料番号35、原資料からのデジタル複製。"
-        },
-        {
-          "name": "Wikimedia Commons: The zoopraxiscope - a couple waltzing",
-          "url": "https://commons.wikimedia.org/wiki/File:The_zoopraxiscope_-_a_couple_waltzing_LCCN00650865.jpg",
-          "supports": "作者没年1904年、米国および死後70年以下の国でPD、原資料の配布JPEG URL。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-16",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "historical_art",
-        "asset_title": "The zoopraxiscope - a couple waltzing (c.1893)",
-        "relation": "回転によって踊る二人の動きを表現する彩色石版画の円盤。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:The_zoopraxiscope_-_a_couple_waltzing_LCCN00650865.jpg",
-        "image_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05949v.jpg",
-        "license": "public_domain",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_zoopraxiscope_-_a_couple_waltzing_LCCN00650865.jpg",
-        "rights_basis": "1893年頃制作・米国登録、作者1904年没。CommonsのPD表示およびLOCの公開制限なしを確認。日本の旧保護期間と戦時加算を含め満了。原資料の忠実なデジタル複製。配布JPEG URLは資料本文で確認済み、実取得は既存pipelineで検証する。",
-        "credit": "Eadweard Muybridge / Library of Congress, LC-DIG-ppmsca-05949 (Public Domain)",
-        "checked_on": "2026-12-16"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "sun-holmes-stereoscope-1859": {
     "status": "duplicate_or_published"
@@ -158,7 +108,7 @@
       "digest": "ec8c8a0132a8c16a52c294000897dd09fedcd277c585a8ea00c0ff182e60d0dd",
       "last_attempt": "2026-12-29T22:41:37.330721+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.083858+00:00",
+    "last_attempt": "2026-12-30T02:45:25.825789+00:00",
     "draft": {
       "id": "sun-thaumatrope-bird-cage",
       "topic_key": "thaumatrope-bird-cage",
@@ -220,7 +170,7 @@
       "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
       "last_attempt": "2026-12-29T22:41:37.609879+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.134931+00:00",
+    "last_attempt": "2026-12-30T02:45:25.856494+00:00",
     "draft": {
       "id": "thu-kinetophone-1913-sync",
       "topic_key": "kinetophone-1913-sync",
@@ -278,7 +228,7 @@
       "digest": "26d9b9f7d5b3e9c8ec200b9395afe67dc8b01faf1da4db3eb9630330e1c4c16e",
       "last_attempt": "2026-12-30T00:42:58.104696+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.184277+00:00",
+    "last_attempt": "2026-12-30T02:45:25.888715+00:00",
     "draft": {
       "id": "sun-robertson-phantasmagoria-rear-projection",
       "topic_key": "robertson-phantasmagoria-rear-projection",
@@ -340,9 +290,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_souvenir_strip_of_Edison_Kinetoscope_Eugene_%28i.e._Eugen%29_Sandow%2C_the_modern_Hercules_-_-_taken_and_copyrighted_by_W.K.L._Dickson._LCCN2013645430.jpg",
       "digest": "ace254812f5ddcb526582c57e32d5364a03824028308d70b0f72064e17d910da",
-      "last_attempt": "2026-12-29T22:08:29.334520+00:00"
+      "last_attempt": "2026-12-30T02:45:24.561976+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.233538+00:00",
+    "last_attempt": "2026-12-30T02:45:25.924732+00:00",
     "draft": {
       "id": "sun-sandow-kinetoscope-souvenir",
       "topic_key": "sandow-kinetoscope-souvenir",
@@ -401,9 +351,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg/1280px-Le_trottoir_roulant%2C_Exposition_Universelle_1900.jpg",
       "digest": "776559423e5491f4e0d08b41945c7167b9ef787980d39b4dd2deaa6763978ac4",
-      "last_attempt": "2026-12-29T22:08:30.314704+00:00"
+      "last_attempt": "2026-12-30T02:45:25.288536+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.283530+00:00",
+    "last_attempt": "2026-12-30T02:45:25.955351+00:00",
     "draft": {
       "id": "sun-paris-moving-boardwalk-camera",
       "topic_key": "paris-moving-boardwalk-camera",
@@ -486,7 +436,7 @@
       "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
       "last_attempt": "2026-12-29T22:41:37.486526+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.333981+00:00",
+    "last_attempt": "2026-12-30T02:45:25.986069+00:00",
     "draft": {
       "id": "tue-melies-four-heads-1898",
       "topic_key": "melies-four-heads-1898",
@@ -539,7 +489,7 @@
       "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
       "last_attempt": "2026-12-29T22:41:37.417296+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.382881+00:00",
+    "last_attempt": "2026-12-30T02:45:26.016954+00:00",
     "draft": {
       "id": "tue-melies-devil-christmas-1896",
       "topic_key": "melies-devil-christmas-1896",
@@ -587,7 +537,7 @@
       "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
       "last_attempt": "2026-12-29T22:41:37.548083+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.432813+00:00",
+    "last_attempt": "2026-12-30T02:45:26.047128+00:00",
     "draft": {
       "id": "tue-melies-rubber-head-1901",
       "topic_key": "melies-rubber-head-1901",
@@ -640,7 +590,7 @@
       "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
       "last_attempt": "2026-12-29T22:41:37.443233+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.482586+00:00",
+    "last_attempt": "2026-12-30T02:45:26.077412+00:00",
     "draft": {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
@@ -691,9 +641,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
-      "last_attempt": "2026-12-29T22:08:30.783898+00:00"
+      "last_attempt": "2026-12-30T02:45:25.664060+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.531938+00:00",
+    "last_attempt": "2026-12-30T02:45:26.107419+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -746,7 +696,7 @@
       "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
       "last_attempt": "2026-12-30T00:42:58.703496+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.580809+00:00",
+    "last_attempt": "2026-12-30T02:45:26.137366+00:00",
     "draft": {
       "id": "tue-rowlandson-state-magic-lantern-1783",
       "topic_key": "rowlandson-state-magic-lantern-1783",
@@ -799,7 +749,7 @@
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
       "last_attempt": "2026-12-30T00:42:58.434013+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.629884+00:00",
+    "last_attempt": "2026-12-30T02:45:26.167560+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
@@ -850,9 +800,9 @@
       "field": "related_image",
       "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/398287/768749/main-image",
       "digest": "717accf1906a559593d2a46d7e9592dfda5b19bcded5ebe2c24a67722d1e3847",
-      "last_attempt": "2026-12-29T22:08:30.105346+00:00"
+      "last_attempt": "2026-12-30T02:45:25.133629+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.678765+00:00",
+    "last_attempt": "2026-12-30T02:45:26.197240+00:00",
     "draft": {
       "id": "sun-paris-cries-magic-lantern-1737",
       "topic_key": "paris-cries-magic-lantern-1737",
@@ -905,7 +855,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-30T00:42:57.949645+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.727701+00:00",
+    "last_attempt": "2026-12-30T02:45:26.226878+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
@@ -953,7 +903,7 @@
       "digest": "486c2e5eb2001cf38fd1f0f90dd269cdf4604eb830170a43e6a4c9dc24b75c60",
       "last_attempt": "2026-12-30T00:42:58.286254+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.776826+00:00",
+    "last_attempt": "2026-12-30T02:45:26.258083+00:00",
     "draft": {
       "id": "sun-reynaud-live-music",
       "topic_key": "reynaud-live-music",
@@ -1011,7 +961,7 @@
       "digest": "6a4f29c43a51d58c200f14e9c15a20f19e1c9ccb7d57fa2cd81c867f44cf6444",
       "last_attempt": "2026-12-30T00:42:58.831800+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.826101+00:00",
+    "last_attempt": "2026-12-30T02:45:26.290585+00:00",
     "draft": {
       "id": "sun-zoetrope-shared-animation",
       "topic_key": "zoetrope-shared-animation",
@@ -1067,9 +1017,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/07800/07860v.jpg",
       "digest": "8db1f951584ff9288620a3998ede3835d09e0400755769de8fa892d6a9ffa325",
-      "last_attempt": "2026-12-29T22:08:30.466403+00:00"
+      "last_attempt": "2026-12-30T02:45:25.397496+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.875275+00:00",
+    "last_attempt": "2026-12-30T02:45:26.321668+00:00",
     "draft": {
       "id": "sun-rarebit-fiend-dream-effects",
       "topic_key": "rarebit-fiend-dream-effects",
@@ -1125,9 +1075,9 @@
       "field": "related_image",
       "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
       "digest": "6d1f028466f36c473e693116c5fae1c228a9e96e042ea486828e450879a75672",
-      "last_attempt": "2026-12-29T22:08:30.536152+00:00"
+      "last_attempt": "2026-12-30T02:45:25.464254+00:00"
     },
-    "last_attempt": "2026-12-30T00:42:59.924318+00:00",
+    "last_attempt": "2026-12-30T02:45:26.351007+00:00",
     "draft": {
       "id": "sun-vitascope-edison-branding",
       "topic_key": "vitascope-edison-branding",
