@@ -1,5 +1,5 @@
 {
   "queue_commit_sha": "bbe56e5ca18101bfae01b038b9a864cf6a528d5b",
-  "requested_at_jst": "2026-12-31T00:38:50+09:00",
-  "reason": "14 ready drafts stalled over 3 hours; hourly stock runs absent since 21:41 JST, no managed PR or active jobs. Refresh digest-bound handoff on current main."
+  "requested_at_jst": "2026-12-31T00:43:19+09:00",
+  "reason": "Reconcile connector merge #250 after workflow run 52783231961 returned No exact-head PR CI despite successful exact-head run 52783122286; 13 other ready drafts remain stalled. Do not create a second PR in this monitor run."
 }
