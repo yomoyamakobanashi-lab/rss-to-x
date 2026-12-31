@@ -1,38 +1,45 @@
 {
+  "tue-melies-devil-christmas-1896": {
+    "status": "verified_existing_asset",
+    "field": "related_image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
+    "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
+    "last_attempt": "2026-12-31T12:49:07.241218+00:00"
+  },
   "wed-edison-boxing-cats-1894": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
     "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
-    "last_attempt": "2026-12-31T12:47:22.586788+00:00"
+    "last_attempt": "2026-12-31T12:49:07.317979+00:00"
   },
   "tue-melies-four-heads-1898": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
     "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
-    "last_attempt": "2026-12-31T12:47:22.692689+00:00"
+    "last_attempt": "2026-12-31T12:49:07.418535+00:00"
   },
   "tue-melies-rubber-head-1901": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
     "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
-    "last_attempt": "2026-12-31T12:47:22.799036+00:00"
+    "last_attempt": "2026-12-31T12:49:07.533401+00:00"
   },
   "wed-scorsese-flatiron-paper-print": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
     "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
-    "last_attempt": "2026-12-31T12:47:22.934719+00:00"
+    "last_attempt": "2026-12-31T12:49:07.643351+00:00"
   },
   "tue-rowlandson-state-magic-lantern-1783": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
     "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
-    "last_attempt": "2026-12-31T12:47:23.128171+00:00"
+    "last_attempt": "2026-12-31T12:49:07.994770+00:00"
   },
   "wed-edouart-parlor-lantern-music": {
     "status": "verified_existing_asset",
@@ -40,12 +47,5 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
     "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
     "last_attempt": "2026-12-31T12:47:23.306359+00:00"
-  },
-  "tue-melies-devil-christmas-1896": {
-    "status": "verified_existing_asset",
-    "field": "related_image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
-    "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
-    "last_attempt": "2026-12-31T11:39:43.688502+00:00"
   }
 }
