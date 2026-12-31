@@ -190,9 +190,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
       "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
-      "last_attempt": "2026-12-31T21:39:59.060366+00:00"
+      "last_attempt": "2026-12-31T22:38:02.439236+00:00"
     },
-    "last_attempt": "2026-12-31T21:39:59.715824+00:00",
+    "last_attempt": "2026-12-31T22:38:02.965205+00:00",
     "draft": {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
@@ -243,9 +243,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
-      "last_attempt": "2026-12-31T21:39:58.995002+00:00"
+      "last_attempt": "2026-12-31T22:38:02.346322+00:00"
     },
-    "last_attempt": "2026-12-31T21:39:59.762021+00:00",
+    "last_attempt": "2026-12-31T22:38:03.027951+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -289,57 +289,7 @@
     }
   },
   "tue-rowlandson-state-magic-lantern-1783": {
-    "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
-      "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
-      "last_attempt": "2026-12-31T21:39:59.541855+00:00"
-    },
-    "last_attempt": "2026-12-31T21:39:59.808690+00:00",
-    "draft": {
-      "id": "tue-rowlandson-state-magic-lantern-1783",
-      "topic_key": "rowlandson-state-magic-lantern-1783",
-      "weekday": 1,
-      "episode_guid": "",
-      "category": "銀幕陰謀論",
-      "title": "映画以前の政治風刺と幻灯",
-      "posts": [
-        "映画が誕生する百年以上前、英国では政治家の盛衰を幻灯になぞらえた風刺版画が刊行されていた。#まこの映画小話",
-        "1783年12月29日刊行のローランドソンの版画。英国王室コレクションによると、フォックスとノースの連立政権の盛衰を10場面で風刺している。",
-        "最後の場面では、政権が民衆に拒まれたことをギリシャ神話の登場人物に託して描く。題名には幻灯が登場するが、作品自体は投影用のガラス板ではなく紙の版画だ。",
-        "ここからは解釈。政治を場面の連なりとして見せる発想は、現代の政治風刺映画にも通じる。映像技術の誕生以前から、絵の配列は社会を批評する手段だった。"
-      ],
-      "sources": [
-        {
-          "name": "Royal Collection Trust, RCIN 810018",
-          "url": "https://www.rct.uk/collection/810018/two-new-sliders-for-the-state-magic-lanthern",
-          "supports": "132–134行：フォックスとノースの連立政権の盛衰を風刺する10場面、最終場面の神話的表現。"
-        },
-        {
-          "name": "The Metropolitan Museum of Art, 59.533.19",
-          "url": "https://www.metmuseum.org/art/collection/search/735229",
-          "supports": "1783年12月29日刊行、ローランドソン作、手彩色エッチング、作品名と公開利用条件。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-21",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "historical_art",
-        "asset_title": "Two New Slides for the State Magic Lantern",
-        "relation": "幻灯を題名に用いた政治風刺版画そのもの。実際の投影用スライドではない。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
-        "license": "public_domain",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
-        "rights_basis": "美術館提供画像のCC0 1.0 Universal明記。日本を含む世界で商用利用可。原作1783年刊、作者1827年没、戦時加算を含め保護期間満了。配信元記載JPEG 3362362 bytes。直接取得は閲覧ツール非対応のため既存stock pipelineで検証する。",
-        "credit": "Thomas Rowlandson / The Metropolitan Museum of Art, The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1959",
-        "checked_on": "2026-12-21"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "wed-scorsese-flatiron-paper-print": {
     "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
@@ -349,9 +299,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
-      "last_attempt": "2026-12-31T21:39:59.305337+00:00"
+      "last_attempt": "2026-12-31T22:38:02.735556+00:00"
     },
-    "last_attempt": "2026-12-31T21:39:59.854615+00:00",
+    "last_attempt": "2026-12-31T22:38:03.089410+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
