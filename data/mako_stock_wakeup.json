@@ -1,5 +1,5 @@
 {
   "queue_commit_sha": "bbe56e5ca18101bfae01b038b9a864cf6a528d5b",
-  "requested_at_jst": "2026-12-31T09:38:50+09:00",
-  "reason": "11 ready drafts stalled over 3 hours; handoff main SHA superseded by subsequent ingest commits. Refresh digest-bound handoff on current main; no managed PR or active jobs."
+  "requested_at_jst": "2026-12-31T15:37:13+09:00",
+  "reason": "9 ready drafts stalled over 3 hours; last stock handoff merged PR #254 and hourly schedule delayed. Refresh digest-bound handoff on current main; no managed PR or active jobs."
 }
