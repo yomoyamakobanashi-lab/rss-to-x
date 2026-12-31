@@ -595,8 +595,11 @@
       "story": {
         "kind": "story",
         "key": "thu-lucy-ten-percent-myth",
-        "status": "reserved",
-        "reserved_at": "2026-12-31T21:46:45.895670+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-31T21:46:45.895670+09:00",
+        "buffer_id": "6b364eb85871fb99d5daa4a5",
+        "external_link": "https://twitter.com/_macobana/status/2138617873639551182",
+        "confirmed_at": "2026-12-31T21:46:51.818743+09:00"
       }
     }
   },
