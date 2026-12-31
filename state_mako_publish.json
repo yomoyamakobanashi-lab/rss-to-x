@@ -586,8 +586,11 @@
       "companion": {
         "kind": "note",
         "key": "note:4375ac5794ba61f79b4cc84fe74df392b7e1a6f3e7e682dd1e9208c4745e1f60",
-        "status": "reserved",
-        "reserved_at": "2026-12-31T12:36:21.484682+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2026-12-31T12:36:21.484682+09:00",
+        "buffer_id": "6b35cdb7897ea29066db63be",
+        "external_link": "https://twitter.com/_macobana/status/2138479354069832105",
+        "confirmed_at": "2026-12-31T12:36:24.854511+09:00"
       }
     }
   },
