@@ -173,10 +173,10 @@
   "mon-talbot-negative-multiplication": {
     "status": "duplicate_or_published"
   },
-  "tue-melies-devil-christmas-1896": {
+  "tue-melies-four-heads-1898": {
     "status": "duplicate_or_published"
   },
-  "tue-melies-four-heads-1898": {
+  "tue-melies-devil-christmas-1896": {
     "status": "duplicate_or_published"
   },
   "tue-melies-rubber-head-1901": {
@@ -187,9 +187,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
       "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
-      "last_attempt": "2026-12-31T16:19:37.423596+00:00"
+      "last_attempt": "2026-12-31T18:38:41.394858+00:00"
     },
-    "last_attempt": "2026-12-31T16:19:37.960716+00:00",
+    "last_attempt": "2026-12-31T18:38:41.969883+00:00",
     "draft": {
       "id": "tue-melies-rubber-head-1901",
       "topic_key": "melies-rubber-head-1901",
@@ -240,9 +240,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
       "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
-      "last_attempt": "2026-12-31T16:19:37.323237+00:00"
+      "last_attempt": "2026-12-31T18:38:41.326991+00:00"
     },
-    "last_attempt": "2026-12-31T16:19:37.994828+00:00",
+    "last_attempt": "2026-12-31T18:38:42.002157+00:00",
     "draft": {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
@@ -293,9 +293,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
-      "last_attempt": "2026-12-31T16:19:37.255915+00:00"
+      "last_attempt": "2026-12-31T18:38:41.272910+00:00"
     },
-    "last_attempt": "2026-12-31T16:19:38.027508+00:00",
+    "last_attempt": "2026-12-31T18:38:42.033076+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -346,9 +346,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
       "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
-      "last_attempt": "2026-12-31T16:19:37.818266+00:00"
+      "last_attempt": "2026-12-31T18:38:41.824410+00:00"
     },
-    "last_attempt": "2026-12-31T16:19:38.060307+00:00",
+    "last_attempt": "2026-12-31T18:38:42.064524+00:00",
     "draft": {
       "id": "tue-rowlandson-state-magic-lantern-1783",
       "topic_key": "rowlandson-state-magic-lantern-1783",
@@ -399,9 +399,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
-      "last_attempt": "2026-12-31T16:19:37.570440+00:00"
+      "last_attempt": "2026-12-31T18:38:41.630594+00:00"
     },
-    "last_attempt": "2026-12-31T16:19:38.092444+00:00",
+    "last_attempt": "2026-12-31T18:38:42.096289+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
