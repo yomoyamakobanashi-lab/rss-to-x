@@ -178,9 +178,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
       "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
-      "last_attempt": "2026-12-31T07:54:39.766916+00:00"
+      "last_attempt": "2026-12-31T11:39:43.325598+00:00"
     },
-    "last_attempt": "2026-12-31T09:42:21.613206+00:00",
+    "last_attempt": "2026-12-31T11:39:43.905157+00:00",
     "draft": {
       "id": "tue-melies-four-heads-1898",
       "topic_key": "melies-four-heads-1898",
@@ -231,9 +231,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
       "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
-      "last_attempt": "2026-12-31T09:42:21.371872+00:00"
+      "last_attempt": "2026-12-31T11:39:43.688502+00:00"
     },
-    "last_attempt": "2026-12-31T09:42:21.657463+00:00",
+    "last_attempt": "2026-12-31T11:39:43.965636+00:00",
     "draft": {
       "id": "tue-melies-devil-christmas-1896",
       "topic_key": "melies-devil-christmas-1896",
@@ -279,9 +279,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
       "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
-      "last_attempt": "2026-12-31T07:54:39.966486+00:00"
+      "last_attempt": "2026-12-31T11:39:43.364541+00:00"
     },
-    "last_attempt": "2026-12-31T09:42:21.700979+00:00",
+    "last_attempt": "2026-12-31T11:39:44.025108+00:00",
     "draft": {
       "id": "tue-melies-rubber-head-1901",
       "topic_key": "melies-rubber-head-1901",
@@ -334,7 +334,7 @@
       "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
       "last_attempt": "2026-12-31T09:42:21.430155+00:00"
     },
-    "last_attempt": "2026-12-31T09:42:21.748193+00:00",
+    "last_attempt": "2026-12-31T11:39:44.084777+00:00",
     "draft": {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
@@ -385,9 +385,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
-      "last_attempt": "2026-12-31T09:42:21.283979+00:00"
+      "last_attempt": "2026-12-31T11:39:43.668175+00:00"
     },
-    "last_attempt": "2026-12-31T09:42:21.790556+00:00",
+    "last_attempt": "2026-12-31T11:39:44.143005+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -438,9 +438,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
       "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
-      "last_attempt": "2026-12-31T09:42:21.096304+00:00"
+      "last_attempt": "2026-12-31T11:39:43.575276+00:00"
     },
-    "last_attempt": "2026-12-31T09:42:21.844582+00:00",
+    "last_attempt": "2026-12-31T11:39:44.201946+00:00",
     "draft": {
       "id": "tue-rowlandson-state-magic-lantern-1783",
       "topic_key": "rowlandson-state-magic-lantern-1783",
@@ -491,9 +491,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
-      "last_attempt": "2026-12-31T09:42:20.797913+00:00"
+      "last_attempt": "2026-12-31T11:39:43.421843+00:00"
     },
-    "last_attempt": "2026-12-31T09:42:21.887409+00:00",
+    "last_attempt": "2026-12-31T11:39:44.260796+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
@@ -537,51 +537,6 @@
     }
   },
   "tue-hayward-empire-camera-case": {
-    "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
-      "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
-      "last_attempt": "2026-12-31T09:42:20.648803+00:00"
-    },
-    "last_attempt": "2026-12-31T09:42:21.929887+00:00",
-    "draft": {
-      "id": "tue-hayward-empire-camera-case",
-      "topic_key": "hayward-empire-camera-case",
-      "weekday": 6,
-      "episode_guid": "",
-      "category": "映画トリビア研究所",
-      "title": "映画史を物語る傷だらけの革鞄",
-      "posts": [
-        "映画史の資料はフィルムだけではない。ニュージーランドの博物館には、1920年代の映画撮影機と傷だらけの革ケースが残されている。#まこの映画小話",
-        "オークランド博物館の目録によれば、英国製の35mm撮影機をラダル・ヘイワードが『Rewi’s Last Stand』（1925年）と『Te Kooti’s Trail』（1927年）の撮影に使用した。",
-        "木製の撮影機と革ケースは同じ収蔵番号で管理されている。写真に写るのはケースそのもの。傷の由来までは目録から分からない。",
-        "完成した映像からは見えない、機材を運び、保管するという映画制作の物質的な側面。こうした道具も映画史を読む手掛かりになる。"
-      ],
-      "sources": [
-        {
-          "name": "Auckland Museum collection metadata / Wikimedia Commons",
-          "url": "https://commons.wikimedia.org/wiki/File:Camera,_motion_picture_(silent)_(AM_1974.103.2-18).jpg",
-          "supports": "103行：原画像JPEG。120–128、146–152行：英国製35mm撮影機、木製本体と革ケース、Haywardによる1925年・1927年の作品撮影。161–174行：CC BY 4.0。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-15",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "archival_photo",
-        "asset_title": "Empire No 3 cinematograph camera leather case, Auckland Museum 1974.103.2",
-        "relation": "二本の無声映画に使用された撮影機に付属する革製ケースの現物写真。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Camera,_motion_picture_(silent)_(AM_1974.103.2-18).jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-18%29.jpg",
-        "license": "CC BY 4.0",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Camera,_motion_picture_(silent)_(AM_1974.103.2-18).jpg",
-        "rights_basis": "所蔵館によるCC BY 4.0 International明示。日本を含む商用利用可、帰属・ライセンスリンク・変更表示が条件。原画像を開き革ケースと収蔵番号を目視確認。",
-        "credit": "Auckland Museum / 1974.103.2 / CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ （原画像、配信時縮小の場合あり）",
-        "checked_on": "2026-12-15"
-      }
-    }
+    "status": "duplicate_or_published"
   }
 }
