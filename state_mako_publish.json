@@ -591,6 +591,12 @@
         "buffer_id": "6b35cdb7897ea29066db63be",
         "external_link": "https://twitter.com/_macobana/status/2138479354069832105",
         "confirmed_at": "2026-12-31T12:36:24.854511+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "thu-lucy-ten-percent-myth",
+        "status": "reserved",
+        "reserved_at": "2026-12-31T21:46:45.895670+09:00"
       }
     }
   },
@@ -621,7 +627,8 @@
     "sun-toy-story-pizza-planet",
     "mon-frankenstein-galvanism",
     "tue-v-vendetta-fawkes-symbol",
-    "wed-third-man-city"
+    "wed-third-man-city",
+    "thu-lucy-ten-percent-myth"
   ],
   "start_jst": "2026-12-01"
 }
