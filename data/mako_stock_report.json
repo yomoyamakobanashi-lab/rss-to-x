@@ -177,57 +177,7 @@
     "status": "duplicate_or_published"
   },
   "tue-melies-four-heads-1898": {
-    "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
-      "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
-      "last_attempt": "2026-12-31T15:38:28.291505+00:00"
-    },
-    "last_attempt": "2026-12-31T15:38:29.282897+00:00",
-    "draft": {
-      "id": "tue-melies-four-heads-1898",
-      "topic_key": "melies-four-heads-1898",
-      "weekday": 5,
-      "episode_guid": "",
-      "category": "映画の舞台裏",
-      "title": "一人の奇術師が四人分の合唱をする",
-      "posts": [
-        "1898年、ジョルジュ・メリエスは自分の頭を増やす映画を作った。『幾つもの頭を持つ男』では、奇術師の頭が身体から離れ、机の上に並ぶ。#まこの映画小話",
-        "オーストラリアの映像文化施設ACMIの解説によると、最後には身体のある奇術師と三つの頭が同時に歌う。無声映画なのに、合唱そのものが見せ場なのだ。",
-        "メリエスは映画以前から奇術師だった。ACMIは彼の映像技法として多重露光や画面分割などを挙げている。舞台では不可能な見せ方を、撮影によって実現した。",
-        "ここからは解釈。音が聞こえなくても、複数の顔の動きから合唱を想像できる。特殊効果は不可能な光景だけでなく、存在しない音まで観客に想像させるのだ。"
-      ],
-      "sources": [
-        {
-          "name": "ACMI – The Four Troublesome Heads",
-          "url": "https://www.acmi.net.au/works/68--the-four-troublesome-heads/",
-          "supports": "1898年のフランス映画、奇術師と三つの分離した頭が同時に歌う筋書き。"
-        },
-        {
-          "name": "ACMI – Georges Méliès in Un homme de têtes",
-          "url": "https://www.acmi.net.au/works/100601--georges-melies-in-un-homme-de-tetes-the-four-troublesome-heads/",
-          "supports": "メリエスの奇術師としての経歴と多重露光などの撮影技法、作品の位置づけ。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-22",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "film_still",
-        "asset_title": "Un homme de têtes (1898)",
-        "relation": "本作の画面から採取した静止画。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Un_homme_de_t%C3%AAtes_(Star_Film_167_1898).jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
-        "license": "public_domain",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Un_homme_de_t%C3%AAtes_(Star_Film_167_1898).jpg",
-        "rights_basis": "1898年公開、作者メリエスは1938年没。Commonsは死後80年以下の国および米国で保護期間満了と表示。日本でも映画の保護期間は満了。原画像リンクは資料ページで確認、実取得はpipelineで検証。",
-        "credit": "Georges Méliès / Wikimedia Commons",
-        "checked_on": "2026-12-22"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "tue-melies-rubber-head-1901": {
     "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
@@ -237,9 +187,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
       "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
-      "last_attempt": "2026-12-31T15:38:28.483682+00:00"
+      "last_attempt": "2026-12-31T16:19:37.423596+00:00"
     },
-    "last_attempt": "2026-12-31T15:38:29.328289+00:00",
+    "last_attempt": "2026-12-31T16:19:37.960716+00:00",
     "draft": {
       "id": "tue-melies-rubber-head-1901",
       "topic_key": "melies-rubber-head-1901",
@@ -290,9 +240,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
       "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
-      "last_attempt": "2026-12-31T15:38:28.132731+00:00"
+      "last_attempt": "2026-12-31T16:19:37.323237+00:00"
     },
-    "last_attempt": "2026-12-31T15:38:29.373405+00:00",
+    "last_attempt": "2026-12-31T16:19:37.994828+00:00",
     "draft": {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
@@ -343,9 +293,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
-      "last_attempt": "2026-12-31T15:38:27.984481+00:00"
+      "last_attempt": "2026-12-31T16:19:37.255915+00:00"
     },
-    "last_attempt": "2026-12-31T15:38:29.418802+00:00",
+    "last_attempt": "2026-12-31T16:19:38.027508+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -396,9 +346,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
       "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
-      "last_attempt": "2026-12-31T15:38:29.106626+00:00"
+      "last_attempt": "2026-12-31T16:19:37.818266+00:00"
     },
-    "last_attempt": "2026-12-31T15:38:29.464254+00:00",
+    "last_attempt": "2026-12-31T16:19:38.060307+00:00",
     "draft": {
       "id": "tue-rowlandson-state-magic-lantern-1783",
       "topic_key": "rowlandson-state-magic-lantern-1783",
@@ -449,9 +399,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
-      "last_attempt": "2026-12-31T15:38:28.746750+00:00"
+      "last_attempt": "2026-12-31T16:19:37.570440+00:00"
     },
-    "last_attempt": "2026-12-31T15:38:29.509858+00:00",
+    "last_attempt": "2026-12-31T16:19:38.092444+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
