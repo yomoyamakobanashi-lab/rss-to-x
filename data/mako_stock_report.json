@@ -120,62 +120,7 @@
     "status": "duplicate_or_published"
   },
   "thu-kinetophone-1913-sync": {
-    "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
-      "digest": "598f24d6501b7f0a34ec82a8178f5bee58997581373ca0e9020908761cf58a52",
-      "last_attempt": "2026-12-31T06:39:27.540043+00:00"
-    },
-    "last_attempt": "2026-12-31T06:39:28.056333+00:00",
-    "draft": {
-      "id": "thu-kinetophone-1913-sync",
-      "topic_key": "kinetophone-1913-sync",
-      "weekday": 5,
-      "episode_guid": "",
-      "category": "映画の舞台裏",
-      "title": "完璧な音声同期を宣伝したエジソンの失敗",
-      "posts": [
-        "映画の音と口の動きがズレる。1913年、エジソンはその問題を解決したと宣伝していた。ところが、わずか2年後には音声映画から撤退する。#まこの映画小話",
-        "キネトフォンは劇場の映写機と蓄音機を長い滑車機構で連結し、映像と音を合わせる装置だった。1913年には19本の音声映画が製作された。",
-        "ところがフィルムが切れると、蓄音機の音との同期が崩れる。操作に不慣れな映写技師もいて、観客の不満につながったと米国議会図書館は説明している。",
-        "当時の広告は完全な同期と操作の容易さを強調している。現実との落差が面白い。発明が成立することと、劇場で毎回安定して上映できることは別問題だったのだ。"
-      ],
-      "sources": [
-        {
-          "name": "Library of Congress: Early Edison Experiments with Sight and Sound",
-          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/early-edison-experiments-with-sight-and-sound/",
-          "supports": "1913年の映写機と蓄音機の連結、19作品、同期不良、1915年の撤退。"
-        },
-        {
-          "name": "Library of Congress: Decline of the Edison Company",
-          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/decline-of-the-edison-company/",
-          "supports": "同期の困難と題材への反応が不振の要因。"
-        },
-        {
-          "name": "The Moving Picture World, 1913-01-25, p.372 (Wikimedia Commons)",
-          "url": "https://commons.wikimedia.org/wiki/File:Ad_for_Thomas_Edison%27s_Kinetophone,_1913.jpeg",
-          "supports": "完全な同期と操作の容易さを宣伝した当時の広告。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-17",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "related_object",
-        "asset_title": "Ad for Thomas Edison's Kinetophone, 1913",
-        "relation": "1913年のキネトフォンの販売広告そのもの。",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Ad_for_Thomas_Edison%27s_Kinetophone,_1913.jpeg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ad_for_Thomas_Edison%27s_Kinetophone%2C_1913.jpeg",
-        "license": "Public Domain",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Ad_for_Thomas_Edison%27s_Kinetophone,_1913.jpeg",
-        "rights_basis": "1913年1月25日米国公表の団体名義広告。米国PD表示、原画像表示確認。日本でも団体名義の公表後70年に米国戦時加算約10年を加える保守的計算でも満了。文化庁 https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html を参照。忠実な複製・切り抜き。",
-        "credit": "American Talking Picture Company / The Moving Picture World / Wikimedia Commons (Public Domain)",
-        "checked_on": "2026-12-17"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "sun-robertson-phantasmagoria-rear-projection": {
     "status": "duplicate_or_published"
@@ -233,9 +178,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
       "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
-      "last_attempt": "2026-12-31T06:39:27.284897+00:00"
+      "last_attempt": "2026-12-31T07:54:39.766916+00:00"
     },
-    "last_attempt": "2026-12-31T06:39:28.089016+00:00",
+    "last_attempt": "2026-12-31T07:54:40.125717+00:00",
     "draft": {
       "id": "tue-melies-four-heads-1898",
       "topic_key": "melies-four-heads-1898",
@@ -286,9 +231,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
       "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
-      "last_attempt": "2026-12-31T06:37:48.501506+00:00"
+      "last_attempt": "2026-12-31T07:54:39.494800+00:00"
     },
-    "last_attempt": "2026-12-31T06:39:28.120351+00:00",
+    "last_attempt": "2026-12-31T07:54:40.163049+00:00",
     "draft": {
       "id": "tue-melies-devil-christmas-1896",
       "topic_key": "melies-devil-christmas-1896",
@@ -334,9 +279,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
       "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
-      "last_attempt": "2026-12-31T06:39:27.377948+00:00"
+      "last_attempt": "2026-12-31T07:54:39.966486+00:00"
     },
-    "last_attempt": "2026-12-31T06:39:28.153907+00:00",
+    "last_attempt": "2026-12-31T07:54:40.199860+00:00",
     "draft": {
       "id": "tue-melies-rubber-head-1901",
       "topic_key": "melies-rubber-head-1901",
@@ -387,9 +332,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
       "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
-      "last_attempt": "2026-12-31T06:39:27.203250+00:00"
+      "last_attempt": "2026-12-31T07:54:39.664299+00:00"
     },
-    "last_attempt": "2026-12-31T06:39:28.185514+00:00",
+    "last_attempt": "2026-12-31T07:54:40.236224+00:00",
     "draft": {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
@@ -440,9 +385,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
-      "last_attempt": "2026-12-31T06:37:48.388370+00:00"
+      "last_attempt": "2026-12-31T07:54:39.325310+00:00"
     },
-    "last_attempt": "2026-12-31T06:39:28.215830+00:00",
+    "last_attempt": "2026-12-31T07:54:40.272754+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -493,9 +438,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
       "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
-      "last_attempt": "2026-12-31T06:37:48.143785+00:00"
+      "last_attempt": "2026-12-31T07:54:39.079960+00:00"
     },
-    "last_attempt": "2026-12-31T06:39:28.246067+00:00",
+    "last_attempt": "2026-12-31T07:54:40.309188+00:00",
     "draft": {
       "id": "tue-rowlandson-state-magic-lantern-1783",
       "topic_key": "rowlandson-state-magic-lantern-1783",
@@ -548,7 +493,7 @@
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
       "last_attempt": "2026-12-31T06:39:27.911478+00:00"
     },
-    "last_attempt": "2026-12-31T06:39:28.276931+00:00",
+    "last_attempt": "2026-12-31T07:54:40.345582+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
@@ -601,7 +546,7 @@
       "digest": "c9739b9a04f09497a443686ab1916ee78da1a9f406de21b651e3e5b11f8e6bf3",
       "last_attempt": "2026-12-31T06:39:27.759375+00:00"
     },
-    "last_attempt": "2026-12-31T06:39:28.307537+00:00",
+    "last_attempt": "2026-12-31T07:54:40.381969+00:00",
     "draft": {
       "id": "tue-hayward-empire-camera-case",
       "topic_key": "hayward-empire-camera-case",
