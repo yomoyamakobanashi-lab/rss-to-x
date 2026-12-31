@@ -181,9 +181,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/M%C3%A9li%C3%A8s%2C_Un_homme_de_t%C3%AAtes_%28Star_Film_167_1898%29.jpg",
       "digest": "109e1045010b60575586bc8198f06004290e9bd79eb3b34e371f786b14b4f15c",
-      "last_attempt": "2026-12-31T12:49:07.418535+00:00"
+      "last_attempt": "2026-12-31T15:36:48.336549+00:00"
     },
-    "last_attempt": "2026-12-31T12:49:08.152084+00:00",
+    "last_attempt": "2026-12-31T15:36:59.272609+00:00",
     "draft": {
       "id": "tue-melies-four-heads-1898",
       "topic_key": "melies-four-heads-1898",
@@ -227,52 +227,7 @@
     }
   },
   "tue-melies-devil-christmas-1896": {
-    "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
-      "digest": "7bc136e32aac402e38265e7d6499e1dfbf7c4cf619412c9c338fae24e74b3948",
-      "last_attempt": "2026-12-31T12:49:07.241218+00:00"
-    },
-    "last_attempt": "2026-12-31T12:49:08.189766+00:00",
-    "draft": {
-      "id": "tue-melies-devil-christmas-1896",
-      "topic_key": "melies-devil-christmas-1896",
-      "weekday": 0,
-      "episode_guid": "",
-      "category": "映画怪異録",
-      "title": "クリスマスイブに公開された悪魔の映画",
-      "posts": [
-        "1896年のクリスマスイブ、パリで悪魔が登場する映画が公開された。ジョルジュ・メリエスの『悪魔の館』だ。#まこの映画小話",
-        "ニュージーランドの映像保存機関Ngā Taongaによると、コウモリが悪魔に変身し、骸骨や幽霊が現れるこの作品は、怖がらせるより楽しませることを意図していたという。",
-        "同機関によれば、現存するフィルムはニュージーランドの古物店で1930年代か40年代に購入され、1985年になって映像資料の専門家に同定された。",
-        "ここからは解釈。恐怖映画の歴史をたどると、恐怖と笑いは必ずしも対立しない。あり得ないものが突然現れる驚きは、どちらの感情にもつながるのだ。"
-      ],
-      "sources": [
-        {
-          "name": "Ngā Taonga Sound & Vision – LE MANOIR DU DIABLE (F4988)",
-          "url": "https://www.ngataonga.org.nz/search-use-collection/search/F4988/",
-          "supports": "1896年12月24日公開、喜劇と恐怖の要素、コウモリや悪魔の登場、ニュージーランドで購入されたフィルムが1985年に同定された経緯。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-22",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "film_still",
-        "asset_title": "Le Manoir du diable (1896)",
-        "relation": "本作の静止画",
-        "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Le_manoir_du_diable_(1896).jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M%C3%A9li%C3%A8s%2C_Le_manoir_du_diable_%281896%29.jpg",
-        "license": "public_domain",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Le_manoir_du_diable_(1896).jpg",
-        "rights_basis": "1896年公開、メリエス1938年没。CommonsのPD-old-80-expired、米国PDおよびPDM表示を確認。日本でも映画の保護期間は満了。原画像リンク確認済み、直接取得は今回の閲覧環境で失敗したためpipelineで検証。",
-        "credit": "Georges Méliès / Wikimedia Commons",
-        "checked_on": "2026-12-22"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "tue-melies-rubber-head-1901": {
     "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
@@ -282,9 +237,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
       "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
-      "last_attempt": "2026-12-31T12:49:07.533401+00:00"
+      "last_attempt": "2026-12-31T15:36:48.429267+00:00"
     },
-    "last_attempt": "2026-12-31T12:49:08.226652+00:00",
+    "last_attempt": "2026-12-31T15:36:59.323943+00:00",
     "draft": {
       "id": "tue-melies-rubber-head-1901",
       "topic_key": "melies-rubber-head-1901",
@@ -335,9 +290,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
       "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
-      "last_attempt": "2026-12-31T12:49:07.317979+00:00"
+      "last_attempt": "2026-12-31T15:36:48.254306+00:00"
     },
-    "last_attempt": "2026-12-31T12:49:08.263626+00:00",
+    "last_attempt": "2026-12-31T15:36:59.374675+00:00",
     "draft": {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
@@ -388,9 +343,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
-      "last_attempt": "2026-12-31T12:47:23.306359+00:00"
+      "last_attempt": "2026-12-31T15:36:48.193554+00:00"
     },
-    "last_attempt": "2026-12-31T12:49:08.300569+00:00",
+    "last_attempt": "2026-12-31T15:36:59.425834+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -441,9 +396,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
       "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
-      "last_attempt": "2026-12-31T12:49:07.994770+00:00"
+      "last_attempt": "2026-12-31T15:36:59.078077+00:00"
     },
-    "last_attempt": "2026-12-31T12:49:08.337461+00:00",
+    "last_attempt": "2026-12-31T15:36:59.476866+00:00",
     "draft": {
       "id": "tue-rowlandson-state-magic-lantern-1783",
       "topic_key": "rowlandson-state-magic-lantern-1783",
@@ -494,9 +449,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
-      "last_attempt": "2026-12-31T12:49:07.643351+00:00"
+      "last_attempt": "2026-12-31T15:36:58.843526+00:00"
     },
-    "last_attempt": "2026-12-31T12:49:08.374635+00:00",
+    "last_attempt": "2026-12-31T15:36:59.528015+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
