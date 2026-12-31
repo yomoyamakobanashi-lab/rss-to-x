@@ -180,57 +180,7 @@
     "status": "duplicate_or_published"
   },
   "tue-melies-rubber-head-1901": {
-    "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
-    "status": "ready",
-    "image": {
-      "status": "verified_existing_asset",
-      "field": "related_image",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
-      "digest": "a7aee48169523e204b78aa43275103ae35fb13aef0444b1eff0f5b744b4602f8",
-      "last_attempt": "2026-12-31T18:38:41.394858+00:00"
-    },
-    "last_attempt": "2026-12-31T18:38:41.969883+00:00",
-    "draft": {
-      "id": "tue-melies-rubber-head-1901",
-      "topic_key": "melies-rubber-head-1901",
-      "weekday": 5,
-      "episode_guid": "",
-      "category": "映画の舞台裏",
-      "title": "頭を膨らませたのは空気ではなかった",
-      "posts": [
-        "1901年のメリエス作品『ゴム頭の男』では、実験室の机に置かれた人間の頭が巨大化する。ふいごで空気を送り込むという奇妙な見せ場だ。#まこの映画小話",
-        "フランスの映像教育機関ENS Louis-Lumièreの研究資料によれば、まず頭が現れる部分を黒く残して、ふいごを操作する人物を撮影した。",
-        "次にフィルムを巻き戻し、黒い背景の前で頭を別撮りする。カメラを近づけることで頭が大きく映り、二つの映像が重なる。",
-        "ここからは解釈。画面の中では空気が頭を膨らませるが、実際には撮影距離が大きさを変えている。映画は異なる原因を一つの出来事に見せることができる。"
-      ],
-      "sources": [
-        {
-          "name": "Cinémathèque française / Google Arts & Culture",
-          "url": "https://artsandculture.google.com/asset/the-man-with-the-rubber-head-0025/7AFNOSnvmeA0iQ",
-          "supports": "1901年の作品、実験室の巨大な頭とふいご。"
-        },
-        {
-          "name": "ENS Louis-Lumière, 2023, p.31",
-          "url": "https://www.ens-louis-lumiere.fr/wp-content/uploads/2024/04/ENSLL_CINEMA_AMEN_2023.pdf#page=31",
-          "supports": "黒い領域を残す二重撮影とカメラの接近による拡大効果。"
-        }
-      ],
-      "review_status": "source_checked",
-      "checked_on": "2026-12-22",
-      "related_image": {
-        "status": "rights_checked",
-        "asset_kind": "film_still",
-        "asset_title": "L'homme à la tête en caoutchouc (1901)",
-        "relation": "本作の静止画",
-        "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_(Star_Film_382-383,_1901).jpg",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A9li%C3%A8s%2C_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_%28Star_Film_382-383%2C_1901%29.jpg",
-        "license": "public_domain",
-        "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_L%27homme_%C3%A0_la_t%C3%AAte_en_caoutchouc_(Star_Film_382-383,_1901).jpg",
-        "rights_basis": "CommonsのPD-ArtおよびPDM表示。1901年公開の映画、メリエス1938年没、日本の映画著作権保護期間は戦時加算を考慮しても満了。原画像リンク確認済み、直接取得は閲覧ツールで失敗したためpipelineで検証。",
-        "credit": "Georges Méliès / Wikimedia Commons",
-        "checked_on": "2026-12-22"
-      }
-    }
+    "status": "duplicate_or_published"
   },
   "wed-edison-boxing-cats-1894": {
     "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
@@ -240,9 +190,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
       "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
-      "last_attempt": "2026-12-31T18:38:41.326991+00:00"
+      "last_attempt": "2026-12-31T19:05:14.738060+00:00"
     },
-    "last_attempt": "2026-12-31T18:38:42.002157+00:00",
+    "last_attempt": "2026-12-31T19:05:15.356349+00:00",
     "draft": {
       "id": "wed-edison-boxing-cats-1894",
       "topic_key": "edison-boxing-cats-1894",
@@ -293,9 +243,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
       "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
-      "last_attempt": "2026-12-31T18:38:41.272910+00:00"
+      "last_attempt": "2026-12-31T19:05:14.660354+00:00"
     },
-    "last_attempt": "2026-12-31T18:38:42.033076+00:00",
+    "last_attempt": "2026-12-31T19:05:15.395210+00:00",
     "draft": {
       "id": "wed-edouart-parlor-lantern-music",
       "topic_key": "edouart-parlor-lantern-music",
@@ -346,9 +296,9 @@
       "field": "related_image",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two_New_Slides_for_the_State_Magic_Lantern_MET_DP871737.jpg",
       "digest": "62170dac30bffbe8b8f5ce430e7fb78cb4bf6a57254d07436aa125ec3c33ddd5",
-      "last_attempt": "2026-12-31T18:38:41.824410+00:00"
+      "last_attempt": "2026-12-31T19:05:15.200252+00:00"
     },
-    "last_attempt": "2026-12-31T18:38:42.064524+00:00",
+    "last_attempt": "2026-12-31T19:05:15.433590+00:00",
     "draft": {
       "id": "tue-rowlandson-state-magic-lantern-1783",
       "topic_key": "rowlandson-state-magic-lantern-1783",
@@ -399,9 +349,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
-      "last_attempt": "2026-12-31T18:38:41.630594+00:00"
+      "last_attempt": "2026-12-31T19:05:14.917137+00:00"
     },
-    "last_attempt": "2026-12-31T18:38:42.096289+00:00",
+    "last_attempt": "2026-12-31T19:05:15.471772+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
