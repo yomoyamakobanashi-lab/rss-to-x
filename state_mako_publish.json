@@ -615,8 +615,11 @@
       "story": {
         "kind": "story",
         "key": "fri-godzilla-lucky-dragon",
-        "status": "reserved",
-        "reserved_at": "2027-01-01T21:38:13.480616+09:00"
+        "status": "root_confirmed",
+        "reserved_at": "2027-01-01T21:38:13.480616+09:00",
+        "buffer_id": "6b379e38392b2fb2d3ae4187",
+        "external_link": "https://twitter.com/_macobana/status/2138978115888062786",
+        "confirmed_at": "2027-01-01T21:38:20.505543+09:00"
       }
     }
   },
