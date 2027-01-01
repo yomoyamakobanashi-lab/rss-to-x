@@ -173,6 +173,9 @@
   "tue-rowlandson-state-magic-lantern-1783": {
     "status": "duplicate_or_published"
   },
+  "wed-edouart-parlor-lantern-music": {
+    "status": "duplicate_or_published"
+  },
   "mon-talbot-negative-multiplication": {
     "status": "duplicate_or_published"
   },
@@ -188,9 +191,6 @@
   "wed-edison-boxing-cats-1894": {
     "status": "duplicate_or_published"
   },
-  "wed-edouart-parlor-lantern-music": {
-    "status": "duplicate_or_published"
-  },
   "wed-scorsese-flatiron-paper-print": {
     "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
     "status": "ready",
@@ -199,9 +199,9 @@
       "field": "related_image",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
       "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
-      "last_attempt": "2027-01-01T03:46:12.348698+00:00"
+      "last_attempt": "2027-01-01T06:44:52.217130+00:00"
     },
-    "last_attempt": "2027-01-01T03:46:12.501379+00:00",
+    "last_attempt": "2027-01-01T06:44:52.410404+00:00",
     "draft": {
       "id": "wed-scorsese-flatiron-paper-print",
       "topic_key": "scorsese-flatiron-paper-print",
