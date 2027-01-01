@@ -4,20 +4,20 @@
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Magic_Lantern_MET_DP141861.jpg",
     "digest": "c8c03855e4d4ebebdae444b922a4763dae01022d763a23eca279eb8181b97f13",
-    "last_attempt": "2026-12-31T22:38:02.346322+00:00"
+    "last_attempt": "2027-01-01T00:44:01.088601+00:00"
   },
   "wed-edison-boxing-cats-1894": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Boxing_Cats_Dickson.jpg",
     "digest": "84c13041c360d3f8103bdb3c23b14fff01d11f9874d55d7edab97d0ee6189132",
-    "last_attempt": "2026-12-31T22:38:02.439236+00:00"
+    "last_attempt": "2027-01-01T00:44:01.140053+00:00"
   },
   "wed-scorsese-flatiron-paper-print": {
     "status": "verified_existing_asset",
     "field": "related_image",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flat_Iron_Building%2C_RP-F-2017-206-26.jpg/500px-Flat_Iron_Building%2C_RP-F-2017-206-26.jpg",
     "digest": "187cc47549021f07229ffa349c5e65521ae89a718680c88bc70872b6147eee8a",
-    "last_attempt": "2026-12-31T22:38:02.735556+00:00"
+    "last_attempt": "2027-01-01T00:44:01.203848+00:00"
   }
 }
