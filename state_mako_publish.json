@@ -611,6 +611,12 @@
         "buffer_id": "6b3720e0392b2fb2d37e9ae0",
         "external_link": "https://twitter.com/_macobana/status/2138843522354626955",
         "confirmed_at": "2027-01-01T12:43:29.456883+09:00"
+      },
+      "story": {
+        "kind": "story",
+        "key": "fri-godzilla-lucky-dragon",
+        "status": "reserved",
+        "reserved_at": "2027-01-01T21:38:13.480616+09:00"
       }
     }
   },
@@ -642,7 +648,8 @@
     "mon-frankenstein-galvanism",
     "tue-v-vendetta-fawkes-symbol",
     "wed-third-man-city",
-    "thu-lucy-ten-percent-myth"
+    "thu-lucy-ten-percent-myth",
+    "fri-godzilla-lucky-dragon"
   ],
   "start_jst": "2026-12-01"
 }
