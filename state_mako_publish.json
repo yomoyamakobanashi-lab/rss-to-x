@@ -621,6 +621,14 @@
         "external_link": "https://twitter.com/_macobana/status/2138978115888062786",
         "confirmed_at": "2027-01-01T21:38:20.505543+09:00"
       }
+    },
+    "2027-01-02": {
+      "companion": {
+        "kind": "podcast",
+        "key": "podcast:6bc4bb82e860d309208482f14d46ab5b2a2d6bbbcb90b155b883086ae755e3f1",
+        "status": "reserved",
+        "reserved_at": "2027-01-02T12:42:40.808212+09:00"
+      }
     }
   },
   "used_story_ids": [
